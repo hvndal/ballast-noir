@@ -237,8 +237,8 @@
     }
     #modal-img { width: 100%; height: 100%; object-fit: cover; display: block; }
     #steam-layer { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; touch-action: none; }
-    #phone-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: none; cursor: grab; touch-action: none; }
-    #phone-canvas:active { cursor: grabbing; }
+    #phone-canvas, #env-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: none; cursor: grab; touch-action: none; }
+    #phone-canvas:active, #env-canvas:active { cursor: grabbing; }
     #wipe-badge { position: absolute; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); text-align: center; pointer-events: none; transition: opacity 0.4s ease; }
     .wipe-pill { display: inline-block; background: rgba(0, 0, 0, 0.86); border: 1px solid #D8D4CB; padding: 6px 12px; font-size: 10px; letter-spacing: 2.2px; text-transform: uppercase; color: #FFF; }
 
@@ -334,9 +334,21 @@
     #chapter-end.show { opacity: 1; pointer-events: auto; }
     .end-kicker { font-size: 10px; letter-spacing: 4px; color: #A83232; text-transform: uppercase; margin-bottom: 10px; }
     .end-title { font-size: 42px; font-weight: 700; letter-spacing: 14px; color: #FFF; margin-bottom: 14px; padding-left: 14px; }
-    .end-rule { width: 48px; height: 2px; background: #8A2222; margin-bottom: 18px; }
-    .end-copy { max-width: 470px; font-size: 14px; color: #CFCBC2; line-height: 1.6; margin: 0 0 14px 0; }
-    .end-clues { font-size: 10px; letter-spacing: 2px; color: #948F86; text-transform: uppercase; margin-bottom: 22px; }
+    .end-rule { width: 48px; height: 2px; background: #8A2222; margin-bottom: 16px; }
+    .end-copy { max-width: 480px; font-size: 13.5px; color: #CFCBC2; line-height: 1.55; margin: 0 0 16px 0; }
+    .end-dossier {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(150px, 210px));
+      gap: 8px 14px;
+      border-top: 1px solid #2A2926;
+      border-bottom: 1px solid #2A2926;
+      padding: 12px 16px;
+      margin-bottom: 18px;
+      text-align: left;
+    }
+    .dos-cell { font-size: 9.5px; letter-spacing: 1.5px; text-transform: uppercase; color: #8A857C; }
+    .dos-val { display: block; color: #F0ECE3; font-size: 11px; letter-spacing: 1px; margin-top: 3px; }
+    .dos-val.red { color: #D45050; }
   </style>
 </head>
 <body>
@@ -376,13 +388,14 @@
         <div id="dlg-choices" class="dlg-choices"></div>
       </div>
 
-      <!-- Unified Ink Panel Modal (Mirror Wipe / Desk Casework / Tactile Rotary Phone / Pocket Notebook) -->
+      <!-- Unified Ink Panel Modal (Mirror Wipe / Desk Casework / Tactile Rotary Phone / Box 4A Envelope / Pocket Notebook) -->
       <div id="panel-modal">
         <div class="ink-card">
           <div class="ink-art">
             <img id="modal-img" src="./assets/ch1_mirror_ink.jpg" alt="Ink panel close-up" />
             <canvas id="steam-layer"></canvas>
             <canvas id="phone-canvas"></canvas>
+            <canvas id="env-canvas"></canvas>
             <div id="wipe-badge"><span class="sans wipe-pill">Drag Across Glass to Wipe Steam</span></div>
 
             <div id="casework-view" class="paper-view">
@@ -431,13 +444,18 @@
       </div>
 
       <div id="chapter-end">
-        <div class="sans end-kicker">CHAPTER 01 COMPLETE</div>
+        <div class="sans end-kicker">CHAPTER 01 COMPLETE &middot; NEXT: BERTH 14 &amp; THE AMBULANCE</div>
         <div class="sans end-title">BALLAST</div>
         <div class="end-rule"></div>
         <p class="end-copy">
-          The thin black dog lowers its ribs on the snow curb and coughs once. Same dry bark as three winters ago. Next: Chapter 02 — Berth 14 &amp; The Ambulance.
+          Herman turns his collar into the harbor sleet and walks past the coughing dog toward the crane towers of Berth 14. The same winter. The same pen in his coat.
         </p>
-        <div id="end-clues" class="sans end-clues">NOTES LOGGED: 0 / 6</div>
+        <div id="end-dossier" class="sans end-dossier">
+          <div class="dos-cell">NOTES LOGGED<span id="dos-clues" class="dos-val red">0 / 6</span></div>
+          <div class="dos-cell">DOOR 4A (KOWAL)<span id="dos-kowal" class="dos-val">—</span></div>
+          <div class="dos-cell">BELT RADIO (NADIA)<span id="dos-nadia" class="dos-val">—</span></div>
+          <div class="dos-cell">35MM SPLICES<span id="dos-splices" class="dos-val">0</span></div>
+        </div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center;">
           <button id="replay-btn" class="mini-btn" style="border-color:#8A2222; color:#FFF; padding:8px 18px;">Play Chapter 01 Again</button>
           <a href="./output/BALLAST_NOVEL.pdf" target="_blank" class="mini-btn" style="padding:8px 18px;">Read 58-Page Novel (PDF)</a>
@@ -520,7 +538,7 @@
       { x: 435,  minX: 0,        maxX: WALL_1_X, strength: 0.32 }, // Room 4A frosted window
       { x: 1155, minX: WALL_1_X, maxX: WALL_2_X, strength: 0.44 }, // 4th-floor bare hanging bulb
       { x: 1965, minX: WALL_2_X, maxX: STREET_X, strength: 0.38 }, // Ground vestibule bare bulb
-      { x: 2635, minX: STREET_X, maxX: WORLD_W,  strength: 0.46 }, // Snowbound curb streetlamp
+      { x: 2745, minX: STREET_X, maxX: WORLD_W,  strength: 0.46 }, // Snowbound curb streetlamp
     ];
 
     const herman = {
@@ -541,6 +559,10 @@
     };
 
     let cameraX = 0;
+    let camZoom = 1.0;
+    let camPivotX = VW * 0.5;
+    let camPivotY = VH * 0.5;
+    let letterboxH = 0;
     let inPrologue = true;
     let modalOpen = false;
     let dlgOpen = false;
@@ -549,10 +571,15 @@
 
     let landlordKnocked = false;
     let landlordDone = false;
+    let landlordStyle = '—';
     let phoneRang = false;
     let phoneInspected = false;
+    let envOpened = false;
     let nadiaCalled = false;
+    let nadiaStyle = '—';
     let mirrorCleared = false;
+    let dogMet = false;
+    let curbExitWalk = false;
 
     let sedanPhase = 'idle';
     let sedanTimer = 0;
@@ -592,10 +619,11 @@
       { id: 'door4a',   x: 800,  y: 465, label: 'Door 4A' },
       { id: 'phone',    x: 1170, y: 425, label: 'Wall Phone' },
       { id: 'stairsdn', x: 1505, y: 490, label: 'Descend 4F → G' },
-      { id: 'mailbox',  x: 1890, y: 405, label: 'Mailboxes' },
+      { id: 'mailbox',  x: 1890, y: 405, label: 'Box 4A Mail' },
       { id: 'shadow',   x: 2110, y: 475, label: 'Shadow Alcove' },
       { id: 'curbdoor', x: 2335, y: 465, label: 'Street Door' },
-      { id: 'dog',      x: 2745, y: 468, label: 'Stray Dog' }
+      { id: 'dog',      x: 2745, y: 468, label: 'Stray Dog' },
+      { id: 'berth14',  x: 2985, y: 485, label: 'Berth 14 Cranes →' }
     ];
 
     const streetSnow = Array.from({ length: 125 }, () => ({
@@ -605,6 +633,24 @@
       vx: -68 - Math.random() * 75,
       vy: 42 + Math.random() * 55,
       a: 0.3 + Math.random() * 0.55
+    }));
+
+    // Subtle snow drifting strictly outside Room 4A's frosted window panes
+    const windowSnow = Array.from({ length: 28 }, () => ({
+      x: 382 + Math.random() * 124,
+      y: 238 + Math.random() * 190,
+      r: 0.9 + Math.random() * 1.4,
+      vx: -14 - Math.random() * 16,
+      vy: 18 + Math.random() * 22,
+      a: 0.22 + Math.random() * 0.38
+    }));
+
+    // Delicate rising radiator steam wisps inside Room 4A
+    const radSteam = Array.from({ length: 7 }, (_, i) => ({
+      baseX: 396 + i * 16,
+      phase: Math.random() * Math.PI * 2,
+      speed: 0.7 + Math.random() * 0.5,
+      h: 46 + Math.random() * 26
     }));
 
     const grainBuf = document.createElement('canvas');
@@ -852,6 +898,31 @@
       osc.start(t); osc.stop(t + 0.2);
     }
 
+    function playPaperTear(intensity = 0.7) {
+      if (!soundOn) return;
+      ensureAudio();
+      const dur = 0.08 + intensity * 0.09;
+      const len = Math.floor(audioCtx.sampleRate * dur);
+      const buf = audioCtx.createBuffer(1, len, audioCtx.sampleRate);
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < len; i++) {
+        // Crackle modulation simulates individual damp paper fibers ripping
+        const fiber = Math.sin(i * 0.045) * 0.5 + 0.5;
+        const env = Math.sin((i / len) * Math.PI);
+        d[i] = (Math.random() * 2 - 1) * env * (0.45 + fiber * 0.55);
+      }
+      const src = audioCtx.createBufferSource();
+      src.buffer = buf;
+      const hp = audioCtx.createBiquadFilter();
+      hp.type = 'highpass'; hp.frequency.value = 1850;
+      const bp = audioCtx.createBiquadFilter();
+      bp.type = 'bandpass'; bp.frequency.value = 3400 + intensity * 1100; bp.Q.value = 2.6;
+      const g = audioCtx.createGain();
+      g.gain.value = 0.08 + intensity * 0.06;
+      src.connect(hp).connect(bp).connect(g).connect(audioCtx.destination);
+      src.start();
+    }
+
     // =========================================================================
     // COLD-OPEN PROLOGUE
     // =========================================================================
@@ -999,10 +1070,11 @@
         line: '“Fourteen days past, Herman. I see your light under the crack. Either slip the envelope out now or I change the cylinder tomorrow morning—”',
         duration: 8.0,
         options: [
-          { tag: 'INTERRUPT EARLY', label: '“Friday. Not tonight.”', interrupt: true, onPick: () => { showCaption('DOOR 4A', 'A flat grunt behind the wood. Heavy shoes retreat down the landing without another word.'); playFeltPiano(220, 0.045); } },
-          { tag: 'QUIET REPLY', label: '“Registry clears Friday. Sorry for the trouble.”', onPick: () => { showCaption('DOOR 4A', '“Always sorry. Friday noon, clerk—not five-fifteen.” His boots creak down the stairs.'); } }
+          { tag: 'INTERRUPT EARLY', label: '“Friday. Not tonight.”', interrupt: true, onPick: () => { landlordStyle = 'INTERRUPTED'; showCaption('DOOR 4A', 'A flat grunt behind the wood. Heavy shoes retreat down the landing without another word.'); playFeltPiano(220, 0.045); } },
+          { tag: 'QUIET REPLY', label: '“Registry clears Friday. Sorry for the trouble.”', onPick: () => { landlordStyle = 'QUIET REPLY'; showCaption('DOOR 4A', '“Always sorry. Friday noon, clerk—not five-fifteen.” His boots creak down the stairs.'); } }
         ],
         onSilence: () => {
+          landlordStyle = 'KEPT SILENCE';
           logClue('kowal_silence', 'Canal House Envelope (Silence Reveal)', 'Mr. Kowal grew uneasy in six seconds of quiet and slipped that a woman from Canal House dropped a brass key envelope in Box 4A months ago.');
           playBowedCello(65.41, 4.5, 0.075);
           showCaption('SILENCE REVEAL · DOOR 4A', 'Six seconds of quiet rattles him. “...Listen—that woman from Canal House left a brass tag in your box months ago. Don’t act like a ghost in my hall.”');
@@ -1020,10 +1092,11 @@
         line: '“Graveyard desk, come in. Panamanian reefer just drifted into Berth Fourteen with a dead engine room. You awake or staring at the ceiling again?”',
         duration: 7.5,
         options: [
-          { tag: 'INTERRUPT', label: '“Already on the curb, Nadia. Send the berth sheet.”', interrupt: true, onPick: () => { logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'MV Orla drifted in with a dead engine room; Nadia warns the sentry clipboard arrival time was tampered with.'); playRadioCrackle(); showCaption('BELT RADIO', '“Good. Watch the sentry clipboard—someone shaved twelve hours off the arrival time.”'); } },
-          { tag: 'MEASURED', label: '“On my way down to Fourteen. Who called it in?”', onPick: () => { logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'Harbor ambulance called in three frozen men inside a pollock container aboard MV Orla.'); playRadioCrackle(); showCaption('BELT RADIO', '“Harbor ambulance. Three frozen men in a pollock container—and nobody wants your office logging it.”'); } }
+          { tag: 'INTERRUPT', label: '“Already on the curb, Nadia. Send the berth sheet.”', interrupt: true, onPick: () => { nadiaStyle = 'INTERRUPTED'; logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'MV Orla drifted in with a dead engine room; Nadia warns the sentry clipboard arrival time was tampered with.'); playRadioCrackle(); showCaption('BELT RADIO', '“Good. Watch the sentry clipboard—someone shaved twelve hours off the arrival time.”'); } },
+          { tag: 'MEASURED', label: '“On my way down to Fourteen. Who called it in?”', onPick: () => { nadiaStyle = 'MEASURED'; logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'Harbor ambulance called in three frozen men inside a pollock container aboard MV Orla.'); playRadioCrackle(); showCaption('BELT RADIO', '“Harbor ambulance. Three frozen men in a pollock container—and nobody wants your office logging it.”'); } }
         ],
         onSilence: () => {
+          nadiaStyle = 'KEPT SILENCE';
           logClue('nadia_call', 'Berth 14 Dispatch (Silent Trust)', 'Only winter wind crossed Herman’s mic. Nadia softened: “Don’t freeze out there, Herman. Bring your pen to Berth Fourteen.”');
           playBowedCello(73.42, 4.6, 0.075);
           showCaption('BELT RADIO · SILENCE', 'Only snow wind crosses your mic. Nadia drops her voice: “Don’t freeze out there, Herman. Bring your pen to Berth Fourteen.”');
@@ -1032,7 +1105,7 @@
     }
 
     // =========================================================================
-    // MODALS: MIRROR WIPE, DESK CASEWORK, TACTILE ROTARY PHONE & POCKET LEDGER
+    // MODALS: MIRROR WIPE, DESK CASEWORK, ROTARY PHONE, BOX 4A ENVELOPE & LEDGER
     // =========================================================================
     const modal = document.getElementById('panel-modal');
     const modalImg = document.getElementById('modal-img');
@@ -1040,6 +1113,8 @@
     const sctx = steamCanvas.getContext('2d');
     const phoneCanvas = document.getElementById('phone-canvas');
     const pctx = phoneCanvas.getContext('2d');
+    const envCanvas = document.getElementById('env-canvas');
+    const ectx = envCanvas.getContext('2d');
     const wipeBadge = document.getElementById('wipe-badge');
     const caseworkView = document.getElementById('casework-view');
     const notebookView = document.getElementById('notebook-view');
@@ -1054,15 +1129,218 @@
     let draggingHandset = false;
     let handsetStartY = 0;
 
+    // Tactile Box 4A Brine-Envelope Drag-to-Tear State
+    let envTear = 0; // 0 = sealed wax dot, 1 = torn open revealing Berth 14 slip
+    let draggingEnv = false;
+    let envStartX = 0;
+    let lastTearStep = 0;
+
     function hideAllModalModes() {
       modalImg.style.display = 'none';
       steamCanvas.style.display = 'none';
       phoneCanvas.style.display = 'none';
+      envCanvas.style.display = 'none';
       wipeBadge.style.display = 'none';
       wipeBadge.style.opacity = '0';
       caseworkView.classList.remove('active');
       notebookView.classList.remove('active');
     }
+
+    function drawEnvelopePanel() {
+      const w = envCanvas.width, h = envCanvas.height;
+      ectx.clearRect(0, 0, w, h);
+
+      // Dark wet concrete/iron backdrop with faint rain cross-hatching
+      const bg = ectx.createLinearGradient(0, 0, 0, h);
+      bg.addColorStop(0, '#2B2A28'); bg.addColorStop(1, '#121210');
+      ectx.fillStyle = bg; ectx.fillRect(0, 0, w, h);
+      ectx.strokeStyle = 'rgba(255,255,255,0.04)'; ectx.lineWidth = 1;
+      for (let i = -h; i < w + h; i += 16) {
+        ectx.beginPath(); ectx.moveTo(i, 0); ectx.lineTo(i - h * 0.4, h); ectx.stroke();
+      }
+
+      const ew = Math.min(w * 0.82, 310), eh = 162;
+      const ex = (w - ew) * 0.5, ey = h * 0.52;
+
+      // Cast ink shadow beneath envelope
+      ectx.fillStyle = 'rgba(0,0,0,0.58)';
+      ectx.fillRect(ex + 9, ey + 11, ew, eh);
+
+      // SLIDING INNER SLIP (emerges high & clean above the torn envelope edge!)
+      if (envTear > 0.25) {
+        const pull = Math.min(1, (envTear - 0.25) / 0.75);
+        const slipH = 152;
+        const slipY = ey + 12 - pull * 168;
+        ectx.save();
+        ectx.fillStyle = '#EFECE2';
+        ectx.fillRect(ex + 16, slipY, ew - 32, slipH);
+        ectx.strokeStyle = '#141311'; ectx.lineWidth = 2;
+        ectx.strokeRect(ex + 16, slipY, ew - 32, slipH);
+
+        // Salt-water stain ring on corner of crane slip
+        const stain = ectx.createRadialGradient(ex + ew - 40, slipY + 26, 4, ex + ew - 40, slipY + 26, 38);
+        stain.addColorStop(0, 'rgba(130, 120, 102, 0.28)');
+        stain.addColorStop(1, 'rgba(130, 120, 102, 0)');
+        ectx.fillStyle = stain;
+        ectx.beginPath(); ectx.arc(ex + ew - 40, slipY + 26, 38, 0, Math.PI * 2); ectx.fill();
+
+        // Slip Header & Ink Typewriter Lines
+        ectx.fillStyle = '#151412';
+        ectx.font = '700 10px "Courier New", Courier, monospace';
+        ectx.textAlign = 'left';
+        ectx.fillText('BERTH 14 · CRANE 04 DISPATCH', ex + 26, slipY + 22);
+        ectx.fillRect(ex + 26, slipY + 28, ew - 52, 1.5);
+
+        ectx.font = '600 10.5px "Courier New", Courier, monospace';
+        ectx.fillText('VESSEL:  MV ORLA (REEFER)', ex + 26, slipY + 48);
+        ectx.fillText('DOCKED:  22:10 [NO WATCHMAN]', ex + 26, slipY + 66);
+        ectx.fillText('CARGO:   POLLOCK — LOCKED', ex + 26, slipY + 84);
+
+        // Handwritten oxblood note from Nadia (fully visible with clean margin above flap!)
+        ectx.fillStyle = '#8A2222';
+        ectx.font = 'italic 600 11.5px Georgia, serif';
+        ectx.fillText('“Check the cold locker before 11. — N.”', ex + 26, slipY + 110);
+        ectx.restore();
+      }
+
+      // Outer Salt-Stiffened Envelope Body
+      ectx.fillStyle = '#DDD7C8';
+      ectx.fillRect(ex, ey, ew, eh);
+      ectx.strokeStyle = '#141311'; ectx.lineWidth = 2.2;
+      ectx.strokeRect(ex, ey, ew, eh);
+
+      // Brine damp tide marks along bottom edge
+      const brine = ectx.createLinearGradient(0, ey + eh - 44, 0, ey + eh);
+      brine.addColorStop(0, 'rgba(80, 74, 62, 0)');
+      brine.addColorStop(1, 'rgba(80, 74, 62, 0.34)');
+      ectx.fillStyle = brine;
+      ectx.fillRect(ex + 2, ey + eh - 44, ew - 4, 42);
+
+      // Envelope address lettering & red stamp
+      ectx.fillStyle = '#1B1A17';
+      ectx.font = '700 11px "Courier New", Courier, monospace';
+      ectx.textAlign = 'left';
+      ectx.fillText('BOX 4A  —  HERMAN', ex + 22, ey + 86);
+      ectx.font = '600 9.5px "Courier New", Courier, monospace';
+      ectx.fillStyle = '#555148';
+      ectx.fillText('NO RETURN · SALT-DAMP', ex + 22, ey + 104);
+
+      // Red harbor registry stamp box
+      ectx.strokeStyle = '#8C2222'; ectx.lineWidth = 1.6;
+      ectx.strokeRect(ex + ew - 64, ey + 64, 44, 50);
+      ectx.fillStyle = '#8C2222';
+      ectx.font = '700 8px -apple-system, Helvetica, Arial, sans-serif';
+      ectx.textAlign = 'center';
+      ectx.fillText('PORT', ex + ew - 42, ey + 86);
+      ectx.fillText('14', ex + ew - 42, ey + 99);
+
+      // Perforated Tear Seam along top of envelope (y = ey + 26)
+      const tearY = ey + 26;
+      const tearX = ex + envTear * ew;
+
+      // Intact flap crease to the right of tearX
+      if (envTear < 0.98) {
+        ectx.save();
+        ectx.setLineDash([5, 4]);
+        ectx.strokeStyle = '#6B665D'; ectx.lineWidth = 1.4;
+        ectx.beginPath(); ectx.moveTo(tearX, tearY); ectx.lineTo(ex + ew - 4, tearY); ectx.stroke();
+        ectx.restore();
+      }
+
+      // Crisp Jagged Hand-Torn Paper Edge to the left of tearX
+      if (envTear > 0.02) {
+        ectx.save();
+        ectx.fillStyle = '#151412';
+        ectx.beginPath();
+        ectx.moveTo(ex, tearY - 2);
+        let idx = 0;
+        for (let x = ex; x <= tearX; x += 9) {
+          const jag = ((idx * 17) % 7) - 3;
+          ectx.lineTo(x, tearY + jag);
+          idx++;
+        }
+        ectx.lineTo(tearX, tearY + 4);
+        for (let x = tearX; x >= ex; x -= 9) {
+          const jag = ((idx * 13) % 5) - 2;
+          ectx.lineTo(x, tearY + 4 + jag);
+          idx--;
+        }
+        ectx.closePath();
+        ectx.fill();
+        ectx.restore();
+      }
+
+      // Cracked Oxblood Wax Seal (splits as you tear past center!)
+      const sealX = ex + ew * 0.5;
+      ectx.save();
+      ectx.fillStyle = '#861E1E';
+      ectx.strokeStyle = '#3B0A0A'; ectx.lineWidth = 1.5;
+      if (envTear < 0.5) {
+        ectx.beginPath(); ectx.arc(sealX, tearY, 13, 0, Math.PI * 2); ectx.fill(); ectx.stroke();
+        ectx.strokeStyle = 'rgba(255,235,230,0.45)'; ectx.lineWidth = 1;
+        ectx.beginPath(); ectx.arc(sealX, tearY, 8, 0, Math.PI * 2); ectx.stroke();
+      } else {
+        ectx.beginPath(); ectx.arc(sealX, tearY - 6, 12, Math.PI, Math.PI * 2); ectx.fill();
+        ectx.beginPath(); ectx.arc(sealX, tearY + 8, 12, 0, Math.PI); ectx.fill();
+      }
+      ectx.restore();
+
+      if (envTear < 0.14) {
+        ectx.font = '700 10px -apple-system, Helvetica, Arial, sans-serif';
+        ectx.textAlign = 'center';
+        ectx.fillStyle = 'rgba(10,10,10,0.88)';
+        ectx.fillRect(w * 0.5 - 108, ey - 46, 216, 24);
+        ectx.strokeStyle = '#A62D2D'; ectx.lineWidth = 1.2;
+        ectx.strokeRect(w * 0.5 - 108, ey - 46, 216, 24);
+        ectx.fillStyle = '#F5F2EB';
+        ectx.fillText('▶  DRAG ACROSS SEAL TO TEAR OPEN', w * 0.5, ey - 30);
+      }
+    }
+
+    function openEnvelopeModal() {
+      modalOpen = true;
+      hideAllModalModes();
+      envCanvas.style.display = 'block';
+      modalTag.textContent = 'INK PANEL · BOX 4A BRINE ENVELOPE';
+      modalCopy.textContent = envOpened
+        ? 'Crane 04 dispatch: MV Orla docked at 22:10 with no watchman—matching the razor-scraped time on your desk.'
+        : 'A damp envelope jammed into rusted Box 4A. Drag horizontally across the red wax seal to tear it open.';
+      modalStat.textContent = envOpened ? 'CRANE SLIP LOGGED' : 'DRAG RIGHT TO TEAR';
+      modal.classList.add('open');
+      setTimeout(() => {
+        const r = envCanvas.parentElement.getBoundingClientRect();
+        envCanvas.width = Math.max(280, Math.floor(r.width));
+        envCanvas.height = Math.max(300, Math.floor(r.height));
+        envTear = envOpened ? 1 : 0;
+        drawEnvelopePanel();
+      }, 30);
+    }
+
+    envCanvas.addEventListener('pointerdown', (e) => { draggingEnv = true; envStartX = e.clientX; lastTearStep = 0; });
+    window.addEventListener('pointerup', () => { draggingEnv = false; });
+    envCanvas.addEventListener('pointermove', (e) => {
+      if (!draggingEnv || envOpened) return;
+      const dx = e.clientX - envStartX;
+      envTear = Math.max(envTear, Math.min(1, dx / 155));
+      const step = Math.floor(envTear * 7);
+      if (step > lastTearStep) {
+        lastTearStep = step;
+        playPaperTear(0.4 + envTear * 0.6);
+      }
+      drawEnvelopePanel();
+      if (envTear > 0.88 && !envOpened) {
+        envOpened = true;
+        envTear = 1;
+        drawEnvelopePanel();
+        playFeltPiano(261.63, 0.055);
+        const crossMatch = clueEntries.has('scraped_stub')
+          ? 'Exact 22:10 match with the razor-scraped ledger stub upstairs. Nadia warns: check the cold locker before 11.'
+          : 'Salt-stained Berth 14 Crane 04 slip: MV Orla docked 22:10 with no watchman. Signed “— N.”';
+        logClue('mailbox_envelope', 'Berth 14 Crane Slip (Box 4A)', crossMatch);
+        modalStat.textContent = 'CRANE SLIP LOGGED';
+        modalCopy.textContent = crossMatch;
+      }
+    });
 
     function drawRotaryPhonePanel() {
       const w = phoneCanvas.width, h = phoneCanvas.height;
@@ -1351,18 +1629,43 @@
 
     function screenToWorld(clientX, clientY) {
       const r = canvas.getBoundingClientRect();
-      const sx = (clientX - r.left) * (VW / r.width);
-      const sy = (clientY - r.top) * (VH / r.height);
+      const rawX = (clientX - r.left) * (VW / r.width);
+      const rawY = (clientY - r.top) * (VH / r.height);
+      const sx = camPivotX + (rawX - camPivotX) / camZoom;
+      const sy = camPivotY + (rawY - camPivotY) / camZoom;
       return { sx, sy, wx: sx + cameraX };
     }
 
     function hitBeatAt(sx, sy) {
       for (const b of beats) {
         if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
+        if (b.id === 'berth14' && !dogMet) continue;
         const bx = b.x - cameraX;
         if (Math.hypot(sx - bx, sy - b.y) < 58) return b;
       }
       return null;
+    }
+
+    function populateEndDossier() {
+      document.getElementById('dos-clues').textContent = `${clueEntries.size} / 6`;
+      document.getElementById('dos-kowal').textContent = landlordStyle;
+      document.getElementById('dos-nadia').textContent = nadiaStyle;
+      document.getElementById('dos-splices').textContent = String(spliceCount);
+    }
+
+    function startChapterExitWalk() {
+      if (curbExitWalk || ended) return;
+      curbExitWalk = true;
+      herman.walkTargetX = WORLD_W - 70;
+      herman.pendingBeat = null;
+      clockTxt.textContent = '10:54 PM';
+      playBowedCello(58.27, 6.2, 0.095);
+      showCaption('BERTH 14 · 10:54 PM', 'Collar turned into harbor sleet. The cranes rise ahead in white ink.', true);
+      populateEndDossier();
+      setTimeout(() => {
+        ended = true;
+        document.getElementById('chapter-end').classList.add('show');
+      }, 2100);
     }
 
     function executeBeat(b) {
@@ -1388,9 +1691,7 @@
       } else if (b.id === 'stairsdn') {
         takeStairs(true);
       } else if (b.id === 'mailbox') {
-        logClue('mailbox_envelope', 'Brine-Stained Box 4A Envelope', 'Stamped envelope sticking out of rusted Box 4A smelling faintly of salt water and ammonia.');
-        playFeltPiano(261.63, 0.045);
-        showCaption('VESTIBULE MAILBOXES', 'A red-stamped envelope sticks out of Box 4A—no return address, faint smell of brine and cold paper.');
+        openEnvelopeModal();
       } else if (b.id === 'shadow') {
         herman.walkTargetX = 2105;
         showCaption('SHADOW ALCOVE', 'Pulling back under the stairwell timber. Let the headlights pass.');
@@ -1399,10 +1700,12 @@
         showCaption('STREET DOOR', 'Push past the propped brick into February sleet.');
       } else if (b.id === 'dog') {
         playDogCough();
-        playBowedCello(58.27, 5.5, 0.09);
-        ended = true;
-        document.getElementById('end-clues').textContent = `NOTES LOGGED: ${clueEntries.size} / 6` + (spliceCount > 0 ? `  ·  FILM SPLICES: ${spliceCount}` : '');
-        setTimeout(() => document.getElementById('chapter-end').classList.add('show'), 900);
+        playFeltPiano(196, 0.055);
+        dogMet = true;
+        clockTxt.textContent = '10:53 PM';
+        showCaption('SNOWBOUND CURB', 'Thin black ribs lower onto the slush. Same dry cough as three winters ago. Walk past toward Berth 14.');
+      } else if (b.id === 'berth14') {
+        startChapterExitWalk();
       }
     }
 
@@ -1644,13 +1947,30 @@
         }
       }
 
+      // Trigger playable Berth 14 cinema exit walk if player walks past the stray dog toward the cranes
+      if (dogMet && !curbExitWalk && !ended && herman.x > 2940) {
+        startChapterExitWalk();
+      }
+
       const lookAhead = herman.facing * (Math.abs(herman.vx) > 20 ? 85 : 35);
       const minCam = herman.x < WALL_2_X ? 0 : WALL_2_X;
       const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
       const targetCam = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46 + lookAhead));
       cameraX += (targetCam - cameraX) * Math.min(1, dt * 4.6);
 
-      // Update Sound Rings, Ripples, Bootprints, Breath, Snow
+      // 35mm Slow Focal Push-In & Cinema Letterbox Framing (Janus Films / MUBI restraint)
+      const nearIntimateBeat = !inPrologue && !modalOpen && Math.abs(herman.vx) < 12 &&
+        beats.some(b => (b.id === 'door4a' || b.id === 'phone' || b.id === 'dog') && Math.abs(herman.x - b.x) < 95);
+      const targetZoom = (dlgOpen || curbExitWalk) ? 1.055 : (nearIntimateBeat ? 1.032 : 1.0);
+      const targetBars = (dlgOpen || curbExitWalk) ? 16 : 0;
+      const desiredPivotX = Math.max(220, Math.min(VW - 220, herman.x - cameraX));
+      const desiredPivotY = Math.max(220, Math.min(VH - 180, getFloorY(herman.x) - HERMAN_H * 0.52));
+      camZoom += (targetZoom - camZoom) * Math.min(1, dt * 2.2);
+      letterboxH += (targetBars - letterboxH) * Math.min(1, dt * 3.0);
+      camPivotX += (desiredPivotX - camPivotX) * Math.min(1, dt * 2.6);
+      camPivotY += (desiredPivotY - camPivotY) * Math.min(1, dt * 2.6);
+
+      // Update Sound Rings, Ripples, Bootprints, Breath, Street Snow & Room 4A Window Snow
       for (let i = soundRings.length - 1; i >= 0; i--) {
         const sr = soundRings[i];
         sr.r += (sr.maxR * 1.45) * dt;
@@ -1677,6 +1997,13 @@
           f.y = -10 + Math.random() * 120;
         }
       }
+      for (const wf of windowSnow) {
+        wf.x += wf.vx * dt; wf.y += wf.vy * dt;
+        if (wf.x < 382 || wf.y > 426) {
+          wf.x = 390 + Math.random() * 120;
+          wf.y = 240 + Math.random() * 24;
+        }
+      }
 
       updateGrain(ts);
     }
@@ -1684,12 +2011,54 @@
     function render(ts) {
       ctx.clearRect(0, 0, VW, VH);
 
+      // Apply smooth 35mm focal push-in around Herman's eye-line (world space)
+      ctx.save();
+      if (camZoom > 1.0005) {
+        ctx.translate(camPivotX, camPivotY);
+        ctx.scale(camZoom, camZoom);
+        ctx.translate(-camPivotX, -camPivotY);
+      }
+
       // 1. Hand-Inked Stages
       if (stageA.complete) ctx.drawImage(stageA, -cameraX, 0, STAGE_A_W, VH);
       if (stageB.complete) ctx.drawImage(stageB, STAGE_B_X - cameraX, 0, STAGE_B_W, VH);
 
-      // Practical Light Halos
-      const bulb1X = 1155 - cameraX;
+      // Room 4A Living Atmosphere: Exterior snow strictly behind the 6 frosted window panes + delicate radiator wisps
+      if (cameraX < WALL_1_X) {
+        const wx = 388 - cameraX;
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(wx, 250, 114, 170);
+        ctx.clip();
+        for (const wf of windowSnow) {
+          ctx.fillStyle = `rgba(248, 246, 240, ${wf.a})`;
+          ctx.beginPath();
+          ctx.arc(wf.x - cameraX, wf.y, wf.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+
+        ctx.save();
+        ctx.strokeStyle = 'rgba(240, 238, 232, 0.13)';
+        ctx.lineWidth = 1.4;
+        for (const st of radSteam) {
+          const sx = st.baseX - cameraX;
+          ctx.beginPath();
+          for (let dy = 0; dy <= st.h; dy += 8) {
+            const sway = Math.sin(ts * 0.0018 * st.speed + st.phase + dy * 0.09) * 3.5;
+            const py = 506 - dy;
+            if (dy === 0) ctx.moveTo(sx + sway, py);
+            else ctx.lineTo(sx + sway, py);
+          }
+          ctx.stroke();
+        }
+        ctx.restore();
+      }
+
+      // Practical Light Halos (with 4th-floor bare bulb pendulum micro-sway driving live shadow drift!)
+      const bulbSway = Math.sin(ts * 0.0014) * 9;
+      LIGHT_SOURCES[1].x = 1155 + bulbSway;
+      const bulb1X = (1155 + bulbSway) - cameraX;
       const flk = 0.86 + 0.14 * Math.sin(ts * 0.018) * Math.cos(ts * 0.006);
       const g1 = ctx.createRadialGradient(bulb1X, 236, 4, bulb1X, 236, 170);
       g1.addColorStop(0, `rgba(255,252,240,${0.22 * flk})`);
@@ -1764,6 +2133,7 @@
       // Diegetic World Diamond Markers
       for (const b of beats) {
         if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
+        if (b.id === 'berth14' && !dogMet) continue;
         const sx = b.x - cameraX;
         if (sx < -50 || sx > VW + 50) continue;
         const near = Math.abs(herman.x - b.x) < 105;
@@ -1892,9 +2262,10 @@
       }
 
       // Unobstructed Object Labels IN FRONT of Herman
-      if (!dlgOpen && !modalOpen && !inPrologue && !stairsBusy) {
+      if (!dlgOpen && !modalOpen && !inPrologue && !stairsBusy && !curbExitWalk) {
         for (const b of beats) {
           if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
+          if (b.id === 'berth14' && !dogMet) continue;
           if (Math.abs(herman.x - b.x) >= 105) continue;
           const sx = b.x - cameraX;
           if (sx < -50 || sx > VW + 50) continue;
@@ -1913,6 +2284,16 @@
           ctx.fillText(lbl, sx, ly - 4);
           ctx.restore();
         }
+      }
+
+      // Close 35mm camera zoom transform before screen-space post-processing
+      ctx.restore();
+
+      // Subtle 35mm Cinema Letterbox Bars (during Silence-vs-Interruption dialogue & Berth 14 exit walk)
+      if (letterboxH > 0.5) {
+        ctx.fillStyle = '#050505';
+        ctx.fillRect(0, 0, VW, letterboxH);
+        ctx.fillRect(0, VH - letterboxH, VW, letterboxH);
       }
 
       // Vignette + 22fps Print Grain
@@ -1953,7 +2334,7 @@
       }
     }
 
-    // Optional query params for automated 6-state visual auditing
+    // Optional query params for automated 7-state visual auditing
     const _qp = new URLSearchParams(window.location.search);
     if (_qp.get('skip') === '1') {
       document.getElementById('prologue').classList.add('done');
@@ -1961,7 +2342,7 @@
       const qx = Number(_qp.get('x'));
       if (!Number.isNaN(qx) && qx > 0) {
         herman.x = Math.max(150, Math.min(WORLD_W - 140, qx));
-        if (herman.x > STREET_X) { sedanPhase = 'passed'; nadiaCalled = true; }
+        if (herman.x > STREET_X) { sedanPhase = 'passed'; nadiaCalled = true; dogMet = true; }
         const minCam = herman.x < WALL_2_X ? 0 : WALL_2_X;
         const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
         cameraX = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46));
@@ -1973,6 +2354,8 @@
       }
       if (_qp.get('open') === 'phone') {
         setTimeout(() => { openPhoneModal(); }, 120);
+      } else if (_qp.get('open') === 'envelope') {
+        setTimeout(() => { envOpened = (_qp.get('torn') === '1'); openEnvelopeModal(); }, 120);
       }
     }
 
@@ -1997,10 +2380,12 @@
       herman.walkTargetX = null; herman.pendingBeat = null;
       herman.idleTimer = 0; herman.reachTimer = 0; herman.breathTimer = 0;
       herman.lingerSeen.clear();
-      cameraX = 0;
-      landlordKnocked = false; landlordDone = false;
-      phoneRang = false; phoneInspected = false; nadiaCalled = false;
-      mirrorCleared = false; ended = false; stairsBusy = false;
+      cameraX = 0; camZoom = 1.0; letterboxH = 0;
+      landlordKnocked = false; landlordDone = false; landlordStyle = '—';
+      phoneRang = false; phoneInspected = false; envOpened = false; envTear = 0;
+      nadiaCalled = false; nadiaStyle = '—';
+      mirrorCleared = false; dogMet = false; curbExitWalk = false;
+      ended = false; stairsBusy = false;
       sedanPhase = 'idle'; sedanTimer = 0; spliceTimer = 0; spliceCount = 0;
       clueEntries.clear();
       notesBtn.textContent = 'Notes (0)'; notesBtn.classList.remove('lit');

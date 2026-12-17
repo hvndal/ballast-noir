@@ -47,7 +47,8 @@ def run_audit() -> dict:
         "room_4a": (f"{base_uri}?skip=1&x=420", AUDIT_DIR / "zone1_room4a.png", "1280,800"),
         "landing_phone": (f"{base_uri}?skip=1&x=1070&ring=1", AUDIT_DIR / "zone2_landing.png", "1280,800"),
         "vestibule_stealth": (f"{base_uri}?skip=1&x=2110&sweep=1", AUDIT_DIR / "zone3_stealth.png", "1280,800"),
-        "phone_closeup": (f"{base_uri}?skip=1&x=1070&open=phone", AUDIT_DIR / "phone_closeup.png", "1280,800"),
+        "envelope_closeup": (f"{base_uri}?skip=1&x=1890&open=envelope&torn=1", AUDIT_DIR / "envelope_closeup.png", "1280,800"),
+        "curb_finale": (f"{base_uri}?skip=1&x=2690", AUDIT_DIR / "curb_finale.png", "1280,800"),
     }
     for _, (u, p, sz) in shots.items():
         snap(u, p, sz)

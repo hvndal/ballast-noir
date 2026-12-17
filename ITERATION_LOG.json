@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 4,
+  "current_iteration": 5,
   "iterations": [
     {
       "iteration": 1,
@@ -52,18 +52,32 @@
         "Caught inverted shadow-projection skew sign in zone2_landing.png where Herman's shadow fell toward the hanging bulb instead of away from it; fixed sign so shadows cast physically away from every practical lamp.",
         "Caught Herman's boots brushing the lower concrete bevel in zone3_stealth.png; added per-zone getFloorY(x) baseline with smooth step-down onto the snow curb.",
         "Added 6th automated visual audit state (phone_closeup.png) and caught the mirror's #wipe-badge ghosting across the rotary telephone modal; fixed hideAllModalModes() to hide wipeBadge with display:none."
+      ]
+    },
+    {
+      "iteration": 5,
+      "date": "2026-12-17",
+      "summary": "Added tactile Box 4A brine-envelope close-up panel (drag across the cracked oxblood wax seal to tear open with procedural Web Audio paper-fiber rip synthesis and slide out Nadia's salt-stained Berth 14 Crane 04 slip), smooth 35mm slow focal push-in (1.0x -> 1.055x) with cinema matte letterbox bars during Silence-vs-Interruption dialogues and the curb exit walk, Room 4A exterior frosted-window snow streaks + rising radiator steam wisps + 4th-floor hanging-bulb micro-sway driving live shadow drift, and playable Berth 14 exit walk leading into a Chapter 01 Dossier tracking choices, clues, and 35mm splices.",
+      "research_applied": [
+        "Procedural Web Audio paper-fiber tearing synthesis: highpass (1850 Hz) + sweeping resonant bandpass (3400-4500 Hz) white noise modulated by fiber-snap envelopes synchronized to touch drag distance.",
+        "35mm European/Japanese cinema framing restraint: slow damped focal push-in centered on Herman's eye-line with mathematical viewport edge lock (zero black gaps) and soft 16px matte letterbox bars during dialogue and exit walk."
       ],
-      "honest_critique_for_iteration_5": [
-        "Mailbox 4A (the brine-stiffened envelope from Nadia) still triggers only a narration caption — giving it a tactile drag-to-tear envelope close-up panel (revealing a salt-stained Berth 14 crane manifest stub with a handwritten time) makes Zone 3 casework match the tactile depth of the Mirror and Rotary Phone.",
-        "The camera currently stays at fixed 1.0x framing during intimate story beats (Door 4A, Rotary Phone, Stray Dog) — a subtle 1.06x 35mm push-in lens drift when standing near key props or during dialogue will elevate the Janus Films / MUBI camera craft.",
-        "Room 4A's frosted window and steam radiator could breathe more organically with animated exterior snow streaks behind the glass mullions and faint rising radiator heat-shimmer lines.",
-        "The Chapter 01 finale currently fades into a static end card — letting Herman actually cross the snowy curb toward the Berth 14 crane silhouettes with a playable 35mm title-card bridge to Chapter 02 (The Berth 14 Watchman) will make the ending land like a real cinema cut."
+      "self_audit_caught_and_fixed": [
+        "Upgraded visual auditor to 7 live states (adding envelope_closeup.png and curb_finale.png).",
+        "Caught Nadia's oxblood handwritten line ('Check the cold locker before 11. — N.') half-clipped behind the torn envelope flap in envelope_closeup.png; lifted the sliding slip 28px higher and replaced the sine tear with sharp jagged paper-fiber vertices.",
+        "Caught Zone 3 snow curb streetlamp light source offset 110px left of the drawn glowing lamp head in curb_finale.png; realigned LIGHT_SOURCES[3].x to 2745."
+      ],
+      "honest_critique_for_iteration_6": [
+        "Herman's Pocket Ledger (Notes [N]) lists clues nicely, but doesn't yet let the player actively LINK two contradicting clues (e.g., connecting the Razor-Scraped 22:10 Ledger Stub with the Box 4A Crane 04 Slip) to unlock an explicit Case Deduction — adding a simple 2-tap ink-red thread connection inside the Ledger turns clue collecting into real detective work.",
+        "Standing idle in Room 4A or on the Curb checks Herman's watch, yet there's no tactile close-up of his cracked wristwatch (stopped at 10:45 with a subtle manual crown-wind gesture) or the optional 4-round .38 snubby inspection hidden inside his bedside drawer.",
+        "In Zone 2 (4th-floor landing), a faint cold draft sound & visible frost particles blowing in through the stairwell transom door would tie Zone 2 seamlessly into Zone 3's winter storm.",
+        "On iOS Safari touch screens, adding subtle navigator.vibrate / visual ink micro-recoil pulses on wax-seal snap, handset lift, door knock, and 35mm film splice would heighten physical tactility."
       ],
       "next_iteration_targets": [
-        "Tactile Box 4A Brine-Envelope close-up panel (drag across the red wax seal / crease to tear open and reveal Nadia's salt-stained Berth 14 crane slip + clue cross-reference).",
-        "Subtle 35mm camera framing push-in (1.0x -> 1.06x slow focal drift + cinema letterbox tighten) during intimate beats and Silence-vs-Interruption dialogues.",
-        "Living Room 4A atmosphere: animated snow drifting outside the frosted window mullions + delicate rising radiator steam/heat lines + subtle hanging-bulb pendulum micro-sway in Zone 2.",
-        "Playable Chapter 01 -> Chapter 02 cinema exit walk past the stray dog toward Berth 14 cranes with an interactive chapter summary dossier showing all choices, silences kept, and clues logged."
+        "Interactive Pocket Ledger Clue-Linking (tap two contradicting entries — Desk 22:10 Stub + Box 4A Crane Slip — to strike an oxblood ink connection line and unlock a Chapter 01 Case Deduction).",
+        "Tactile Cracked Wristwatch / Bedside Drawer Inspection (inspect Herman's stopped 10:45 watch and the cold 4-bullet .38 cylinder without turning Chapter 01 into an action shooter — pure restrained noir weight).",
+        "Zone 2 hallway draft snow particles drifting through the ajar landing door + micro-haptic/visual recoil pulses on tactile panel milestones.",
+        "Mobile landscape (844x390) audit check for tactile modals (Phone & Envelope) so touch dragging feels effortless on iPhone screens."
       ]
     }
   ]
