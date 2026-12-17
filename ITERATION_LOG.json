@@ -1,0 +1,51 @@
+{
+  "project": "BALLAST",
+  "focus_level": "Chapter 01 — The Room & The Stairs",
+  "current_iteration": 2,
+  "iterations": [
+    {
+      "iteration": 1,
+      "date": "2026-12-17",
+      "summary": "Initial hand-inked playable vertical slice deployed to GitHub Pages.",
+      "what_worked": [
+        "Hand-inked Max Payne / Sin City visual unity between stage and extracted transparent Herman sprites.",
+        "Zero green chroma-key fringe after monochrome ink despill.",
+        "Wipeable ink mirror close-up with unreadable shadowed eyes and single oxblood pager LED.",
+        "Foreground black doorway pillar successfully sells 2.5D depth as Herman walks into the stairwell."
+      ],
+      "honest_critique": [
+        "Controls felt too generic (virtual arcade left/right buttons + LOOK button).",
+        "4-frame walk cycle snapped visibly with no interact or pause poses.",
+        "Level 1 was too short (2 small rooms) with no live NPC dialogue, prologue, or noir music."
+      ]
+    },
+    {
+      "iteration": 2,
+      "date": "2026-12-17",
+      "summary": "Expanded Level 1 to 3 hand-inked zones (3,120px), replaced generic buttons with bespoke Direct Floor Touch & Drag-Pace controls, upgraded Herman to 8 aligned ink sprites (6-step walk + reach + watch-check), added 3-beat Cold-Open Prologue, procedural bowed cello + felt piano Web Audio engine, Desk Casework contradiction spotting, and Katana-ZERO silence-vs-interruption Landlord & Nadia dialogue.",
+      "research_applied": [
+        "Afterplace / Sword & Sworcery / Florence: removed virtual arcade D-pad in favor of direct floor tap ripples, drag-to-pace speed control, and direct world object tapping.",
+        "Katana ZERO: real-time shrinking tension bar for Silence vs. Interruption dialogue — staying silent at Door 4A extracts a hidden clue about Katja's brass tag.",
+        "Web Audio bowed strings synthesis: detuned saw+triangle oscillators through woody cello formant filters + 4.4Hz bow vibrato + sparse felt piano dyads.",
+        "2D animation feel: 6-step walk cycle with acceleration/deceleration weight, subtle velocity lean, automatic reach pose on interaction, and watch-check pose during quiet lingers."
+      ],
+      "self_audit_caught_and_fixed": [
+        "Mobile landscape (844x390) prologue panel cropped Herman's head due to unconstrained aspect-ratio flex shrink — fixed with height: min(48%, 310px).",
+        "Zone 3 mailbox and stray dog markers sat slightly low over the art — lifted cleanly above the red-stamped envelope and dog head."
+      ],
+      "honest_critique_for_iteration_3": [
+        "Zone 2 -> Zone 3 transition currently walks horizontally across an ink wall gutter; adding an actual brief stairwell descent fade/beat or subtle parallax foreground railings would sell the 4-flight descent much better.",
+        "Outside on the snowy curb, Herman should leave subtle fading dark bootprints in the white snow and emit visible cold white breath puffs when standing still.",
+        "Door 4A landlord knock would feel 2x more alive if dark shifting boot shadows flickered beneath the doorframe crack while Mr. Kowal speaks.",
+        "When Herman checks his desk/mailboxes, adding a subtle clickable Casebook / Clues ink pocket folder (top-right) lets players actually review contradictions they uncovered in Level 1.",
+        "Add an optional environmental stealth/tension beat in the dark vestibule (a slow passing unmarked port sedan's headlights sweeping across the street window while you freeze in shadow)."
+      ],
+      "next_iteration_targets": [
+        "Dynamic fading bootprints in snow + cold winter breath puffs on Zone 3 curb.",
+        "Animated landlord shadow under Door 4A crack + passing unmarked port sedan headlights sweeping across Zone 3 vestibule glass (first stealth/freeze tension beat + 35mm film-splice rewind!).",
+        "Ink Pocket Notebook overlay logging discovered Level 1 clues & contradictions.",
+        "Multi-layer Mario-64 foreground inked parallax silhouettes (stairwell railing, snowy streetlamp pole foreground depth) + smoother stairwell transition."
+      ]
+    }
+  ]
+}
