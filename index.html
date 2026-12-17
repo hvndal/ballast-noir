@@ -44,7 +44,7 @@
     }
     .top-title { color: #F0EDE6; font-weight: 600; }
     .top-accent { color: #B43434; }
-    .top-right { display: flex; align-items: center; gap: 8px; }
+    .top-right { display: flex; align-items: center; gap: 7px; }
     #zone-pill {
       padding: 3px 8px;
       border: 1px solid #282724;
@@ -54,7 +54,7 @@
     }
     @media (max-width: 680px) {
       #zone-pill { display: none; }
-      .top-bar { font-size: 9px; letter-spacing: 1.3px; }
+      .top-bar { font-size: 9px; letter-spacing: 1.2px; }
     }
 
     #viewport {
@@ -71,7 +71,6 @@
     }
     #game { width: 100%; height: 100%; display: block; }
 
-    /* Subtle Bottom Footnote Hint (No Arcade D-Pad!) */
     .bot-bar {
       width: min(100vw - 16px, 1180px);
       display: flex;
@@ -89,7 +88,7 @@
       .bot-bar { font-size: 8.5px; letter-spacing: 1.1px; }
     }
 
-    /* Ink Caption Box (Top-Left, crisp, restrained) */
+    /* Ink Caption Box */
     #caption {
       position: absolute;
       top: 14px;
@@ -117,6 +116,55 @@
       margin-bottom: 3px;
     }
 
+    /* Stealth / Shadow Alert Strip */
+    #stealth-strip {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(10, 10, 10, 0.9);
+      border: 1.5px solid #8A2222;
+      padding: 6px 11px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #F2EFE8;
+      z-index: 22;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+    #stealth-strip.show { opacity: 1; }
+    #stealth-strip.safe { border-color: #6B6860; color: #C6C2B9; }
+
+    /* 4-Flight Stairwell Descent Interstitial */
+    #stairs-cut {
+      position: absolute;
+      inset: 0;
+      background: #040404;
+      z-index: 41;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.28s ease;
+    }
+    #stairs-cut.active { opacity: 1; pointer-events: auto; }
+    .stairs-floors {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      letter-spacing: 7px;
+      color: #D8D4CB;
+      margin-bottom: 10px;
+    }
+    .stairs-sub {
+      font-size: 12.5px;
+      font-style: italic;
+      color: #88847C;
+    }
+
     /* Katana-ZERO Style Silence vs. Interruption Dialogue Overlay */
     #dialogue-box {
       position: absolute;
@@ -133,56 +181,14 @@
       pointer-events: none;
       transition: opacity 0.28s ease, transform 0.28s ease;
     }
-    #dialogue-box.open {
-      opacity: 1;
-      pointer-events: auto;
-      transform: translateX(-50%) translateY(0);
-    }
-    .dlg-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 6px;
-    }
-    .dlg-speaker {
-      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 2.4px;
-      color: #C23C3C;
-      text-transform: uppercase;
-    }
-    .dlg-silence-hint {
-      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 9px;
-      letter-spacing: 1.8px;
-      color: #88847C;
-      text-transform: uppercase;
-    }
-    .dlg-line {
-      font-size: 14px;
-      line-height: 1.46;
-      color: #F2EFE8;
-      margin: 0 0 10px 0;
-    }
-    .tension-track {
-      width: 100%;
-      height: 3px;
-      background: #262522;
-      margin-bottom: 10px;
-      overflow: hidden;
-    }
-    #tension-fill {
-      height: 100%;
-      width: 100%;
-      background: #9B2828;
-      transform-origin: left center;
-    }
-    .dlg-choices {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    #dialogue-box.open { opacity: 1; pointer-events: auto; transform: translateX(-50%) translateY(0); }
+    .dlg-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .dlg-speaker { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 2.4px; color: #C23C3C; text-transform: uppercase; }
+    .dlg-silence-hint { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 9px; letter-spacing: 1.8px; color: #88847C; text-transform: uppercase; }
+    .dlg-line { font-size: 14px; line-height: 1.46; color: #F2EFE8; margin: 0 0 10px 0; }
+    .tension-track { width: 100%; height: 3px; background: #262522; margin-bottom: 10px; overflow: hidden; }
+    #tension-fill { height: 100%; width: 100%; background: #9B2828; transform-origin: left center; }
+    .dlg-choices { display: flex; flex-wrap: wrap; gap: 8px; }
     .dlg-btn {
       flex: 1 1 200px;
       text-align: left;
@@ -208,22 +214,22 @@
     }
     .dlg-btn:hover small { color: #F5D5D5; }
 
-    /* Ink Close-Up Panel Modal (Mirror Wipe / Desk Casework) */
+    /* Ink Modal (Mirror Wipe / Desk Casework / Pocket Notebook) */
     #panel-modal {
       position: absolute;
       inset: 0;
-      background: rgba(4, 4, 4, 0.82);
+      background: rgba(4, 4, 4, 0.84);
       display: flex;
       align-items: center;
       justify-content: center;
       z-index: 38;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.32s ease;
+      transition: opacity 0.3s ease;
     }
     #panel-modal.open { opacity: 1; pointer-events: auto; }
     .ink-card {
-      width: min(88%, 390px);
+      width: min(90%, 410px);
       max-height: 92%;
       background: #0A0A0A;
       border: 2.5px solid #EAE6DD;
@@ -241,68 +247,50 @@
     }
     #modal-img { width: 100%; height: 100%; object-fit: cover; display: block; }
     #steam-layer { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; touch-action: none; }
-    #wipe-badge {
-      position: absolute;
-      left: 16px;
-      right: 16px;
-      top: 50%;
-      transform: translateY(-50%);
-      text-align: center;
-      pointer-events: none;
-      transition: opacity 0.4s ease;
-    }
-    .wipe-pill {
-      display: inline-block;
-      background: rgba(0, 0, 0, 0.86);
-      border: 1px solid #D8D4CB;
-      padding: 6px 12px;
-      font-size: 10px;
-      letter-spacing: 2.2px;
-      text-transform: uppercase;
-      color: #FFF;
-    }
-    /* Desk Casework Ledger View */
-    #casework-view {
+    #wipe-badge { position: absolute; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); text-align: center; pointer-events: none; transition: opacity 0.4s ease; }
+    .wipe-pill { display: inline-block; background: rgba(0, 0, 0, 0.86); border: 1px solid #D8D4CB; padding: 6px 12px; font-size: 10px; letter-spacing: 2.2px; text-transform: uppercase; color: #FFF; }
+
+    .paper-view {
       display: none;
       width: 100%;
       height: 100%;
       background: #E8E4DA;
       color: #151412;
-      padding: 18px;
+      padding: 16px;
       flex-direction: column;
       justify-content: space-between;
       font-family: "Courier New", Courier, monospace;
+      overflow-y: auto;
     }
-    #casework-view.active { display: flex; }
-    .cw-head { border-bottom: 2px solid #151412; padding-bottom: 6px; font-size: 10px; letter-spacing: 1.5px; display: flex; justify-content: space-between; font-weight: 700; }
+    .paper-view.active { display: flex; }
+    .cw-head { border-bottom: 2px solid #151412; padding-bottom: 6px; font-size: 10px; letter-spacing: 1.4px; display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 6px; }
     .cw-row { padding: 7px 6px; border-bottom: 1px dashed #999; font-size: 11px; line-height: 1.4; cursor: pointer; transition: background 0.15s; }
     .cw-row:hover { background: rgba(122, 28, 28, 0.12); }
     .cw-row.flagged { background: rgba(122, 28, 28, 0.2); border-left: 3px solid #7A1C1C; }
     .cw-stamp { color: #7A1C1C; font-weight: 700; }
+    .nb-item { padding: 6px 0; border-bottom: 1px dotted #9A958B; font-size: 10.5px; line-height: 1.4; }
+    .nb-empty { font-size: 11px; color: #666; font-style: italic; padding: 14px 0; }
 
-    .ink-foot {
-      padding: 11px 14px;
-      border-top: 2px solid #2A2926;
-      background: #0C0C0B;
-    }
-    .ink-copy { font-size: 12.8px; line-height: 1.42; color: #E8E4DB; margin: 0 0 11px 0; }
+    .ink-foot { padding: 11px 14px; border-top: 2px solid #2A2926; background: #0C0C0B; }
+    .ink-copy { font-size: 12.6px; line-height: 1.42; color: #E8E4DB; margin: 0 0 10px 0; }
     .ink-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
     .ink-stat { font-size: 9.5px; letter-spacing: 1.8px; color: #848078; text-transform: uppercase; }
 
     .mini-btn {
       border: 1.5px solid #3D3B36;
-      padding: 5px 11px;
+      padding: 5px 10px;
       background: transparent;
       color: #DDD9D0;
       font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 9.5px;
-      letter-spacing: 1.8px;
+      letter-spacing: 1.7px;
       text-transform: uppercase;
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
     }
     .mini-btn:hover { border-color: #B43434; color: #FFF; }
+    .mini-btn.lit { border-color: #8A2222; color: #F5E8E8; }
 
     /* Playable Cold-Open Prologue Overlay */
     #prologue {
@@ -330,14 +318,7 @@
       box-shadow: 0 18px 50px rgba(0, 0, 0, 0.9);
       flex-shrink: 0;
     }
-    #pro-img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 25%;
-      filter: contrast(1.12);
-      transition: transform 6s ease-out, opacity 0.5s ease;
-    }
+    #pro-img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; filter: contrast(1.12); transition: transform 6s ease-out, opacity 0.5s ease; }
     .pro-kicker { font-size: 10px; letter-spacing: 3.5px; color: #A83232; text-transform: uppercase; margin-bottom: 8px; }
     .pro-line { max-width: 520px; text-align: center; font-size: clamp(12.5px, 1.8vw, 15px); line-height: 1.5; color: #EAE7DF; margin: 0 0 14px 0; }
     .pro-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; }
@@ -362,7 +343,7 @@
     .end-kicker { font-size: 10px; letter-spacing: 4px; color: #A83232; text-transform: uppercase; margin-bottom: 10px; }
     .end-title { font-size: 42px; font-weight: 700; letter-spacing: 14px; color: #FFF; margin-bottom: 14px; padding-left: 14px; }
     .end-rule { width: 48px; height: 2px; background: #8A2222; margin-bottom: 18px; }
-    .end-copy { max-width: 470px; font-size: 14px; color: #CFCBC2; line-height: 1.6; margin: 0 0 16px 0; }
+    .end-copy { max-width: 470px; font-size: 14px; color: #CFCBC2; line-height: 1.6; margin: 0 0 14px 0; }
     .end-clues { font-size: 10px; letter-spacing: 2px; color: #948F86; text-transform: uppercase; margin-bottom: 22px; }
   </style>
 </head>
@@ -372,6 +353,7 @@
       <div><span class="top-title">BALLAST</span> &nbsp;&middot;&nbsp; CHAPTER 01 &nbsp;&middot;&nbsp; <span id="clock-txt" class="top-accent">10:45 PM</span></div>
       <div class="top-right">
         <span id="zone-pill">ROOM 4A</span>
+        <button id="notes-btn" class="mini-btn">Notes (0)</button>
         <button id="sound-btn" class="mini-btn">Audio: Off</button>
         <button id="restart-btn" class="mini-btn">Restart</button>
       </div>
@@ -385,18 +367,25 @@
         <div id="cap-text">Tap or drag across the floor to walk. Tap objects directly in the ink to inspect them.</div>
       </div>
 
+      <div id="stealth-strip">HEADLIGHTS SWEEPING — HOLD IN SHADOW</div>
+
+      <div id="stairs-cut">
+        <div id="stairs-floors" class="stairs-floors">4F &nbsp;&rarr;&nbsp; 3F &nbsp;&rarr;&nbsp; 2F &nbsp;&rarr;&nbsp; G</div>
+        <div id="stairs-sub" class="stairs-sub">Four flights smelling of boiled cabbage and wet salt.</div>
+      </div>
+
       <!-- Katana-ZERO Style Silence vs. Interruption Dialogue -->
       <div id="dialogue-box">
         <div class="dlg-head">
-          <span id="dlg-speaker" class="dlg-speaker">MR. KOWAL (THROUGH DOOR)</span>
-          <span id="dlg-silence-hint" class="dlg-silence-hint">Stay silent to let them talk</span>
+          <span id="dlg-speaker" class="dlg-speaker">MR. KOWAL</span>
+          <span class="dlg-silence-hint">Stay silent to let them talk</span>
         </div>
         <p id="dlg-line" class="dlg-line"></p>
         <div class="tension-track"><div id="tension-fill"></div></div>
         <div id="dlg-choices" class="dlg-choices"></div>
       </div>
 
-      <!-- Ink Close-Up Modal (Mirror Steam Wipe OR Desk Casework) -->
+      <!-- Ink Close-Up Modal (Mirror Wipe / Desk Casework / Pocket Notebook) -->
       <div id="panel-modal">
         <div class="ink-card">
           <div class="ink-art">
@@ -404,8 +393,8 @@
             <canvas id="steam-layer"></canvas>
             <div id="wipe-badge"><span class="sans wipe-pill">Drag Across Glass to Wipe Steam</span></div>
 
-            <!-- Interactive Casework Ledger View -->
-            <div id="casework-view">
+            <!-- Desk Casework Ledger -->
+            <div id="casework-view" class="paper-view">
               <div>
                 <div class="cw-head"><span>CALDER PORT REGISTRY</span><span class="cw-stamp">NIGHT STUB #014</span></div>
                 <div class="cw-row" data-cw="rent"><strong>BOARDINGHOUSE NOTICE:</strong> Room 4A — 14 Days Past Due. Signed M. Kowal.</div>
@@ -416,19 +405,30 @@
                 TAP THE CONTRADICTION ON THE SLIP TO LOG IT.
               </div>
             </div>
+
+            <!-- Pocket Notebook Ledger -->
+            <div id="notebook-view" class="paper-view">
+              <div>
+                <div class="cw-head"><span>HERMAN'S POCKET LEDGER</span><span class="cw-stamp">10:45 PM</span></div>
+                <div id="notebook-list"></div>
+              </div>
+              <div style="font-size:9.5px; color:#555; border-top:1px solid #999; padding-top:6px;">
+                CALDER NIGHT REGISTRY · PRESS [N] TO CLOSE
+              </div>
+            </div>
           </div>
           <div class="ink-foot">
-            <div id="modal-tag" class="cap-tag">INK PANEL &middot; SINK MIRROR</div>
-            <p id="modal-copy" class="ink-copy">Cold tap water. Steam clears slow.</p>
+            <div id="modal-tag" class="cap-tag">INK PANEL</div>
+            <p id="modal-copy" class="ink-copy"></p>
             <div class="ink-row">
-              <span id="modal-stat" class="sans ink-stat">WIPE GLASS</span>
+              <span id="modal-stat" class="sans ink-stat"></span>
               <button id="close-modal-btn" class="mini-btn">Close</button>
             </div>
           </div>
         </div>
       </div>
 
-      <!-- Playable 3-Beat Cold-Open Prologue -->
+      <!-- Cold-Open Prologue -->
       <div id="prologue">
         <div class="sans pro-kicker" id="pro-kicker">PROLOGUE &middot; TWO WINTERS AGO</div>
         <div class="pro-frame">
@@ -446,10 +446,10 @@
         <div class="sans end-kicker">CHAPTER 01 COMPLETE</div>
         <div class="sans end-title">BALLAST</div>
         <div class="end-rule"></div>
-        <p id="end-copy" class="end-copy">
+        <p class="end-copy">
           The thin black dog lowers its ribs on the snow curb and coughs once. Same dry bark as three winters ago. Next: Chapter 02 — Berth 14 &amp; The Ambulance.
         </p>
-        <div id="end-clues" class="sans end-clues">CLUES LOGGED: 0 / 4</div>
+        <div id="end-clues" class="sans end-clues">NOTES LOGGED: 0 / 6</div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center;">
           <button id="replay-btn" class="mini-btn" style="border-color:#8A2222; color:#FFF; padding:8px 18px;">Play Chapter 01 Again</button>
           <a href="./output/BALLAST_NOVEL.pdf" target="_blank" class="mini-btn" style="padding:8px 18px;">Read 58-Page Novel (PDF)</a>
@@ -459,7 +459,7 @@
 
     <div class="bot-bar">
       <div>MOVE: <span>TAP FLOOR / DRAG TO PACE</span> &nbsp;OR&nbsp; <span>A / D</span></div>
-      <div>INTERACT: <span>TAP OBJECTS IN INK</span> &nbsp;OR&nbsp; <span>E</span></div>
+      <div>INTERACT: <span>TAP INK OBJECTS / E</span> &nbsp;&middot;&nbsp; LEDGER: <span>N</span></div>
     </div>
   </div>
 
@@ -470,11 +470,10 @@
     canvas.width = VW;
     canvas.height = VH;
 
-    // --- Load Drawn Ink Stages & All 8 Boot-Aligned Transparent Ink Herman Sprites ---
-    const stageA = new Image(); // Zone 1 (Room 4A) + Zone 2 (Stairwell Landing)
+    // --- Drawn Stages & 8 Boot-Aligned Ink Sprites ---
+    const stageA = new Image();
     stageA.src = './assets/ch1_room_stage_clean.jpg';
-
-    const stageB = new Image(); // Zone 3 (Ground Vestibule + Snowy Curb & Stray Dog)
+    const stageB = new Image();
     stageB.src = './assets/ch1_vestibule_curb_ink.jpg';
 
     const sprites = {};
@@ -483,33 +482,32 @@
       im.src = `./assets/${name}.png`;
       sprites[name] = im;
     });
-    // Fluid 6-step walk cycle: full stride L -> heel contact -> passing -> full stride R -> push-off -> passing
     const WALK_CYCLE = ['herman_f1', 'herman_f4', 'herman_f2', 'herman_f3', 'herman_f5', 'herman_f2'];
 
-    // Expanded 3-Zone World Geometry (3,120px wide)
     const STAGE_A_W = 1660;
     const STAGE_B_X = 1660;
     const STAGE_B_W = 1460;
-    const WORLD_W = STAGE_A_W + STAGE_B_W; // 3120px continuous world!
+    const WORLD_W = STAGE_A_W + STAGE_B_W; // 3120px
     const FLOOR_Y = 656;
     const HERMAN_H = 300;
-    const WALL_1_X = 842;   // Doorway divider between Room 4A and Stairwell Landing
-    const WALL_2_X = 1660;  // Architectural ink gutter between 4th-floor stairs and Ground Vestibule
-    const STREET_X = 2375;  // Propped street door threshold onto snowy February sidewalk
+    const WALL_1_X = 842;
+    const WALL_2_X = 1660;
+    const STREET_X = 2375;
 
-    // Herman Physics & Animation State
     const herman = {
       x: 295,
       vx: 0,
       facing: 1,
+      visualFacing: 1, // Smoothly lerped for natural turn-settle (no sudden cardboard snap!)
       walkTargetX: null,
       pendingBeat: null,
       animPhase: 0,
       animStep: 0,
       reachTimer: 0,
       idleTimer: 0,
+      breathTimer: 0,
       lingerSeen: new Set(),
-      maxWalk: 195,
+      maxWalk: 198,
       creepSpeed: 98,
     };
 
@@ -517,42 +515,67 @@
     let inPrologue = true;
     let modalOpen = false;
     let dlgOpen = false;
+    let stairsBusy = false;
     let ended = false;
 
-    // Story flags
+    // Story & Stealth State
     let landlordKnocked = false;
     let landlordDone = false;
     let phoneRang = false;
     let nadiaCalled = false;
     let mirrorCleared = false;
-    let clues = new Set();
 
-    // Floor tap ink ripples
+    // Unmarked Port Sedan Stealth State (Zone 3 Vestibule)
+    let sedanPhase = 'idle'; // 'idle' | 'warning' | 'sweeping' | 'passed'
+    let sedanTimer = 0;
+    let spliceTimer = 0;     // 0.85s 35mm Film-Splice Rewind VFX timer!
+    let spliceCount = 0;
+
+    // Pocket Notebook Clues Map (id -> label)
+    const clueEntries = new Map();
+    const notesBtn = document.getElementById('notes-btn');
+
+    function logClue(id, title, detail) {
+      if (clueEntries.has(id)) return;
+      clueEntries.set(id, { title, detail });
+      notesBtn.textContent = `Notes (${clueEntries.size})`;
+      notesBtn.classList.add('lit');
+    }
+
+    // Visual atmosphere particles
     let ripples = [];
+    let bootprints = [];
+    let breathPuffs = [];
 
-    // World Interactive Landmarks across all 3 Zones
-    const beats = [
-      { id: 'radiator', x: 435,  y: 515, label: 'Radiator',       zone: 'ROOM 4A' },
-      { id: 'mirror',   x: 592,  y: 435, label: 'Sink Mirror',    zone: 'ROOM 4A' },
-      { id: 'notice',   x: 675,  y: 520, label: 'Desk & Notice',  zone: 'ROOM 4A' },
-      { id: 'door4a',   x: 800,  y: 465, label: 'Door 4A',        zone: 'ROOM 4A' },
-      { id: 'phone',    x: 1170, y: 425, label: 'Wall Phone',     zone: '4TH-FLOOR LANDING' },
-      { id: 'mailbox',  x: 1890, y: 405, label: 'Mailboxes',      zone: 'GROUND VESTIBULE' },
-      { id: 'curbdoor', x: 2335, y: 465, label: 'Street Door',    zone: 'GROUND VESTIBULE' },
-      { id: 'dog',      x: 2745, y: 468, label: 'Stray Dog',      zone: 'SNOWY CURB' }
+    // Mario-64 Foreground Inked Parallax Props (pass IN FRONT of Herman at 1.24x speed!)
+    const fgSilhouettes = [
+      { x: 1085, w: 18, type: 'railing_post' },
+      { x: 1470, w: 22, type: 'railing_post' },
+      { x: 2635, w: 24, type: 'lamp_post' },
     ];
 
-    // Snowflakes outside on Zone 3 snowy street
-    const streetSnow = Array.from({ length: 120 }, () => ({
+    const beats = [
+      { id: 'radiator', x: 435,  y: 515, label: 'Radiator' },
+      { id: 'mirror',   x: 592,  y: 435, label: 'Sink Mirror' },
+      { id: 'notice',   x: 675,  y: 520, label: 'Desk & Notice' },
+      { id: 'door4a',   x: 800,  y: 465, label: 'Door 4A' },
+      { id: 'phone',    x: 1170, y: 425, label: 'Wall Phone' },
+      { id: 'stairsdn', x: 1505, y: 490, label: 'Descend 4F → G' },
+      { id: 'mailbox',  x: 1890, y: 405, label: 'Mailboxes' },
+      { id: 'shadow',   x: 2110, y: 475, label: 'Shadow Alcove' },
+      { id: 'curbdoor', x: 2335, y: 465, label: 'Street Door' },
+      { id: 'dog',      x: 2745, y: 468, label: 'Stray Dog' }
+    ];
+
+    const streetSnow = Array.from({ length: 125 }, () => ({
       x: STREET_X - 80 + Math.random() * 840,
       y: Math.random() * VH,
       r: 1 + Math.random() * 2,
-      vx: -65 - Math.random() * 75,
+      vx: -68 - Math.random() * 75,
       vy: 42 + Math.random() * 55,
       a: 0.3 + Math.random() * 0.55
     }));
 
-    // Subtle 22fps archival print grain
     const grainBuf = document.createElement('canvas');
     grainBuf.width = 256;
     grainBuf.height = 144;
@@ -573,7 +596,7 @@
     }
 
     // =========================================================================
-    // PROCEDURAL DARK NOIR AUDIO ENGINE (Bowed Cello + Felt Piano + Foley)
+    // PROCEDURAL DARK NOIR AUDIO ENGINE (Bowed Cello + Felt Piano + Foley + Splice)
     // =========================================================================
     let audioCtx = null;
     let soundOn = false;
@@ -583,7 +606,6 @@
       if (!audioCtx) {
         const AC = window.AudioContext || window.webkitAudioContext;
         audioCtx = new AC();
-        // Continuous cold wind bed (quieter indoors, louder on snowy curb)
         const buf = audioCtx.createBuffer(1, audioCtx.sampleRate * 2, audioCtx.sampleRate);
         const data = buf.getChannelData(0);
         for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
@@ -591,8 +613,7 @@
         src.buffer = buf;
         src.loop = true;
         const lp = audioCtx.createBiquadFilter();
-        lp.type = 'lowpass';
-        lp.frequency.value = 240;
+        lp.type = 'lowpass'; lp.frequency.value = 240;
         windGain = audioCtx.createGain();
         windGain.gain.value = 0.015;
         src.connect(lp).connect(windGain).connect(audioCtx.destination);
@@ -601,20 +622,16 @@
       if (audioCtx.state === 'suspended') audioCtx.resume();
     }
 
-    // Researched dark solo bowed cello (detuned saw+tri -> woody formant filter -> 4.5Hz vibrato)
     function playBowedCello(freq = 73.42, duration = 4.6, peak = 0.085) {
       if (!soundOn) return;
       ensureAudio();
       const t = audioCtx.currentTime;
-
       const osc1 = audioCtx.createOscillator();
       const osc2 = audioCtx.createOscillator();
-      osc1.type = 'sawtooth';
-      osc2.type = 'triangle';
+      osc1.type = 'sawtooth'; osc2.type = 'triangle';
       osc1.frequency.setValueAtTime(freq, t);
       osc2.frequency.setValueAtTime(freq * 1.003, t);
 
-      // Subtle 4.5Hz bow vibrato
       const lfo = audioCtx.createOscillator();
       const lfoGain = audioCtx.createGain();
       lfo.frequency.value = 4.4;
@@ -623,7 +640,6 @@
       lfoGain.connect(osc1.frequency);
       lfoGain.connect(osc2.frequency);
 
-      // Woody cello body resonance filter
       const bodyLP = audioCtx.createBiquadFilter();
       bodyLP.type = 'lowpass';
       bodyLP.frequency.setValueAtTime(340, t);
@@ -631,10 +647,7 @@
       bodyLP.frequency.linearRampToValueAtTime(260, t + duration);
 
       const bodyPeak = audioCtx.createBiquadFilter();
-      bodyPeak.type = 'peaking';
-      bodyPeak.frequency.value = 230;
-      bodyPeak.Q.value = 2.4;
-      bodyPeak.gain.value = 5.5;
+      bodyPeak.type = 'peaking'; bodyPeak.frequency.value = 230; bodyPeak.Q.value = 2.4; bodyPeak.gain.value = 5.5;
 
       const env = audioCtx.createGain();
       env.gain.setValueAtTime(0.0001, t);
@@ -642,25 +655,20 @@
       env.gain.setValueAtTime(peak * 0.85, t + duration * 0.65);
       env.gain.exponentialRampToValueAtTime(0.0004, t + duration);
 
-      osc1.connect(bodyLP);
-      osc2.connect(bodyLP);
+      osc1.connect(bodyLP); osc2.connect(bodyLP);
       bodyLP.connect(bodyPeak).connect(env).connect(audioCtx.destination);
-
       osc1.start(t); osc2.start(t); lfo.start(t);
       osc1.stop(t + duration + 0.1); osc2.stop(t + duration + 0.1); lfo.stop(t + duration + 0.1);
     }
 
-    // Sparse muted felt-piano note (Max Payne / Bohren mood)
     function playFeltPiano(freq = 293.66, vol = 0.055) {
       if (!soundOn) return;
       ensureAudio();
       const t = audioCtx.currentTime;
       const osc = audioCtx.createOscillator();
       const over = audioCtx.createOscillator();
-      osc.type = 'triangle';
-      over.type = 'sine';
-      osc.frequency.value = freq;
-      over.frequency.value = freq * 2.002;
+      osc.type = 'triangle'; over.type = 'sine';
+      osc.frequency.value = freq; over.frequency.value = freq * 2.002;
       const lp = audioCtx.createBiquadFilter();
       lp.type = 'lowpass';
       lp.frequency.setValueAtTime(950, t);
@@ -729,6 +737,42 @@
       });
     }
 
+    function playSedanPass() {
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(52, t);
+      osc.frequency.linearRampToValueAtTime(44, t + 5.2);
+      const lp = audioCtx.createBiquadFilter();
+      lp.type = 'lowpass'; lp.frequency.value = 140;
+      const g = audioCtx.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.065, t + 2.4);
+      g.gain.exponentialRampToValueAtTime(0.0005, t + 5.4);
+      osc.connect(lp).connect(g).connect(audioCtx.destination);
+      osc.start(t); osc.stop(t + 5.5);
+    }
+
+    // Dry 35mm projector click + backward reel whirr
+    function playFilmSplice() {
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      for (let i = 0; i < 6; i++) {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(420 - i * 45, t + i * 0.09);
+        g.gain.setValueAtTime(0.07, t + i * 0.09);
+        g.gain.exponentialRampToValueAtTime(0.001, t + i * 0.09 + 0.04);
+        osc.connect(g).connect(audioCtx.destination);
+        osc.start(t + i * 0.09);
+        osc.stop(t + i * 0.09 + 0.045);
+      }
+    }
+
     function playRadioCrackle() {
       if (!soundOn) return;
       ensureAudio();
@@ -764,30 +808,12 @@
     }
 
     // =========================================================================
-    // COLD-OPEN PROLOGUE (3 Hand-Inked Memory Beats + Solo Cello)
+    // COLD-OPEN PROLOGUE
     // =========================================================================
     const prologueBeats = [
-      {
-        kicker: 'PROLOGUE · TWO WINTERS AGO',
-        img: './assets/ch1_prologue_port.jpg',
-        line: 'Two winters ago, I signed the accident closure at five-fifteen. Clean margins. Quiet desk.',
-        btn: 'Next Panel →',
-        note: 73.42 // Low D2 cello
-      },
-      {
-        kicker: 'FORTY-EIGHT HOURS LATER · CANAL HOUSE 4B',
-        img: './assets/ch1_mirror_ink.jpg',
-        line: 'Forty-eight hours later, Katja’s coat hook on the fourth floor was bare. Rent paid in someone else’s handwriting.',
-        btn: 'Next Panel →',
-        note: 65.41 // Low C2 cello
-      },
-      {
-        kicker: 'TONIGHT · 10:45 PM',
-        img: './assets/ch1_room_stage_clean.jpg',
-        line: 'Two rings in the hallway, then dead wire. The strange certainty this night has already swelled once before.',
-        btn: 'Enter Room 4A →',
-        note: 58.27 // Low Bb1 cello
-      }
+      { kicker: 'PROLOGUE · TWO WINTERS AGO', img: './assets/ch1_prologue_port.jpg', line: 'Two winters ago, I signed the accident closure at five-fifteen. Clean margins. Quiet desk.', btn: 'Next Panel →', note: 73.42 },
+      { kicker: 'FORTY-EIGHT HOURS LATER · CANAL HOUSE 4B', img: './assets/ch1_mirror_ink.jpg', line: 'Forty-eight hours later, Katja’s coat hook on the fourth floor was bare. Rent paid in someone else’s handwriting.', btn: 'Next Panel →', note: 65.41 },
+      { kicker: 'TONIGHT · 10:45 PM', img: './assets/ch1_room_stage_clean.jpg', line: 'Two rings in the hallway, then dead wire. The strange certainty this night has already swelled once before.', btn: 'Enter Room 4A →', note: 58.27 }
     ];
     let proIdx = 0;
 
@@ -806,7 +832,7 @@
         document.getElementById('prologue').classList.add('done');
         inPrologue = false;
         playBowedCello(73.42, 5.2, 0.065);
-        setTimeout(() => playDoorKnock(), 1800);
+        setTimeout(triggerLandlordKnock, 2000);
         return;
       }
       const b = prologueBeats[proIdx];
@@ -823,16 +849,19 @@
     document.getElementById('pro-skip-btn').addEventListener('click', () => {
       document.getElementById('prologue').classList.add('done');
       inPrologue = false;
+      setTimeout(triggerLandlordKnock, 1400);
     });
 
     // =========================================================================
-    // UI CAPTION & KATANA-ZERO SILENCE VS. INTERRUPTION DIALOGUE ENGINE
+    // CAPTIONS, DIALOGUE & 4-FLIGHT STAIRWELL TRANSITION
     // =========================================================================
     const capBox = document.getElementById('caption');
     const capTag = document.getElementById('cap-tag');
     const capText = document.getElementById('cap-text');
     const zonePill = document.getElementById('zone-pill');
     const clockTxt = document.getElementById('clock-txt');
+    const stealthStrip = document.getElementById('stealth-strip');
+    const stairsCut = document.getElementById('stairs-cut');
 
     let capFadeTimer = null;
     function showCaption(tag, text, sticky = false) {
@@ -840,9 +869,53 @@
       capText.textContent = text;
       capBox.classList.remove('fade');
       clearTimeout(capFadeTimer);
-      if (!sticky) {
-        capFadeTimer = setTimeout(() => capBox.classList.add('fade'), 6200);
-      }
+      if (!sticky) capFadeTimer = setTimeout(() => capBox.classList.add('fade'), 6200);
+    }
+
+    function takeStairs(goingDown) {
+      if (stairsBusy) return;
+      stairsBusy = true;
+      herman.vx = 0;
+      herman.walkTargetX = null;
+      herman.pendingBeat = null;
+      document.getElementById('stairs-floors').innerHTML = goingDown
+        ? '4F &nbsp;&rarr;&nbsp; 3F &nbsp;&rarr;&nbsp; 2F &nbsp;&rarr;&nbsp; G'
+        : 'G &nbsp;&rarr;&nbsp; 2F &nbsp;&rarr;&nbsp; 3F &nbsp;&rarr;&nbsp; 4F';
+      document.getElementById('stairs-sub').textContent = goingDown
+        ? 'Four concrete flights smelling of boiled cabbage and wet salt.'
+        : 'Back up the damp stairwell toward Room 4A.';
+      stairsCut.classList.add('active');
+      [0, 180, 360, 540].forEach(ms => setTimeout(() => playStep('concrete'), ms));
+      playBowedCello(goingDown ? 65.41 : 73.42, 3.4, 0.055);
+      setTimeout(() => {
+        herman.x = goingDown ? 1745 : 1445;
+        herman.facing = goingDown ? 1 : -1;
+        herman.visualFacing = herman.facing;
+        cameraX = Math.max(0, Math.min(WORLD_W - VW, herman.x - VW * 0.45));
+        if (goingDown) clockTxt.textContent = '10:49 PM';
+        stairsCut.classList.remove('active');
+        stairsBusy = false;
+        if (goingDown && sedanPhase === 'idle') {
+          showCaption('GROUND VESTIBULE', 'Rusted mailboxes, wet plaster. Outside the propped door, a low engine crawls along the curb.');
+        }
+      }, 900);
+    }
+
+    function triggerFilmSpliceRewind() {
+      spliceTimer = 0.88;
+      spliceCount++;
+      playFilmSplice();
+      herman.vx = 0;
+      herman.walkTargetX = null;
+      herman.pendingBeat = null;
+      // Pull Herman cleanly back into the Ground Vestibule shadow before the sweep!
+      setTimeout(() => {
+        herman.x = 1835;
+        herman.facing = 1;
+        sedanPhase = 'warning';
+        sedanTimer = 0.2;
+        showCaption('35MM SPLICE · WAIT', 'Not like that. Stay inside the stairwell shadow until the headlights pass the glass.');
+      }, 420);
     }
 
     const dlgBox = document.getElementById('dialogue-box');
@@ -851,9 +924,7 @@
     const dlgChoices = document.getElementById('dlg-choices');
     const tensionFill = document.getElementById('tension-fill');
 
-    let dlgTimer = 0;
-    let dlgDuration = 7.0;
-    let dlgSilenceCb = null;
+    let dlgTimer = 0, dlgDuration = 7.5, dlgSilenceCb = null;
 
     function openDialogue(cfg) {
       dlgOpen = true;
@@ -864,16 +935,12 @@
       dlgDuration = cfg.duration || 7.5;
       dlgTimer = dlgDuration;
       dlgSilenceCb = cfg.onSilence;
-
       dlgChoices.innerHTML = '';
       cfg.options.forEach(opt => {
         const b = document.createElement('button');
         b.className = 'dlg-btn' + (opt.interrupt ? ' interrupt' : '');
         b.innerHTML = `<small>${opt.tag}</small>${opt.label}`;
-        b.addEventListener('click', () => {
-          closeDialogue();
-          opt.onPick();
-        });
+        b.addEventListener('click', () => { closeDialogue(); opt.onPick(); });
         dlgChoices.appendChild(b);
       });
       tensionFill.style.transform = 'scaleX(1)';
@@ -887,10 +954,10 @@
     }
 
     function triggerLandlordKnock() {
-      if (landlordKnocked) return;
+      if (landlordKnocked || landlordDone) return;
       landlordKnocked = true;
       playDoorKnock();
-      showCaption('DOOR 4A', 'Three sharp knuckles against the thin wood. Mr. Kowal is waiting outside the latch.');
+      showCaption('DOOR 4A', 'Three sharp knuckles against thin wood. Boot shadows shift beneath the door crack.');
     }
 
     function startLandlordDialogue() {
@@ -919,7 +986,7 @@
           }
         ],
         onSilence: () => {
-          clues.add('kowal_canal_envelope');
+          logClue('kowal_silence', 'Canal House Envelope (Silence Reveal)', 'Mr. Kowal grew uneasy in six seconds of quiet and slipped that a woman from Canal House dropped a brass key envelope in Box 4A months ago.');
           playBowedCello(65.41, 4.5, 0.075);
           showCaption('SILENCE REVEAL · DOOR 4A', 'Six seconds of quiet rattles him. “...Listen—that woman from Canal House left a brass tag in your box months ago. Don’t act like a ghost in my hall.”');
         }
@@ -941,7 +1008,7 @@
             label: '“Already on the curb, Nadia. Send the berth sheet.”',
             interrupt: true,
             onPick: () => {
-              clues.add('nadia_berth14_order');
+              logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'MV Orla drifted in with a dead engine room; Nadia warns the sentry clipboard arrival time was tampered with.');
               playRadioCrackle();
               showCaption('BELT RADIO', '“Good. Watch the sentry clipboard—someone shaved twelve hours off the arrival time.”');
             }
@@ -950,15 +1017,14 @@
             tag: 'MEASURED',
             label: '“On my way down to Fourteen. Who called it in?”',
             onPick: () => {
-              clues.add('nadia_berth14_order');
+              logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'Harbor ambulance called in three frozen men inside a pollock container aboard MV Orla.');
               playRadioCrackle();
               showCaption('BELT RADIO', '“Harbor ambulance. Three frozen men in a pollock container—and nobody wants your office logging it.”');
             }
           }
         ],
         onSilence: () => {
-          clues.add('nadia_berth14_order');
-          clues.add('nadia_silence_trust');
+          logClue('nadia_call', 'Berth 14 Dispatch (Silent Trust)', 'Only winter wind crossed Herman’s mic. Nadia softened: “Don’t freeze out there, Herman. Bring your pen to Berth Fourteen.”');
           playBowedCello(73.42, 4.6, 0.075);
           showCaption('BELT RADIO · SILENCE', 'Only snow wind crosses your mic. Nadia drops her voice: “Don’t freeze out there, Herman. Bring your pen to Berth Fourteen.”');
         }
@@ -966,7 +1032,7 @@
     }
 
     // =========================================================================
-    // CLOSE-UP INK MODAL (Mirror Wipe + Desk Casework Deduction)
+    // MODALS: MIRROR WIPE, DESK CASEWORK & POCKET NOTEBOOK
     // =========================================================================
     const modal = document.getElementById('panel-modal');
     const modalImg = document.getElementById('modal-img');
@@ -974,17 +1040,26 @@
     const sctx = steamCanvas.getContext('2d');
     const wipeBadge = document.getElementById('wipe-badge');
     const caseworkView = document.getElementById('casework-view');
+    const notebookView = document.getElementById('notebook-view');
+    const notebookList = document.getElementById('notebook-list');
     const modalTag = document.getElementById('modal-tag');
     const modalCopy = document.getElementById('modal-copy');
     const modalStat = document.getElementById('modal-stat');
-    let wiping = false;
-    let wipeCount = 0;
+    let wiping = false, wipeCount = 0;
+
+    function hideAllModalModes() {
+      modalImg.style.display = 'none';
+      steamCanvas.style.display = 'none';
+      wipeBadge.style.opacity = '0';
+      caseworkView.classList.remove('active');
+      notebookView.classList.remove('active');
+    }
 
     function openMirrorModal() {
       modalOpen = true;
+      hideAllModalModes();
       modalImg.style.display = 'block';
       steamCanvas.style.display = 'block';
-      caseworkView.classList.remove('active');
       modalTag.textContent = 'INK PANEL · SINK MIRROR';
       modal.classList.add('open');
       setTimeout(() => {
@@ -993,7 +1068,6 @@
         steamCanvas.height = Math.max(280, Math.floor(r.height));
         if (mirrorCleared) {
           sctx.clearRect(0, 0, steamCanvas.width, steamCanvas.height);
-          wipeBadge.style.opacity = '0';
           modalStat.textContent = '10:45 PM · PAGER BLINKING';
           modalCopy.textContent = 'Collar straight. Shadows over the eyes. One muted red LED blinks at the belt.';
           return;
@@ -1016,22 +1090,43 @@
 
     function openCaseworkModal() {
       modalOpen = true;
-      modalImg.style.display = 'none';
-      steamCanvas.style.display = 'none';
-      wipeBadge.style.opacity = '0';
+      hideAllModalModes();
       caseworkView.classList.add('active');
       modalTag.textContent = 'CASEWORK · BEDSIDE LEDGER STUB';
       modalCopy.textContent = 'Find the contradiction on tonight’s registry slip before stepping into the hallway.';
-      modalStat.textContent = clues.has('scraped_berth_stub') ? 'CONTRADICTION LOGGED' : 'INSPECT LINES';
+      modalStat.textContent = clueEntries.has('scraped_stub') ? 'CONTRADICTION LOGGED' : 'INSPECT LINES';
       modal.classList.add('open');
     }
+
+    function openNotebookModal() {
+      if (inPrologue || dlgOpen || stairsBusy) return;
+      modalOpen = true;
+      hideAllModalModes();
+      notebookView.classList.add('active');
+      modalTag.textContent = 'POCKET NOTEBOOK · CHAPTER 01';
+      modalCopy.textContent = 'Every contradiction, silence reveal, and trace logged tonight.';
+      modalStat.textContent = `${clueEntries.size} / 6 LOGGED`;
+      if (clueEntries.size === 0) {
+        notebookList.innerHTML = '<div class="nb-empty">Blank pages. Inspect the room, desk stub, and hallway first.</div>';
+      } else {
+        notebookList.innerHTML = Array.from(clueEntries.values())
+          .map(c => `<div class="nb-item"><strong class="cw-stamp">${c.title}:</strong> ${c.detail}</div>`)
+          .join('');
+      }
+      modal.classList.add('open');
+    }
+
+    document.getElementById('notes-btn').addEventListener('click', () => {
+      if (modalOpen && notebookView.classList.contains('active')) closeModal();
+      else openNotebookModal();
+    });
 
     document.querySelectorAll('.cw-row').forEach(row => {
       row.addEventListener('click', () => {
         const key = row.dataset.cw;
         if (key === 'berth') {
           row.classList.add('flagged');
-          clues.add('scraped_berth_stub');
+          logClue('scraped_stub', 'Razor-Scraped Berth 14 Time', 'MV Orla arrival time altered from 10:15 to 22:10 — twelve hours erased with a blade.');
           modalStat.textContent = 'CONTRADICTION LOGGED';
           modalCopy.textContent = 'Twelve hours scraped off MV Orla’s arrival with a pocket razor. Someone wanted tonight quiet.';
           playFeltPiano(246.94, 0.05);
@@ -1046,8 +1141,8 @@
     function closeModal() {
       modal.classList.remove('open');
       modalOpen = false;
-      if (!landlordKnocked && (mirrorCleared || clues.has('scraped_berth_stub'))) {
-        setTimeout(triggerLandlordKnock, 700);
+      if (!landlordKnocked && (mirrorCleared || clueEntries.has('scraped_stub'))) {
+        setTimeout(triggerLandlordKnock, 600);
       }
     }
     document.getElementById('close-modal-btn').addEventListener('click', closeModal);
@@ -1061,14 +1156,12 @@
       g.addColorStop(0, 'rgba(0,0,0,0.92)');
       g.addColorStop(1, 'rgba(0,0,0,0)');
       sctx.fillStyle = g;
-      sctx.beginPath();
-      sctx.arc(x, y, 36, 0, Math.PI * 2);
-      sctx.fill();
+      sctx.beginPath(); sctx.arc(x, y, 36, 0, Math.PI * 2); sctx.fill();
       wipeCount++;
       wipeBadge.style.opacity = '0';
       if (wipeCount > 22 && !mirrorCleared) {
         mirrorCleared = true;
-        clues.add('mirror_pager_checked');
+        logClue('mirror_pager', 'Belt Pager Alert (10:45 PM)', 'Cracked wristwatch stopped near 10:45; emergency registry summons to Berth 14.');
         modalStat.textContent = '10:45 PM · PAGER ACTIVE';
         modalCopy.textContent = 'Collar straight. Watch cracked at 10:45. Red light blinks once at the belt: Berth 14.';
         playFeltPiano(293.66, 0.05);
@@ -1079,23 +1172,21 @@
     steamCanvas.addEventListener('pointermove', (e) => { if (wiping) wipeAt(e.clientX, e.clientY); });
 
     // =========================================================================
-    // BESPOKE DIRECT-TOUCH + DRAG-PACE + KEYBOARD CONTROLS (ZERO ARCADE D-PAD!)
+    // BESPOKE DIRECT-TOUCH + DRAG-PACE + KEYBOARD CONTROLS
     // =========================================================================
     const keys = { left: false, right: false };
     let isDraggingFloor = false;
-    let dragWorldX = null;
 
     function screenToWorld(clientX, clientY) {
       const r = canvas.getBoundingClientRect();
-      return {
-        sx: (clientX - r.left) * (VW / r.width),
-        sy: (clientY - r.top) * (VH / r.height),
-        wx: (clientX - r.left) * (VW / r.width) + cameraX
-      };
+      const sx = (clientX - r.left) * (VW / r.width);
+      const sy = (clientY - r.top) * (VH / r.height);
+      return { sx, sy, wx: sx + cameraX };
     }
 
     function hitBeatAt(sx, sy) {
       for (const b of beats) {
+        if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
         const bx = b.x - cameraX;
         if (Math.hypot(sx - bx, sy - b.y) < 58) return b;
       }
@@ -1114,20 +1205,24 @@
       } else if (b.id === 'notice') {
         openCaseworkModal();
       } else if (b.id === 'door4a') {
-        if (!landlordDone) {
-          startLandlordDialogue();
-        } else {
+        if (!landlordDone) startLandlordDialogue();
+        else {
           herman.walkTargetX = 1040;
           showCaption('STAIRWELL', 'Stepping past Door 4A onto the fourth-floor landing.');
         }
       } else if (b.id === 'phone') {
-        clues.add('two_ring_phone');
+        logClue('two_ring_phone', 'Dead Two-Ring Wall Phone', 'Hallway rotary phone rang twice and cut dead—identical cadence to two prior winters.');
         playFeltPiano(196, 0.05);
         showCaption('STAIRWELL TELEPHONE', 'Receiver feels cold against your knuckles. Dead line. Two rings and nothing—same as three winters ago.');
+      } else if (b.id === 'stairsdn') {
+        takeStairs(true);
       } else if (b.id === 'mailbox') {
-        clues.add('mailbox_notice');
+        logClue('mailbox_envelope', 'Brine-Stained Box 4A Envelope', 'Stamped envelope sticking out of rusted Box 4A smelling faintly of salt water and ammonia.');
         playFeltPiano(261.63, 0.045);
         showCaption('VESTIBULE MAILBOXES', 'A red-stamped envelope sticks out of Box 4A—no return address, faint smell of brine and cold paper.');
+      } else if (b.id === 'shadow') {
+        herman.walkTargetX = 2105;
+        showCaption('SHADOW ALCOVE', 'Pulling back under the stairwell timber. Let the headlights pass.');
       } else if (b.id === 'curbdoor') {
         herman.walkTargetX = 2560;
         showCaption('STREET DOOR', 'Push past the propped brick into February sleet.');
@@ -1135,56 +1230,56 @@
         playDogCough();
         playBowedCello(58.27, 5.5, 0.09);
         ended = true;
-        document.getElementById('end-clues').textContent = `CLUES LOGGED: ${clues.size} / 5`;
+        document.getElementById('end-clues').textContent = `NOTES LOGGED: ${clueEntries.size} / 6` + (spliceCount > 0 ? `  ·  FILM SPLICES: ${spliceCount}` : '');
         setTimeout(() => document.getElementById('chapter-end').classList.add('show'), 750);
       }
     }
 
     canvas.addEventListener('pointerdown', (e) => {
-      if (inPrologue || modalOpen || dlgOpen || ended) return;
+      if (inPrologue || modalOpen || dlgOpen || stairsBusy || spliceTimer > 0 || ended) return;
       const pt = screenToWorld(e.clientX, e.clientY);
 
-      // 1. Direct Object Tap in Ink World
       const hit = hitBeatAt(pt.sx, pt.sy);
       if (hit) {
         if (Math.abs(herman.x - hit.x) < 92) {
           executeBeat(hit);
         } else {
-          // Walk cleanly up to object, then reach & interact automatically!
-          herman.walkTargetX = hit.x - (hit.x > herman.x ? 56 : -56);
+          herman.walkTargetX = hit.x - (hit.x > herman.x ? 54 : -54);
           herman.pendingBeat = hit;
           ripples.push({ x: hit.x, y: FLOOR_Y - 6, r: 4, a: 0.9, accent: true });
         }
         return;
       }
 
-      // 2. Direct Floor Tap & Drag-Pace Movement
       isDraggingFloor = true;
-      dragWorldX = pt.wx;
       herman.walkTargetX = Math.max(150, Math.min(WORLD_W - 140, pt.wx));
       herman.pendingBeat = null;
       ripples.push({ x: herman.walkTargetX, y: FLOOR_Y - 4, r: 4, a: 0.8, accent: false });
     });
 
     canvas.addEventListener('pointermove', (e) => {
-      if (!isDraggingFloor || inPrologue || modalOpen || dlgOpen || ended) return;
+      if (!isDraggingFloor || inPrologue || modalOpen || dlgOpen || stairsBusy || spliceTimer > 0 || ended) return;
       const pt = screenToWorld(e.clientX, e.clientY);
-      dragWorldX = pt.wx;
       herman.walkTargetX = Math.max(150, Math.min(WORLD_W - 140, pt.wx));
     });
 
-    window.addEventListener('pointerup', () => { isDraggingFloor = false; dragWorldX = null; });
-    window.addEventListener('pointercancel', () => { isDraggingFloor = false; dragWorldX = null; });
+    window.addEventListener('pointerup', () => { isDraggingFloor = false; });
+    window.addEventListener('pointercancel', () => { isDraggingFloor = false; });
 
     window.addEventListener('keydown', (e) => {
+      if (e.key === 'n' || e.key === 'N') {
+        if (modalOpen && notebookView.classList.contains('active')) closeModal();
+        else if (!modalOpen) openNotebookModal();
+        return;
+      }
       if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') { keys.left = true; herman.walkTargetX = null; herman.pendingBeat = null; }
       if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') { keys.right = true; herman.walkTargetX = null; herman.pendingBeat = null; }
       if (e.key === 'e' || e.key === 'E' || e.key === ' ') {
         e.preventDefault();
         if (inPrologue) { advancePrologue(true); return; }
         if (modalOpen) { closeModal(); return; }
-        if (dlgOpen) return;
-        const near = beats.find(b => Math.abs(herman.x - b.x) < 95);
+        if (dlgOpen || stairsBusy || spliceTimer > 0) return;
+        const near = beats.find(b => Math.abs(herman.x - b.x) < 96 && !(b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping'));
         if (near) executeBeat(near);
       }
       if (e.key === 'Escape' && modalOpen) closeModal();
@@ -1200,7 +1295,12 @@
     let lastTs = performance.now();
 
     function update(dt, ts) {
-      // Update Katana-ZERO Silence vs. Interruption Tension Bar
+      if (spliceTimer > 0) {
+        spliceTimer = Math.max(0, spliceTimer - dt);
+        updateGrain(ts);
+        return;
+      }
+
       if (dlgOpen) {
         dlgTimer -= dt;
         const pct = Math.max(0, dlgTimer / dlgDuration);
@@ -1214,9 +1314,9 @@
 
       if (herman.reachTimer > 0) herman.reachTimer = Math.max(0, herman.reachTimer - dt);
 
-      // Compute Desired Velocity (Keyboard OR Drag-Pace OR Tap-to-Walk)
+      // Desired Velocity
       let desiredVx = 0;
-      if (!inPrologue && !modalOpen && !dlgOpen && !ended) {
+      if (!inPrologue && !modalOpen && !dlgOpen && !stairsBusy && !ended) {
         if (keys.left) desiredVx = -herman.maxWalk;
         else if (keys.right) desiredVx = herman.maxWalk;
         else if (herman.walkTargetX !== null) {
@@ -1229,27 +1329,46 @@
               executeBeat(b);
             }
           } else {
-            // Distance-based pace: close drag = careful creep, far tap/drag = brisk walk
             const pace = Math.abs(dx) < 95 ? herman.creepSpeed : herman.maxWalk;
             desiredVx = Math.sign(dx) * pace;
           }
         }
       }
 
-      // Smooth grounded acceleration & deceleration (weight without sluggishness)
       const accel = desiredVx !== 0 ? 10.5 : 13.0;
       herman.vx += (desiredVx - herman.vx) * Math.min(1, dt * accel);
       if (Math.abs(herman.vx) < 3 && desiredVx === 0) herman.vx = 0;
 
-      // Soft gate at Door 4A until Landlord exchange finishes
+      // Smooth turn-settle interpolation (no harsh instant mirror snap)
+      herman.visualFacing += (herman.facing - herman.visualFacing) * Math.min(1, dt * 18);
+      if (Math.abs(herman.visualFacing) < 0.12) herman.visualFacing = 0.12 * Math.sign(herman.facing);
+
       let nextX = herman.x + herman.vx * dt;
+
+      // Door 4A Landlord Encounter Gate
       if (!landlordDone && nextX > 815) {
         nextX = 815;
         herman.vx = 0;
         herman.walkTargetX = null;
         startLandlordDialogue();
       }
-      herman.x = Math.max(150, Math.min(WORLD_W - 140, nextX));
+
+      // 4th-Floor <-> Ground Vestibule Stairwell Transition
+      if (!stairsBusy) {
+        if (herman.x < WALL_2_X && nextX > 1545) {
+          takeStairs(true);
+          return;
+        }
+        if (herman.x >= WALL_2_X && nextX < 1705) {
+          takeStairs(false);
+          return;
+        }
+      }
+
+      // Clamp inside current floor wing
+      if (herman.x < WALL_2_X) nextX = Math.max(150, Math.min(1560, nextX));
+      else nextX = Math.max(1695, Math.min(WORLD_W - 140, nextX));
+      herman.x = nextX;
 
       if (Math.abs(herman.vx) > 8) {
         herman.facing = herman.vx > 0 ? 1 : -1;
@@ -1262,17 +1381,37 @@
           if (herman.animStep === 1 || herman.animStep === 4) {
             const surf = herman.x > STREET_X ? 'snow' : (herman.x > WALL_1_X ? 'concrete' : 'wood');
             playStep(surf);
+            // Leave fading dark ink bootprints in Zone 3 snow!
+            if (surf === 'snow') {
+              bootprints.push({ x: herman.x + (herman.animStep === 1 ? -10 : 10), y: FLOOR_Y - 3, a: 0.62 });
+              if (bootprints.length > 26) bootprints.shift();
+            }
           }
         }
       } else {
         herman.animStep = 0;
         herman.animPhase = 0;
-        if (!inPrologue && !modalOpen && !dlgOpen && !ended) {
+        if (!inPrologue && !modalOpen && !dlgOpen && !stairsBusy && !ended) {
           herman.idleTimer += dt;
+          // Visible cold white winter breath puffs in vestibule & snowy street
+          if (herman.x > WALL_2_X) {
+            herman.breathTimer += dt;
+            if (herman.breathTimer > 2.2) {
+              herman.breathTimer = 0;
+              breathPuffs.push({
+                x: herman.x + herman.facing * 20,
+                y: FLOOR_Y - HERMAN_H * 0.84,
+                vx: herman.facing * 12 - 8,
+                vy: -14,
+                r: 4.5,
+                a: 0.36
+              });
+            }
+          }
         }
       }
 
-      // Zone Pill & Spatial Wind Volume
+      // Zone Pill & Wind Bed
       if (herman.x < WALL_1_X) zonePill.textContent = 'ROOM 4A';
       else if (herman.x < WALL_2_X) zonePill.textContent = '4TH-FLOOR LANDING';
       else if (herman.x < STREET_X) zonePill.textContent = 'GROUND VESTIBULE';
@@ -1284,18 +1423,59 @@
       }
 
       // Story Spatial Triggers
-      if (!phoneRang && herman.x > 980) {
+      if (!phoneRang && herman.x > 980 && herman.x < WALL_2_X) {
         phoneRang = true;
         playTwoRings();
         showCaption('4TH-FLOOR LANDING', 'The wall telephone rings twice cleanly—and dies before you reach the receiver.');
       }
-      if (!nadiaCalled && herman.x > STREET_X + 75) {
+
+      // Unmarked Port Sedan Headlight Stealth Sequence in Zone 3 Vestibule
+      if (sedanPhase === 'idle' && herman.x > 1955 && herman.x < STREET_X + 60) {
+        sedanPhase = 'warning';
+        sedanTimer = 0;
+        playSedanPass();
+        showCaption('GROUND VESTIBULE', 'Low engine crawl outside the propped door. Headlights sweeping—step back into the stairwell shadow.');
+      }
+      if (sedanPhase === 'warning') {
+        sedanTimer += dt;
+        stealthStrip.classList.add('show');
+        const hidden = herman.x < 2195;
+        stealthStrip.classList.toggle('safe', hidden);
+        stealthStrip.textContent = hidden ? 'IN SHADOW — HOLD STILL' : 'EXPOSED — STEP BACK INTO SHADOW';
+        if (sedanTimer > 1.8) {
+          sedanPhase = 'sweeping';
+          sedanTimer = 0;
+        }
+      } else if (sedanPhase === 'sweeping') {
+        sedanTimer += dt;
+        stealthStrip.classList.add('show');
+        const hidden = herman.x < 2195;
+        stealthStrip.classList.toggle('safe', hidden);
+        stealthStrip.textContent = hidden ? 'HEADLIGHTS SWEEPING — HIDDEN' : 'SPOTTED IN HEADLIGHTS!';
+        // Caught in the sweep between 0.6s and 2.5s while standing exposed at open door
+        if (!hidden && sedanTimer > 0.55 && sedanTimer < 2.5) {
+          stealthStrip.classList.remove('show');
+          triggerFilmSpliceRewind();
+          return;
+        }
+        if (sedanTimer > 3.1) {
+          sedanPhase = 'passed';
+          stealthStrip.classList.remove('show');
+          logClue('port_sedan', 'Unmarked Port Sedan', 'Dark sedan crawled slowly past the boardinghouse curb without stopping—watching Door 4A.');
+          playFeltPiano(220, 0.045);
+          showCaption('GROUND VESTIBULE', 'Wet tires fade down the avenue. Unmarked port sedan—same slow crawl as last winter. Curb is clear.');
+        }
+      } else {
+        stealthStrip.classList.remove('show');
+      }
+
+      if (!nadiaCalled && sedanPhase === 'passed' && herman.x > STREET_X + 75) {
         playBowedCello(65.41, 4.5, 0.06);
         startNadiaRadioDialogue();
       }
 
-      // Optional Quiet "Linger" Beat (Herman checks his cracked watch after 3.4s stillness!)
-      if (herman.idleTimer > 3.4 && !inPrologue && !modalOpen && !dlgOpen && !ended) {
+      // Quiet Linger Thoughts
+      if (herman.idleTimer > 3.4 && !inPrologue && !modalOpen && !dlgOpen && !stairsBusy && !ended) {
         const z = zonePill.textContent;
         if (!herman.lingerSeen.has(z)) {
           herman.lingerSeen.add(z);
@@ -1304,22 +1484,29 @@
         }
       }
 
-      // Smooth 35mm Cinema Camera with Subtle Look-Ahead
+      // Camera Tracking
       const lookAhead = herman.facing * (Math.abs(herman.vx) > 20 ? 85 : 35);
-      const targetCam = Math.max(0, Math.min(WORLD_W - VW, herman.x - VW * 0.46 + lookAhead));
-      cameraX += (targetCam - cameraX) * Math.min(1, dt * 4.4);
+      const minCam = herman.x < WALL_2_X ? 0 : WALL_2_X;
+      const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
+      const targetCam = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46 + lookAhead));
+      cameraX += (targetCam - cameraX) * Math.min(1, dt * 4.6);
 
-      // Update floor ripples
+      // Update Ripples, Bootprints, Breath, Snow
       for (let i = ripples.length - 1; i >= 0; i--) {
-        ripples[i].r += 46 * dt;
-        ripples[i].a -= 1.5 * dt;
+        ripples[i].r += 46 * dt; ripples[i].a -= 1.5 * dt;
         if (ripples[i].a <= 0) ripples.splice(i, 1);
       }
-
-      // Update street snow
+      for (let i = bootprints.length - 1; i >= 0; i--) {
+        bootprints[i].a -= 0.045 * dt;
+        if (bootprints[i].a <= 0) bootprints.splice(i, 1);
+      }
+      for (let i = breathPuffs.length - 1; i >= 0; i--) {
+        const p = breathPuffs[i];
+        p.x += p.vx * dt; p.y += p.vy * dt; p.r += 9 * dt; p.a -= 0.16 * dt;
+        if (p.a <= 0) breathPuffs.splice(i, 1);
+      }
       for (const f of streetSnow) {
-        f.x += f.vx * dt;
-        f.y += f.vy * dt;
+        f.x += f.vx * dt; f.y += f.vy * dt;
         if (f.x < STREET_X - 160 || f.y > VH) {
           f.x = STREET_X + 20 + Math.random() * 760;
           f.y = -10 + Math.random() * 120;
@@ -1332,42 +1519,68 @@
     function render(ts) {
       ctx.clearRect(0, 0, VW, VH);
 
-      // 1. Two Stitched Hand-Inked Stages (Zone 1+2 + Zone 3 Vestibule & Curb)
+      // 1. Hand-Inked Stages
       if (stageA.complete) ctx.drawImage(stageA, -cameraX, 0, STAGE_A_W, VH);
       if (stageB.complete) ctx.drawImage(stageB, STAGE_B_X - cameraX, 0, STAGE_B_W, VH);
 
-      // Subtle animated light halos (Stairwell bulb + Vestibule red exit bulb + Streetlamp)
+      // Animated Stairwell Bulb & Vestibule Oxblood Exit Bulb
       const bulb1X = 1155 - cameraX;
       const flk = 0.86 + 0.14 * Math.sin(ts * 0.018) * Math.cos(ts * 0.006);
       const g1 = ctx.createRadialGradient(bulb1X, 236, 4, bulb1X, 236, 165);
       g1.addColorStop(0, `rgba(255,252,240,${0.20 * flk})`);
       g1.addColorStop(1, 'rgba(255,252,240,0)');
-      ctx.fillStyle = g1;
-      ctx.beginPath(); ctx.arc(bulb1X, 236, 165, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = g1; ctx.beginPath(); ctx.arc(bulb1X, 236, 165, 0, Math.PI * 2); ctx.fill();
 
       const redBulbX = 2368 - cameraX;
       const redPulse = 0.65 + 0.35 * Math.sin(ts * 0.003);
       const gr = ctx.createRadialGradient(redBulbX, 195, 3, redBulbX, 195, 92);
       gr.addColorStop(0, `rgba(198, 42, 42, ${0.42 * redPulse})`);
       gr.addColorStop(1, 'rgba(120, 18, 18, 0)');
-      ctx.fillStyle = gr;
-      ctx.beginPath(); ctx.arc(redBulbX, 195, 92, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(redBulbX, 195, 92, 0, Math.PI * 2); ctx.fill();
 
-      // 2. Floor Tap Ink Ripples
+      // Animated Landlord Boot Shadows Flickering Beneath Door 4A Crack
+      if (landlordKnocked && !landlordDone) {
+        const dx = 822 - cameraX;
+        const shift = Math.sin(ts * 0.0045) * 10;
+        ctx.fillStyle = 'rgba(240, 235, 220, 0.28)';
+        ctx.fillRect(dx - 24, FLOOR_Y - 6, 44, 5);
+        ctx.fillStyle = 'rgba(5, 5, 5, 0.92)';
+        ctx.fillRect(dx - 12 + shift, FLOOR_Y - 7, 18, 7);
+      }
+
+      // Feathered Ink Shadow Recess in Zone 3 Stairwell during Sedan Stealth (no hard box edges!)
+      if (sedanPhase === 'warning' || sedanPhase === 'sweeping') {
+        const ax = 2112 - cameraX;
+        const shGrad = ctx.createRadialGradient(ax, 450, 28, ax, 450, 145);
+        shGrad.addColorStop(0, 'rgba(3, 3, 3, 0.52)');
+        shGrad.addColorStop(0.65, 'rgba(3, 3, 3, 0.24)');
+        shGrad.addColorStop(1, 'rgba(3, 3, 3, 0)');
+        ctx.fillStyle = shGrad;
+        ctx.beginPath();
+        ctx.ellipse(ax, 450, 120, 220, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Fading Dark Bootprints in Zone 3 Snow
+      for (const bp of bootprints) {
+        ctx.fillStyle = `rgba(18, 18, 18, ${Math.max(0, bp.a)})`;
+        ctx.beginPath();
+        ctx.ellipse(bp.x - cameraX, bp.y, 11, 3.5, 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Floor Tap Ink Ripples
       for (const rp of ripples) {
         ctx.save();
-        ctx.strokeStyle = rp.accent
-          ? `rgba(195, 52, 52, ${Math.max(0, rp.a)})`
-          : `rgba(235, 232, 224, ${Math.max(0, rp.a)})`;
+        ctx.strokeStyle = rp.accent ? `rgba(195, 52, 52, ${Math.max(0, rp.a)})` : `rgba(235, 232, 224, ${Math.max(0, rp.a)})`;
         ctx.lineWidth = 1.6;
-        ctx.beginPath();
-        ctx.ellipse(rp.x - cameraX, rp.y, rp.r, rp.r * 0.28, 0, 0, Math.PI * 2);
-        ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(rp.x - cameraX, rp.y, rp.r, rp.r * 0.28, 0, 0, Math.PI * 2); ctx.stroke();
         ctx.restore();
       }
 
-      // 3. Subtle Diegetic World Markers (Direct Touch Targets)
+      // Diegetic World Diamond Markers (drawn behind Herman; text labels drawn AFTER Herman!)
       for (const b of beats) {
+        if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
         const sx = b.x - cameraX;
         if (sx < -50 || sx > VW + 50) continue;
         const near = Math.abs(herman.x - b.x) < 105;
@@ -1384,25 +1597,9 @@
         ctx.fillRect(-sz, -sz, sz * 2, sz * 2);
         ctx.strokeRect(-sz, -sz, sz * 2, sz * 2);
         ctx.restore();
-
-        if (near && !dlgOpen && !modalOpen && !inPrologue) {
-          ctx.save();
-          ctx.font = '600 10px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
-          ctx.textAlign = 'center';
-          const lbl = b.label.toUpperCase();
-          const tw = ctx.measureText(lbl).width + 16;
-          ctx.fillStyle = 'rgba(8, 8, 8, 0.88)';
-          ctx.fillRect(sx - tw / 2, my - 30, tw, 20);
-          ctx.strokeStyle = '#9A2828';
-          ctx.lineWidth = 1.2;
-          ctx.strokeRect(sx - tw / 2, my - 30, tw, 20);
-          ctx.fillStyle = '#F2EFE8';
-          ctx.fillText(lbl, sx, my - 16);
-          ctx.restore();
-        }
       }
 
-      // 4. REAL 8-SPRITE HAND-INKED HERMAN (6-frame walk + reach + watch check + subtle body inertia!)
+      // 8-Sprite Hand-Inked Herman (6-step walk + reach + watch-check + smooth turn + stride weight!)
       let sprName = 'herman_f0';
       if (herman.reachTimer > 0) sprName = 'herman_reach';
       else if (Math.abs(herman.vx) > 14) sprName = WALK_CYCLE[herman.animStep];
@@ -1411,34 +1608,59 @@
       const spr = sprites[sprName];
       const hx = herman.x - cameraX;
 
-      // Ground contact shadow
       const sg = ctx.createRadialGradient(hx, FLOOR_Y - 2, 4, hx, FLOOR_Y - 2, 44);
       sg.addColorStop(0, 'rgba(0,0,0,0.72)');
       sg.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = sg;
-      ctx.beginPath(); ctx.ellipse(hx, FLOOR_Y - 2, 44, 10, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = sg; ctx.beginPath(); ctx.ellipse(hx, FLOOR_Y - 2, 44, 10, 0, 0, Math.PI * 2); ctx.fill();
 
       if (spr && spr.complete && spr.naturalWidth > 0) {
         const drawH = HERMAN_H;
         const drawW = (spr.naturalWidth / spr.naturalHeight) * drawH;
-        // Subtle velocity forward lean & breathing scale (alive without warping ink lines!)
+        const speedNorm = Math.abs(herman.vx) / herman.maxWalk;
         const walkLean = (herman.vx / herman.maxWalk) * 0.022;
-        const breathe = Math.abs(herman.vx) < 10 ? Math.sin(ts * 0.0024) * 0.006 : 0;
+        const strideBob = speedNorm > 0.1 ? Math.abs(Math.sin(herman.animStep * Math.PI / 3)) * 2.5 * speedNorm : 0;
+        const breathe = speedNorm < 0.08 ? Math.sin(ts * 0.0024) * 0.006 : 0;
 
         ctx.save();
-        ctx.translate(hx, FLOOR_Y);
+        ctx.translate(hx, FLOOR_Y - strideBob);
         ctx.rotate(walkLean);
-        ctx.scale(herman.facing, 1 + breathe);
+        ctx.scale(herman.visualFacing, 1 + breathe);
+        if ((sedanPhase === 'warning' || sedanPhase === 'sweeping') && herman.x < 2195) {
+          ctx.filter = 'brightness(0.55) contrast(1.18)';
+        }
         ctx.drawImage(spr, -drawW / 2, -drawH, drawW, drawH);
         ctx.restore();
       }
 
-      // 5. Mario-64 2.5D Foreground Ink Dividers (Herman passes smoothly behind doorway & stairwell walls!)
+      // Cold Winter Breath Puffs
+      for (const p of breathPuffs) {
+        ctx.fillStyle = `rgba(240, 240, 236, ${Math.max(0, p.a)})`;
+        ctx.beginPath(); ctx.arc(p.x - cameraX, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+      }
+
+      // Soft Feathered Volumetric Headlight Sweep Mist in Zone 3
+      if (sedanPhase === 'sweeping') {
+        const prog = Math.min(1, sedanTimer / 3.1);
+        const beamOriginX = (2980 - prog * 540) - cameraX;
+        ctx.save();
+        ctx.globalCompositeOperation = 'screen';
+        const beamGrad = ctx.createRadialGradient(beamOriginX - 180, 445, 25, beamOriginX - 240, 445, 420);
+        beamGrad.addColorStop(0, 'rgba(255, 253, 245, 0.42)');
+        beamGrad.addColorStop(0.5, 'rgba(230, 232, 226, 0.16)');
+        beamGrad.addColorStop(1, 'rgba(220, 220, 215, 0)');
+        ctx.fillStyle = beamGrad;
+        ctx.beginPath();
+        ctx.ellipse(beamOriginX - 240, 445, 420, 175, -0.14, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      // Foreground Architecture Walls (clean ink partitions Herman walks behind!)
       ctx.fillStyle = '#060606';
       ctx.fillRect(WALL_1_X - cameraX - 15, 0, 30, VH);
       ctx.fillRect(WALL_2_X - cameraX - 18, 0, 36, VH);
 
-      // 6. Swirling February Snow on Zone 3 Street & Doorway Threshold
+      // Swirling Snow on Zone 3 Street
       for (const f of streetSnow) {
         const sx = f.x - cameraX;
         if (sx < STREET_X - cameraX - 150 || sx > VW + 10) continue;
@@ -1446,17 +1668,73 @@
         ctx.beginPath(); ctx.arc(sx, f.y, f.r, 0, Math.PI * 2); ctx.fill();
       }
 
-      // 7. Archival Vignette + 22fps Print Grain
+      // Crisp Object Labels Drawn IN FRONT of Herman (100% unobstructed legibility!)
+      if (!dlgOpen && !modalOpen && !inPrologue && !stairsBusy) {
+        for (const b of beats) {
+          if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
+          if (Math.abs(herman.x - b.x) >= 105) continue;
+          const sx = b.x - cameraX;
+          if (sx < -50 || sx > VW + 50) continue;
+          const bob = Math.sin(ts * 0.0036 + b.x) * 2.5;
+          const ly = Math.min(b.y - 54, FLOOR_Y - HERMAN_H - 12) + bob;
+          ctx.save();
+          ctx.font = '600 10px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+          ctx.textAlign = 'center';
+          const lbl = b.label.toUpperCase();
+          const tw = ctx.measureText(lbl).width + 18;
+          ctx.fillStyle = 'rgba(8, 8, 8, 0.92)';
+          ctx.fillRect(sx - tw / 2, ly - 18, tw, 21);
+          ctx.strokeStyle = '#A62D2D';
+          ctx.lineWidth = 1.3;
+          ctx.strokeRect(sx - tw / 2, ly - 18, tw, 21);
+          ctx.fillStyle = '#F5F2EB';
+          ctx.fillText(lbl, sx, ly - 4);
+          ctx.restore();
+        }
+      }
+
+      // Vignette + 22fps Print Grain
       const vig = ctx.createRadialGradient(VW / 2, VH / 2, VW * 0.28, VW / 2, VH / 2, VW * 0.68);
       vig.addColorStop(0, 'rgba(0,0,0,0)');
       vig.addColorStop(1, 'rgba(0,0,0,0.54)');
-      ctx.fillStyle = vig;
-      ctx.fillRect(0, 0, VW, VH);
+      ctx.fillStyle = vig; ctx.fillRect(0, 0, VW, VH);
 
       ctx.save();
       ctx.globalCompositeOperation = 'screen';
       ctx.drawImage(grainBuf, 0, 0, VW, VH);
       ctx.restore();
+
+      // 35mm CELLULOID FILM-SPLICE REWIND OVERLAY (Sprocket Holes + Vertical Emulsion Scratches + Negative Flash!)
+      if (spliceTimer > 0) {
+        ctx.save();
+        // Brief monochrome inverted negative flash near peak
+        if (spliceTimer > 0.52 && spliceTimer < 0.72) {
+          ctx.fillStyle = 'rgba(240, 238, 232, 0.38)';
+          ctx.fillRect(0, 0, VW, VH);
+        }
+        // Dark film-strip edge rails with scrolling white sprocket perforations
+        ctx.fillStyle = '#050505';
+        ctx.fillRect(0, 0, 56, VH);
+        ctx.fillRect(VW - 56, 0, 56, VH);
+        const scrollY = (ts * 0.9) % 48;
+        ctx.fillStyle = '#D8D4CB';
+        for (let y = -48; y < VH + 48; y += 48) {
+          ctx.fillRect(14, y + scrollY, 26, 18);
+          ctx.fillRect(VW - 40, y + scrollY, 26, 18);
+        }
+        // Vertical 35mm emulsion scratches
+        ctx.strokeStyle = 'rgba(240, 238, 230, 0.55)';
+        ctx.lineWidth = 1.2;
+        for (let i = 0; i < 6; i++) {
+          const sx = 90 + ((ts * (i + 2) * 0.37) % (VW - 180));
+          ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, VH); ctx.stroke();
+        }
+        ctx.font = '700 13px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#C63838';
+        ctx.fillText('◀◀  35MM SPLICE — REWINDING', VW / 2, VH / 2);
+        ctx.restore();
+      }
     }
 
     // Optional query params (?skip=1&x=2540) for automated multi-zone visual auditing
@@ -1465,12 +1743,18 @@
       document.getElementById('prologue').classList.add('done');
       inPrologue = false;
       landlordDone = true;
-      nadiaCalled = true;
       phoneRang = true;
       const qx = Number(_qp.get('x'));
       if (!Number.isNaN(qx) && qx > 0) {
         herman.x = Math.max(150, Math.min(WORLD_W - 140, qx));
-        cameraX = Math.max(0, Math.min(WORLD_W - VW, herman.x - VW * 0.46));
+        if (herman.x > STREET_X) { sedanPhase = 'passed'; nadiaCalled = true; }
+        const minCam = herman.x < WALL_2_X ? 0 : WALL_2_X;
+        const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
+        cameraX = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46));
+      }
+      if (_qp.get('sweep') === '1') {
+        sedanPhase = 'sweeping';
+        sedanTimer = 1.25;
       }
     }
 
@@ -1491,21 +1775,27 @@
     });
 
     function resetAll() {
-      herman.x = 295; herman.vx = 0; herman.facing = 1;
+      herman.x = 295; herman.vx = 0; herman.facing = 1; herman.visualFacing = 1;
       herman.walkTargetX = null; herman.pendingBeat = null;
-      herman.idleTimer = 0; herman.reachTimer = 0;
+      herman.idleTimer = 0; herman.reachTimer = 0; herman.breathTimer = 0;
       herman.lingerSeen.clear();
       cameraX = 0;
       landlordKnocked = false; landlordDone = false;
       phoneRang = false; nadiaCalled = false;
-      mirrorCleared = false; ended = false;
-      clues.clear();
-      ripples = [];
+      mirrorCleared = false; ended = false; stairsBusy = false;
+      sedanPhase = 'idle'; sedanTimer = 0; spliceTimer = 0; spliceCount = 0;
+      clueEntries.clear();
+      notesBtn.textContent = 'Notes (0)';
+      notesBtn.classList.remove('lit');
+      ripples = []; bootprints = []; breathPuffs = [];
       closeModal(); closeDialogue();
+      stairsCut.classList.remove('active');
+      stealthStrip.classList.remove('show');
       document.getElementById('chapter-end').classList.remove('show');
       clockTxt.textContent = '10:45 PM';
       document.querySelectorAll('.cw-row').forEach(r => r.classList.remove('flagged'));
       showCaption('10:45 PM · ROOM 4A', 'Tap or drag across the floor to walk. Tap objects directly in the ink to inspect them.');
+      setTimeout(triggerLandlordKnock, 1600);
     }
     document.getElementById('restart-btn').addEventListener('click', resetAll);
     document.getElementById('replay-btn').addEventListener('click', resetAll);

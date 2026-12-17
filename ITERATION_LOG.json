@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 2,
+  "current_iteration": 3,
   "iterations": [
     {
       "iteration": 1,
@@ -10,41 +10,46 @@
       "what_worked": [
         "Hand-inked Max Payne / Sin City visual unity between stage and extracted transparent Herman sprites.",
         "Zero green chroma-key fringe after monochrome ink despill.",
-        "Wipeable ink mirror close-up with unreadable shadowed eyes and single oxblood pager LED.",
-        "Foreground black doorway pillar successfully sells 2.5D depth as Herman walks into the stairwell."
+        "Wipeable ink mirror close-up with unreadable shadowed eyes and single oxblood pager LED."
       ],
       "honest_critique": [
-        "Controls felt too generic (virtual arcade left/right buttons + LOOK button).",
-        "4-frame walk cycle snapped visibly with no interact or pause poses.",
-        "Level 1 was too short (2 small rooms) with no live NPC dialogue, prologue, or noir music."
+        "Generic arcade left/right buttons broke immersion.",
+        "4-frame walk cycle snapped visibly; world was too short with no prologue, music, or live dialogue."
       ]
     },
     {
       "iteration": 2,
       "date": "2026-12-17",
-      "summary": "Expanded Level 1 to 3 hand-inked zones (3,120px), replaced generic buttons with bespoke Direct Floor Touch & Drag-Pace controls, upgraded Herman to 8 aligned ink sprites (6-step walk + reach + watch-check), added 3-beat Cold-Open Prologue, procedural bowed cello + felt piano Web Audio engine, Desk Casework contradiction spotting, and Katana-ZERO silence-vs-interruption Landlord & Nadia dialogue.",
+      "summary": "Expanded Level 1 to 3 hand-inked zones (3,120px), replaced generic D-pad with Direct Floor Touch & Drag-Pace, upgraded to 8 boot-aligned ink sprites (6-step walk + reach + watch-check), added Cold-Open Prologue, bowed cello + felt piano Web Audio engine, Desk Casework contradiction spotting, and Katana-ZERO silence-or-interrupt Landlord & Nadia dialogue.",
+      "self_audit_caught_and_fixed": [
+        "Mobile landscape prologue panel vertical crop fixed.",
+        "Zone 3 mailbox and stray dog markers lifted cleanly above drawn art."
+      ]
+    },
+    {
+      "iteration": 3,
+      "date": "2026-12-17",
+      "summary": "Added unmarked Port Authority sedan headlight stealth beat with authentic 0.88s 35mm celluloid film-splice rewind (sprocket holes, emulsion scratches, projector click), real 4-flight stairwell descent transition (4F -> G), fading snow bootprints & winter breath puffs, animated Door 4A landlord boot shadows, smooth turn-settle + stride weight bob, interactive Ink Pocket Notebook (Notes [N]), and upgraded 4-state automated visual auditor.",
       "research_applied": [
-        "Afterplace / Sword & Sworcery / Florence: removed virtual arcade D-pad in favor of direct floor tap ripples, drag-to-pace speed control, and direct world object tapping.",
-        "Katana ZERO: real-time shrinking tension bar for Silence vs. Interruption dialogue — staying silent at Door 4A extracts a hidden clue about Katja's brass tag.",
-        "Web Audio bowed strings synthesis: detuned saw+triangle oscillators through woody cello formant filters + 4.4Hz bow vibrato + sparse felt piano dyads.",
-        "2D animation feel: 6-step walk cycle with acceleration/deceleration weight, subtle velocity lean, automatic reach pose on interaction, and watch-check pose during quiet lingers."
+        "Replaced neon VHS glitch clichés with authentic 35mm archival celluloid splice VFX (scrolling white sprocket perforations, vertical film emulsion scratches, 2-frame negative flash, mechanical shutter click).",
+        "Added Katana-ZERO-inspired zero-friction retry loop: getting caught in the sedan headlight beam splices backward in 0.88s, reinforcing Herman's sense that this night has happened before."
       ],
       "self_audit_caught_and_fixed": [
-        "Mobile landscape (844x390) prologue panel cropped Herman's head due to unconstrained aspect-ratio flex shrink — fixed with height: min(48%, 310px).",
-        "Zone 3 mailbox and stray dog markers sat slightly low over the art — lifted cleanly above the red-stamped envelope and dog head."
+        "Fixed label z-order bug where RADIATOR and SHADOW ALCOVE badges rendered behind Herman's sprite.",
+        "Replaced hard-edged rectangular shadow box & translucent foreground bars with feathered organic ink shadow gradients tucked cleanly inside the stairwell arch.",
+        "Feathered the volumetric headlight sweep beam so it washes naturally across the glass without harsh geometric polygon edges."
       ],
-      "honest_critique_for_iteration_3": [
-        "Zone 2 -> Zone 3 transition currently walks horizontally across an ink wall gutter; adding an actual brief stairwell descent fade/beat or subtle parallax foreground railings would sell the 4-flight descent much better.",
-        "Outside on the snowy curb, Herman should leave subtle fading dark bootprints in the white snow and emit visible cold white breath puffs when standing still.",
-        "Door 4A landlord knock would feel 2x more alive if dark shifting boot shadows flickered beneath the doorframe crack while Mr. Kowal speaks.",
-        "When Herman checks his desk/mailboxes, adding a subtle clickable Casebook / Clues ink pocket folder (top-right) lets players actually review contradictions they uncovered in Level 1.",
-        "Add an optional environmental stealth/tension beat in the dark vestibule (a slow passing unmarked port sedan's headlights sweeping across the street window while you freeze in shadow)."
+      "honest_critique_for_iteration_4": [
+        "Players playing muted on mobile can't hear the Door 4A knocks or the 4th-floor two-ring phone — adding crisp comic-book diegetic ink sound-rings (subtle concentric white/oxblood arcs pulsing off Door 4A, radiator, and rotary bells) makes sound visible even on mute.",
+        "Herman's cast floor shadow is currently a static oval — dynamically skewing a subtle directional ink shadow away from the overhead stairwell bulb and Zone 3 streetlamp will anchor him even deeper into the hand-inked architecture.",
+        "Zone 2's two-ring rotary wall telephone deserves its own tactile close-up ink interaction (physically dragging the black receiver off the cradle to hear dead line hum + spot the faint oxblood check mark scratched beside the hook).",
+        "Adding a quiet subtle 'pacing breath' ambient cello swell every 28–35 seconds keeps the dark neo-noir mood alive during slow exploration without looping repetitively."
       ],
       "next_iteration_targets": [
-        "Dynamic fading bootprints in snow + cold winter breath puffs on Zone 3 curb.",
-        "Animated landlord shadow under Door 4A crack + passing unmarked port sedan headlights sweeping across Zone 3 vestibule glass (first stealth/freeze tension beat + 35mm film-splice rewind!).",
-        "Ink Pocket Notebook overlay logging discovered Level 1 clues & contradictions.",
-        "Multi-layer Mario-64 foreground inked parallax silhouettes (stairwell railing, snowy streetlamp pole foreground depth) + smoother stairwell transition."
+        "Diegetic comic ink sound-wave arcs (visible knocks at Door 4A, radiator ping, two-ring rotary bell pulse, dog cough) so muted iPhone play still feels electric.",
+        "Directional dynamic ink shadow cast under Herman reacting live to Room 4A window, 4th-floor bare bulb, vestibule exit bulb, and streetlamp.",
+        "Tactile rotary telephone close-up interaction (drag handset off hook to listen to dead wire & inspect the recurring wall mark).",
+        "Subtle generative sparse cello/piano ambient scheduler during quiet exploration + polish touch-target feedback."
       ]
     }
   ]

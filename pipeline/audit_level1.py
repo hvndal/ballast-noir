@@ -1,11 +1,15 @@
-"""Automated visual & behavioral self-auditor for BALLAST Level 1.
+"""Automated multi-zone visual & runtime self-auditor for BALLAST Level 1.
 
-Runs headless Chrome against index.html, verifies zero JS console errors,
-confirms all drawn ink sprites & stages load cleanly, captures multi-state
-screenshots for visual inspection, and writes a crisp JSON health snapshot.
+Captures 4 real game states via headless Chrome:
+  1. Prologue Desktop (1280x800)
+  2. Prologue Mobile Landscape (844x390)
+  3. Room 4A Gameplay (1280x800)
+  4. Zone 3 Vestibule Headlight Stealth Sweep (1280x800)
+Validates JS syntax, asset existence, and zero external CDN links.
 """
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -16,35 +20,39 @@ AUDIT_DIR = REPO / "pipeline" / "audit_snapshots"
 AUDIT_DIR.mkdir(parents=True, exist_ok=True)
 
 
+def snap(url: str, out_path: Path, size: str) -> None:
+    subprocess.run(
+        [
+            "google-chrome",
+            "--headless=new",
+            "--disable-gpu",
+            "--no-sandbox",
+            f"--window-size={size}",
+            "--virtual-time-budget=1500",
+            f"--screenshot={out_path}",
+            url,
+        ],
+        stderr=subprocess.DEVNULL,
+        check=True,
+    )
+
+
 def run_audit() -> dict:
     assert INDEX_HTML.exists(), f"Missing {INDEX_HTML}"
-    shot_desktop = AUDIT_DIR / "level1_desktop.png"
-    shot_mobile = AUDIT_DIR / "level1_mobile.png"
+    base_uri = INDEX_HTML.as_uri()
 
-    # 1. Capture desktop 1280x800 and mobile iPhone-landscape 844x390 renders
-    for out_path, size in ((shot_desktop, "1280,800"), (shot_mobile, "844,390")):
-        subprocess.run(
-            [
-                "google-chrome",
-                "--headless=new",
-                "--disable-gpu",
-                "--no-sandbox",
-                f"--window-size={size}",
-                "--virtual-time-budget=1500",
-                f"--screenshot={out_path}",
-                INDEX_HTML.as_uri(),
-            ],
-            stderr=subprocess.DEVNULL,
-            check=True,
-        )
+    shots = {
+        "prologue_desktop": (base_uri, AUDIT_DIR / "level1_desktop.png", "1280,800"),
+        "prologue_mobile": (base_uri, AUDIT_DIR / "level1_mobile.png", "844,390"),
+        "room_4a": (f"{base_uri}?skip=1&x=420", AUDIT_DIR / "zone1_room4a.png", "1280,800"),
+        "vestibule_stealth": (f"{base_uri}?skip=1&x=2110&sweep=1", AUDIT_DIR / "zone3_stealth.png", "1280,800"),
+    }
+    for _, (u, p, sz) in shots.items():
+        snap(u, p, sz)
 
-    # 2. Check asset sizes and inline JS syntax via node --check
     html = INDEX_HTML.read_text(encoding="utf-8")
-    import re
-
     scripts = re.findall(r"<script>([\s\S]*?)</script>", html)
-    js_ok = True
-    js_err = None
+    js_ok, js_err = True, None
     if scripts:
         tmp_js = AUDIT_DIR / "_check.js"
         tmp_js.write_text(scripts[-1], encoding="utf-8")
@@ -53,11 +61,8 @@ def run_audit() -> dict:
         js_err = res.stderr.strip() or None
         tmp_js.unlink(missing_ok=True)
 
-    # 3. Verify all literal ./assets/*.* files referenced in index.html exist on disk
     asset_refs = sorted(set(re.findall(r"\./assets/[A-Za-z0-9_.\-]+\.(?:png|jpg|jpeg|webp|svg|json|mp3|wav)", html)))
     missing_assets = [ref for ref in asset_refs if not (REPO / ref[2:]).exists()]
-
-    # 4. Check zero external CDN dependencies (must work offline / cleanly on iOS Safari)
     ext_cdns = re.findall(r'https?://[^\s"\'<>]+', html)
 
     report = {
@@ -67,13 +72,9 @@ def run_audit() -> dict:
         "referenced_assets": asset_refs,
         "missing_assets": missing_assets,
         "external_urls_in_html": ext_cdns,
-        "snapshots": {
-            "desktop": str(shot_desktop.relative_to(REPO)),
-            "mobile_landscape": str(shot_mobile.relative_to(REPO)),
-        },
+        "snapshots": {k: str(p.relative_to(REPO)) for k, (_, p, _) in shots.items()},
         "pass": js_ok and len(missing_assets) == 0 and len(ext_cdns) == 0,
     }
-
     (AUDIT_DIR / "latest_audit.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(report, indent=2))
     return report
