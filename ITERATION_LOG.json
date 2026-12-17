@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 7,
+  "current_iteration": 8,
   "iterations": [
     {
       "iteration": 1,
@@ -92,18 +92,31 @@
       "self_audit_caught_and_fixed": [
         "Audited reactive 3-choice Nadia deduction dialogue + 35mm letterbox + silver-halide curb grading (dialogue_silence.png) and iPhone landscape Bedside Drawer (mobile_drawer.png at 844x390).",
         "Caught HOLD SILENCE countdown dipping slightly dim during its sine pulse trough; raised floor luminance to 0.82 alpha on crisp warm oxblood."
+      ]
+    },
+    {
+      "iteration": 8,
+      "date": "2026-12-17",
+      "summary": "Added distant Harbor Soundscape on the Snowbound Curb (procedural low-brass detuned foghorn fifths + cold iron anchor-chain creaks spatially mixed by outdoor distance, paired with a faint horizon 'foghorn' ink ring off Berth 14 cranes), living winter breath puffs rising from the stray black dog's muzzle, subtle pulsing oxblood 'Ready to Link' dot on the Notes button once both 22:10 slips are collected, and full-screen iOS PWA polish (manifest.webmanifest, monochrome oxblood 180x180 B monogram icon, viewport-fit=cover + env(safe-area-inset-*) HUD protection).",
+      "research_applied": [
+        "iOS Safari landscape fullscreen game pattern: viewport-fit=cover + max(padding, env(safe-area-inset-*)) keeps ink canvas edge-to-edge while holding top/bottom controls clear of Dynamic Island and home indicator.",
+        "Procedural maritime low-brass foghorn synthesis: detuned 55Hz/55.45Hz sawtooths + 82.41Hz fifth triangle through a sweeping 140->260->115Hz lowpass filter."
       ],
-      "honest_critique_for_iteration_8": [
-        "Chapter 01 now plays from Prologue to Berth 14 with rich tactile depth, but adding a subtle optional diegetic 'Story / Director's 35mm Grain & Contrast' toggle or subtle ambient harbor foghorn / distant ship-chain creak every ~35 seconds when Herman steps onto the Snowbound Curb will make the port feel genuinely immense beyond the frame.",
-        "On the Snowbound Curb, the stray black dog currently sits completely static in the background art — adding subtle rising cold breath puffs from the dog's muzzle and a tiny ear/tail ink shadow shift on interaction will make it feel alive inside the ink.",
-        "When Herman checks his Pocket Ledger with 2+ linkable clues (scraped_stub + mailbox_envelope) before confirming the deduction, a very subtle oxblood pulse dot on the `NOTES` button gently signals that two logged notes can now be cross-referenced without spoiling the answer.",
-        "Adding a clean iOS Add-to-Home-Screen web app manifest (`apple-mobile-web-app-capable`, theme-color `#060606`, crisp ink SVG icon) makes BALLAST launch fullscreen like a native iOS graphic-novel app."
+      "self_audit_caught_and_fixed": [
+        "Visually inspected generated assets/ballast_icon.png and caught a disconnected gap in the 'B' monogram bowls plus diagonal rain strokes poking outside the inner frame; redrew a solid architectural B monogram with clipped inner hatching.",
+        "Inspected curb_living.png and caught the stray dog's breath puff spawning slightly low near Herman's coat hem (2704, 534); lifted it cleanly to the dog's snout at (2712, 512)."
+      ],
+      "honest_critique_for_iteration_9": [
+        "On mobile portrait phones (when someone opens the link vertically before rotating to landscape), the 16:9 canvas shrinks small in the middle of the screen — adding a clean, unobtrusive monochrome 'Rotate for 35mm Widescreen' whisper bar (dismissible or auto-hiding in landscape) without blocking portrait play will make first-open mobile UX feel studio-grade.",
+        "The Cold-Open Prologue panels currently fade cleanly, but adding subtle 35mm Ken Burns slow focal drift (`scale 1.0 -> 1.05`) + a faint animated snow/grain overlay right inside `.pro-frame` will make the opening 10 seconds feel indistinguishable from a Criterion / Janus Films trailer.",
+        "In Zone 1 Room 4A, tapping the unmade iron bed currently does nothing — adding a quiet optional `Iron Bed` environmental beat (Herman's dry memory of sleeping in his coat after the Helga closure, zero clue bloat) rewards curious players who explore every corner of the room.",
+        "In Zone 3 Ground Vestibule, adding a subtle audible + visual red exit-bulb electrical buzz/flicker when the unmarked Port Sedan approaches heightens the stealth warning before the headlights sweep."
       ],
       "next_iteration_targets": [
-        "Distant Harbor Soundscape on the Snowbound Curb (low bowed-brass foghorn resonance & cold anchor-chain creak through Web Audio, spatially faded by Herman's outdoor distance).",
-        "Living Stray Dog details on the curb (delicate cold breath puffs from the dog's muzzle in the winter air + subtle ear-twitch & dry cough ink ring).",
-        "Subtle Pocket Ledger 'Ready to Link' pulse indicator on Notes button once both 22:10 slips are logged (zero hand-holding, pure visual intuition).",
-        "Full-screen iOS PWA / Add-to-Home-Screen polish (apple-mobile-web-app-capable, black-translucent status bar, crisp monochrome oxblood ink icon)."
+        "35mm Ken Burns slow focal push & subtle emulsion grain inside the Cold-Open Prologue frames.",
+        "Portrait-orientation iPhone whisper banner ('Rotate for 35mm Widescreen' — non-blocking, auto-hidden in landscape).",
+        "Optional Room 4A Iron Bed quiet environmental beat + Zone 3 red exit-bulb surge/buzz cue as the Port Sedan approaches.",
+        "End-to-end automated smoke verification across both desktop and iPhone portrait/landscape viewports."
       ]
     }
   ]

@@ -49,7 +49,7 @@ def run_audit() -> dict:
         "vestibule_stealth": (f"{base_uri}?skip=1&x=2110&sweep=1", AUDIT_DIR / "zone3_stealth.png", "1280,800"),
         "mobile_drawer": (f"{base_uri}?skip=1&x=675&open=drawer", AUDIT_DIR / "mobile_drawer.png", "844,390"),
         "dialogue_silence": (f"{base_uri}?skip=1&x=2540&open=nadia&deduced=1", AUDIT_DIR / "dialogue_silence.png", "1280,800"),
-        "ledger_deduction": (f"{base_uri}?skip=1&x=1890&open=ledger&deduced=1", AUDIT_DIR / "ledger_deduction.png", "1280,800"),
+        "curb_living": (f"{base_uri}?skip=1&x=2690&foghorn=1&linkable=1", AUDIT_DIR / "curb_living.png", "1280,800"),
     }
     for _, (u, p, sz) in shots.items():
         snap(u, p, sz)

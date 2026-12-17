@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="BALLAST" />
+  <meta name="theme-color" content="#040404" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./assets/ballast_icon.png" />
+  <link rel="apple-touch-icon" href="./assets/ballast_icon.png" />
   <title>BALLAST — Chapter 01: The Room &amp; The Stairs</title>
   <style>
     * { box-sizing: border-box; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
@@ -25,7 +33,7 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 8px;
+      padding: max(8px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(8px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left));
       background: #040404;
     }
 
@@ -349,6 +357,21 @@
     }
     .mini-btn:hover { border-color: #B43434; color: #FFF; }
     .mini-btn.lit { border-color: #8A2222; color: #F5E8E8; }
+    .mini-btn.ready-link { position: relative; padding-right: 18px; border-color: #B43434; }
+    .mini-btn.ready-link::after {
+      content: "";
+      position: absolute;
+      right: 6px;
+      top: 50%;
+      width: 5px;
+      height: 5px;
+      margin-top: -2.5px;
+      border-radius: 50%;
+      background: #D94040;
+      box-shadow: 0 0 6px rgba(217, 64, 64, 0.85);
+      animation: linkPulse 1.6s ease-in-out infinite;
+    }
+    @keyframes linkPulse { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.2); } }
 
     /* Cold-Open Prologue */
     #prologue {
@@ -756,10 +779,16 @@
       }
       notesBtn.textContent = `Notes (${clueEntries.size})`;
       notesBtn.classList.toggle('lit', clueEntries.size > 0);
+      syncNotesLinkIndicator();
       if (data.clock) document.getElementById('clock-txt').textContent = data.clock;
       if (clueEntries.has('scraped_stub')) {
         document.querySelector('.cw-row[data-cw="berth"]')?.classList.add('flagged');
       }
+    }
+
+    function syncNotesLinkIndicator() {
+      const canLink = !caseDeduced && clueEntries.has('scraped_stub') && clueEntries.has('mailbox_envelope');
+      notesBtn.classList.toggle('ready-link', canLink);
     }
 
     function logClue(id, title, detail) {
@@ -767,8 +796,12 @@
       clueEntries.set(id, { title, detail });
       notesBtn.textContent = `Notes (${clueEntries.size})`;
       notesBtn.classList.add('lit');
+      syncNotesLinkIndicator();
       saveProgress();
     }
+
+    let harborAmbientTimer = 6.5;
+    let dogBreathTimer = 0.8;
 
     window.addEventListener('pagehide', saveProgress);
     document.addEventListener('visibilitychange', () => {
@@ -1159,6 +1192,55 @@
       g.gain.value = 0.09;
       src.connect(bp).connect(g).connect(audioCtx.destination);
       src.start();
+    }
+
+    function playHarborFoghorn(volScale = 1.0) {
+      // Subtle horizon ink ring off the distant Berth 14 cranes so muted mobile play feels the port scale
+      emitSoundRing(2935, 318, 175, 'foghorn', false);
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      const o1 = audioCtx.createOscillator();
+      const o2 = audioCtx.createOscillator();
+      const o3 = audioCtx.createOscillator();
+      o1.type = 'sawtooth'; o2.type = 'sawtooth'; o3.type = 'triangle';
+      o1.frequency.setValueAtTime(55.0, t);
+      o2.frequency.setValueAtTime(55.45, t);
+      o3.frequency.setValueAtTime(82.41, t); // Distant brass fifth
+      o1.frequency.linearRampToValueAtTime(53.8, t + 4.4);
+      o2.frequency.linearRampToValueAtTime(54.2, t + 4.4);
+      const lp = audioCtx.createBiquadFilter();
+      lp.type = 'lowpass';
+      lp.frequency.setValueAtTime(140, t);
+      lp.frequency.linearRampToValueAtTime(260, t + 1.5);
+      lp.frequency.exponentialRampToValueAtTime(115, t + 4.6);
+      const g = audioCtx.createGain();
+      const peak = 0.052 * Math.max(0.25, Math.min(1.0, volScale));
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(peak, t + 1.35);
+      g.gain.exponentialRampToValueAtTime(0.0004, t + 4.8);
+      o1.connect(lp); o2.connect(lp); o3.connect(lp);
+      lp.connect(g).connect(audioCtx.destination);
+      o1.start(t); o2.start(t); o3.start(t);
+      o1.stop(t + 4.9); o2.stop(t + 4.9); o3.stop(t + 4.9);
+    }
+
+    function playChainCreak(volScale = 1.0) {
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(195, t);
+      osc.frequency.exponentialRampToValueAtTime(132, t + 0.9);
+      const bp = audioCtx.createBiquadFilter();
+      bp.type = 'bandpass'; bp.frequency.value = 620; bp.Q.value = 8;
+      const g = audioCtx.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.028 * volScale, t + 0.2);
+      g.gain.exponentialRampToValueAtTime(0.0003, t + 0.95);
+      osc.connect(bp).connect(g).connect(audioCtx.destination);
+      osc.start(t); osc.stop(t + 1.0);
     }
 
     // =========================================================================
@@ -2035,6 +2117,7 @@
             modalStat.textContent = 'DEDUCTION CONFIRMED';
             modalCopy.textContent = 'Both slips carry the same forged 22:10 timestamp—altered before Herman ever left Room 4A.';
             renderNotebookList();
+            syncNotesLinkIndicator();
             saveProgress();
           } else {
             selectedClueId = null;
@@ -2300,6 +2383,22 @@
           if (Math.random() > 0.45) {
             setTimeout(() => playFeltPiano(AMBIENT_NOTES[idx] * 4, 0.032), 1100);
           }
+        }
+      }
+
+      // Distant Harbor Soundscape & Living Stray Dog Breath on the Snowbound Curb
+      if (!inPrologue && !ended && herman.x > STREET_X - 180) {
+        const outdoorMix = Math.max(0.25, Math.min(1.0, (herman.x - (STREET_X - 180)) / 360));
+        harborAmbientTimer -= dt;
+        if (harborAmbientTimer <= 0) {
+          harborAmbientTimer = 20 + Math.random() * 12;
+          if (Math.random() > 0.32) playHarborFoghorn(outdoorMix);
+          else playChainCreak(outdoorMix);
+        }
+        dogBreathTimer -= dt;
+        if (dogBreathTimer <= 0) {
+          dogBreathTimer = 2.8 + Math.random() * 1.1;
+          breathPuffs.push({ x: 2712, y: 512, vx: -16 - Math.random() * 8, vy: -12, r: 3.4, a: 0.34 });
         }
       }
 
@@ -2924,6 +3023,16 @@
         if (_qp.get('deduced') === '1') caseDeduced = true;
         setTimeout(() => { startNadiaRadioDialogue(); }, 120);
       }
+      if (_qp.get('linkable') === '1') {
+        logClue('scraped_stub', 'Razor-Scraped Berth 14 Time', 'MV Orla arrival time altered from 10:15 to 22:10.');
+        logClue('mailbox_envelope', 'Berth 14 Crane Slip (Box 4A)', 'MV Orla docked 22:10 with no watchman.');
+      }
+      if (_qp.get('foghorn') === '1') {
+        setTimeout(() => {
+          playHarborFoghorn(0.9);
+          breathPuffs.push({ x: 2712, y: 512, vx: -18, vy: -12, r: 4.2, a: 0.48 });
+        }, 700);
+      }
     }
 
     function loop(ts) {
@@ -2957,7 +3066,7 @@
       ended = false; stairsBusy = false;
       sedanPhase = 'idle'; sedanTimer = 0; spliceTimer = 0; spliceCount = 0;
       clueEntries.clear();
-      notesBtn.textContent = 'Notes (0)'; notesBtn.classList.remove('lit');
+      notesBtn.textContent = 'Notes (0)'; notesBtn.classList.remove('lit', 'ready-link');
       soundRings = []; ripples = []; bootprints = []; breathPuffs = [];
       closeModal(); closeDialogue();
       stairsCut.classList.remove('active');
