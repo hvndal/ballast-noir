@@ -1,0 +1,71 @@
+{
+  "level": 2,
+  "page": 5,
+  "global_page": 16,
+  "location": "Diner 19 — Back Vinyl Booth",
+  "time_of_night": "12:37 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "35mm frame favoring Herman in profile against the dark rain-streaked glass, shoulders sagging slightly into old philosophical weariness.",
+      "narration_box": "The port grinds iron, fish, and boys alike. Why pretend a single ledger changes what we're made of?",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "You took tower shifts to stay out of union debt, Nadia. How did you pull Dalgaard's Berth Zero sheet without tripping his alarm?"
+        },
+        {
+          "speaker": "Nadia",
+          "line": "Because I log the midnight shifts nobody reads—and because I stopped being scared of debt two winters ago."
+        }
+      ],
+      "sfx_and_haptics": "Diner coffee pot clinking at the counter / distant glass rattle",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Ask Nadia how she lifted the classified Berth Zero salvage sheets from the tower.",
+        "outcome_flags": [
+          "nadia_tower_method_known"
+        ]
+      }
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Tight 50mm shot of Nadia's face under harsh amber shadow—unblinking, quietly furious, refusing to let Herman hide behind bleak philosophy.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Save the graveyard sermon, Herman. You're twenty-eight. Stop talking like a headstone."
+        }
+      ],
+      "sfx_and_haptics": "Chair legs scraping slightly on tile / sharp dry squeak",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Wide booth shot emphasizing the empty aisle of Diner 19. Nadia reaches inside her heavy knit sweater and draws out a creased black-and-white photograph.",
+      "narration_box": "Every time I try to make suffering abstract, someone puts a face on the table.",
+      "dialogue": [],
+      "sfx_and_haptics": "Stiff photo paper sliding across Formica / crisp light sweep",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on the photograph face-up beside the glass sugar shaker: a grinning nineteen-year-old deckhand leaning against the painted wheelhouse of TUG HELGA.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Tomasz. Nineteen. My brother."
+        }
+      ],
+      "sfx_and_haptics": "Total silence except refrigerator compressor / low faint hum",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "level": 2,
+  "page": 2,
+  "global_page": 13,
+  "location": "Calder Freight Yard — Boxcar Siding",
+  "time_of_night": "12:14 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Deep-focus freight yard under hazy sodium floodlights. Parallel rows of black grain hoppers sit coated in rime; two men step from the sedan carrying taped iron tire bars.",
+      "narration_box": "Two men with iron bars against a clerk with cracked ribs. Schopenhauer's math in plain clothes.",
+      "dialogue": [
+        {
+          "speaker": "Pursuer",
+          "line": "Split left. He's limping."
+        }
+      ],
+      "sfx_and_haptics": "Heavy boots crunching track ballast / coarse gravel crunches",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "inset_strip",
+      "visual_direction": "Low ground-level strip beneath the iron wheels of a freight hopper. Herman lies flat on frozen gravel watching four leather shoes approach along the far rail.",
+      "narration_box": "Press your chest to frozen rock. Let the steel hide what politeness couldn't.",
+      "dialogue": [],
+      "sfx_and_haptics": "Air brakes hissing down the train line / sharp pneumatic release",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of the massive iron coupling bar shuddering as the switch locomotive takes up slack. Amber yard lights strobe through the wheel spokes.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Steel couplings banging down the line / jarring thunderous clank",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Roll cleanly beneath the coupling bar the exact moment the freight brakes release.",
+        "outcome_flags": [
+          "evaded_railyard_pursuit"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Static wide frame: the dark wall of rolling grain cars glides smoothly between Herman and the shouting pursuers, cutting them off completely in amber mist.",
+      "narration_box": "Steel doesn't care who survives. Tonight, indifference works in my favor.",
+      "dialogue": [],
+      "sfx_and_haptics": "Iron wheels clacking steadily over rail joints / rhythmic low pulse",
+      "interaction": null
+    }
+  ]
+}

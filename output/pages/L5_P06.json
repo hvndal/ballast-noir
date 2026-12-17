@@ -1,0 +1,76 @@
+{
+  "level": 5,
+  "page": 6,
+  "global_page": 50,
+  "location": "MV Orla — Bridge Wing",
+  "time_of_night": "5:00 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Expansive, freezing 35mm two-shot on the open steel bridge wing cantilevered high above roaring black water. Horizontal snow cuts across both men; distant Calder sits dark and sleeping behind the breakwater.",
+      "narration_box": "Five o'clock. Thirty minutes before the city wakes up and pretends it earned its breakfast.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "Six thousand families eat off Calder's quays, Herman. Without ghost salvage, the banks foreclose every crane by April."
+        }
+      ],
+      "sfx_and_haptics": "Gale screaming across open steel wing / fierce rushing wind",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Close profile two-shot. Dalgaard speaks softly, like a weary Faustian elder lecturing a brilliant but naive disciple; Herman stands bare-armed in the snow, completely unbent.",
+      "narration_box": "No horns, no sulphur—just civic stewardship explaining why the margins have to drown.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "You read too many gloomy books at university, boy. There is no witness in the sky. Only ballast—heavy, dirty weight that keeps the hull upright."
+        },
+        {
+          "speaker": "Herman",
+          "line": "A nineteen-year-old boy on the Helga. Four men in Vault C. Katja on an unlogged barge. Don't call murder ballast, Henrik."
+        }
+      ],
+      "sfx_and_haptics": "Harbor wave booming against submerged stone / deep distant boom",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Strip away Dalgaard's civic excuses by naming Katja and the Helga dead face to face.",
+        "outcome_flags": [
+          "dalgaard_stripped_of_alibi"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up on Dalgaard's composed, sorrowful eyes shifting down to the orange-striped flare pistol in his gloved hand.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "I truly wanted you to inherit my desk one day, Herman. You understood the silence better than anyone."
+        }
+      ],
+      "sfx_and_haptics": "Heavy flare hammer clicking back / dull solid click",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "50mm close-up on Herman's snow-stung face—no fear, no grand speech, just quiet, terrifying resolve.",
+      "narration_box": "I'm not asking the world to be clean, Henrik. I'm just refusing to keep lying for it.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "You bought my signature at twenty-six. You didn't buy the rest of me."
+        }
+      ],
+      "sfx_and_haptics": "Steady breath cutting freezing air / calm grounded beat",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "level": 1,
+  "page": 5,
+  "global_page": 5,
+  "location": "Canal Footbridge Toward the Fish Market",
+  "time_of_night": "11:18 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm wide frame of the narrow iron footbridge over Calder's black canal. Across the water stands a sagging brick rooming house with one shuttered fourth-floor window.",
+      "narration_box": "Canal House 4B. Two winters with Katja while every clerk in my stairwell smirked behind folded newspapers.",
+      "dialogue": [],
+      "sfx_and_haptics": "Boot heels ringing on iced iron slats / crisp rhythmic taps",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "High-grain monochrome memory frame, slightly softer contrast. Younger Herman (26) carries a paper bag of broth up dim stairs while Katja leans against her doorframe in a wool cardigan, amused and unashamed.",
+      "narration_box": "She took men for rent and still lied less than my father. The one warm body I refused to rationalize.",
+      "dialogue": [
+        {
+          "speaker": "Katja (Memory)",
+          "line": "You always bring soup like we're under siege, Herman."
+        }
+      ],
+      "sfx_and_haptics": "Quiet kettle whistle fading into winter wind / soft fading hum",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "inset_strip",
+      "visual_direction": "Three stark square frames laid side-by-side: Katja's empty hook in Hallway 4B, Herman's fountain pen signing the Tugboat Helga closure sheet, and tonight's split oxblood customs seal.",
+      "narration_box": "Same month she vanished. Same cracked brass die. Nothing disappears in a port without a receipt.",
+      "dialogue": [],
+      "sfx_and_haptics": "Three dry paper cards sliding into place / triple light click",
+      "interaction": {
+        "type": "reorder_panels",
+        "prompt": "Arrange the three memories in chronological order to trace the recurring seal.",
+        "outcome_flags": [
+          "clue_helga_seal_match",
+          "memory_katja_linked"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Low-angle street shot along the wet fish-market cobblestones. A dark unmarked sedan glides slowly past Herman with its headlights killed, tires hissing on black slush.",
+      "narration_box": "Second pass. No lights. The city's polite version of a warning.",
+      "dialogue": [],
+      "sfx_and_haptics": "Wet tires rolling slow over cobbles / low rolling rumble",
+      "interaction": null
+    },
+    {
+      "panel_number": 5,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman slips through a rusted iron railing down concrete cellar steps beneath the municipal fish annex, oxblood rust bleeding down the damp wall beside a battered brass plaque: CORONER.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy cellar door latch snapping shut / firm metallic clunk",
+      "interaction": null
+    }
+  ]
+}

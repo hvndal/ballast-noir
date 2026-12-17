@@ -1,0 +1,63 @@
+{
+  "level": 3,
+  "page": 8,
+  "global_page": 30,
+  "location": "Quay 4 — Tally Office Stairwell",
+  "time_of_night": "2:28 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Chaos framed with icy 35mm precision. Novak smashes the glass office door open with a fire extinguisher, clutching his blue bond cooler to his chest, shoving Herman violently down the frosted iron stair treads.",
+      "narration_box": "Even choking to death, he hugs the paper tighter than his own lungs.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Out of my way, clerk—!"
+        }
+      ],
+      "sfx_and_haptics": "Tempered glass shattering and bodies crashing iron stairs / violent clatter",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Thick white ammonia fog rolls waist-high across the concrete vault floor, lit eerily ice cyan. Across the main exit bay, a thousand-pound steel fire bulkhead begins screaming downward on chains.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Steel fire bulkhead descending fast / heavy grinding rumble",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Novak dives under the falling bulkhead clutching his cooler—his thick canvas sleeve catches cleanly beneath the steel edge as the gate drops, pinning him flat to the wet floor.",
+      "narration_box": "One red emergency shear-box bolted beside the track. Two rounds left.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Herman! My arm—shoot the brake box!"
+        }
+      ],
+      "sfx_and_haptics": "Pistol shot shattering pressurized release box / crisp kick then hydraulic screech",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Shoot the emergency brake box to halt the steel bulkhead two feet above Novak.",
+        "outcome_flags": [
+          "bulkhead_halted_briefly",
+          "ammo_1_remaining"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "The steel bulkhead shudders and halts two feet off the concrete for five trembling seconds—sparks spilling into white ammonia vapor as the chain groans under load.",
+      "narration_box": "Five seconds of mercy before the chain gives.",
+      "dialogue": [],
+      "sfx_and_haptics": "Overloaded steel chain groaning link by link / tense rhythmic creaks",
+      "interaction": null
+    }
+  ]
+}

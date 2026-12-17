@@ -1,0 +1,66 @@
+{
+  "level": 1,
+  "page": 7,
+  "global_page": 7,
+  "location": "Municipal Basement Morgue — Table Two",
+  "time_of_night": "11:33 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "High overhead 35mm table shot. Herman peels back the coarse linen sheet on Table Two with quiet respect; Soren hovers nervously near the steel sink behind him.",
+      "narration_box": "No horror left in dead faces. Just the absurd silence of clothes outlasting the wearer.",
+      "dialogue": [],
+      "sfx_and_haptics": "Starched linen sliding off cold wool / dry cloth whisper",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Extreme macro on the dead auditor's nostrils and damp overcoat lapel. Pale chemical blistering rims the skin, and a faint oxblood wax flake clings to his buttonhole.",
+      "narration_box": "Not sea frost. Chemical burn across the lining of the nose—sharp enough to make my eyes water from here.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Ammonia, Doctor. Industrial cold-storage grade. They died onshore."
+        }
+      ],
+      "sfx_and_haptics": "Sharp inhale through cold air / brief tight intake",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Inspect the body's lapel, nostrils, and cuff for chemical exposure.",
+        "outcome_flags": [
+          "clue_ammonia_lungs"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Soren's teacup slips halfway in his saucer, spilling dark tea across the counter. Herman stands completely still, polite, immovable, holding up the split brass seal.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Soren",
+          "line": "Put that away. You don't know what lives in the pipes here."
+        },
+        {
+          "speaker": "Herman",
+          "line": "I signed the Helga file for them once. I'm asking who paid you tonight."
+        }
+      ],
+      "sfx_and_haptics": "Saucer clattering against stainless steel / sharp metallic rattle",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "35mm close-up on Herman's bruised, earnest eyes—nothing heroic, just a tired young man who has stopped looking away.",
+      "narration_box": "You can step aside a hundred times. Eventually the wall sits directly behind your shoulder blades.",
+      "dialogue": [],
+      "sfx_and_haptics": "Overhead ballast flickering once / brief electric stutter",
+      "interaction": null
+    }
+  ]
+}

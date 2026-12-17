@@ -1,0 +1,71 @@
+{
+  "level": 5,
+  "page": 5,
+  "global_page": 49,
+  "location": "MV Orla — Bridge Wheelhouse",
+  "time_of_night": "4:52 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Tilted 35mm wide frame inside the panoramic glass wheelhouse. Dead instruments, cracked radar scope, emergency VHF radio glowing faintly on battery. Henrik Dalgaard (62) stands utterly composed in a spotless dark cashmere overcoat staring out through salt-streaked glass.",
+      "narration_box": "Dry cashmere, combed silver hair, calm posture on a sinking floor. The face of orderly ruin.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "Close the weather door, Herman. You're shivering."
+        }
+      ],
+      "sfx_and_haptics": "Heavy brass bridge door latching against gale / solid deep thud",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Dalgaard turns with genuine, grandfatherly sorrow at Herman's coatless, bleeding frame and extends a neatly folded white linen handkerchief without irony.",
+      "narration_box": "He actually likes me. That's the part that makes my stomach turn.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "Look at your arm, boy. All this violence over four stamped forms. Take the linen."
+        },
+        {
+          "speaker": "Herman",
+          "line": "Keep it dry, Henrik. You'll need it more than I do."
+        }
+      ],
+      "sfx_and_haptics": "Hull plates groaning low beneath their feet / slow deep shudder",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Herman leans forward and wipes freezing sleet from the inside of the slanted forward wheelhouse glass. Far outside the breakwater mouth, a faint grey silhouette of a Coast Guard cutter patrols the dawn fog.",
+      "narration_box": "Two miles out. Close enough to hear Channel Sixteen.",
+      "dialogue": [],
+      "sfx_and_haptics": "Bare palm wiping freezing glass / crisp wet sweep",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe condensation from the bridge glass to spot the Coast Guard cutter outside the harbor.",
+        "outcome_flags": [
+          "spotted_coast_guard_cutter"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "inset_strip",
+      "visual_direction": "Tight horizontal close-up of the brass binnacle beside Dalgaard's gloved hand: resting neatly on the chart table is a heavy orange-striped brass marine flare pistol, breech closed.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "Come outside onto the wing, Herman. Let's look at the city we kept afloat."
+        }
+      ],
+      "sfx_and_haptics": "Brass flare pistol lifted lightly off wood / faint metallic scrape",
+      "interaction": null
+    }
+  ]
+}

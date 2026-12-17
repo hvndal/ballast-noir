@@ -1,0 +1,67 @@
+{
+  "level": 5,
+  "page": 4,
+  "global_page": 48,
+  "location": "MV Orla — Tilted Boarding Rail",
+  "time_of_night": "4:43 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Back on the tilted snow-swept main deck lit in severe orange flare glow. Herman strips off his own heavy damp wool overcoat and wraps it around Nadia's trembling shoulders, standing coatless in only a thin torn shirt against freezing snow.",
+      "narration_box": "Cold doesn't hurt once you stop negotiating with it.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Herman—you'll freeze without a coat—"
+        },
+        {
+          "speaker": "Herman",
+          "line": "Take the skiff to the breakwater light. Don't look back."
+        }
+      ],
+      "sfx_and_haptics": "Heavy wet wool draped over shivering shoulders / muffled soft weight",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "High on the iron bridge ladder above them, Maren pauses briefly watching in silence. Nadia climbs over the rail toward the tossing pilot skiff, refusing even to lift her eyes toward Maren.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Don't you dare die on this boat, Herman. You owe me sunrise."
+        }
+      ],
+      "sfx_and_haptics": "Skiff outboard sputtering alive below rail / crisp rough cough",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on Herman's bare, frost-stiff hand holding Katja's small brass key ('CANAL HOUSE 4B') above the tossing skiff before deciding whether to drop it into Nadia's palm or keep it clenched to the bridge.",
+      "narration_box": "Keep her key for the last room, or leave it with the living.",
+      "dialogue": [],
+      "sfx_and_haptics": "Cold brass key held steady in howling wind / faint metallic clink",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Hand Katja's brass key to Nadia for safekeeping—or keep it gripped in Herman's fist for Dalgaard.",
+        "outcome_flags": [
+          "nadia_safely_away",
+          "katja_key_choice_made"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Stark Mishima-austere vertical frame. The pilot skiff pulls away into black whiteout water. Coatless, bruised, narrow shoulders straight in horizontal snow, Herman turns and climbs the steep iced iron stairs toward the wheelhouse.",
+      "narration_box": "Shirtsleeves in February snow. Climb to the top of the deck and face the author.",
+      "dialogue": [],
+      "sfx_and_haptics": "Steady boots climbing iced steel rungs / sharp resolute metallic steps",
+      "interaction": null
+    }
+  ]
+}

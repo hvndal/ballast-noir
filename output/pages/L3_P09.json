@@ -1,0 +1,62 @@
+{
+  "level": 3,
+  "page": 9,
+  "global_page": 31,
+  "location": "Quay 4 — Lower Vault Floor",
+  "time_of_night": "2:35 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Low ground-level shot through stinging white vapor. Herman coughs violently behind his damp wool collar, gripping Novak's free wrist—but Novak refuses to let go of the blue cooler jammed under the door.",
+      "narration_box": "Eyes burning blind. Lungs scraped raw. Still he won't open his other fist.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Drop the cooler! Pull!"
+        },
+        {
+          "speaker": "Novak",
+          "line": "No—it's my whole winter—pull the box first—!"
+        }
+      ],
+      "sfx_and_haptics": "Violent coughing in dense gas / strained chest spasms",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Spend your last breath prying Novak free—or seal the manifest inside your coat and drop into the brine drain.",
+        "outcome_flags": [
+          "novak_trapped_in_vault",
+          "manifest_secured"
+        ]
+      }
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "The strained hoist chain snaps cleanly in two. The massive steel fire bulkhead drops flush onto the concrete floor, sealing Vault C completely in pale cyan mist.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Thousand-pound steel door slamming flush / massive concussive thud",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Static close-up of the sealed steel door trembling faintly as a gloved fist knocks four slow times from the other side—then stops completely.",
+      "narration_box": "Four knocks. Then only the compressors. Nobody takes their bonds into the dark.",
+      "dialogue": [],
+      "sfx_and_haptics": "Four dull fading knocks on thick steel / four slowing taps then silence",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Gasping through soaked wool, Herman hooks his bruised fingers into the rusted iron brine-drainage floor grate beside the wall and heaves it open into black freezing water below.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy iron floor grate scraping open / coarse metallic drag",
+      "interaction": null
+    }
+  ]
+}

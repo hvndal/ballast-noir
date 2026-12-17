@@ -1,0 +1,76 @@
+{
+  "level": 3,
+  "page": 5,
+  "global_page": 27,
+  "location": "Quay 4 — Sub-Zero Tally Office",
+  "time_of_night": "2:03 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Glass-walled foreman's booth cantilevered above the freezer floor. An electric coil heater glows faintly beneath a metal desk. Radek Novak (39) in a thick canvas freezer vest calmly stacks neat bundles of bearer bonds inside a blue plastic bait cooler.",
+      "narration_box": "While the ship sinks, the foreman packs his lunchbox with bearer paper.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Close the door, Herman. You're letting the cold in."
+        }
+      ],
+      "sfx_and_haptics": "Office door latching against rubber seal / muffled heavy thump",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman stands dripping blood faintly from his wrapped forearm, the .38 held low and steady at his thigh. Novak pours weak tea into a styrofoam cup as if hosting an inspector.",
+      "narration_box": "Soft voice, neat creases in his vest. Evil rarely foams at the mouth—it keeps tidy shifts.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Tea? No? You look terrible, kid. Bleeding all over my floor for people who forgot your last name."
+        }
+      ],
+      "sfx_and_haptics": "Thermos pouring liquid into styrofoam / faint soft pour",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Tighter locked two-shot across the cluttered steel tally desk. Pale ice-cyan fluorescence flattens both faces into sharp bone and shadow.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Four men died of Vault C ammonia tonight, Novak. And my stamp was on their shoes."
+        },
+        {
+          "speaker": "Novak",
+          "line": "Auditors poked the wrong crate. Dalgaard wanted them quiet before 05:30. Nothing personal—just cold storage."
+        }
+      ],
+      "sfx_and_haptics": "Electric coil heater clicking softly / subtle warm tick",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Press Radek Novak calmly on the Vault C purge and who gave the clearance.",
+        "outcome_flags": [
+          "novak_confirmed_dalgaard_order"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Herman slowly reaches into his wet wool pocket with his free hand and places the small brass key tagged 'CANAL HOUSE 4B' directly beside Novak's blue bait cooler.",
+      "narration_box": "Watch his eyes drop to the brass. Even a pragmatist remembers what he buried.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "And this? Unclaimed ballast?"
+        }
+      ],
+      "sfx_and_haptics": "Brass key set down on steel desk / solitary sharp metallic clink",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "level": 4,
+  "page": 5,
+  "global_page": 38,
+  "location": "Suite 1104 — Sitting Room",
+  "time_of_night": "3:28 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Unforgiving 50mm close-up on Herman's bruised, still face as Maren Lind's familiar low, intimate voice plays cleanly out of the brass box.",
+      "narration_box": "My Faustian tragedy—my solemn midnight pact with the abyss—reduced to a ten-second personnel memo.",
+      "dialogue": [
+        {
+          "speaker": "Maren (Recording)",
+          "line": "Take the twenty-six-year-old from probate, Henrik. Bright, morbid, already half in the grave. Give him a quiet desk and he'll sign anything."
+        }
+      ],
+      "sfx_and_haptics": "Playback static under Maren's calm laugh / cold sharp hiss",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "inset_strip",
+      "visual_direction": "Three stark panels sliding together in Herman's mind: Maren pouring him coffee two years ago, Maren's badge pressed into his hand at Berth 14, and tonight's unlatched brass door.",
+      "narration_box": "Not even a fallen angel. Just a tired clerk steered down a hallway with bread crumbs.",
+      "dialogue": [],
+      "sfx_and_haptics": "Three sharp tape-reel clicks locking together / triple dry snap",
+      "interaction": {
+        "type": "reorder_panels",
+        "prompt": "Align the three moments to trace how Maren orchestrated Herman's night.",
+        "outcome_flags": [
+          "clue_maren_grooming_exposed"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Claire watches Herman closely, expecting anger or collapse; instead Herman simply sits quieter and straighter, absorbing the humiliation without blinking.",
+      "narration_box": "Good. Strip away the pride too. A man with zero illusions is impossible to steer.",
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "No speech? Not even a curse?"
+        }
+      ],
+      "sfx_and_haptics": "Brass doorknob turning smoothly behind Herman / clear metallic turn",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Frame from Herman's seated shoulder toward the suite entrance. Maren Lind (36) stands calmly in the doorway in a tailored black wool coat dusted with fresh snow, hands unhurried in her pockets.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Hello, Herman. You always hated waiting in hallways."
+        }
+      ],
+      "sfx_and_haptics": "Suite door clicking softly closed / heavy muffled latch",
+      "interaction": null
+    }
+  ]
+}

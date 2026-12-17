@@ -1,0 +1,72 @@
+{
+  "level": 4,
+  "page": 7,
+  "global_page": 40,
+  "location": "Suite 1104 — Sitting Room",
+  "time_of_night": "3:44 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Maren stares down at the tiny brass fob on the glass, unable to meet Herman's steady, unblinking gaze.",
+      "narration_box": "Don't look away now. Look at what tidy complicity costs.",
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "I found out two days after the barge sailed. Dalgaard's crew already had her key logged in Vault B."
+        },
+        {
+          "speaker": "Maren",
+          "line": "If I had told you, you would have walked straight into a harbor trench. I kept you alive, Herman."
+        }
+      ],
+      "sfx_and_haptics": "Maren's quiet exhale in warm stillness / soft heavy sigh",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up on Herman's 28-year-old face—stripped of all boyish awkwardness, calm, stern, Mishima-hard.",
+      "narration_box": "Alive as a clerk stamping graves. You didn't save me, Maren—you just preserved the ink.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "I don't hate you. I'm just done letting anyone price my quiet."
+        }
+      ],
+      "sfx_and_haptics": "Steady even breathing / slow calm pulse",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Across the room on the mahogany credenza, the heavy brass hotel telephone begins ringing—once, twice—and this time does NOT stop.",
+      "narration_box": "Third ring. The pattern just broke.",
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "That's the private house line. Nobody has this extension except Henrik."
+        }
+      ],
+      "sfx_and_haptics": "Brass hotel telephone ringing insistently / sharp rhythmic double-rings",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Pocket Claire's brass recorder yourself—or leave it on the glass to test Maren before answering.",
+        "outcome_flags": [
+          "recorder_position_set",
+          "phone_pattern_broken"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Claire rises with crisp tension, walks to the mahogany credenza, and hits the brass speakerphone key.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Speakerphone key clicking into open static / crisp mechanical snap",
+      "interaction": null
+    }
+  ]
+}

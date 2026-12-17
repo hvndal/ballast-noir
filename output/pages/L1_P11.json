@@ -1,0 +1,67 @@
+{
+  "level": 1,
+  "page": 11,
+  "global_page": 11,
+  "location": "Fish Market Back Alley",
+  "time_of_night": "11:59 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm low alley frame. Herman sprawls across splintered frozen fish crates under falling snow, one palm pressed against his ribs, breath hanging dense and white. A thin oxblood line dries beneath his lower lip.",
+      "narration_box": "Every instinct says lie down in the slats and call it even. Every instinct is wrong.",
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy breathless cough in freezing air / sharp chest thud",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of the black harbor radio clipped to Herman's belt, crusted with freezing sleet. Static hisses as Herman thumbs the wet tuning dial.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia (Radio)",
+          "line": "—man? Come in, graveyard shift. Don't tell me they boxed you already."
+        }
+      ],
+      "sfx_and_haptics": "Radio static clearing to voice / crisp crackling burst",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe freezing sleet off the radio speaker and tune Nadia's dispatch channel.",
+        "outcome_flags": [
+          "radio_link_nadia",
+          "l1_complete"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "inset_strip",
+      "visual_direction": "Tight strip across Herman's hand wiping the oxblood smear from his mouth, then gripping the radio mic with bruised, steady fingers.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Still standing, Nadia. Barely."
+        },
+        {
+          "speaker": "Nadia (Radio)",
+          "line": "Maren Lind's badge just swiped in at Quay Four. Meet me at Diner Nineteen before I hang up."
+        }
+      ],
+      "sfx_and_haptics": "Radio transmit button clicking twice / twin crisp clicks",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "splash",
+      "visual_direction": "Wide monumental 35mm black-and-white frame. Herman stands back up alone in the snow-choked alley, narrow shoulders square under his damp coat, checking his cracked watch at 12:00 AM before walking steadily toward the looming rail viaduct. One distant oxblood beacon blinks behind him.",
+      "narration_box": "Midnight. Ribs bruised, coat torn, nobody coming. Keep walking anyway.",
+      "dialogue": [],
+      "sfx_and_haptics": "Steady boots crunching frozen gravel / firm resolute thuds",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "level": 4,
+  "page": 1,
+  "global_page": 34,
+  "location": "Harborview Grand — Rear Service Entrance & Lift",
+  "time_of_night": "2:58 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm locked shot inside the Harborview Grand service hallway. Heavy mid-century wool carpeting, brass wall sconces casting warm tungsten pools, quiet steam-pipe hiss. Herman steps in behind a rolling linen cart, salt-crusted and dripping slush.",
+      "narration_box": "From minus eighteen straight into seventy-two degrees. Wealth doesn't buy virtue—it just buys thick doors against the wind.",
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy service door closing softly on pneumatic hinge / slow hushed exhale",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Symmetrical interior shot of the wood-paneled brass service elevator. In the beveled mirror wall, Herman's pale, bruised 28-year-old face looks obscene beside spotless polished mahogany.",
+      "narration_box": "Look at the mirror, clerk. You don't belong on polished wood—you belong in the margins.",
+      "dialogue": [],
+      "sfx_and_haptics": "Elevator cables whining softly upward / smooth low hum",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Herman's salt-stiff wool cuff dripping dark meltwater and dried blood onto the brass lift rail as he blots it clean with a folded service towel.",
+      "narration_box": "Even now I wipe the railing so the morning porter won't get blamed. Habits die slower than men.",
+      "dialogue": [],
+      "sfx_and_haptics": "Linen towel blotting wet wool cuff / soft muffled press",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Blot melting salt slush and dried blood off Herman's sleeve before the lift stops.",
+        "outcome_flags": [
+          "lift_arrived_floor_11"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "inset_strip",
+      "visual_direction": "Macro on the half-moon brass floor dial above the sliding grille. The warm tungsten pointer glides past 9, 10, and settles cleanly on 11.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Soft single brass elevator chime / clear warm ding",
+      "interaction": null
+    }
+  ]
+}

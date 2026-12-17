@@ -1,0 +1,52 @@
+{
+  "level": 3,
+  "page": 10,
+  "global_page": 32,
+  "location": "Quay 4 — Sub-Floor Brine Drain",
+  "time_of_night": "2:42 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Suffocatingly tight 35mm tunnel perspective inside the concrete sub-floor brine culvert. Herman crawls on elbows and knees through six inches of freezing salt slush, coat buttoned tight over the manifest and Katja's key.",
+      "narration_box": "Fifty yards of salt slush on cracked ribs. Absurd little animal refusing to stop moving its knees.",
+      "dialogue": [],
+      "sfx_and_haptics": "Elbows scraping wet concrete in freezing slush / gritty repetitive drags",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "inset_strip",
+      "visual_direction": "Extreme close-up of Herman's teeth clenched white in pitch dark, eyes wide and lucid as the strange lifelong déjà vu pulses again behind his temples.",
+      "narration_box": "I have crawled down this exact cold pipe before. Maybe existence is just one wet corridor we refuse to leave.",
+      "dialogue": [],
+      "sfx_and_haptics": "Pulse pounding steadily inside cold ears / slow deep double-beat",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Pale ice-cyan snowlight breaks through a rusted iron outfall grill directly ahead. Freezing brine drips straight across Herman's eyes.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Frozen saltwater wiped off aching eyes / cold wet sweep",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe freezing brine from Herman's eyes and shove the rusted outfall grill outward.",
+        "outcome_flags": [
+          "escaped_quay4_drain"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman drives his shoulder into the rusted grill; hinges tear free and he tumbles out into clean, biting February snow below the loading ramp.",
+      "narration_box": "Clean snow. Taste of salt and iron. Still breathing.",
+      "dialogue": [],
+      "sfx_and_haptics": "Iron grill clattering onto frozen snowbank / crisp metallic spill",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "level": 1,
+  "page": 3,
+  "global_page": 3,
+  "location": "MV Orla Main Deck — Container 40-B",
+  "time_of_night": "11:04 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Deep-focus 35mm deck shot. Two silent paramedics push a sheeted gurney past Herman toward the gangway. Behind them stands Container 40-B, steel doors swung wide like a cold wardrobe.",
+      "narration_box": "Nobody asks why we exist while wheels are still rolling. You just step aside and let the stretcher pass.",
+      "dialogue": [
+        {
+          "speaker": "Paramedic",
+          "line": "Three more inside. Frozen solid. Your desk's problem now."
+        }
+      ],
+      "sfx_and_haptics": "Gurney casters rattling over diamond-plate steel / gritty rolling vibration",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Symmetrical interior shot of the 40-foot reefer container. Three middle-aged men in neat civilian wool coats sit upright against corrugated aluminum ribs, frost dusting their eyelashes. Zero fish crates in sight.",
+      "narration_box": "Billed as frozen pollock. Three maritime auditors sitting like passengers waiting for a late train.",
+      "dialogue": [],
+      "sfx_and_haptics": "Wind humming across hollow steel ribs / low eerie drone",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro shot of the container's exterior refrigeration dial under Herman's pale hand. The glass is spider-cracked; the red needle rests dead at zero, rimed with dry dust.",
+      "narration_box": "The compressor died twelve hours ago. Whatever froze these men didn't come from this box.",
+      "dialogue": [],
+      "sfx_and_haptics": "Knuckle tapping cracked gauge glass / crisp glassy ping",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Examine Container 40-B's dead thermostat dial and floor frost.",
+        "outcome_flags": [
+          "clue_dead_reefer_unit"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "inset_strip",
+      "visual_direction": "Tight horizontal strip of Herman's eyes behind falling snow grain—unblinking, clinically observant, taking in the alignment of the dead men's shoes without flinching.",
+      "narration_box": "Look cleanly. Pity blurs the ink, and the ink is all they left.",
+      "dialogue": [],
+      "sfx_and_haptics": "Snow ticking against coat lapels / near-silent pulse",
+      "interaction": null
+    },
+    {
+      "panel_number": 5,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "From inside the open rear doors of the idling harbor ambulance on the quay. Out of deep shadow, a bare frost-bitten hand—a young man's hand—reaches straight toward Herman's coat sleeve.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Dying Clerk",
+          "line": "Hey... registry... wait..."
+        }
+      ],
+      "sfx_and_haptics": "Diesel engine idling hard through wet boots / low steady throb",
+      "interaction": null
+    }
+  ]
+}

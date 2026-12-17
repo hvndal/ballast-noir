@@ -1,0 +1,44 @@
+{
+  "last_completed_page": 55,
+  "injuries": [
+    "bruised/cracked left ribs from morgue chute and alley chain",
+    "split lower lip",
+    "glass laceration across left forearm (wrapped in handkerchief)",
+    "wrench impact to bad left shoulder",
+    "hypothermia onset (coatless on bridge wing after giving coat to Nadia)"
+  ],
+  "ammo": 0,
+  "painkillers": 0,
+  "clues_uncovered": [
+    "Altered Berth 14 arrival sheet for MV Orla",
+    "Dead Container 40-B reefer thermostat",
+    "Maren Lind's active laminated port-access badge",
+    "Split oxblood customs seal matching Tugboat Helga die-crack",
+    "Onshore industrial ammonia burns on dead auditors",
+    "Helga carbon autopsy copy from Dr. Emil Soren",
+    "Nadia's Berth Zero crane salvage logs & Herman's falsified Helga signature",
+    "Quay 4 magnetic keycard & Vault C purge slip",
+    "Torch-cut Helga bulkhead plates inside Quay 4 Vault B",
+    "Katja's brass room key ('Canal House 4B') logged as unclaimed ballast",
+    "Soaked Quay 4 blue-carbon master manifest",
+    "Claire Vance's brass voice recorder (Dalgaard clearance order + Maren recruitment tape)",
+    "Watch stopped dead at 5:30 AM"
+  ],
+  "dead_or_trapped": [
+    "Four MV Orla maritime auditors (dead — Quay 4 ammonia)",
+    "Dr. Emil Soren (fled municipal morgue)",
+    "Radek Novak (dead — sealed inside Quay 4 Vault C ammonia purge)",
+    "Claire Vance (dead — suppressed roof sniper in Suite 1104)",
+    "Henrik Dalgaard (incapacitated on MV Orla bridge wing; awaiting Coast Guard custody)",
+    "Maren Lind (remained on MV Orla wheelhouse; awaiting Coast Guard custody)"
+  ],
+  "active_lies": [],
+  "deja_vu_echoes": [
+    "Two-ring stairwell phone at 10:45 PM",
+    "Black stray dog coughing in fog",
+    "Viaduct sedan crawl matching Herman's pace",
+    "Brine culvert crawl",
+    "Two-ring Harborview Grand corridor phone at 3:05 AM",
+    "Pattern broken at 3:44 AM (third ring) and 5:30 AM (stopped watch)"
+  ]
+}

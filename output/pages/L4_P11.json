@@ -1,0 +1,58 @@
+{
+  "level": 4,
+  "page": 11,
+  "global_page": 44,
+  "location": "Hotel Waterfront Slip",
+  "time_of_night": "4:09 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "The heavy steel fire exit bursts wide onto an old mossy stone boat slip below the hotel bluff. Horizontal February sleet slashes diagonally across black churning harbor water.",
+      "narration_box": "Back out of the warm carpets into the only honest element Calder has left: freezing salt water.",
+      "dialogue": [],
+      "sfx_and_haptics": "Howling winter gale hitting open stone slip / roaring windy rush",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Far out past the stone breakwater light, the listing black silhouette of the MV Orla drifts into whiteout snow. For one fierce second, an orange marine distress flare arcs across the sky above her bridge—introducing Level 5's color.",
+      "narration_box": "There she is. Already listing hard to port.",
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "That flare—Dalgaard's crew signaling the tug to cast off! She's going down in thirty minutes!"
+        }
+      ],
+      "sfx_and_haptics": "Distant muffled pop of marine flare / faint hollow snap",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Inside a weathered wooden harbor pilot skiff tied to the stone ring. Herman wipes freezing sleet from the small illuminated brass compass bowl bolted beside the tiller.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Sleet cleared from wet brass compass glass / crisp chilly swipe",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe sleet off the pilot skiff's brass compass to set a straight heading for the breakwater.",
+        "outcome_flags": [
+          "heading_breakwater_locked",
+          "l4_complete"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "splash",
+      "visual_direction": "Monumental 35mm black-and-white departure shot. Herman yanks the outboard pull-cord cleanly; the skiff nose bites into black winter swells as Maren leaps aboard, both figures plunging straight out of the hotel's distant brass glow into the open whiteout.",
+      "narration_box": "Four-ten. No bullets, cracked ribs, freezing water. Never quit.",
+      "dialogue": [],
+      "sfx_and_haptics": "Outboard motor coughing alive and biting black waves / throaty mechanical roar",
+      "interaction": null
+    }
+  ]
+}

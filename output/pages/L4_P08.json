@@ -1,0 +1,76 @@
+{
+  "level": 4,
+  "page": 8,
+  "global_page": 41,
+  "location": "Suite 1104 — Credenza Telephone",
+  "time_of_night": "3:51 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on the brass speakerphone grille glowing faintly in tungsten lamplight. Behind Henrik Dalgaard's gentle voice, the low chug of a harbor launch and wind hiss through the mic.",
+      "narration_box": "Mephistopheles calling from the pier, polite as a Sunday rector.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard (Phone)",
+          "line": "Good morning, Claire. Maren. And Herman—my goodness, you really are tireless."
+        }
+      ],
+      "sfx_and_haptics": "Harbor wind crackling over speakerphone / warm static flutter",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Claire's immaculate poise finally cracks as Dalgaard continues calmly over the line; Maren's hand shifts slowly inside her coat pocket.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Dalgaard (Phone)",
+          "line": "Save your immunity brief, Claire. The lead federal auditor is sitting beside me in the drydock sedan with a signed clearance waiver. The port opens spotless at six."
+        }
+      ],
+      "sfx_and_haptics": "Claire's silver pen dropping onto parquet floor / sharp rolling clink",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman steps quietly up to the brass speakerphone, bruised knuckles resting lightly on the mahogany credenza, speaking low and level.",
+      "narration_box": "He thinks buying the judge ends the trial. He forgot the witness is still standing.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard (Phone)",
+          "line": "Aren't you exhausted, Herman? Put the ledger down and sleep. You're far too young to carry winter alone."
+        },
+        {
+          "speaker": "Herman",
+          "line": "I'm twenty-eight, Henrik. I've been tired since nineteen. Keep talking."
+        }
+      ],
+      "sfx_and_haptics": "Soft sigh over speakerphone / brief quiet dip",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Answer Dalgaard directly on speakerphone—refusing his quiet offer to stand down.",
+        "outcome_flags": [
+          "dalgaard_refused_on_phone"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Sudden violent contrast: every single tungsten lamp in Suite 1104 snaps dead simultaneously. The room plunges into heavy monochrome snowglow, leaving only a faint slit of brass hallway light beneath the door.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Dalgaard (Phone)",
+          "line": "Pity."
+        }
+      ],
+      "sfx_and_haptics": "Main floor breaker tripping dead / heavy hollow clunk into silence",
+      "interaction": null
+    }
+  ]
+}

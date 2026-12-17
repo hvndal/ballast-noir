@@ -1,0 +1,75 @@
+{
+  "level": 1,
+  "page": 2,
+  "global_page": 2,
+  "location": "Berth 14 Outer Gate",
+  "time_of_night": "10:56 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Long locked 35mm wide frame of Calder's container quay. Skeletal gantry cranes dissolve into freezing mist; a single oxblood aviation beacon pulses atop Crane 14 against iron-grey sky.",
+      "narration_box": "The port never dies cleanly. It just loses weight ton by ton until only paperwork and salt remain.",
+      "dialogue": [],
+      "sfx_and_haptics": "Cables slapping hollow steel masts / slow metallic clatter",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Through the rain-streaked glass of the sentry shack. A heavy gate guard stays seated, slowly thumbing a clipboard while Herman stands outside in sleet, hands buried in pockets, shoulders hunched politely.",
+      "narration_box": "Waiting outside glass doors for someone to stamp my name—half my teenage years smelled exactly like this damp wool.",
+      "dialogue": [
+        {
+          "speaker": "Guard",
+          "line": "Name's not on the midnight sheet, kid."
+        },
+        {
+          "speaker": "Herman",
+          "line": "Night registry. You waved me through Tuesday. Sorry for the trouble."
+        }
+      ],
+      "sfx_and_haptics": "Sleet ticking on wool shoulders / faint steady patter",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Top-down macro on the guard's wet clipboard under a yellow desk bulb. Berth 14's arrival line for 'MV ORLA' has been scraped with a razor and rewritten in neat oxblood ink.",
+      "narration_box": "Twelve hours shaved off a ship's arrival with a pocket blade. Civilization is mostly dry erasers.",
+      "dialogue": [],
+      "sfx_and_haptics": "Paper corner snapping in wind / light crisp flick",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Inspect the scraped Berth 14 entry on the sentry clipboard.",
+        "outcome_flags": [
+          "clue_altered_berth_time"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Low-angle vertical frame looking up the rusted black bow of the MV Orla moored tight to frozen bollards. Heavy hawser lines groan under salt rime.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Guard",
+          "line": "Keep your boots off the deck plates. Commissioner's office wants it quiet."
+        }
+      ],
+      "sfx_and_haptics": "Hawser rope straining wet timber / deep creaking rumble",
+      "interaction": null
+    },
+    {
+      "panel_number": 5,
+      "layout_size": "tight_closeup",
+      "visual_direction": "35mm close-up of the ship's crooked aluminum gangway. Slush melts down the serrated treads, carrying a thin thread of oxblood-tinted water into black harbor oil.",
+      "narration_box": "No engine hum. A dead ship still dripping red into the slip.",
+      "dialogue": [],
+      "sfx_and_haptics": "Slow water droplets striking black oil / rhythmic light tap",
+      "interaction": null
+    }
+  ]
+}

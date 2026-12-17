@@ -1,0 +1,68 @@
+{
+  "level": 2,
+  "page": 10,
+  "global_page": 21,
+  "location": "Diner 19 — Darkened Alley",
+  "time_of_night": "1:13 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Near-total black-and-white shadow lit only by faint truck parking lamps. Falling shards of shattered amber glass slice cleanly across Herman's raised left forearm as he lunges forward.",
+      "narration_box": "Glass opens my sleeve without heat. Cold precision—no panic, just angles.",
+      "dialogue": [],
+      "sfx_and_haptics": "Falling glass slicing damp wool / sharp fleeting sting",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Blinded by the sudden dark, the chain-wielding driver swings wide; Herman steps inside the arc and drives the man's elbow brutally into the frosted steel truck fender, dropping him groaning into slush.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Enforcer",
+          "line": "Agh—my arm—"
+        }
+      ],
+      "sfx_and_haptics": "Bone slamming hollow steel fender / sharp resonant thump",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Nadia's hatchback reverses hard out of the alley gap, tires spinning gravel. Her window rolls halfway down as she yells; Herman waves her fiercely toward the service road.",
+      "narration_box": "Keep the folders alive, Nadia. One of us has to make it to 05:30.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Get in, Herman!"
+        },
+        {
+          "speaker": "Herman",
+          "line": "Go! Tower radio—stay on channel six!"
+        }
+      ],
+      "sfx_and_haptics": "Tires biting iced asphalt / gravelly accelerating roar",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Herman kneels beside the winded driver in the dark slush, unclipping a white magnetic Quay 4 keycard and a damp shift slip from his canvas freezer vest.",
+      "narration_box": "Magnetic badge and a slip stamped 'Vault C — Purge Ready.' Now we have an address.",
+      "dialogue": [],
+      "sfx_and_haptics": "Plastic badge clip snapping free / crisp light click",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Take the Quay 4 magnetic keycard and read the Vault C purge slip.",
+        "outcome_flags": [
+          "clue_quay4_keycard",
+          "clue_vault_c_purge",
+          "injury_forearm_cut"
+        ]
+      }
+    }
+  ]
+}

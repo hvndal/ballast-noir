@@ -1,0 +1,67 @@
+{
+  "level": 2,
+  "page": 6,
+  "global_page": 17,
+  "location": "Diner 19 — Back Vinyl Booth",
+  "time_of_night": "12:44 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro shot as Nadia lays a second sheet squarely beside her brother's photo: a crisp photocopy of the Helga Accident Closure Addendum bearing Herman's neat fountain-pen signature.",
+      "narration_box": "My handwriting. Neat, polite, balanced—like a boy trying to please a strict father while signing a grave.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "'Actuarial drift due to winter squall.' Nice phrasing, Herman."
+        }
+      ],
+      "sfx_and_haptics": "Paper smoothed flat by palm / crisp sliding rub",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Silence holds the frame. Herman stares directly at his own signature without flinching, eyes wet neither with tears nor excuses.",
+      "narration_box": "Two years of calling it cold clarity. It was just cowardice with clean margins.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "I waited eighteen months to see if you'd look back. You get until 05:30 to put Dalgaard's real ledger on the table—or I hand your signature to the feds first."
+        }
+      ],
+      "sfx_and_haptics": "Wall clock clicking past 12:44 / solitary crisp tick",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Answer Nadia: confess plainly without excuse, or argue Dalgaard owns the entire inquiry.",
+        "outcome_flags": [
+          "nadia_ultimatum_accepted"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Herman's pale, bruised hand resting beside Tomasz's photograph—completely steady.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "I signed it. I won't ask you to hold my name back. Just don't stop me before sunrise."
+        }
+      ],
+      "sfx_and_haptics": "Slow steady heartbeat under quiet rain / dull rhythmic thud",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "inset_strip",
+      "visual_direction": "Narrow strip across Nadia's eyes softening by half a millimeter—not forgiveness, just recognition that this bruised clerk is not going to run.",
+      "narration_box": "Not absolution. Just a truce until the snow stops.",
+      "dialogue": [],
+      "sfx_and_haptics": "Coffee cup lifted softly / faint ceramic tap",
+      "interaction": null
+    }
+  ]
+}

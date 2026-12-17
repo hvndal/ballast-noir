@@ -1,0 +1,63 @@
+{
+  "level": 3,
+  "page": 7,
+  "global_page": 29,
+  "location": "Quay 4 — Sub-Zero Tally Office",
+  "time_of_night": "2:20 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Novak leans back slightly, watching the truth land cleanly on Herman's tired face.",
+      "narration_box": "Every floor in this port has a trapdoor underneath it.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Maren Lind walked through Quay Four at eleven. Swiped her card twice so tower radio would flag it. She left her spare badge on the Orla so you'd come kick down Claire Vance's door for her."
+        }
+      ],
+      "sfx_and_haptics": "Fluorescent tube fluttering overhead / thin electric jitter",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on the opened wet master manifest in Herman's bruised hand. Stamped in crisp ink across every marine salvage claim: 'UNDERWRITTEN: CLAIRE VANCE — VERMEER & BELL — SUITE 1104, HARBORVIEW GRAND.'",
+      "narration_box": "Suite 1104. Warm carpets above the freezing port. While we rot in ammonia, they tally the dividend.",
+      "dialogue": [],
+      "sfx_and_haptics": "Damp ledger pages turning / soft heavy rustle",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Inspect the underwriter stamp on the master manifest to get Claire Vance's hotel suite.",
+        "outcome_flags": [
+          "clue_claire_suite_1104",
+          "clue_maren_planted_badge"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tall_vertical",
+      "visual_direction": "High shot of the glass tally office door frame. The remote industrial purge strobe flashes pale ice cyan—and the heavy electromagnetic security bolt snaps locked across the steel frame.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Wait—no—that's the remote Vault C purge! Dalgaard's flushing the whole floor!"
+        }
+      ],
+      "sfx_and_haptics": "Magnetic deadbolt slamming and klaxon blaring flat / jarring slam then harsh pulse",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Through the glass wall below, massive pressurized nozzles along the ceiling burst open in roaring sheets of choking white ammonia mist.",
+      "narration_box": "The devil doesn't leave witnesses in the cold room. He just opens the valve.",
+      "dialogue": [],
+      "sfx_and_haptics": "High-pressure ammonia valves shrieking open / sustained deafening hiss",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "level": 4,
+  "page": 3,
+  "global_page": 36,
+  "location": "Suite 1104 — Sitting Room",
+  "time_of_night": "3:12 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Austere mid-century luxury suite bathed in muted tungsten brass table lamps. Huge dark plate-glass windows frame falling white snow over the black estuary eleven floors down. Claire Vance (41) stands calmly by the glass in a neat black turtleneck.",
+      "narration_box": "Eleven stories above the ice, snow looks decorative. Down on Berth 14 it tastes like rust.",
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "Sit down, Herman. You're bleeding on the Wilton wool."
+        }
+      ],
+      "sfx_and_haptics": "Quiet wind brushing 11th-floor plate glass / muffled distant sigh",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Locked two-shot across a low glass coffee table. Claire pours two tall glasses of tap water with unhurried poise; Herman remains standing straight beside the armchair, dripping faintly.",
+      "narration_box": "She pours tap water like an underwriter granting a three-minute grace period.",
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "Same cheap wool overcoat you wore the morning you signed the Helga addendum. Remarkably durable."
+        },
+        {
+          "speaker": "Herman",
+          "line": "You watched me crawl out of Quay Four and didn't call security."
+        }
+      ],
+      "sfx_and_haptics": "Water pouring cleanly into cut glass / crisp liquid trickle",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Herman sets the soaked blue-carbon Quay 4 master manifest flat beside Claire's silver fountain pen, leaving a dark wet ring on the polished glass.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Novak died in Vault C twenty minutes ago. Your Vermeer & Bell stamp is on every scuttled hull in this book."
+        },
+        {
+          "speaker": "Claire",
+          "line": "Novak was a warehouse variable. You and I understand balance sheets, Herman—that's why I left the latch off."
+        }
+      ],
+      "sfx_and_haptics": "Sodden ledger slapped quietly onto glass / wet dull thump",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Confront Claire Vance with the Quay 4 manifest—matching her calm actuarial tone.",
+        "outcome_flags": [
+          "claire_admitted_ghost_scrap"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Claire's neatly manicured hand tapping a silver pen once against the rim of her glass, looking at Herman with cool, clinical amusement.",
+      "narration_box": "No malice at all. Pure arithmetic—the exact coldness I thought would save me at twenty-six.",
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "Before you point that borrowed little revolver at me, listen to who actually owns your night."
+        }
+      ],
+      "sfx_and_haptics": "Silver pen clicking once on cut crystal / sharp crystalline ping",
+      "interaction": null
+    }
+  ]
+}

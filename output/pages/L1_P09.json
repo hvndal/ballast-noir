@@ -1,0 +1,67 @@
+{
+  "level": 1,
+  "page": 9,
+  "global_page": 9,
+  "location": "Municipal Basement Morgue — Steel Exit Door",
+  "time_of_night": "11:47 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Locked corridor shot. Soren backs quickly through the heavy steel stairwell door, leaving Herman standing beside the examination bay. The oxblood EXIT bulb glows dimly above the lintel.",
+      "narration_box": "Nobody betrays you with hatred. They do it softly, like closing a drafty window.",
+      "dialogue": [
+        {
+          "speaker": "Soren",
+          "line": "I'm sixty-four, Herman. I can't do prison winter."
+        }
+      ],
+      "sfx_and_haptics": "Steel door swinging inward / heavy iron groan",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Through the wired frosted glass inset of the door. Soren's trembling silhouette shoves the thick steel exterior slide-bolt cleanly into its housing.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Iron slide-bolt slamming home / sharp metallic slam",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Split composition through the wire-reinforced glass: Herman's calm, bruised face pressed close on this side, Soren's blurred guilty profile hesitating on the stairs.",
+      "narration_box": "I'm not even angry. Just tired of how small fear makes a man.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Where did the ammonia bodies come from, Emil? Tell me before you run."
+        },
+        {
+          "speaker": "Soren",
+          "line": "Quay Four... the fish vaults... forgive me, kid."
+        }
+      ],
+      "sfx_and_haptics": "Hurried leather shoes climbing concrete steps / fading hollow taps",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Press Soren through the frosted door glass for the vault location before he flees.",
+        "outcome_flags": [
+          "clue_quay4_vaults_confirmed",
+          "soren_fled"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman stands completely motionless under the buzzing tube, listening. At the far alley entrance, a brass master key slips into the deadbolt.",
+      "narration_box": "Locked room, footsteps on the other side. Welcome back to nineteen.",
+      "dialogue": [],
+      "sfx_and_haptics": "Key turning heavy tumblers in the lock / crisp slow click-clack",
+      "interaction": null
+    }
+  ]
+}

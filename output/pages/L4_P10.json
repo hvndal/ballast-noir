@@ -1,0 +1,71 @@
+{
+  "level": 4,
+  "page": 10,
+  "global_page": 43,
+  "location": "Harborview Grand — Concrete Service Stairwell",
+  "time_of_night": "4:03 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Vertiginous downward 35mm spiral framing the bare concrete service stairs lit only by dim brass emergency bulbs every third landing. Herman and Maren descend fast—Herman's hand clutching his cracked ribs, never faltering.",
+      "narration_box": "Every step drives iron nails through my left side. Keep descending. Quitting is for people who believe in tomorrow.",
+      "dialogue": [],
+      "sfx_and_haptics": "Pounding footsteps echoing down bare concrete shaft / rapid resonant beats",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Third-floor landing under a lone amber-brass emergency cage bulb. Maren catches Herman's sleeve briefly, breathing hard in white clouds.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Wait—listen! Dalgaard isn't heading to the airport. His tug already hooked the MV Orla to tow her past the breakwater and open the sea cocks before 05:30!"
+        },
+        {
+          "speaker": "Maren",
+          "line": "And his crew pulled your tower dispatcher—Nadia—off the radio road twenty minutes ago. They locked her below decks on the Orla."
+        }
+      ],
+      "sfx_and_haptics": "Heavy breathless gasps in echoing concrete / tense double thuds",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Herman stops dead on the concrete step for one razor-sharp second, staring straight through Maren under the brass bulb—zero panic, pure relentless resolve.",
+      "narration_box": "Nadia gave me her brother's gun and until sunrise. I am not letting the harbor swallow another one.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Give me your launch keys—or come with me and watch what your tidy little world looks like sinking."
+        }
+      ],
+      "sfx_and_haptics": "Key ring pressed into Herman's cold hand / crisp metallic jingle",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Force Maren to come down to the breakwater with Claire's recorder—or take her keys and go alone.",
+        "outcome_flags": [
+          "maren_accompanies_to_breakwater"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Maren meets his eyes without flinching, slips the brass recorder tight inside her coat, and follows him downward toward the basement waterfront exit.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Lead the way, clerk."
+        }
+      ],
+      "sfx_and_haptics": "Boots driving down the final concrete flight / sharp accelerating thuds",
+      "interaction": null
+    }
+  ]
+}

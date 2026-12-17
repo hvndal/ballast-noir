@@ -1,0 +1,57 @@
+{
+  "level": 3,
+  "page": 3,
+  "global_page": 25,
+  "location": "Quay 4 — Vault B Salvage Aisle",
+  "time_of_night": "1:48 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Brief crisp monochrome memory inset: Katja sitting on a radiator in Room 4B wearing Herman's oversized sweater, laughing softly as she stitches a missing button onto his worn coat.",
+      "narration_box": "She never asked why we exist. She brewed weak tea, patched my cuff, and stayed warm in a damp room.",
+      "dialogue": [
+        {
+          "speaker": "Katja (Memory)",
+          "line": "Stop apologizing for taking up air, Herman. Sit down."
+        }
+      ],
+      "sfx_and_haptics": "Quiet thread pulling through wool / soft gentle tug",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Back to minus eighteen degrees. Herman closes his bruised fingers cleanly around the freezing brass key—not trembling, not weeping. Pure steel discipline settling into his jaw.",
+      "narration_box": "No more mourning from the sidelines. Grief without a spine is just another form of politeness.",
+      "dialogue": [],
+      "sfx_and_haptics": "Leather palm closing tight on brass / firm crisp clink",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "inset_strip",
+      "visual_direction": "Three austere archival diagrams/slips laid side by side: Vault C ammonia manifold valve, Katja's intake slip signed 'R.N.', and the Orla loading tally.",
+      "narration_box": "Three slips, one foreman's initials. Radek Novak.",
+      "dialogue": [],
+      "sfx_and_haptics": "Three frosted slips aligning cleanly / triple sharp tap",
+      "interaction": {
+        "type": "reorder_panels",
+        "prompt": "Connect Katja's intake tag, the ammonia valve schematic, and the Orla loading tally.",
+        "outcome_flags": [
+          "clue_novak_initials_linked"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Two aisles down, the crisp solitary click of a heavy leather work boot halts abruptly behind a frost-coated wall of fish pallets.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Single boot heel stopping on iced concrete / sudden crisp halt",
+      "interaction": null
+    }
+  ]
+}

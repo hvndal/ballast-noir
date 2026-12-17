@@ -1,0 +1,81 @@
+{
+  "level": 1,
+  "page": 4,
+  "global_page": 4,
+  "location": "Berth 14 Ambulance Bay",
+  "time_of_night": "11:09 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Intimate 50mm frame at the ambulance tailgate. The dying customs auditor—no older than Herman, twenty-eight at most—clutches Herman's wrist with bruised fingers while snow falls between them.",
+      "narration_box": "Same age as me. Same hollow collarbones. Looking at him feels like meeting myself ten minutes late.",
+      "dialogue": [
+        {
+          "speaker": "Dying Clerk",
+          "line": "Tell me straight... does the cold ever wear off?"
+        },
+        {
+          "speaker": "Herman",
+          "line": "Stay still. Don't waste air."
+        }
+      ],
+      "sfx_and_haptics": "Wet rasping inhale / shallow irregular double-beat",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on both palms pressed together in the amber-less monochrome dark. A cracked oxblood wax-and-brass customs seal and a slush-smeared laminated badge slide into Herman's hand.",
+      "narration_box": "Brass still warm from a dying coat pocket. Warmth is the cruelest joke matter plays.",
+      "dialogue": [
+        {
+          "speaker": "Dying Clerk",
+          "line": "Found her pass... inside Vault C... they're burying the tug..."
+        }
+      ],
+      "sfx_and_haptics": "Brass seal clicking against palm / cold metallic tap",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "wide_establishing",
+      "visual_direction": "The paramedic shoulders Herman gently back and slams the twin ambulance doors shut. Oxblood brake lights bloom briefly through swirling snow as the van pulls down the pier.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Paramedic",
+          "line": "Out of the way, buddy. Losing him."
+        }
+      ],
+      "sfx_and_haptics": "Heavy ambulance doors slamming / dull jarring thud",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of the laminated port-access badge lying in Herman's gloved hand, smeared with slush and oxblood grit. Swiping cleans the plastic to reveal MAREN LIND's calm monochrome portrait and an active date stamp.",
+      "narration_box": "Maren Lind. Supposed to be in Lisbon taking sun. Active clearance stamped tonight.",
+      "dialogue": [],
+      "sfx_and_haptics": "Thumb wiping freezing grit off plastic / crisp sliding scrub",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe slush and oxblood smear from the laminated port badge.",
+        "outcome_flags": [
+          "clue_maren_badge",
+          "clue_tug_mention"
+        ]
+      }
+    },
+    {
+      "panel_number": 5,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Static vertical frame of Herman standing alone on the empty quay under the oxblood crane beacon, glancing down at his cracked wristwatch glass fogging at 11:09.",
+      "narration_box": "She recruited me with silence two years ago. Now her face drops out of a dead man's fist.",
+      "dialogue": [],
+      "sfx_and_haptics": "Distant harbor foghorn groaning low / long resonant pulse",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "level": 2,
+  "page": 4,
+  "global_page": 15,
+  "location": "Diner 19 — Back Vinyl Booth",
+  "time_of_night": "12:30 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Symmetrical locked two-shot across cracked vinyl seats under a low amber pendant lamp. Herman sits straight despite bruised ribs; Nadia (31) wears a heavy dark sweater with a yellow pencil tucked behind her ear.",
+      "narration_box": "Nadia never asks how you feel. She checks your hands first, then your story.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Your lip's split. You look like you fought a filing cabinet."
+        },
+        {
+          "speaker": "Herman",
+          "line": "Linen chute. You said Maren swiped in at Quay Four."
+        }
+      ],
+      "sfx_and_haptics": "Thick stoneware mug set on Formica / solid ceramic clunk",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Overhead macro of two blue-carbon harbor berth logs spread beneath the amber lamp. The tonnage column for MV Orla reads: 'RECOVERED STEEL SALVAGE — BERTH 0 — NO CUSTOMS.'",
+      "narration_box": "Not fish. Salvage steel pulled off the seabed in the dark.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Read line nine, Herman. Same weight as a drowned thirty-foot hull."
+        }
+      ],
+      "sfx_and_haptics": "Dry carbon paper sliding across table / crisp paper whisper",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Compare the carbon berth logs and crane tonnage for the MV Orla.",
+        "outcome_flags": [
+          "clue_orla_salvage_cargo"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Close two-shot; steam rises from untouched burnt coffee between them. Herman's eyes narrow as the arithmetic clicks cleanly into place.",
+      "narration_box": "Federal maritime audit opens at 05:30. So they dragged the drowned tugboat back up to hide the torch marks.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "The Helga."
+        },
+        {
+          "speaker": "Nadia",
+          "line": "They cut her fuel lines two winters ago for the insurance write-off. Tonight they brought up the proof so the feds couldn't."
+        }
+      ],
+      "sfx_and_haptics": "Rain tapping steadily on diner window / soft scattered pulses",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Nadia's ink-stained fingers resting flat on the second, still-closed folder.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "You didn't ask why I kept copies for eighteen months."
+        }
+      ],
+      "sfx_and_haptics": "Finger tapping paper folder once / muted heavy tap",
+      "interaction": null
+    }
+  ]
+}

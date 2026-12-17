@@ -1,0 +1,165 @@
+{
+  "title": "BALLAST",
+  "logline": "Over one freezing winter night in the dying freight port of Calder, a 28-year-old night registrar who signed a quiet Faustian pact walks back through five circles of maritime corruption—haunted by the eerie feeling this night has happened before, battered at every turn, and refusing to quit.",
+  "setting": {
+    "city": "Calder",
+    "season_and_window": "February freeze, 10:45 PM - 5:35 AM",
+    "atmosphere": "Salt-crusted concrete quays, stalled gantry cranes, coughing radiators, dim municipal stairwells, freezing sea fog, and hushed mid-century hotel corridors above a black estuary.",
+    "visual_motif": "Pushed 35mm black-and-white celluloid (Kodak Double-X / Ilford HP5 grain), static wide shots held a beat too long, stark unlit shadows, practical tungsten/sodium/fluorescent pools, and strictly ONE physical narrative accent color per level (never cyberpunk neon)."
+  },
+  "premise": {
+    "conspiracy": "The Calder Maritime Clearinghouse—a quiet alliance of Port Commission Chairman Henrik Dalgaard, marine claims adjuster Claire Vance, and cold-storage foreman Radek Novak—runs 'ghost scrap': scuttling aging insured vessels in winter squalls for marine payouts while laundering unregistered freight through Quay 4's decommissioned fish vaults. Before the 05:30 AM federal maritime audit, they are erasing the final salvaged evidence aboard the drifting reefer vessel MV Orla.",
+    "faustian_pact": "After suffocating Kafkaesque teenage years and dropping out of jurisprudence convinced human meaning was a clerical error, Herman accepted Henrik Dalgaard's quiet patronage two years ago. As night-desk casualty registrar, he signed off on the sinking of the harbor tugboat Helga as 'actuarial drift'—trading human warmth for detachment, only to find himself at 28 staring straight at grave age.",
+    "personal_betrayal": "Despite everyone's quiet contempt, Herman loved a canal-side prostitute named Katja for two winters—the single uncalculated tenderness he refused to rationalize away before she vanished the month the Helga sank. Tonight he discovers his compliance mentor Maren Lind planted her own badge on the MV Orla to use Herman's guilt as a fuse against Dalgaard, while Katja's missing room key turns up inside the port's cold-storage ledger.",
+    "deja_vu_call": "Throughout the night, identical details—a stairwell telephone ringing twice and dying, a black dock dog coughing in fog, frost cracking a watch crystal at 10:48—strike Herman with Nietzschean recurrence: the strange certainty that these events have ballooned and burst before, and that tonight is a summons he cannot refuse."
+  },
+  "philosophical_lens": [
+    "Yukio Mishima (top influence: austere discipline, snow and blood on iron, contempt for bourgeois hypocrisy, irrevocable clarity before dawn)",
+    "Thomas Mann (Faustian coldness, grave age stared down at 28, decay behind polite civic order)",
+    "Franz Kafka (suffocating teenage bureaucracy, repeating corridors, guilt without a stated charge)",
+    "Arthur Schopenhauer (existence as blind grinding Will stripped of consolation)",
+    "Friedrich Nietzsche (eternal recurrence, the sense this night has ballooned before, relentless amor fati)",
+    "Ernst Junger (crystalline, ice-cold detachment observing impact, glass, frost, and steel under violence)"
+  ],
+  "characters": [
+    {
+      "id": "herman",
+      "name": "Herman",
+      "age": 28,
+      "role": "protagonist",
+      "occupation": "Night-desk Maritime Casualty Registrar",
+      "speech_pattern": "Polite, clipped, quietly self-indicting; apologizes out of reflex while never backing down an inch.",
+      "flaw": "Absorbs humiliation like a beaten clerk and retreats into bleak existential detachment—until pushed past the bone.",
+      "hidden_motive": "Wants to know whether a single unbought act before sunrise can outweigh the cold ledger he signed at twenty-six—and what happened to Katja.",
+      "physical_note": "Lean, narrow-shouldered in an oversized damp wool overcoat, cracked watch crystal, bruised knuckles, quiet Tobey-Parker stillness paired with iron endurance."
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia Kowalski",
+      "age": 31,
+      "role": "ally",
+      "occupation": "Night-Shift Harbor Radio Dispatcher",
+      "speech_pattern": "Terse maritime shorthand, dry gallows edge over radio static, refuses euphemisms.",
+      "flaw": "Union credit debt kept her logging altered berth times for eighteen months.",
+      "hidden_motive": "Her younger brother drowned on the tugboat Helga that Herman wrote off; she gives Herman until 05:30 AM to break the ledger before she burns his name first.",
+      "physical_note": "Heavy knit sweater, pencil tucked behind ear, ink-stained fingers, sharp tired eyes behind tower glass."
+    },
+    {
+      "id": "soren",
+      "name": "Dr. Emil Soren",
+      "age": 64,
+      "role": "ally",
+      "occupation": "Contract Municipal Coroner",
+      "speech_pattern": "Clinical, unhurried, speaks about corpses like poorly maintained boilers.",
+      "flaw": "Alcoholic pragmatism; embodies the grave age Herman dreads becoming.",
+      "hidden_motive": "Already took a retirement lump sum to pre-sign the MV Orla hypothermia certificates; helps Herman only halfway before locking him in to save himself.",
+      "physical_note": "Stooped shoulders, yellowed cuffs, trembling liver-spotted hands under buzzing basement tubes."
+    },
+    {
+      "id": "novak",
+      "name": "Radek Novak",
+      "age": 39,
+      "role": "lieutenant",
+      "occupation": "Quay 4 Cold-Storage Floor Foreman",
+      "speech_pattern": "Soft-spoken, territorial, treats violence like warehouse housekeeping.",
+      "flaw": "Believes nothing exists beyond staying warm tomorrow; underestimates a quiet man who refuses to stay down.",
+      "hidden_motive": "Knows the Clearinghouse will close Quay 4 after tonight and blame him for shrinkage; skimming bearer bonds into a bait cooler.",
+      "physical_note": "Thick canvas freezer vest, frost-chapped jaw, heavy key ring clipped to leather belt."
+    },
+    {
+      "id": "claire",
+      "name": "Claire Vance",
+      "age": 41,
+      "role": "lieutenant",
+      "occupation": "Senior Marine Claims Adjuster (Vermeer & Bell)",
+      "speech_pattern": "Crisp actuarial English, polite, speaks of dead crews as 'total constructive loss'.",
+      "flaw": "Mistakes quiet manners for weakness; assumes everyone has a clean price.",
+      "hidden_motive": "Secretly recorded Chairman Dalgaard's clearance orders to trade for federal immunity at 05:30 AM.",
+      "physical_note": "Cashmere turtleneck, neat dark bun, silver pen tapping on cut glass in Suite 1104."
+    },
+    {
+      "id": "maren",
+      "name": "Maren Lind",
+      "age": 36,
+      "role": "lieutenant",
+      "occupation": "Head of Compliance, Calder Maritime Clearinghouse",
+      "speech_pattern": "Calm, intimate, cuts straight to Herman's quietest guilt; finishes his sentences.",
+      "flaw": "Convinced complicity is survivable if kept tidy.",
+      "hidden_motive": "Recruited Herman two years ago and planted her own badge on the MV Orla tonight to make Herman flush out Claire's tape and sink Dalgaard alone.",
+      "physical_note": "Tailored black wool coat dusted with snow, pale composure, steady eyes."
+    },
+    {
+      "id": "dalgaard",
+      "name": "Henrik Dalgaard",
+      "age": 62,
+      "role": "antagonist",
+      "occupation": "Chairman of the Calder Port Commission",
+      "speech_pattern": "Warm, civic-minded, slow cabinet-minister pauses; speaks like a cultivated Mephistopheles.",
+      "flaw": "Deep vanity about his civic monument—genuinely believes keeping the port solvent sanctifies drowning anyone in the margins.",
+      "hidden_motive": "Has already bought the morning's lead federal auditor; tonight's purge is purely to keep tomorrow's press conference spotless.",
+      "physical_note": "Silver-cropped hair, heavy dark cashmere overcoat, calm unhurried posture even in horizontal snow."
+    }
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "title": "Berth 14 & The Basement Registry",
+      "location": "Berth 14 Quay, MV Orla Deck, and Municipal Basement Morgue",
+      "time_window": "10:45 PM - 12:00 AM",
+      "accent_color": "Oxblood Red",
+      "accent_hex": "#7A1C1C",
+      "camera_grammar": "Locked 35mm wide shots of fog swallowing gantry cranes; tight macro inserts of cracked watch glass, wet ink, frost, and oxblood wax seals.",
+      "summary": "Summoned on a night that feels uncannily repeated, Herman inspects four frozen bodies off the drifting MV Orla, receives Maren's badge and a tugboat customs seal from a dying clerk his own age, and confronts grave age in Dr. Soren's basement morgue.",
+      "turning_point": "Dr. Soren slips: the men died of onshore ammonia from a port freezer, not sea cold, and the brass seal ties directly to the sunken tugboat Helga Herman erased two years ago.",
+      "cliffhanger": "Soren locks Herman inside the morgue from the outside as port security enters the alley; Nadia crackles over the radio that Maren's badge just swiped at Quay 4."
+    },
+    {
+      "level": 2,
+      "title": "The Viaduct & Diner 19",
+      "location": "Morgue Alley, Rail Viaduct, Freight Yard, and All-Night Diner 19",
+      "time_window": "12:05 AM - 1:25 AM",
+      "accent_color": "Sodium Amber",
+      "accent_hex": "#C87D20",
+      "camera_grammar": "Patient Melville-style tracking through wet gravel and idling boxcars; reflections across rain-streaked diner windows and amber highway pools.",
+      "summary": "Bruised escaping the morgue chute, Herman outlasts a slow pursuit across the freezing rail yard, remembers Katja's quiet warmth in his Kafkaesque building, and meets Nadia under sodium lamps at Diner 19.",
+      "turning_point": "Nadia reveals the MV Orla dredged up the sabotaged Helga hull plates—and places Herman's own falsified signature next to a photo of her drowned brother, refusing his fatalism.",
+      "cliffhanger": "Two Quay 4 trucks box in the diner lot; Herman absorbs a brutal hit, shatters a sodium lamp to cover Nadia's escape, takes a glass gash to his forearm, and lifts a Quay 4 freezer keycard."
+    },
+    {
+      "level": 3,
+      "title": "Quay 4 Cold Storage",
+      "location": "Quay 4 Industrial Fish-and-Freight Freezer Vaults (-18C)",
+      "time_window": "1:30 AM - 2:50 AM",
+      "accent_color": "Fluorescent Ice Cyan",
+      "accent_hex": "#7CC6D6",
+      "camera_grammar": "Claustrophobic 50mm corridors, frost-rimed glass partitions, hanging PVC curtains, heavy silver breath grain, crisp Jungerian focus on iron and frost.",
+      "summary": "Inside the literal sub-zero core of his Faustian bargain, Herman uncovers the salvaged Helga crates, finds Katja's missing canal-room brass tag logged as confiscated 'unclaimed ballast', and corners foreman Radek Novak.",
+      "turning_point": "Novak trades the wet carbon manifest and reveals Maren planted her badge on purpose to use Herman as the fuse against Claire Vance—and confirms Katja saw the Helga crates two years ago.",
+      "cliffhanger": "A remote ammonia purge drops the steel fire doors, sealing Novak inside choking vapor; Herman crawls out the brine drain soaked in freezing slush as Claire Vance's sedan departs for the Harborview Grand."
+    },
+    {
+      "level": 4,
+      "title": "The Harborview Grand",
+      "location": "Harborview Grand Service Lift, 11th-Floor Corridor, and Suite 1104",
+      "time_window": "2:55 AM - 4:10 AM",
+      "accent_color": "Tungsten Brass",
+      "accent_hex": "#B58D3D",
+      "camera_grammar": "Suffocating mid-century stillness on locked tripods, symmetrical hallways, cut-glass reflections, slow two-shots while snow piles against dark windows.",
+      "summary": "Bleeding inside salt-stiff wool, Herman ascends into warm bourgeois luxury to confront Claire Vance, hears the recording exposing how cheaply he was managed, and faces Maren Lind across a quiet table.",
+      "turning_point": "Claire's tape proves Dalgaard ordered the purge and Maren groomed Herman's morbid youth from day one; then Dalgaard calls to reveal he has already bought the federal auditor.",
+      "cliffhanger": "Power cuts across the 11th floor; a suppressed shot shatters the plate glass beside Claire; Maren seizes the drive and tells Herman the MV Orla is already being towed out to sink before 05:30—with Nadia locked below decks."
+    },
+    {
+      "level": 5,
+      "title": "The Breakwater & MV Orla",
+      "location": "Pilot Skiff, Listing Decks of MV Orla, Engine Shaft, and Bridge Wing",
+      "time_window": "4:15 AM - 5:35 AM",
+      "accent_color": "Distress Flare Orange",
+      "accent_hex": "#D94E1F",
+      "camera_grammar": "15-degree hull-tilted frames, horizontal snow slashing across burning magnesium flare light, brutal Mishima starkness ending on a completely still grey dawn wide shot.",
+      "summary": "Through horizontal winter snow, battered and bleeding but utterly unyielding, Herman boards the sinking MV Orla, frees Nadia from the flooded shaft room, and faces Henrik Dalgaard alone on the bridge wing.",
+      "turning_point": "Dalgaard offers polite Mephistophelian absolution—stay cold, let the ship sink, keep six thousand families fed—while Maren arrives holding the only dry copy of the manifest and recording.",
+      "cliffhanger": "As grey dawn opens at 5:35 AM, Herman makes the irrevocable final choice—bury the ledger and inherit grave age in silence, or broadcast every name including his own on Coast Guard Channel 16."
+    }
+  ]
+}

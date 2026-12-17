@@ -1,0 +1,57 @@
+{
+  "level": 5,
+  "page": 8,
+  "global_page": 52,
+  "location": "MV Orla — Burning Bridge Wing",
+  "time_of_night": "5:15 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Ernst Jünger crystalline combat stillness: with zero rage and brutal precision, Herman pivots his hip and drives Henrik Dalgaard cleanly down onto the iced steel grating. Stray magnesium embers smolder on the hem of Dalgaard's fine cashmere coat.",
+      "narration_box": "No hatred at all. Just removing an obstacle from the doorway.",
+      "dialogue": [],
+      "sfx_and_haptics": "Body hitting frozen steel grating / heavy dry thump",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Maren steps forward and calmly kicks the empty, smoking brass flare pistol under the rail; it tumbles silently into black harbor foam fifty feet below.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Brass pistol scraping steel and vanishing / faint ringing clatter",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Dalgaard lies propped against the tilted steel scupper, silver hair blown across his forehead, smiling faintly up at Herman with unbroken civic irony.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "Well done, Herman. Truly relentless. Now tell me—the federal auditor is already bought. Who exactly are you going to hand that little box to?"
+        }
+      ],
+      "sfx_and_haptics": "Sputtering magnesium flare hissing in snowmelt / harsh fading crackle",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "inset_strip",
+      "visual_direction": "Three austere frames locking cleanly together: the soaked Quay 4 master manifest, Claire's brass voice recorder, and the humming emergency VHF radio handset inside the wheelhouse tuned to Channel 16.",
+      "narration_box": "Not one bought auditor. Every ship, every cutter, every open ear on the water.",
+      "dialogue": [],
+      "sfx_and_haptics": "Three clicks aligning into open radio static / triple sharp pulse",
+      "interaction": {
+        "type": "reorder_panels",
+        "prompt": "Link the master manifest, Claire's recording, and the open VHF Channel 16 frequency.",
+        "outcome_flags": [
+          "channel_16_plan_locked"
+        ]
+      }
+    }
+  ]
+}

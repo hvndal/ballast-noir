@@ -1,0 +1,61 @@
+{
+  "level": 5,
+  "page": 9,
+  "global_page": 53,
+  "location": "MV Orla — Wheelhouse Radio Desk",
+  "time_of_night": "5:22 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Quiet tilted wheelhouse as the first thin pewter line of February dawn divides black water from heavy snow clouds. On the chart console, the emergency battery keeps the VHF marine radio glowing faint amber-orange on CHANNEL 16.",
+      "narration_box": "Channel Sixteen. International distress frequency. Recorded automatically by every Coast Guard log within forty miles.",
+      "dialogue": [],
+      "sfx_and_haptics": "Open marine VHF static breathing softly / hushed oceanic hiss",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Maren places Claire's brass voice recorder and the wet manifest squarely beside the black spiral-corded handset, looking steadily into Herman's eyes without begging.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Know what you're pressing, Herman. That tape burns Henrik. It burns me. And when the Helga ledger opens, your own signature goes down with us."
+        },
+        {
+          "speaker": "Maren",
+          "line": "Drop the box in the bilge, and we walk off before the cutter docks. Nobody ever knows."
+        }
+      ],
+      "sfx_and_haptics": "Recorder set quietly beside black handset / crisp metallic tap",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Extreme 50mm close-up of Herman's frost-scarred, bruised right hand hovering millimeters over the cold black rubber transmit bar of the VHF handset—the single irrevocable choice of the entire night.",
+      "narration_box": "Walk away clean and turn into Emil Soren by sixty—or break the cold once and pay the full price in daylight.",
+      "dialogue": [],
+      "sfx_and_haptics": "Heart beating slow and solid against cracked ribs / deep single pulse",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "FINAL CHOICE: Broadcast Claire's tape and confess Herman's own Helga signature on Channel 16—OR drop the recorder into the flooded hull and keep the silence.",
+        "outcome_flags": [
+          "final_choice_executed"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Static vertical portrait of Herman's unblinking 28-year-old face as dawn light touches his bruised cheekbone—neither saint nor cynic, simply finally awake.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "VHF transmit switch depressing cleanly / heavy irrevocable click",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "level": 3,
+  "page": 1,
+  "global_page": 23,
+  "location": "Quay 4 Receiving Airlock",
+  "time_of_night": "1:32 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm austere symmetrical wide shot inside Quay 4 Cold Storage. Hanging frosted PVC strip curtains bisect cavernous concrete aisles lit by dying fluorescent ice-cyan tubes. Clouds of white breath drift past stacked steel racks.",
+      "narration_box": "Minus eighteen degrees. The exact temperature of a clean contract. Every breath turns solid before it leaves your mouth.",
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy ammonia compressors cycling low / deep frosty drone",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman parts the stiff plastic strip curtains with his good shoulder, the stained handkerchief tied tight around his cut left forearm. Pale cyan glare catches frost along his collar.",
+      "narration_box": "Ammonia sharp behind the eyes—the same bite from the dead auditor's wool lapel.",
+      "dialogue": [],
+      "sfx_and_haptics": "Frozen plastic strips slapping softly shut / dry flexible clatter",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro shot of a slatted timber crate crusted in ice rime. Stenciled across the wet pine in faded ink: 'HULL REF: HELGA-09 — VAULT C DESTRUCT.'",
+      "narration_box": "They didn't even bother scraping off the name. Arrogance always leaves a neat inventory.",
+      "dialogue": [],
+      "sfx_and_haptics": "Frost flaking off wet pine under thumb / tiny brittle crunch",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Inspect the rime-crusted pallet stencils and intake timestamps to trace Vault C.",
+        "outcome_flags": [
+          "clue_helga_crates_located"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Long 50mm corridor frame stretching toward a heavy steel sliding door marked VAULT B / C. Overhead, one ice-cyan tube flickers in a slow, sick rhythm.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Dying fluorescent tube ticking in cold / sporadic crisp buzz",
+      "interaction": null
+    }
+  ]
+}

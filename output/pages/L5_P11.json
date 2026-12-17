@@ -1,0 +1,53 @@
+{
+  "level": 5,
+  "page": 11,
+  "global_page": 55,
+  "location": "Calder Breakwater — Dawn Over Still Water",
+  "time_of_night": "5:35 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Patient 35mm vertical shot inside the tilted wheelhouse window rimed with the final veil of morning frost—waiting to be cleared onto the new day.",
+      "narration_box": "Why we exist, how we endure—still no answer in the sky. Only the cold iron under my boots, and the fact I didn't quit.",
+      "dialogue": [],
+      "sfx_and_haptics": "Bare bruised palm wiping final frost from glass / long quiet sweep",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe the last frost from the glass to reveal full grey dawn over Calder.",
+        "outcome_flags": [
+          "story_complete",
+          "l5_complete"
+        ]
+      }
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Static wide frame of Herman standing coatless on the grounded bow wing of the MV Orla—bruised, shivering, narrow shoulders straight against flat grey winter dawn. In the middle distance, the Coast Guard cutter approaches smoothly across mirror-black water.",
+      "narration_box": "Twenty-eight. Empty pockets, broken ribs, prison winter waiting on the pier. Somehow I finally feel my own age.",
+      "dialogue": [],
+      "sfx_and_haptics": "Gentle harbor swells lapping grounded steel hull / calm rhythmic wash",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Low macro frame on the wet steel deck grating. The final spent distress flare lies half-submerged in a shallow puddle of snowmelt, its last tiny bead of orange ember hissing quietly into white ash.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Last orange ember hissing out in meltwater / delicate fading sizzle",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "splash",
+      "visual_direction": "Monumental, silent Janus Films 35mm black-and-white closing frame held wide and still: flat grey sky, motionless black estuary, frozen gantry cranes along Calder's shore, three gulls lifting silently off the breakwater, and one dying thread of pale orange smoke dissolving into clean winter air.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Distant harbor gulls and one low foghorn fading into silence / soft long dying hum",
+      "interaction": null
+    }
+  ]
+}

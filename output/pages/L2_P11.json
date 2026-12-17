@@ -1,0 +1,53 @@
+{
+  "level": 2,
+  "page": 11,
+  "global_page": 22,
+  "location": "Service Road Toward Quay 4",
+  "time_of_night": "1:23 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Quiet 35mm wide frame of the empty frozen service road. Under the last flickering sodium lamp, Herman sits for five seconds on a concrete bollard, wrapping a clean folded handkerchief tightly around his bleeding forearm.",
+      "narration_box": "Bruised ribs, cut arm, twenty-eight years of asking why. Turns out walking forward is the only answer that doesn't lie.",
+      "dialogue": [],
+      "sfx_and_haptics": "Cloth pulled tight with teeth / steady taut tug",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Towering brutalist concrete facade of QUAY 4 COLD STORAGE rising straight into heavy winter snow. Frost pours from high rooftop ammonia condensers like silent steam.",
+      "narration_box": "Where they walked Katja. Where they froze four men. The cold center of my own signature.",
+      "dialogue": [],
+      "sfx_and_haptics": "Massive industrial compressors throbbing behind concrete / deep sub-bass hum",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Herman's gloved thumb wiping fresh dark blood off the black magnetic stripe of the Quay 4 keycard before sliding it through the frosted steel turnstile reader.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Card swiping through frost-caked slot / crisp magnetic zip",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe fresh blood from the keycard stripe so the Quay 4 gate reader accepts it.",
+        "outcome_flags": [
+          "entered_quay4",
+          "l2_complete"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "splash",
+      "visual_direction": "Stark wide shot from inside the Quay 4 receiving bay as the heavy steel door unlatches. Warm sodium amber vanishes behind Herman; pale fluorescent ice-cyan light floods across his battered silhouette as he steps inside.",
+      "narration_box": "One twenty-five. Into the ice.",
+      "dialogue": [],
+      "sfx_and_haptics": "Electronic lock clicking open, cold air rushing out / sharp click then icy whoosh",
+      "interaction": null
+    }
+  ]
+}

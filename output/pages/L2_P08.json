@@ -1,0 +1,71 @@
+{
+  "level": 2,
+  "page": 8,
+  "global_page": 19,
+  "location": "Diner 19 — Kitchen Pass & Back Door",
+  "time_of_night": "12:59 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman carefully sets exact change plus two extra coins beside his untouched cup while Nadia scoops the folders into her satchel.",
+      "narration_box": "Even in an ambush, leave the tip. Manners are the last scaffold holding a man upright.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Seriously—coins?"
+        },
+        {
+          "speaker": "Herman",
+          "line": "She works nights too. Back door."
+        }
+      ],
+      "sfx_and_haptics": "Coins clinking gently onto Formica / light bright clatter",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Narrow steaming dish-pit passage behind the diner counter. Chrome racks, hanging ladles, one yellow bulb swaying faintly above a heavy green steel rear door.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Grease trap gurgling under steel sink / low hollow bubble",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Nadia presses a small blued-steel snub-nosed .38 revolver into Herman's palm. Herman swings the cylinder out with quiet, solemn steadiness: four tarnished brass cartridges sit inside.",
+      "narration_box": "Heavy iron in a clerk's hand. Four brass rounds—four final arguments.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "My brother's. Four in the wheel. Don't drop it."
+        }
+      ],
+      "sfx_and_haptics": "Revolver cylinder clicking cleanly back into frame / crisp metallic snap",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Check the snub-nosed .38 cylinder to verify the four live rounds.",
+        "outcome_flags": [
+          "acquired_revolver_4_rounds"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman pushes the rear crash-bar outward into freezing black air. Amber truck headlights sweep suddenly around the sheet-metal dumpster straight toward them.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Get to your hatchback. Don't wait for me."
+        }
+      ],
+      "sfx_and_haptics": "Steel crash-bar slamming open / sharp metallic clank",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "level": 5,
+  "page": 7,
+  "global_page": 51,
+  "location": "MV Orla — Bridge Wing",
+  "time_of_night": "5:08 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "The bridge wing weather door swings open behind Dalgaard. Maren Lind steps out into the snow clutching Claire's brass voice recorder in one hand and the soaked Quay 4 master manifest in the other.",
+      "narration_box": "She had Dalgaard's dry launch waiting forty feet below. She climbed up here anyway.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard",
+          "line": "Ah, Maren. Still hedging until the last chime."
+        },
+        {
+          "speaker": "Maren",
+          "line": "Not tonight, Henrik. Leave the boy alone."
+        }
+      ],
+      "sfx_and_haptics": "Steel door banging open against wind / sharp metallic clang",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "The MV Orla's steel keel suddenly slams hard onto the submerged granite stones of the outer breakwater—throwing the entire bridge wing sharply to twenty-five degrees.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Keel grinding massively onto granite reef / violent shuddering crash",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Stark high-contrast vertical frame as Dalgaard braces against the wing rail and swings the brass flare pistol smoothly toward Herman's chest in the lurching snow.",
+      "narration_box": "Don't step back. Step straight inside the arc.",
+      "dialogue": [],
+      "sfx_and_haptics": "Flare pistol roaring bright magnesium orange / blinding pop and scorching whoosh",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Step inside Dalgaard's wrist arc the exact second the hull slams the breakwater stones.",
+        "outcome_flags": [
+          "deflected_dalgaard_flare"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Herman drives his injured forearm cleanly upward beneath Dalgaard's wrist as the gun fires—a blinding comet of distress-flare orange tears sideways off the wet steel rail in a fountain of sparks across pure white snow.",
+      "narration_box": "Fire on snow. Clean as a blade.",
+      "dialogue": [],
+      "sfx_and_haptics": "Ricocheting magnesium flare showering sparks on steel / fierce crackling hiss",
+      "interaction": null
+    }
+  ]
+}

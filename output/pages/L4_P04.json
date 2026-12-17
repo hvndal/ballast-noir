@@ -1,0 +1,71 @@
+{
+  "level": 4,
+  "page": 4,
+  "global_page": 37,
+  "location": "Suite 1104 — Sitting Room",
+  "time_of_night": "3:20 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on a sleek, heavy brass-cased pocket digital recorder set cleanly on the glass tabletop beside the soaked manifest. A warm amber LED blinks PLAY.",
+      "narration_box": "Even her betrayal comes machined in brushed brass.",
+      "dialogue": [],
+      "sfx_and_haptics": "Tiny metal play button depressing / crisp precision click",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman and Claire sit completely still as Henrik Dalgaard's warm, unhurried grandfatherly voice fills the hushed hotel suite from the little speaker.",
+      "narration_box": "He sounds like a cabinet minister inaugurating a library while ordering four men frozen.",
+      "dialogue": [
+        {
+          "speaker": "Dalgaard (Recording)",
+          "line": "Flush Vault C before three, Claire. Put the four auditors back in Container 40-B. The port cannot afford an embarrassing morning."
+        }
+      ],
+      "sfx_and_haptics": "Warm tinny voice echoing in quiet suite / low resonant playback",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Scrub the brass recorder's timeline to inspect the timestamped clearance files.",
+        "outcome_flags": [
+          "clue_dalgaard_audio_tape"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Claire leans back effortlessly into the leather sofa, folding her fingers across her knees.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "Federal auditors take my testimony at 05:30 in exchange for full immunity. Dalgaard takes the prison winter. Clean constructive loss."
+        },
+        {
+          "speaker": "Herman",
+          "line": "Four men in a fish container aren't a constructive loss."
+        }
+      ],
+      "sfx_and_haptics": "Quiet radiator valve clicking in corner / delicate metallic tick",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Claire reaches forward and taps the skip button on the brass recorder—jumping back two full years in the file directory.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Claire",
+          "line": "Wait until you hear file two, Herman. You're in it."
+        }
+      ],
+      "sfx_and_haptics": "Two rapid electronic skip beeps / sharp twin tones",
+      "interaction": null
+    }
+  ]
+}

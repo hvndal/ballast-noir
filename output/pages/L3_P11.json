@@ -1,0 +1,54 @@
+{
+  "level": 3,
+  "page": 11,
+  "global_page": 33,
+  "location": "Quay 4 — Upper Loading Ramp",
+  "time_of_night": "2:49 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "High 35mm wide frame of the snow-drifted loading apron. Herman kneels shivering violently behind a concrete pillar, swallowing his final chalky painkiller with a scoop of clean snow.",
+      "narration_box": "Last pill gone. Body stiff as frozen rope. Good—nothing left to numb.",
+      "dialogue": [],
+      "sfx_and_haptics": "Teeth chattering softly against cold air / faint rapid tremors",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Above him on the raised ramp, a sleek grey German sedan glides smoothly past the security arm. Through the frosted rear window, Claire Vance (41) glances down and meets Herman's battered gaze for one completely expressionless second.",
+      "narration_box": "Not even surprise in her face. Just an actuary noticing a stubborn rounding error.",
+      "dialogue": [],
+      "sfx_and_haptics": "Quiet luxury sedan tires whispering over snow / smooth muffled glide",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of the soaked blue-carbon manifest corner in Herman's salt-whitened hand. The stamped address survives cleanly in frost: 'VERMEER & BELL — SUITE 1104, HARBORVIEW GRAND.'",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Wet ledger page snapping tight in wind / crisp damp flutter",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Confirm Claire Vance's Harborview Grand address on the soaked manifest.",
+        "outcome_flags": [
+          "target_harborview_grand",
+          "painkillers_0_remaining",
+          "l3_complete"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "splash",
+      "visual_direction": "Monumental 35mm silhouette frame. Below, Quay 4's pale ice-cyan floodlights vanish into blowing snow. High on the hill ahead stands the tiered mid-century silhouette of the Harborview Grand glowing warm brass. Herman checks his revolver's single remaining cartridge and begins climbing the iced hill road on foot.",
+      "narration_box": "One round left. Up the hill into the warm rooms.",
+      "dialogue": [],
+      "sfx_and_haptics": "Revolver cylinder snapping shut, steady boots climbing uphill / crisp click then resolute steps",
+      "interaction": null
+    }
+  ]
+}

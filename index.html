@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>BALLAST — Chapter 01: The Room &amp; The Stairs</title>
+  <style>
+    * { box-sizing: border-box; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #050505;
+      color: #EAE7DF;
+      font-family: Georgia, "Times New Roman", serif;
+      overflow: hidden;
+    }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    #shell {
+      width: 100vw;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #040404;
+      padding: 8px;
+    }
+    .top-bar {
+      width: min(100vw - 16px, 1140px);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 6px 4px 8px 4px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #8E8A82;
+    }
+    .top-title { color: #F0EDE6; font-weight: 600; }
+    .top-time { color: #B23232; }
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+    #pager-pill {
+      font-size: 10px;
+      letter-spacing: 2px;
+      padding: 3px 8px;
+      border: 1px solid #2D2C28;
+      color: #7E7A72;
+    }
+    @media (max-width: 640px) {
+      #pager-pill { display: none; }
+      .top-bar { font-size: 9.5px; letter-spacing: 1.4px; }
+    }
+    #viewport {
+      position: relative;
+      width: min(100vw - 16px, 1140px);
+      aspect-ratio: 16 / 9;
+      max-height: calc(100dvh - 82px);
+      background: #090909;
+      border: 1.5px solid #2A2926;
+      overflow: hidden;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.95);
+      touch-action: none;
+    }
+    #game {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Ink Comic Caption Box */
+    #caption {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      max-width: min(460px, 72%);
+      background: rgba(10, 10, 10, 0.92);
+      border: 1.5px solid #D9D5CC;
+      border-left: 4px solid #8A2222;
+      padding: 10px 14px;
+      font-size: 13.5px;
+      line-height: 1.44;
+      color: #F0EDE6;
+      z-index: 20;
+      box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.85);
+      transition: opacity 0.35s ease;
+    }
+    @media (max-width: 640px) {
+      #caption { top: 8px; left: 8px; padding: 7px 10px; font-size: 11.5px; max-width: 86%; }
+    }
+    #caption.hidden-cap { opacity: 0; pointer-events: none; }
+    .cap-tag {
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 9px;
+      letter-spacing: 2.2px;
+      color: #B43838;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    /* Visible On-Screen iOS Game Controls */
+    .controls-overlay {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 14px;
+      padding: 0 18px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      pointer-events: none;
+      z-index: 25;
+    }
+    @media (max-width: 640px) {
+      .controls-overlay { bottom: 8px; padding: 0 10px; }
+    }
+    .dpad-group {
+      display: flex;
+      gap: 10px;
+      pointer-events: auto;
+    }
+    .ctrl-btn {
+      width: 56px;
+      height: 52px;
+      background: rgba(10, 10, 10, 0.86);
+      border: 2px solid #D8D4CB;
+      color: #F2EFE8;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 #000;
+      transition: transform 0.08s ease, background 0.15s ease, border-color 0.15s ease;
+      touch-action: none;
+    }
+    @media (max-width: 640px) {
+      .ctrl-btn { width: 46px; height: 42px; font-size: 15px; }
+    }
+    .ctrl-btn:active, .ctrl-btn.pressed {
+      background: #7A1C1C;
+      border-color: #FFFFFF;
+      transform: translate(1px, 1px);
+    }
+    #action-btn {
+      pointer-events: auto;
+      min-width: 124px;
+      height: 52px;
+      padding: 0 18px;
+      background: rgba(10, 10, 10, 0.72);
+      border: 2px solid #4A4843;
+      color: #7E7A72;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 2.4px;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 3px 3px 0 #000;
+      cursor: default;
+      transition: all 0.2s ease;
+      touch-action: none;
+    }
+    @media (max-width: 640px) {
+      #action-btn { min-width: 102px; height: 42px; font-size: 11px; padding: 0 12px; }
+    }
+    #action-btn.ready {
+      background: rgba(122, 28, 28, 0.92);
+      border-color: #F4F1EA;
+      color: #FFFFFF;
+      cursor: pointer;
+    }
+    #action-btn.ready:active {
+      transform: translate(1px, 1px);
+      background: #9B2525;
+    }
+
+    /* Ink Graphic-Novel Close-Up Cut-In Panel */
+    #closeup-modal {
+      position: absolute;
+      inset: 0;
+      background: rgba(5, 5, 5, 0.8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 35;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+    #closeup-modal.open { opacity: 1; pointer-events: auto; }
+    .ink-card {
+      width: min(88%, 380px);
+      max-height: 92%;
+      background: #0B0B0B;
+      border: 2.5px solid #EAE6DD;
+      box-shadow: 10px 10px 0 rgba(0, 0, 0, 0.95);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .ink-card-art {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 4.2;
+      background: #121212;
+      overflow: hidden;
+    }
+    #mirror-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    #steam-layer { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; touch-action: none; }
+    #wipe-badge {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      text-align: center;
+      pointer-events: none;
+      transition: opacity 0.4s ease;
+    }
+    .wipe-pill {
+      display: inline-block;
+      background: rgba(0,0,0,0.86);
+      border: 1px solid #D8D4CB;
+      padding: 6px 12px;
+      font-size: 10px;
+      letter-spacing: 2.2px;
+      text-transform: uppercase;
+      color: #FFF;
+    }
+    .ink-card-foot {
+      padding: 12px 14px;
+      border-top: 2px solid #2A2926;
+      background: #0D0D0C;
+    }
+    .mirror-copy { font-size: 13px; line-height: 1.4; color: #E6E2D9; margin: 0 0 12px 0; }
+    .mirror-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .mirror-stat { font-size: 10px; letter-spacing: 1.8px; color: #7E7A72; text-transform: uppercase; }
+    .mini-btn {
+      border: 1.5px solid #3C3A35;
+      padding: 5px 11px;
+      background: transparent;
+      color: #DDD9D0;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 10px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .mini-btn:hover { border-color: #B23232; color: #FFF; }
+
+    /* Chapter Complete Screen */
+    #chapter-end {
+      position: absolute;
+      inset: 0;
+      background: #060606;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      z-index: 45;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.9s ease;
+    }
+    #chapter-end.show { opacity: 1; pointer-events: auto; }
+    .end-kicker { font-size: 10px; letter-spacing: 4px; color: #A83232; text-transform: uppercase; margin-bottom: 12px; }
+    .end-title { font-size: 42px; font-weight: 700; letter-spacing: 14px; color: #FFF; margin-bottom: 14px; padding-left: 14px; }
+    .end-rule { width: 48px; height: 2px; background: #8A2222; margin-bottom: 18px; }
+    .end-copy { max-width: 440px; font-size: 14px; color: #CFCBC2; line-height: 1.6; margin: 0 0 22px 0; }
+    .end-copy strong { color: #FFF; font-weight: 400; }
+    .end-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  </style>
+</head>
+<body>
+  <div id="shell">
+    <div class="top-bar">
+      <div><span class="top-title">BALLAST</span> &nbsp;&middot;&nbsp; CHAPTER 01: THE ROOM &amp; THE STAIRS &nbsp;&middot;&nbsp; <span class="top-time">10:45 PM</span></div>
+      <div class="top-actions">
+        <span id="pager-pill">PAGER: QUIET</span>
+        <button id="sound-btn" class="mini-btn">Sound: Off</button>
+        <button id="restart-btn" class="mini-btn">Restart</button>
+      </div>
+    </div>
+
+    <div id="viewport">
+      <canvas id="game"></canvas>
+
+      <div id="caption">
+        <div id="cap-tag" class="cap-tag">10:45 PM &middot; ROOM 4A</div>
+        <div id="cap-text">Radiator knocked twice. Still wearing yesterday's trousers. Walk the room or check the door.</div>
+      </div>
+
+      <div class="controls-overlay">
+        <div class="dpad-group">
+          <button id="btn-left" class="ctrl-btn" aria-label="Walk Left">&#9664;</button>
+          <button id="btn-right" class="ctrl-btn" aria-label="Walk Right">&#9654;</button>
+        </div>
+        <button id="action-btn" disabled>&mdash;</button>
+      </div>
+
+      <div id="closeup-modal">
+        <div class="ink-card">
+          <div class="ink-card-art">
+            <img id="mirror-img" src="./assets/ch1_mirror_ink.jpg" alt="Ink mirror close-up" />
+            <canvas id="steam-layer"></canvas>
+            <div id="wipe-badge">
+              <span class="sans wipe-pill">Drag Glass to Wipe Steam</span>
+            </div>
+          </div>
+          <div class="ink-card-foot">
+            <div class="cap-tag">INK PANEL &middot; SINK MIRROR</div>
+            <p id="mirror-cap" class="mirror-copy">Cold tap water. Steam clears slow.</p>
+            <div class="mirror-row">
+              <span class="sans mirror-stat" id="mirror-status">WIPE GLASS</span>
+              <button id="close-mirror-btn" class="mini-btn">Back to Room</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="chapter-end">
+        <div class="sans end-kicker">CHAPTER 01 COMPLETE</div>
+        <div class="sans end-title">BALLAST</div>
+        <div class="end-rule"></div>
+        <p class="end-copy">
+          On the wet curb in fog, a thin black dog lowers its ribs and coughs once. Same cough as three winters ago. Next: <strong>Chapter 02 &mdash; Berth 14 &amp; The Ambulance.</strong>
+        </p>
+        <div class="end-actions">
+          <button id="replay-btn" class="mini-btn" style="border-color:#8A2222; color:#FFF; padding:8px 18px;">Play Chapter 01 Again</button>
+          <a href="./output/BALLAST_NOVEL.pdf" target="_blank" class="mini-btn" style="padding:8px 18px;">Read 58-Page Novel (PDF)</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const canvas = document.getElementById('game');
+    const ctx = canvas.getContext('2d');
+    const VW = 1280, VH = 720;
+    canvas.width = VW;
+    canvas.height = VH;
+
+    const stageImg = new Image();
+    stageImg.src = './assets/ch1_room_stage_clean.jpg';
+
+    const spriteFrames = [0, 1, 2, 3].map(i => {
+      const im = new Image();
+      im.src = `./assets/herman_f${i}.png`;
+      return im;
+    });
+    const WALK_SEQ = [1, 2, 3, 2];
+
+    const WORLD_W = 1920;
+    const STAGE_H = VH;
+    const FLOOR_Y = 660;
+    const HERMAN_H = 305;
+    const DOOR_WALL_X = 975;
+
+    const herman = {
+      x: 345,
+      vx: 0,
+      facing: 1,
+      speed: 175,
+      animTimer: 0,
+      animIdx: 0,
+      idleTimer: 0,
+      lingerTriggered: new Set(),
+    };
+
+    let cameraX = 0;
+    let modalOpen = false;
+    let phoneRang = false;
+    let pagerBuzzed = false;
+    let mirrorCleared = false;
+    let checked = new Set();
+    let ended = false;
+
+    const beats = [
+      { id: 'radiator', x: 505, y: 520, verb: 'LOOK', tag: 'RADIATOR · ROOM 4A', text: 'Two knocks in the iron pipe. Heat never reaches the glass—just fogs the bottom pane.' },
+      { id: 'mirror',   x: 685, y: 440, verb: 'TOUCH', tag: 'SINK MIRROR', text: 'Wipe the condensation off the wall glass.' },
+      { id: 'notice',   x: 780, y: 525, verb: 'LOOK', tag: 'BEDSIDE TABLE · RED NOTICE', text: 'Fourteen days past due under a chipped saucer. Herman squares the corner parallel with the table edge.' },
+      { id: 'phone',    x: 1352, y: 430, verb: 'LOOK', tag: 'STAIRWELL TELEPHONE', text: 'Receiver feels cold. Dead line. Two rings and nothing—same cadence as two winters ago.' },
+      { id: 'door',     x: 1690, y: 470, verb: 'OPEN', tag: 'STREET DOOR · 10:45 PM', text: 'Step past the propped brick into February snow.' }
+    ];
+
+    const doorSnow = Array.from({ length: 70 }, () => ({
+      x: 1520 + Math.random() * 400,
+      y: 220 + Math.random() * 440,
+      r: 1 + Math.random() * 1.8,
+      vx: -95 - Math.random() * 85,
+      vy: 38 + Math.random() * 45,
+      a: 0.35 + Math.random() * 0.5
+    }));
+
+    const grainBuf = document.createElement('canvas');
+    grainBuf.width = 256;
+    grainBuf.height = 144;
+    const gctx = grainBuf.getContext('2d');
+    let lastGrain = 0;
+
+    function updateGrain(ts) {
+      if (ts - lastGrain < 45) return;
+      lastGrain = ts;
+      const img = gctx.createImageData(grainBuf.width, grainBuf.height);
+      const d = img.data;
+      for (let i = 0; i < d.length; i += 4) {
+        const v = (Math.random() * 255) | 0;
+        d[i] = d[i+1] = d[i+2] = v;
+        d[i+3] = v > 160 ? 22 : 8;
+      }
+      gctx.putImageData(img, 0, 0);
+    }
+
+    let audioCtx = null;
+    let soundOn = false;
+
+    function ensureAudio() {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        audioCtx = new AC();
+      }
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    }
+
+    function playStep(isConcrete) {
+      if (!soundOn) return;
+      ensureAudio();
+      const buf = audioCtx.createBuffer(1, Math.floor(audioCtx.sampleRate * 0.06), audioCtx.sampleRate);
+      const d = buf.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (d.length * 0.25));
+      const src = audioCtx.createBufferSource();
+      src.buffer = buf;
+      const filt = audioCtx.createBiquadFilter();
+      filt.type = 'bandpass';
+      filt.frequency.value = isConcrete ? 1100 : 480;
+      const g = audioCtx.createGain();
+      g.gain.value = 0.08;
+      src.connect(filt).connect(g).connect(audioCtx.destination);
+      src.start();
+    }
+
+    function playRadiator() {
+      if (!soundOn) return;
+      ensureAudio();
+      [0, 0.26].forEach(off => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(160, audioCtx.currentTime + off);
+        osc.frequency.exponentialRampToValueAtTime(55, audioCtx.currentTime + off + 0.14);
+        g.gain.setValueAtTime(0.16, audioCtx.currentTime + off);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + off + 0.16);
+        osc.connect(g).connect(audioCtx.destination);
+        osc.start(audioCtx.currentTime + off);
+        osc.stop(audioCtx.currentTime + off + 0.17);
+      });
+    }
+
+    function playTwoRings() {
+      if (!soundOn) return;
+      ensureAudio();
+      [0, 0.95].forEach(start => {
+        for (let i = 0; i < 7; i++) {
+          const t = audioCtx.currentTime + start + i * 0.052;
+          const osc = audioCtx.createOscillator();
+          const g = audioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(i % 2 === 0 ? 1240 : 1480, t);
+          g.gain.setValueAtTime(0.055, t);
+          g.gain.exponentialRampToValueAtTime(0.001, t + 0.045);
+          osc.connect(g).connect(audioCtx.destination);
+          osc.start(t);
+          osc.stop(t + 0.048);
+        }
+      });
+    }
+
+    function playPagerBuzz() {
+      if (!soundOn) return;
+      ensureAudio();
+      [0, 0.22].forEach(off => {
+        const osc = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        osc.type = 'sawtooth';
+        osc.frequency.value = 115;
+        g.gain.setValueAtTime(0.05, audioCtx.currentTime + off);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + off + 0.14);
+        osc.connect(g).connect(audioCtx.destination);
+        osc.start(audioCtx.currentTime + off);
+        osc.stop(audioCtx.currentTime + off + 0.15);
+      });
+    }
+
+    const capBox = document.getElementById('caption');
+    const capTag = document.getElementById('cap-tag');
+    const capText = document.getElementById('cap-text');
+    const actionBtn = document.getElementById('action-btn');
+    const pagerPill = document.getElementById('pager-pill');
+
+    function showCaption(tag, text) {
+      capTag.textContent = tag;
+      capText.textContent = text;
+      capBox.classList.remove('hidden-cap');
+    }
+
+    function triggerPager() {
+      if (pagerBuzzed) return;
+      pagerBuzzed = true;
+      playPagerBuzz();
+      pagerPill.textContent = 'PAGER: BERTH 14';
+      pagerPill.style.borderColor = '#8A2222';
+      pagerPill.style.color = '#E55353';
+    }
+
+    const input = { left: false, right: false };
+    const btnLeft = document.getElementById('btn-left');
+    const btnRight = document.getElementById('btn-right');
+
+    function bindHold(el, key) {
+      const on = (e) => { e.preventDefault(); input[key] = true; el.classList.add('pressed'); };
+      const off = () => { input[key] = false; el.classList.remove('pressed'); };
+      el.addEventListener('pointerdown', on);
+      el.addEventListener('pointerup', off);
+      el.addEventListener('pointerleave', off);
+      el.addEventListener('pointercancel', off);
+    }
+    bindHold(btnLeft, 'left');
+    bindHold(btnRight, 'right');
+
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') { input.left = true; btnLeft.classList.add('pressed'); }
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') { input.right = true; btnRight.classList.add('pressed'); }
+      if (e.key === 'e' || e.key === 'E' || e.key === ' ') {
+        e.preventDefault();
+        if (modalOpen) closeMirror();
+        else doInteract();
+      }
+      if (e.key === 'Escape' && modalOpen) closeMirror();
+    });
+    window.addEventListener('keyup', (e) => {
+      if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') { input.left = false; btnLeft.classList.remove('pressed'); }
+      if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') { input.right = false; btnRight.classList.remove('pressed'); }
+    });
+
+    function getNearbyBeat() {
+      let best = null, bestD = 88;
+      for (const b of beats) {
+        const d = Math.abs(herman.x - b.x);
+        if (d < bestD) { bestD = d; best = b; }
+      }
+      return best;
+    }
+
+    function doInteract() {
+      if (modalOpen || ended) return;
+      const b = getNearbyBeat();
+      if (!b) return;
+      checked.add(b.id);
+
+      if (b.id === 'radiator') {
+        playRadiator();
+        showCaption(b.tag, b.text);
+      } else if (b.id === 'notice') {
+        showCaption(b.tag, b.text);
+      } else if (b.id === 'mirror') {
+        openMirror();
+      } else if (b.id === 'phone') {
+        showCaption(b.tag, b.text);
+        triggerPager();
+      } else if (b.id === 'door') {
+        if (!pagerBuzzed && checked.size < 2) {
+          showCaption('STREET DOOR', 'Too early. Check the mirror or the stairwell phone before stepping into the snow.');
+        } else {
+          ended = true;
+          document.getElementById('chapter-end').classList.add('show');
+        }
+      }
+    }
+
+    actionBtn.addEventListener('click', doInteract);
+
+    const modal = document.getElementById('closeup-modal');
+    const steamCanvas = document.getElementById('steam-layer');
+    const sctx = steamCanvas.getContext('2d');
+    const wipeBadge = document.getElementById('wipe-badge');
+    const mirrorCap = document.getElementById('mirror-cap');
+    const mirrorStatus = document.getElementById('mirror-status');
+    let wiping = false;
+    let wipeCount = 0;
+
+    function initSteam() {
+      const r = steamCanvas.parentElement.getBoundingClientRect();
+      steamCanvas.width = Math.max(260, Math.floor(r.width));
+      steamCanvas.height = Math.max(280, Math.floor(r.height));
+      if (mirrorCleared) {
+        sctx.clearRect(0, 0, steamCanvas.width, steamCanvas.height);
+        wipeBadge.style.opacity = '0';
+        return;
+      }
+      sctx.globalCompositeOperation = 'source-over';
+      sctx.fillStyle = 'rgba(220, 218, 212, 0.91)';
+      sctx.fillRect(0, 0, steamCanvas.width, steamCanvas.height);
+      for (let i = 0; i < 180; i++) {
+        sctx.fillStyle = 'rgba(248, 248, 244, 0.28)';
+        sctx.beginPath();
+        sctx.arc(Math.random() * steamCanvas.width, Math.random() * steamCanvas.height, Math.random() * 3 + 0.8, 0, Math.PI * 2);
+        sctx.fill();
+      }
+      wipeCount = 0;
+      wipeBadge.style.opacity = '1';
+      mirrorStatus.textContent = 'WIPE GLASS';
+      mirrorCap.textContent = 'Cold tap water. Steam clears slow.';
+    }
+
+    function openMirror() {
+      modalOpen = true;
+      input.left = input.right = false;
+      modal.classList.add('open');
+      setTimeout(initSteam, 30);
+    }
+
+    function closeMirror() {
+      modal.classList.remove('open');
+      modalOpen = false;
+    }
+
+    function wipeAt(cx, cy) {
+      const r = steamCanvas.getBoundingClientRect();
+      const x = (cx - r.left) * (steamCanvas.width / r.width);
+      const y = (cy - r.top) * (steamCanvas.height / r.height);
+      sctx.globalCompositeOperation = 'destination-out';
+      const g = sctx.createRadialGradient(x, y, 4, x, y, 36);
+      g.addColorStop(0, 'rgba(0,0,0,0.92)');
+      g.addColorStop(1, 'rgba(0,0,0,0)');
+      sctx.fillStyle = g;
+      sctx.beginPath();
+      sctx.arc(x, y, 36, 0, Math.PI * 2);
+      sctx.fill();
+      wipeCount++;
+      wipeBadge.style.opacity = '0';
+      if (wipeCount > 22 && !mirrorCleared) {
+        mirrorCleared = true;
+        mirrorStatus.textContent = '10:45 PM · PAGER ACTIVE';
+        mirrorCap.textContent = 'Collar straight. Watch cracked at 10:45. Red light blinks once at the belt: Berth 14.';
+        triggerPager();
+      }
+    }
+
+    steamCanvas.addEventListener('pointerdown', (e) => { wiping = true; wipeAt(e.clientX, e.clientY); });
+    window.addEventListener('pointerup', () => { wiping = false; });
+    steamCanvas.addEventListener('pointermove', (e) => { if (wiping) wipeAt(e.clientX, e.clientY); });
+    document.getElementById('close-mirror-btn').addEventListener('click', closeMirror);
+
+    let lastTs = performance.now();
+
+    function update(dt, ts) {
+      let dir = 0;
+      if (!modalOpen && !ended) {
+        if (input.left) dir -= 1;
+        if (input.right) dir += 1;
+      }
+
+      if (dir !== 0) {
+        herman.facing = dir;
+        herman.vx += (dir * herman.speed - herman.vx) * Math.min(1, dt * 10);
+        herman.idleTimer = 0;
+      } else {
+        herman.vx *= Math.max(0, 1 - dt * 12);
+        if (Math.abs(herman.vx) < 3) herman.vx = 0;
+        if (!modalOpen && !ended) herman.idleTimer += dt;
+      }
+
+      herman.x = Math.max(195, Math.min(WORLD_W - 185, herman.x + herman.vx * dt));
+
+      if (Math.abs(herman.vx) > 18) {
+        herman.animTimer += dt * (Math.abs(herman.vx) / herman.speed) * 6.5;
+        if (herman.animTimer >= 1) {
+          herman.animTimer -= 1;
+          herman.animIdx = (herman.animIdx + 1) % WALK_SEQ.length;
+          if (herman.animIdx === 0 || herman.animIdx === 2) {
+            playStep(herman.x > DOOR_WALL_X);
+          }
+        }
+      } else {
+        herman.animIdx = 0;
+        herman.animTimer = 0;
+      }
+
+      if (!phoneRang && herman.x > 1130) {
+        phoneRang = true;
+        playTwoRings();
+        showCaption('STAIRWELL LANDING', 'The wall telephone rings twice cleanly—and cuts dead before your hand moves.');
+      }
+
+      if (herman.idleTimer > 3.2 && !modalOpen && !ended) {
+        const zone = herman.x < DOOR_WALL_X ? 'room_linger' : 'hall_linger';
+        if (!herman.lingerTriggered.has(zone)) {
+          herman.lingerTriggered.add(zone);
+          if (zone === 'room_linger') {
+            showCaption('QUIET', 'Stand still long enough and the walls sound like an office waiting to call your name.');
+          } else {
+            showCaption('QUIET', 'Bare bulb humming over wet stairs. Nobody locks the street door anymore.');
+          }
+        }
+      }
+
+      const targetCam = Math.max(0, Math.min(WORLD_W - VW, herman.x - VW * 0.48));
+      cameraX += (targetCam - cameraX) * Math.min(1, dt * 5.2);
+
+      const near = getNearbyBeat();
+      if (near && !modalOpen && !ended) {
+        actionBtn.disabled = false;
+        actionBtn.classList.add('ready');
+        actionBtn.textContent = `${near.verb}  [E]`;
+      } else {
+        actionBtn.disabled = true;
+        actionBtn.classList.remove('ready');
+        actionBtn.textContent = '—';
+      }
+
+      for (const f of doorSnow) {
+        f.x += f.vx * dt;
+        f.y += f.vy * dt;
+        if (f.x < 1420 || f.y > FLOOR_Y + 20) {
+          f.x = 1780 + Math.random() * 140;
+          f.y = 220 + Math.random() * 340;
+        }
+      }
+
+      updateGrain(ts);
+    }
+
+    function render(ts) {
+      ctx.clearRect(0, 0, VW, VH);
+
+      if (stageImg.complete) {
+        ctx.drawImage(stageImg, -cameraX, 0, WORLD_W, STAGE_H);
+      }
+
+      const bulbX = 1338 - cameraX;
+      const bulbFlicker = 0.85 + 0.15 * Math.sin(ts * 0.017) * Math.cos(ts * 0.005);
+      const bg = ctx.createRadialGradient(bulbX, 238, 4, bulbX, 238, 175);
+      bg.addColorStop(0, `rgba(255, 252, 240, ${0.22 * bulbFlicker})`);
+      bg.addColorStop(1, 'rgba(255, 252, 240, 0)');
+      ctx.fillStyle = bg;
+      ctx.beginPath();
+      ctx.arc(bulbX, 238, 175, 0, Math.PI * 2);
+      ctx.fill();
+
+      const near = getNearbyBeat();
+      for (const b of beats) {
+        const sx = b.x - cameraX;
+        if (sx < -40 || sx > VW + 40) continue;
+        const isNear = near && near.id === b.id;
+        const done = checked.has(b.id);
+        const bob = Math.sin(ts * 0.004 + b.x) * 2.5;
+        ctx.save();
+        ctx.translate(sx, b.y - 30 + bob);
+        ctx.rotate(Math.PI / 4);
+        ctx.fillStyle = isNear ? '#8A2222' : 'rgba(8,8,8,0.75)';
+        ctx.strokeStyle = isNear ? '#FFFFFF' : (done ? 'rgba(175,170,162,0.45)' : '#B83434');
+        ctx.lineWidth = isNear ? 2.2 : 1.4;
+        const sz = isNear ? 8.5 : 6;
+        ctx.fillRect(-sz, -sz, sz * 2, sz * 2);
+        ctx.strokeRect(-sz, -sz, sz * 2, sz * 2);
+        ctx.restore();
+      }
+
+      const frameIndex = Math.abs(herman.vx) > 18 ? WALK_SEQ[herman.animIdx] : 0;
+      const spr = spriteFrames[frameIndex];
+      const hx = herman.x - cameraX;
+
+      const sg = ctx.createRadialGradient(hx, FLOOR_Y - 2, 4, hx, FLOOR_Y - 2, 44);
+      sg.addColorStop(0, 'rgba(0, 0, 0, 0.72)');
+      sg.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      ctx.fillStyle = sg;
+      ctx.beginPath();
+      ctx.ellipse(hx, FLOOR_Y - 2, 44, 10, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (spr && spr.complete && spr.naturalWidth > 0) {
+        const drawH = HERMAN_H;
+        const drawW = (spr.naturalWidth / spr.naturalHeight) * drawH;
+        ctx.save();
+        ctx.translate(hx, FLOOR_Y);
+        ctx.scale(herman.facing, 1);
+        ctx.drawImage(spr, -drawW / 2, -drawH, drawW, drawH);
+        ctx.restore();
+      }
+
+      const wallScreenX = DOOR_WALL_X - cameraX;
+      ctx.fillStyle = '#070707';
+      ctx.fillRect(wallScreenX - 18, 0, 36, VH);
+
+      for (const f of doorSnow) {
+        const sx = f.x - cameraX;
+        if (sx < wallScreenX + 20 || sx > VW) continue;
+        ctx.fillStyle = `rgba(244, 242, 236, ${f.a})`;
+        ctx.beginPath();
+        ctx.arc(sx, f.y, f.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      const vig = ctx.createRadialGradient(VW / 2, VH / 2, VW * 0.28, VW / 2, VH / 2, VW * 0.68);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(1, 'rgba(0,0,0,0.56)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, VW, VH);
+
+      ctx.save();
+      ctx.globalCompositeOperation = 'screen';
+      ctx.drawImage(grainBuf, 0, 0, VW, VH);
+      ctx.restore();
+    }
+
+    function loop(ts) {
+      const dt = Math.min(0.05, (ts - lastTs) / 1000);
+      lastTs = ts;
+      update(dt, ts);
+      render(ts);
+      requestAnimationFrame(loop);
+    }
+    requestAnimationFrame(loop);
+
+    document.getElementById('sound-btn').addEventListener('click', (e) => {
+      ensureAudio();
+      soundOn = !soundOn;
+      e.target.textContent = soundOn ? 'Sound: On' : 'Sound: Off';
+      if (soundOn) playRadiator();
+    });
+
+    function restart() {
+      herman.x = 345;
+      herman.vx = 0;
+      herman.facing = 1;
+      herman.idleTimer = 0;
+      herman.lingerTriggered.clear();
+      cameraX = 0;
+      phoneRang = false;
+      pagerBuzzed = false;
+      mirrorCleared = false;
+      ended = false;
+      checked.clear();
+      modal.classList.remove('open');
+      modalOpen = false;
+      document.getElementById('chapter-end').classList.remove('show');
+      pagerPill.textContent = 'PAGER: QUIET';
+      pagerPill.style.borderColor = '#2D2C28';
+      pagerPill.style.color = '#7E7A72';
+      showCaption('10:45 PM · ROOM 4A', "Radiator knocked twice. Still wearing yesterday's trousers. Walk the room or check the door.");
+    }
+    document.getElementById('restart-btn').addEventListener('click', restart);
+    document.getElementById('replay-btn').addEventListener('click', restart);
+  </script>
+</body>
+</html>

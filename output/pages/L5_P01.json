@@ -1,0 +1,57 @@
+{
+  "level": 5,
+  "page": 1,
+  "global_page": 45,
+  "location": "Calder Outer Harbor — Pilot Skiff",
+  "time_of_night": "4:18 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm low water-level frame inside heavy horizontal snow. Black winter swells slam against the wooden bow of the pilot skiff; Herman sits braced at the tiller with raw, frost-white knuckles while Maren crouches forward shielding the brass recorder beneath her coat.",
+      "narration_box": "Salt spray freezes straight into my eyelashes. Every pulse in the storm feels older than my birth—the call finally answering itself.",
+      "dialogue": [],
+      "sfx_and_haptics": "Freezing swells hammering wooden bow / deep jarring hull slams",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Monumental high-contrast vertical reveal out of whiteout snow: the rust-streaked black hull of the MV Orla looms twenty feet overhead, listing fifteen degrees to port as sea water pours over her low scuppers.",
+      "narration_box": "Fifteen degrees to port and still dropping. Steel sinking back into what made it.",
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Kill the throttle on the next crest! Rail's dipping low!"
+        }
+      ],
+      "sfx_and_haptics": "Massive steel hull groaning against swells / cavernous metallic moan",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up on Herman's bleeding forearm whipping a rusted three-prong iron boarding grapnel upward through snow grain toward the ship's wet steel scupper rail, lit faintly by a burning flare on deck.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Iron hook clanging and biting steel rail / sharp metallic catch then taut pull",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Toss the iron boarding grapnel onto the Orla's scupper rail at the exact crest of the swell.",
+        "outcome_flags": [
+          "boarded_mv_orla"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "The rope snaps rigid as the skiff drops into a trough; Herman hauls himself upward hand-over-hand over icy gunwale steel without pausing to catch breath.",
+      "narration_box": "Cracked ribs, frozen fingers—keep climbing anyway.",
+      "dialogue": [],
+      "sfx_and_haptics": "Wet hemp rope straining against gloves / taut coarse pull",
+      "interaction": null
+    }
+  ]
+}

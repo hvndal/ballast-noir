@@ -1,0 +1,73 @@
+{
+  "level": 3,
+  "page": 6,
+  "global_page": 28,
+  "location": "Quay 4 — Sub-Zero Tally Office",
+  "time_of_night": "2:12 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up on Novak's frost-chapped jaw. His polite smirk evaporates completely as he stares at the brass tag '4B.'",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Christ... you kept looking for the canal girl?"
+        }
+      ],
+      "sfx_and_haptics": "Styrofoam cup crinkling slightly in Novak's grip / dry quiet squeak",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman doesn't raise his voice by half a decibel, yet his stillness fills the tiny glass room. His thumb settles cleanly onto the revolver hammer.",
+      "narration_box": "She came down to the docks looking for me in snow because I missed supper. And I was upstairs signing Dalgaard's paper.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "She wandered past the Berth Zero gate two winters ago asking for you. Saw our crew torching the Helga bulkhead. Dalgaard's men put her on an outbound scrap barge that night. Never logged her."
+        }
+      ],
+      "sfx_and_haptics": "Hammer cocking one slow notch / crisp unyielding click",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Novak raises both frost-red palms slowly above his bait cooler, nudging a damp, blue-ink carbon master ledger across the steel desk toward Herman.",
+      "narration_box": "No fury left—only crystalline clarity. Every detail sharp as winter glass.",
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "Take the whole master manifest, Herman. Every scuttled hull, every insurance payout. Don't die over a ghost when they're shutting Quay Four at dawn anyway."
+        }
+      ],
+      "sfx_and_haptics": "Heavy ledger sliding across metal / steady dry scrape",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Demand the name of the outbound barge that took Katja, or press Novak on Maren Lind's visit tonight.",
+        "outcome_flags": [
+          "clue_katja_barge_truth",
+          "clue_master_manifest"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Novak's eyes sliding sideways with bitter amusement as he watches Herman tuck the manifest inside his coat.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Novak",
+          "line": "You really still think Maren lost her badge on that ship, don't you?"
+        }
+      ],
+      "sfx_and_haptics": "Distant valve relay clunking somewhere beneath the floor / low metallic thud",
+      "interaction": null
+    }
+  ]
+}

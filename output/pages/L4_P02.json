@@ -1,0 +1,58 @@
+{
+  "level": 4,
+  "page": 2,
+  "global_page": 35,
+  "location": "Harborview Grand — 11th-Floor Corridor",
+  "time_of_night": "3:05 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Deep symmetrical Kafkaesque hotel hallway shot on a 35mm lens. Identical mahogany doors recede under rows of warm tungsten brass sconces; thick geometric carpet swallows every footstep.",
+      "narration_box": "A corridor built out of velvet instead of plaster—still the same endless trial without a judge.",
+      "dialogue": [],
+      "sfx_and_haptics": "Damp boots muffled by deep wool pile / soft deadened steps",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Side-table brass house telephone beside a tall mirror. As Herman passes, the handset vibrates inside its cradle—ringing twice cleanly, then dying into absolute quiet.",
+      "narration_box": "Two rings and dead. Exact same interval as my stairwell at 10:45. This night has ballooned before.",
+      "dialogue": [],
+      "sfx_and_haptics": "Two quiet muffled telephone rings then silence / twin eerie pulses",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman stops before heavy oak door 1104. The door sits unlatched by half an inch, spilling a vertical razor blade of warm tungsten brass light across the hallway runner.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Faint clink of ice water inside room / delicate glassy chime",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Inspect the unforced brass latch of Suite 1104 and listen at the gap.",
+        "outcome_flags": [
+          "suite_1104_left_open_deliberately",
+          "deja_vu_hotel_phone"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman pushes the oak door gently inward without drawing the revolver, stepping politely across the threshold.",
+      "narration_box": "An open door in a rich man's hotel is never an oversight. Walk in anyway.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Excuse me, Ms. Vance."
+        }
+      ],
+      "sfx_and_haptics": "Heavy oak door swinging silently on oiled hinges / quiet smooth sweep",
+      "interaction": null
+    }
+  ]
+}

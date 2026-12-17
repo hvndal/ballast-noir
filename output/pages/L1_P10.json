@@ -1,0 +1,63 @@
+{
+  "level": 1,
+  "page": 10,
+  "global_page": 10,
+  "location": "Municipal Basement Morgue — Linen Chute",
+  "time_of_night": "11:53 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Dark morgue bay. Two tall men in identical black harbor coats step calmly through the alley door, flashlight beams slicing white cones through the shadows. Behind the steel autoclave, Herman pries at a rusted wall hatch.",
+      "narration_box": "No shouting. Professionals never shout; they just clear the table.",
+      "dialogue": [
+        {
+          "speaker": "Cleaner",
+          "line": "Check the back sink. Soren said he stayed inside."
+        }
+      ],
+      "sfx_and_haptics": "Rusted hinge snapping sharp in quiet tile / sudden metallic crack",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Claustrophobic vertical frame inside the narrow brick linen-and-coal chute. Herman wedges his narrow shoulders upward, scraping frost and soot across his cheek as a flashlight beam cuts below his boots.",
+      "narration_box": "Narrow shoulders have one use: fitting through gaps built for laundry and coal.",
+      "dialogue": [],
+      "sfx_and_haptics": "Wool scraping rough mortar / gritty strained pull",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Low-angle action close-up. A black leather glove seizes Herman's damp coat hem from below; beside Herman's left boot sits a wheeled steel instrument tray.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Cleaner",
+          "line": "Got him—"
+        }
+      ],
+      "sfx_and_haptics": "Boot heel slamming stainless tray into shin / sharp clang and impact",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Time Herman's downward kick onto the rolling steel tray to break the cleaner's grip.",
+        "outcome_flags": [
+          "escaped_morgue_cleaners",
+          "injury_bruised_ribs"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "The cleaner doubles over in a scatter of steel forceps; Herman drives his ribs hard against the upper iron louver, bursting outward into swirling black snow.",
+      "narration_box": "Ribs cracked against iron. Good. Pain keeps the fog out of my head.",
+      "dialogue": [],
+      "sfx_and_haptics": "Iron louver bursting outward into snow / heavy hollow crash",
+      "interaction": null
+    }
+  ]
+}

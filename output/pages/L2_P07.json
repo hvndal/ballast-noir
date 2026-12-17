@@ -1,0 +1,67 @@
+{
+  "level": 2,
+  "page": 7,
+  "global_page": 18,
+  "location": "Diner 19 — Back Vinyl Booth",
+  "time_of_night": "12:52 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman leans forward slightly, voice dropping so the counter waitress can't hear. Amber light cuts cleanly across his cheekbones.",
+      "narration_box": "One last name I have been too cowardly to say aloud for twenty-four months.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "The week the Helga went down—did you log a woman near the Quay Four gate? Dark wool coat, red scarf. Katja."
+        }
+      ],
+      "sfx_and_haptics": "Nadia's coffee cup halting mid-air / tiny porcelain clink",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up of Nadia's expression freezing as memory clicks back into focus.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Canal girl? People talked about you two. Yeah—I saw her arguing with Quay Four security in snow two winters ago. They walked her inside the vault door."
+        }
+      ],
+      "sfx_and_haptics": "Sharp cold intake of breath / subtle tight thump",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "inset_strip",
+      "visual_direction": "Three stark dated index slips arranged horizontally: Dec 11 (Helga sinks), Dec 12 (Herman signs addendum), Dec 13 (Katja walked through Quay 4 gate).",
+      "narration_box": "Forty-eight hours. While I sat under a warm lamp signing my neat little pact, they walked her into the ice.",
+      "dialogue": [],
+      "sfx_and_haptics": "Three crisp calendar slips locking into sequence / triple sharp tap",
+      "interaction": {
+        "type": "reorder_panels",
+        "prompt": "Order the three December dates to align Katja's disappearance with the Helga cover-up.",
+        "outcome_flags": [
+          "clue_katja_quay4_timeline"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Through Diner 19's front window, two white Quay 4 cold-storage panel trucks roll slowly nose-to-tail across the gravel apron, amber clearance lamps glaring into the booth.",
+      "narration_box": "Good. Let them block the door. I'm done lamenting.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "Quay Four trucks. They traced the tower radio."
+        }
+      ],
+      "sfx_and_haptics": "Air brakes hissing across frozen gravel / heavy dual hiss",
+      "interaction": null
+    }
+  ]
+}

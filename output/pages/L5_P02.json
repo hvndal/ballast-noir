@@ -1,0 +1,61 @@
+{
+  "level": 5,
+  "page": 2,
+  "global_page": 46,
+  "location": "MV Orla — Listing Main Deck",
+  "time_of_night": "4:26 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "15-degree Dutch-angled 35mm frame strictly motivated by the tilting deck. Horizontal snow slices through stark black shadow; a single distress flare jammed into an iron stanchion burns fierce magnesium orange across frosted steel plates.",
+      "narration_box": "Orange fire against white snow and black iron. For one sharp second, the whole ruined world looks pure.",
+      "dialogue": [],
+      "sfx_and_haptics": "Burning magnesium flare hissing hard in wind / fierce crackling roar",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Maren climbs over the icy rail behind Herman, snow sticking to her pale cheek. Both look briefly toward the towering darkened bridge superstructure above them.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Dalgaard's launch is still tied on the leeward quarter—he stayed to watch her go down. I'll check the bridge radio. Get your dispatcher."
+        },
+        {
+          "speaker": "Herman",
+          "line": "Don't lose that tape, Maren."
+        }
+      ],
+      "sfx_and_haptics": "Heavy wind tearing past steel deck vents / howling low whistle",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman wrenches open the tilted companionway hatch leading below decks. From the black interior echoes a faint, rhythmic metallic clanging.",
+      "narration_box": "Pipe against steel bulkhead—three taps, pause, three taps. Still alive down there.",
+      "dialogue": [],
+      "sfx_and_haptics": "Muffled iron pipe tapping rhythmically below / triple hollow metallic knocks",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Follow the rhythmic pipe knocks along the tilted bulkhead to pinpoint Nadia's shaft room.",
+        "outcome_flags": [
+          "located_nadia_shaft"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Below decks in tilted corridor shadow: black seawater mixed with iridescent diesel sloshes knee-deep across grated steel catwalks as Herman descends steadily into the flooding hull.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Boots plunging into freezing black bilge water / heavy sloshing splash",
+      "interaction": null
+    }
+  ]
+}

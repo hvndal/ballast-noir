@@ -1,0 +1,58 @@
+{
+  "level": 2,
+  "page": 9,
+  "global_page": 20,
+  "location": "Diner 19 — Gravel Service Alley",
+  "time_of_night": "1:06 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Harsh 35mm alley confrontation beneath a solitary overhead sodium floodlight. One Quay 4 truck blocks Nadia's battered hatchback while a thick-set enforcer steps out swinging a length of freezer chain.",
+      "narration_box": "No dialogue needed. Just gravel, breath, and iron.",
+      "dialogue": [
+        {
+          "speaker": "Enforcer",
+          "line": "Drop the bag, dispatcher. Commissioner wants the copies."
+        }
+      ],
+      "sfx_and_haptics": "Heavy chain links slapping leather palm / dull metallic thwack",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Brutal impact frame: Herman steps deliberately between the enforcer and Nadia's car door; the wrapped chain slams squarely into Herman's already-bruised ribs, driving him down onto frozen gravel.",
+      "narration_box": "White flash behind the ribs. Everything in my body screams stay on the stones.",
+      "dialogue": [],
+      "sfx_and_haptics": "Iron chain striking ribs and gravel fall / heavy jarring double-thud",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Low ground close-up on Herman's face pressed near frost-rimed stones, spitting a thin thread of blood, eyes calmly locked upward onto the buzzing sodium floodlight above the truck.",
+      "narration_box": "Stay down, Herman—that's what the world expects. Stand up anyway.",
+      "dialogue": [],
+      "sfx_and_haptics": "Revolver hammer cocking smoothly / crisp dry metallic click",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "From one knee, Herman raises the .38 cleanly toward the overhead sodium fixture. One muzzle flash fractures the amber glass dome in a crystalline rain of sparks.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Sharp .38 crack and exploding amber floodlight / punchy kick then glassy shower",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Line up the overhead sodium floodlight and fire one clean round to blind the alley.",
+        "outcome_flags": [
+          "amber_lamp_shattered",
+          "ammo_3_remaining"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "level": 1,
+  "page": 8,
+  "global_page": 8,
+  "location": "Municipal Basement Morgue — Records Desk",
+  "time_of_night": "11:40 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Soren unlocks a rusted olive-drab filing cabinet beneath the stairs, shoulders slumped under sixty-four years of compromise. He pulls a thin, coffee-ringed folder labeled TUG HELGA.",
+      "narration_box": "An old man trading the last of his sleep for one warm apartment away from the sea.",
+      "dialogue": [
+        {
+          "speaker": "Soren",
+          "line": "Envelope came through Dalgaard's office at nine. Pension top-up. No names."
+        },
+        {
+          "speaker": "Soren",
+          "line": "Look at the Helga seal, boy. Then walk out while your ribs still work."
+        }
+      ],
+      "sfx_and_haptics": "Metal file drawer scraping open / harsh dry slide",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro shot of the two oxblood wax-and-brass seals resting side-by-side on the Helga carbon sheet. Both share the exact jagged die-crack across the harbor crest.",
+      "narration_box": "Same cracked stamp two winters apart. We don't live forward—we just repeat the error louder.",
+      "dialogue": [],
+      "sfx_and_haptics": "Two brass discs touching on paper / faint double clink",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman reaches for the Helga carbon autopsy sheet as Soren hesitates, hand hovering over the open folder. Tension hangs quietly between youth and grave age.",
+      "narration_box": "Take the paper quietly, or strip the old man of his last polite excuse.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "You saw cut lung tissue on the Helga crew too, didn't you?"
+        }
+      ],
+      "sfx_and_haptics": "Carbon paper crinkling in cold fingers / dry crisp rustle",
+      "interaction": {
+        "type": "branching_choice",
+        "prompt": "Pocket the Helga carbon silently, or force Soren to name the courier.",
+        "outcome_flags": [
+          "clue_helga_carbon_copy",
+          "soren_confronted"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "High frosted basement window near the ceiling. Twin harsh white headlight beams rake across the grimy glass, then cut dead. Shadows of two boots cross the alley snow.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Soren",
+          "line": "God—they're early."
+        }
+      ],
+      "sfx_and_haptics": "Car doors shutting outside in muffled snow / twin heavy thumps",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "level": 3,
+  "page": 4,
+  "global_page": 26,
+  "location": "Quay 4 — Meat Hook Corridor",
+  "time_of_night": "1:55 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Long claustrophobic corridor lined with overhead steel trolley rails and swaying empty iron hooks. A bulky Quay 4 patrol guard steps into the aisle pumping a short-barreled shotgun.",
+      "narration_box": "Narrow iron lane, frost on the concrete. Don't trade shots with a shotgun—use the ceiling.",
+      "dialogue": [
+        {
+          "speaker": "Guard",
+          "line": "Drop the coat, clerk. Hands on the hooks."
+        }
+      ],
+      "sfx_and_haptics": "Shotgun pump racking sharply in cold echo / crisp metallic clack-clack",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman dives smoothly behind a hanging sheet of frozen PVC curtains just as buckshot shreds the plastic strips beside his ear, raining icy fragments in pale cyan light.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Deafening shotgun blast and shredded plastic / heavy violent thump",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "High angle on the rusted iron latch pin holding an overhead chain hoist loaded with a frozen brine tarp right above the guard's sightline. Herman sights calmly along the snub .38.",
+      "narration_box": "Watch the frost shake off the pin. One clean break.",
+      "dialogue": [],
+      "sfx_and_haptics": "Crisp .38 crack striking steel latch / sharp recoil then chain rattle",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Shoot the overhead hoist catch to drop the frozen brine curtain across the guard.",
+        "outcome_flags": [
+          "guard_neutralized_quay4",
+          "ammo_2_remaining"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "The heavy frosted tarp and iron chain crash squarely onto the guard, skidding him unconscious across black ice. Above the aisle, behind the frosted glass of the raised tally office, foreman Radek Novak stands watching quietly without lifting a phone.",
+      "narration_box": "He watched his own guard fall and didn't even set down his teacup.",
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy tarp and chains slamming concrete / deep reverberating thud",
+      "interaction": null
+    }
+  ]
+}

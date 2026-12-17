@@ -1,0 +1,72 @@
+{
+  "level": 5,
+  "page": 3,
+  "global_page": 47,
+  "location": "MV Orla — Flooded Engine Shaft",
+  "time_of_night": "4:34 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Tilted 35mm frame inside the flooding lower shaft alley lit by a single flickering orange emergency bulkhead cage. Waist-deep diesel water churns around Herman; at the end sits a heavy watertight steel door wedged shut with an iron pry bar—and a port enforcer waiting calmly on the upper grate with a heavy pipe wrench.",
+      "narration_box": "Empty revolver in my pocket. Fine. End it with hands and iron.",
+      "dialogue": [
+        {
+          "speaker": "Enforcer",
+          "line": "Door stays dogged till she hits bottom, clerk!"
+        }
+      ],
+      "sfx_and_haptics": "Sea cocks rushing seawater into hull / thunderous flooding roar",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Brutal, unsentimental impact frame: the enforcer swings the heavy wrench downward from the catwalk; Herman absorbs the iron blow cleanly across his already-bad left shoulder without screaming, seizes the man's wet collar, and drags him straight down into black churning bilge water.",
+      "narration_box": "Left shoulder goes numb from collar to wrist. Keep holding his coat anyway. Never let go.",
+      "dialogue": [],
+      "sfx_and_haptics": "Iron wrench striking bone, body crashing into bilge / violent crunch then heavy splash",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Close-up on Herman's frost-raw right hand wedging his full body weight against the rusted iron dogging wheel as freezing diesel rises toward his chest.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Nadia (Behind Door)",
+          "line": "Herman! Water's past my ribs—pull it!"
+        }
+      ],
+      "sfx_and_haptics": "Rusted steel locking wheel shrieking free / strained metallic groan then pop",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Throw Herman's full weight into the rusted dogging wheel before water pressure seals the hatch.",
+        "outcome_flags": [
+          "nadia_freed_from_shaft",
+          "injury_bad_shoulder_struck"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "The watertight steel hatch bursts outward in a wave of freezing water. Nadia lunges out gasping, drenched and blue-lipped, clutching Herman's sodden shoulder to stay upright.",
+      "narration_box": "First unbought act in two full years. Weighs nothing, costs everything.",
+      "dialogue": [
+        {
+          "speaker": "Nadia",
+          "line": "You actually came back... you crazy clerk..."
+        },
+        {
+          "speaker": "Herman",
+          "line": "Up the ladder. Now."
+        }
+      ],
+      "sfx_and_haptics": "Shivering gasps over rushing bilge / rapid shallow double-beat",
+      "interaction": null
+    }
+  ]
+}

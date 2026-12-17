@@ -1,0 +1,57 @@
+{
+  "level": 2,
+  "page": 3,
+  "global_page": 14,
+  "location": "Diner 19 — Exterior Lot",
+  "time_of_night": "12:24 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm frame of Diner 19 perched beside the freight gate—a low cinderblock box glowing dull sodium amber against snowdrifts. Three idling container trucks steam quietly in the gravel apron.",
+      "narration_box": "Burnt coffee, wet linoleum, diesel idling at 12:24. The port's last honest cathedral.",
+      "dialogue": [],
+      "sfx_and_haptics": "Diesel rig idling across gravel / steady low vibration",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Herman pauses outside the steamed-over front window. Frost feathers across the glass, obscuring the booths inside.",
+      "narration_box": "Check the glass first. Habit left over from living in rooms where every knock meant debt.",
+      "dialogue": [],
+      "sfx_and_haptics": "Gloved knuckles brushing frost from window / dry snowy scrape",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe exterior frost from Diner 19's window to scan the booths inside.",
+        "outcome_flags": [
+          "diner_checked_clear"
+        ]
+      }
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Through the cleared circle of glass, Nadia sits alone in the rear vinyl booth beside two manila folders. Overlaid faintly in the window reflection beside Herman's eyes, Katja's quiet silhouette seems to sit at the counter for half a beat.",
+      "narration_box": "For one second I saw Katja stirring sugar at stool four. Blink, and only frost stays.",
+      "dialogue": [],
+      "sfx_and_haptics": "Quiet amber neon transformer hum / thin steady buzz",
+      "interaction": null
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "The aluminum diner door swings open, ringing a tarnished brass bell above Herman's head. Warm greasy air hits his frozen cheeks.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Sorry—I'm dripping snow on your floor."
+        }
+      ],
+      "sfx_and_haptics": "Shop bell jingling above aluminum door / bright metallic chime",
+      "interaction": null
+    }
+  ]
+}

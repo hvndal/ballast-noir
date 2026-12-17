@@ -1,0 +1,62 @@
+{
+  "level": 1,
+  "page": 1,
+  "global_page": 1,
+  "location": "Herman's Rental Room & Municipal Stairwell",
+  "time_of_night": "10:45 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm static wide frame, Kodak Double-X grain. Narrow boardinghouse room in flat black-and-white. Herman (28) sits fully dressed on an iron cot beside a clanking painted radiator; a red-stamped rent notice rests under a chipped saucer.",
+      "narration_box": "Twenty-eight, and my joints already keep the calendar of an old clerk. You wake up inside a body and spend decades apologizing for the furniture.",
+      "dialogue": [],
+      "sfx_and_haptics": "Cast-iron radiator knocks twice / hollow low thump",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "50mm close-up on a wall-mounted black hallway telephone seen through the ajar door. Harsh bulb overhead casts long barred shadows across peeling wallpaper. One oxblood wax-pencil check mark sits on the wall beside the hook.",
+      "narration_box": "Two rings, then nothing. It has rung like this in three different winters—as if tonight already ballooned once and forgot to burst.",
+      "dialogue": [],
+      "sfx_and_haptics": "Two flat brass bell rings, then dead click / twin crisp pulses",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Over-the-shoulder vertical frame at the cramped sink mirror, fogged white with radiator steam. Only Herman's narrow shoulders in a damp wool overcoat show until wiped clean.",
+      "narration_box": "I bought clarity with a quiet pen two years ago. Funny how clarity looks identical to fatigue.",
+      "dialogue": [],
+      "sfx_and_haptics": "Wet palm dragging over cold glass / soft frictional sweep",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Wipe steam from the bathroom mirror to look at Herman's face.",
+        "outcome_flags": [
+          "l1_p01_mirror_cleared",
+          "deja_vu_phone_noted"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "inset_strip",
+      "visual_direction": "Extreme close-up of Herman's belt pager buzzing against coarse grey wool beside a cracked wristwatch reading 10:45. A tiny oxblood LED blinks once.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Pager vibrates twice against ribs / sharp twin buzz",
+      "interaction": null
+    },
+    {
+      "panel_number": 5,
+      "layout_size": "wide_establishing",
+      "visual_direction": "High-angle 35mm shot looking down damp concrete stairs to the open street door. Fine snow drifts inside. On the wet curb in thick fog, a black stray dog lowers its ribs and coughs once.",
+      "narration_box": "Even the dog's cough is on cue. A summons you answer because refusing takes more faith than I have left.",
+      "dialogue": [],
+      "sfx_and_haptics": "Dry canine cough echoing in wet stone / subtle muffled thud",
+      "interaction": null
+    }
+  ]
+}

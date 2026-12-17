@@ -1,0 +1,67 @@
+{
+  "level": 5,
+  "page": 10,
+  "global_page": 54,
+  "location": "MV Orla — Wheelhouse & Outer Breakwater",
+  "time_of_night": "5:29 AM",
+  "accent_color": "Distress Flare Orange",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Split austere diptych reflecting the irreversible consequence: across Calder's dark docks and inside Nadia's control tower, speakers crackle with Dalgaard's recorded voice and Herman's calm, plain reading of his own name and the Helga manifest—while the Coast Guard cutter pivots hard toward the breakwater with orange navigation lamps burning.",
+      "narration_box": "My name first. Then Dalgaard's. Then the Helga, the Orla, and Canal House 4B. No theater—just the true ledger.",
+      "dialogue": [
+        {
+          "speaker": "Herman (Over VHF)",
+          "line": "This is Calder Night Registry on Channel Sixteen. Recording follows. Every name is true, beginning with mine."
+        }
+      ],
+      "sfx_and_haptics": "Radio transmission echoing across silent harbor speakers / resonant static hum",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Inside the wheelhouse, Maren does not run for the launch; she exhales once in the cold, leans calmly against the tilted chart table, and watches grey dawn open over the sea.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Funny... I actually feel warmer."
+        },
+        {
+          "speaker": "Herman",
+          "line": "No you don't. You're just done hiding."
+        }
+      ],
+      "sfx_and_haptics": "Distant Coast Guard cutter horn sounding twice / deep solemn twin blast",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro shot of Herman's cracked wristwatch strapped to his bruised wrist. Beneath the frosted crystal, both hands sit frozen dead at 5:30 AM—the exact minute of the federal audit.",
+      "narration_box": "Stopped dead at five-thirty. And for the first time all night, the eerie echo behind my eyes is gone. This moment has never happened before.",
+      "dialogue": [],
+      "sfx_and_haptics": "Total mechanical stillness from stopped watch / silent steady pause",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Look down at Herman's cracked wristwatch stopped at 5:30 AM.",
+        "outcome_flags": [
+          "deja_vu_broken",
+          "watch_stopped_0530"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Herman pushes open the weather door and steps back out onto the tilted bridge wing alone as the snow finally thins to a halt.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Wind dying abruptly into still winter morning / quiet clearing hush",
+      "interaction": null
+    }
+  ]
+}

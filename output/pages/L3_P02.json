@@ -1,0 +1,52 @@
+{
+  "level": 3,
+  "page": 2,
+  "global_page": 24,
+  "location": "Quay 4 — Vault B Salvage Aisle",
+  "time_of_night": "1:40 AM",
+  "accent_color": "Fluorescent Ice Cyan",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Herman levers the rusted top slat off a salvage crate with a stray iron crowbar. Inside lie thick curved steel hull plates cleanly bisected by an acetylene cutting torch.",
+      "narration_box": "Smooth melted edges along quarter-inch hull plate. No winter squall carries a cutting torch.",
+      "dialogue": [],
+      "sfx_and_haptics": "Dry wood nails screeching free / sharp splintering pull",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Beside the cut steel sits a stiff polyethylene evidence pouch covered in thick white rime frost, stamped 'UNCLAIMED BALLAST — DEC. TWO YEARS PRIOR.'",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Frozen plastic crackling under cold fingers / brittle crisp snap",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro close-up as Herman's bare thumb rubs away the dense ice crust on the pouch window, revealing a worn brass room key attached to a stamped leather fob: 'CANAL HOUSE 4B.'",
+      "narration_box": "Canal House 4B. Katja's door key—filed under unclaimed ballast like an extra anchor chain.",
+      "dialogue": [],
+      "sfx_and_haptics": "Thumb scraping ice crystals off plastic / grainy frigid sweep",
+      "interaction": {
+        "type": "wipe_rain_or_blood",
+        "prompt": "Rub heavy rime frost off the evidence pouch to read the brass key fob.",
+        "outcome_flags": [
+          "clue_katja_room_key"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Static vertical frame of Herman standing utterly still beside the open crate under pale ice-cyan light, the tiny brass key resting in his bare palm. Zero melodrama—just frozen stillness.",
+      "narration_box": "Everyone smirked because she sold her hours. Yet her key is the only honest piece of metal in this port.",
+      "dialogue": [],
+      "sfx_and_haptics": "Deep silent beat under distant compressor hum / subtle heavy thump",
+      "interaction": null
+    }
+  ]
+}

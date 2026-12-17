@@ -1,0 +1,71 @@
+{
+  "level": 1,
+  "page": 6,
+  "global_page": 6,
+  "location": "Municipal Basement Morgue — Corridor",
+  "time_of_night": "11:26 PM",
+  "accent_color": "Oxblood Red",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Long austere Bresson-style corridor frame. Peeling tiled walls, buzzing overhead fluorescent strip, puddles near the floor drain. At the far desk sits 64-year-old Dr. Emil Soren in a stained smock.",
+      "narration_box": "Fluorescent ballast humming like a bad tooth. Down here everything smells of bleach and boiled tea.",
+      "dialogue": [],
+      "sfx_and_haptics": "Fluorescent tube buzzing steadily / thin continuous buzz",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Unforgiving 50mm close-up of Dr. Soren's trembling, liver-spotted fingers lifting a lukewarm teacup beside an already-inked oxblood rubber stamp.",
+      "narration_box": "Look closely, Herman. Forty more years of signing cleanly and those are your hands.",
+      "dialogue": [
+        {
+          "speaker": "Soren",
+          "line": "Late for you, boy. Sign the hypothermia rider and go get some sleep."
+        }
+      ],
+      "sfx_and_haptics": "Porcelain cup rattling gently on saucer / delicate rapid clink",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Locked two-shot across the steel desk. Herman stands polite and damp in his oversized coat, refusing the offered pen; Soren refuses to meet his eyes.",
+      "narration_box": "Grave age isn't wrinkled skin. It is deciding nothing merits lifting a sheet anymore.",
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Excuse me, Doctor—the ink on line four is dry. You haven't opened them yet."
+        },
+        {
+          "speaker": "Soren",
+          "line": "Four frozen men off a dead reefer. Philosophy doesn't warm a boiler, Herman."
+        }
+      ],
+      "sfx_and_haptics": "Rubber stamp tapped firmly on blotter / dull cushioned tap",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Press Dr. Soren quietly on why the hypothermia certificates are pre-signed.",
+        "outcome_flags": [
+          "soren_pressed_early"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Vertical shot past Soren's hunched shoulder toward the stainless steel examination tables in the next bay. Three shrouded forms lie under harsh downward lamps.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "I'm not leaving until I look at the fourth man's coat."
+        }
+      ],
+      "sfx_and_haptics": "Herman's wet shoes squeaking on tile / two quiet rubber scuffs",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "level": 4,
+  "page": 6,
+  "global_page": 39,
+  "location": "Suite 1104 — Sitting Room",
+  "time_of_night": "3:36 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Locked three-shot across the low glass table—Bergman stillness. Snow piles silently on the dark window ledge behind them. No raised weapons, no yelling; just three tired people bathed in warm brass lamplight.",
+      "narration_box": "Three adults around a low table deciding how much a dead boy's coat is worth.",
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Turn off the theater, Claire. You knew I sent him here to get that drive."
+        }
+      ],
+      "sfx_and_haptics": "Snow brushing quietly against glass / soft intermittent rustle",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Maren sits beside Herman on the sofa edge, briefly brushing a dried thread of snow from his bruised temple with quiet, unsentimental familiarity.",
+      "narration_box": "She touches my bruise like she's checking a ledger margin. Tender and utterly cold.",
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Yes, I left my badge on the Orla. Dalgaard was going to burn both of us before sunrise—you were the only person stubborn enough to break Quay Four open and pull Claire's tape into the light."
+        }
+      ],
+      "sfx_and_haptics": "Cool gloved fingertips brushing cheekbone / light unsettling tap",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Herman doesn't pull away from her hand. Slowly, deliberately, he sets Katja's small brass key—'CANAL HOUSE 4B'—directly onto the glass table between Maren and the brass voice recorder.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Herman",
+          "line": "Did you steer this too, Maren? Dec thirteenth, two years ago?"
+        }
+      ],
+      "sfx_and_haptics": "Brass room key placed gently on glass / stark ringing clink",
+      "interaction": {
+        "type": "dialogue_interrogation",
+        "prompt": "Confront Maren with Katja's brass key and force the truth about two winters ago.",
+        "outcome_flags": [
+          "maren_confronted_katja"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tight_closeup",
+      "visual_direction": "50mm close-up on Maren Lind's face. For the first time all night, every trace of composure drains out of her eyes.",
+      "narration_box": "There it is. Even iron flinches when you press the exact weld.",
+      "dialogue": [],
+      "sfx_and_haptics": "Sudden total silence inside the warm suite / subtle hollow drop",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "level": 2,
+  "page": 1,
+  "global_page": 12,
+  "location": "Elevated Rail Viaduct",
+  "time_of_night": "12:06 AM",
+  "accent_color": "Sodium Amber",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "35mm static wide frame of the concrete rail viaduct spanning black industrial tracks. Low-pressure sodium streetlamps cast thin amber cones across driving snow; Herman walks slowly along the narrow icy parapet.",
+      "narration_box": "Every lamp pool measures fifty paces. Walk from amber to black, repeat until your knees give or the night breaks.",
+      "dialogue": [],
+      "sfx_and_haptics": "High wind whistling over concrete bridge / low steady hum",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "tight_closeup",
+      "visual_direction": "Macro on Herman's frost-reddened fingers tapping one dry white painkiller from a crushed paper blister into his palm.",
+      "narration_box": "One chalky pill swallowed dry. Not to feel good—just to keep the ribs quiet enough to think.",
+      "dialogue": [],
+      "sfx_and_haptics": "Foil blister popping / tiny crisp snap",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tall_vertical",
+      "visual_direction": "Vertical frame looking over the wet viaduct rail onto the lower service road. Through snow grain, a dark sedan slows to match Herman's exact walking speed, amber lamp glare sliding across its windshield.",
+      "narration_box": "That slow crawl along the curb—I have lived this exact hundred yards before. Same snow, same engine pitch.",
+      "dialogue": [],
+      "sfx_and_haptics": "Sedan engine idling low in second gear / heavy muted purr",
+      "interaction": {
+        "type": "inspect_clue",
+        "prompt": "Study the tailing sedan below the viaduct to read its municipal port prefix.",
+        "outcome_flags": [
+          "clue_port_authority_sedan",
+          "painkiller_used_1"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Herman doesn't run—he vaults awkwardly yet decisively over the low concrete parapet toward the freight siding stairs below as the sedan's amber turn signal blinks.",
+      "narration_box": null,
+      "dialogue": [],
+      "sfx_and_haptics": "Boots hitting iced steel stair treads / sharp double clatter",
+      "interaction": null
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "level": 4,
+  "page": 9,
+  "global_page": 42,
+  "location": "Suite 1104 — Pitch-Dark Sitting Room",
+  "time_of_night": "3:57 AM",
+  "accent_color": "Tungsten Brass",
+  "panels": [
+    {
+      "panel_number": 1,
+      "layout_size": "wide_establishing",
+      "visual_direction": "Stark Ernst Jünger 35mm combat clarity in near-black darkness. A high-velocity suppressed round from the adjacent roof punches a neat star through the 11th-floor plate glass; Claire Vance drops silently across the dark wool rug without a word.",
+      "narration_box": "Glass opens in a clean silver star. One actuarial table closed without a sound.",
+      "dialogue": [],
+      "sfx_and_haptics": "Subtle muted thwip and spiderwebbing plate glass / crisp cold pop",
+      "interaction": null
+    },
+    {
+      "panel_number": 2,
+      "layout_size": "medium_two_shot",
+      "visual_direction": "Maren drops low behind the mahogany table, sweeps the brass voice recorder cleanly into her coat, and fires a compact automatic twice toward the hallway door as heavy boots hit the 11th-floor landing.",
+      "narration_box": null,
+      "dialogue": [
+        {
+          "speaker": "Maren",
+          "line": "Down, Herman! Roof shooter and floor crew!"
+        }
+      ],
+      "sfx_and_haptics": "Two tight pistol cracks inside dark room / sharp twin kicks",
+      "interaction": null
+    },
+    {
+      "panel_number": 3,
+      "layout_size": "tight_closeup",
+      "visual_direction": "A second suppressed roof round shatters the coffee table inches from Herman's knee as he snatches the soaked Quay 4 manifest and Katja's brass key. In the ajar hallway doorway, a cleaner's dark silhouette steps squarely across the glowing brass elevator dial.",
+      "narration_box": "Last .38 round in the cylinder. Don't blink.",
+      "dialogue": [],
+      "sfx_and_haptics": "Final .38 round firing cleanly into corridor / heavy decisive kick",
+      "interaction": {
+        "type": "timed_gunshot",
+        "prompt": "Fire Herman's last .38 cartridge as the cleaner crosses the brass elevator glow.",
+        "outcome_flags": [
+          "corridor_cleaner_down",
+          "ammo_0_remaining"
+        ]
+      }
+    },
+    {
+      "panel_number": 4,
+      "layout_size": "tall_vertical",
+      "visual_direction": "The cleaner crashes backward into the brass lift grille; Maren grabs Herman's damp coat collar and pulls him hard into the pitch-dark concrete service stairwell.",
+      "narration_box": "Empty cylinder. Eleven floors down to the water.",
+      "dialogue": [],
+      "sfx_and_haptics": "Heavy fire-stair door slamming shut / booming concrete echo",
+      "interaction": null
+    }
+  ]
+}
