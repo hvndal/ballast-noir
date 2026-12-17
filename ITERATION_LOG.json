@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 6,
+  "current_iteration": 7,
   "iterations": [
     {
       "iteration": 1,
@@ -79,18 +79,31 @@
       "self_audit_caught_and_fixed": [
         "Upgraded visual auditor to 8 live states, verifying Bedside Top Drawer (drawer_closeup.png), iPhone Landscape Envelope Modal (mobile_envelope.png at 844x390), and Confirmed Case Deduction Ledger (ledger_deduction.png).",
         "Hardened drawRotaryPhonePanel() and drawEnvelopePanel() with proportional 380x390 virtual-canvas scaling so every tactile panel fits cleanly inside iPhone landscape viewports."
+      ]
+    },
+    {
+      "iteration": 7,
+      "date": "2026-12-17",
+      "summary": "Closed the narrative loop with Reactive Case Deduction payoffs (linking the forged 22:10 timestamps unlocks an exclusive [1] 22:10 DEDUCTION choice on Nadia's Belt Radio revealing the unguarded coal steps behind Crane 04 and dynamically rewrites the Berth 14 exit walk & end-of-chapter prose), added defensive iOS Safari localStorage autosave/resume with a live Prologue Resume button, per-zone 35mm film-stock tonal grading (warm tungsten interior vs cold silver-halide moonlight on the curb), live pulsing HOLD SILENCE countdown cadence, 1/2/3 keyboard dialogue quick-picks, and proportional scaling on the Bedside Drawer canvas.",
+      "research_applied": [
+        "35mm monochrome split-toning (The Lighthouse / Cold War silver-halide emulsion): subtle multiply paper-base undertone shift from warm interior tungsten (Room 4A/Landing) to cold harbor silver-halide moonlight (Snowbound Curb) without muddy tinting.",
+        "Defensive iOS Safari persistence: try/catch localStorage autosave across milestones + pagehide/visibilitychange with graceful Private Mode degradation and clean wipe on Restart."
       ],
-      "honest_critique_for_iteration_7": [
-        "Progress through Chapter 01 currently resets on page reload — adding lightweight localStorage save/resume (restoring Herman's zone, clues, deduction, and choices with a clean Restart option) makes iPhone Safari sessions resilient to tab refreshes.",
-        "Zone 1 -> Zone 2 -> Zone 3 lighting mood is atmospheric, but adding subtle dynamic ambient exposure & room-tone transitions (warmer muted paper wash inside Room 4A vs stark cold harbor moonlight tint on the Snowbound Curb) will make stepping outdoors feel visceral.",
-        "During Silence-vs-Interruption dialogues (Kowal & Nadia), adding a subtle live silence-progress ring / ink breath cadence inside the tension bar makes holding silence feel even more deliberate and cinematic.",
-        "When Herman finishes the Case Deduction in his Pocket Ledger, having Nadia's radio line or the Chapter 01 exit caption dynamically acknowledge his 22:10 deduction closes the narrative loop between casework and story."
+      "self_audit_caught_and_fixed": [
+        "Audited reactive 3-choice Nadia deduction dialogue + 35mm letterbox + silver-halide curb grading (dialogue_silence.png) and iPhone landscape Bedside Drawer (mobile_drawer.png at 844x390).",
+        "Caught HOLD SILENCE countdown dipping slightly dim during its sine pulse trough; raised floor luminance to 0.82 alpha on crisp warm oxblood."
+      ],
+      "honest_critique_for_iteration_8": [
+        "Chapter 01 now plays from Prologue to Berth 14 with rich tactile depth, but adding a subtle optional diegetic 'Story / Director's 35mm Grain & Contrast' toggle or subtle ambient harbor foghorn / distant ship-chain creak every ~35 seconds when Herman steps onto the Snowbound Curb will make the port feel genuinely immense beyond the frame.",
+        "On the Snowbound Curb, the stray black dog currently sits completely static in the background art — adding subtle rising cold breath puffs from the dog's muzzle and a tiny ear/tail ink shadow shift on interaction will make it feel alive inside the ink.",
+        "When Herman checks his Pocket Ledger with 2+ linkable clues (scraped_stub + mailbox_envelope) before confirming the deduction, a very subtle oxblood pulse dot on the `NOTES` button gently signals that two logged notes can now be cross-referenced without spoiling the answer.",
+        "Adding a clean iOS Add-to-Home-Screen web app manifest (`apple-mobile-web-app-capable`, theme-color `#060606`, crisp ink SVG icon) makes BALLAST launch fullscreen like a native iOS graphic-novel app."
       ],
       "next_iteration_targets": [
-        "Reactive Story Payoff for Case Deduction (Nadia's Belt Radio & Berth 14 exit caption react dynamically if Herman already linked the forged 22:10 timestamps).",
-        "Resilient localStorage Auto-Save / Resume on iPhone Safari (with instant clean wipe on Restart).",
-        "Subtle per-zone 35mm film-stock tonal grading (muted interior tungsten ink vs cold silver-halide snow moonlight on the curb) + refined silence-hold breath pulse in the dialogue tension bar.",
-        "Keyboard accessibility & crisp Esc-to-close / Tab focus polish alongside mobile touch gestures."
+        "Distant Harbor Soundscape on the Snowbound Curb (low bowed-brass foghorn resonance & cold anchor-chain creak through Web Audio, spatially faded by Herman's outdoor distance).",
+        "Living Stray Dog details on the curb (delicate cold breath puffs from the dog's muzzle in the winter air + subtle ear-twitch & dry cough ink ring).",
+        "Subtle Pocket Ledger 'Ready to Link' pulse indicator on Notes button once both 22:10 slips are logged (zero hand-holding, pure visual intuition).",
+        "Full-screen iOS PWA / Add-to-Home-Screen polish (apple-mobile-web-app-capable, black-translucent status bar, crisp monochrome oxblood ink icon)."
       ]
     }
   ]

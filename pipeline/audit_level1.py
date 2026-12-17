@@ -47,8 +47,8 @@ def run_audit() -> dict:
         "room_4a": (f"{base_uri}?skip=1&x=420", AUDIT_DIR / "zone1_room4a.png", "1280,800"),
         "landing_phone": (f"{base_uri}?skip=1&x=1070&ring=1", AUDIT_DIR / "zone2_landing.png", "1280,800"),
         "vestibule_stealth": (f"{base_uri}?skip=1&x=2110&sweep=1", AUDIT_DIR / "zone3_stealth.png", "1280,800"),
-        "drawer_closeup": (f"{base_uri}?skip=1&x=675&open=drawer", AUDIT_DIR / "drawer_closeup.png", "1280,800"),
-        "mobile_envelope": (f"{base_uri}?skip=1&x=1890&open=envelope&torn=1", AUDIT_DIR / "mobile_envelope.png", "844,390"),
+        "mobile_drawer": (f"{base_uri}?skip=1&x=675&open=drawer", AUDIT_DIR / "mobile_drawer.png", "844,390"),
+        "dialogue_silence": (f"{base_uri}?skip=1&x=2540&open=nadia&deduced=1", AUDIT_DIR / "dialogue_silence.png", "1280,800"),
         "ledger_deduction": (f"{base_uri}?skip=1&x=1890&open=ledger&deduced=1", AUDIT_DIR / "ledger_deduction.png", "1280,800"),
     }
     for _, (u, p, sz) in shots.items():
