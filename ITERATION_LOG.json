@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 3,
+  "current_iteration": 4,
   "iterations": [
     {
       "iteration": 1,
@@ -38,18 +38,32 @@
         "Fixed label z-order bug where RADIATOR and SHADOW ALCOVE badges rendered behind Herman's sprite.",
         "Replaced hard-edged rectangular shadow box & translucent foreground bars with feathered organic ink shadow gradients tucked cleanly inside the stairwell arch.",
         "Feathered the volumetric headlight sweep beam so it washes naturally across the glass without harsh geometric polygon edges."
+      ]
+    },
+    {
+      "iteration": 4,
+      "date": "2026-12-17",
+      "summary": "Added diegetic comic ink sound-rings (Mark of the Ninja visual audio feedback for knocks, radiator ping, two-ring phone, brisk steps, and curb dog), real-time directional projected cast shadows reacting to each zone's practical lamp, Mark-of-the-Ninja binary concealed ink+oxblood stealth silhouette, tactile drag-to-lift rotary wall telephone ink panel (revealing 3 oxblood wax tally marks behind the cradle), hairline CREEP/WALK drag-pace floor tether, and sparse generative dark cello/piano ambient scheduler.",
+      "research_applied": [
+        "Mark of the Ninja transparent stealth readability: binary shadow-alcove state (crushed ink silhouette + crisp oxblood rim) paired with diegetic comic sound rings so muted mobile play remains legible and tense.",
+        "SpriteShadows real-time 2D cast silhouette projection: pre-baked black sprite masks dynamically skewed away from each zone's practical light source (Room 4A window, 4th-floor bare bulb, vestibule bulb, snow streetlamp)."
       ],
-      "honest_critique_for_iteration_4": [
-        "Players playing muted on mobile can't hear the Door 4A knocks or the 4th-floor two-ring phone — adding crisp comic-book diegetic ink sound-rings (subtle concentric white/oxblood arcs pulsing off Door 4A, radiator, and rotary bells) makes sound visible even on mute.",
-        "Herman's cast floor shadow is currently a static oval — dynamically skewing a subtle directional ink shadow away from the overhead stairwell bulb and Zone 3 streetlamp will anchor him even deeper into the hand-inked architecture.",
-        "Zone 2's two-ring rotary wall telephone deserves its own tactile close-up ink interaction (physically dragging the black receiver off the cradle to hear dead line hum + spot the faint oxblood check mark scratched beside the hook).",
-        "Adding a quiet subtle 'pacing breath' ambient cello swell every 28–35 seconds keeps the dark neo-noir mood alive during slow exploration without looping repetitively."
+      "self_audit_caught_and_fixed": [
+        "Caught inverted shadow-projection skew sign in zone2_landing.png where Herman's shadow fell toward the hanging bulb instead of away from it; fixed sign so shadows cast physically away from every practical lamp.",
+        "Caught Herman's boots brushing the lower concrete bevel in zone3_stealth.png; added per-zone getFloorY(x) baseline with smooth step-down onto the snow curb.",
+        "Added 6th automated visual audit state (phone_closeup.png) and caught the mirror's #wipe-badge ghosting across the rotary telephone modal; fixed hideAllModalModes() to hide wipeBadge with display:none."
+      ],
+      "honest_critique_for_iteration_5": [
+        "Mailbox 4A (the brine-stiffened envelope from Nadia) still triggers only a narration caption — giving it a tactile drag-to-tear envelope close-up panel (revealing a salt-stained Berth 14 crane manifest stub with a handwritten time) makes Zone 3 casework match the tactile depth of the Mirror and Rotary Phone.",
+        "The camera currently stays at fixed 1.0x framing during intimate story beats (Door 4A, Rotary Phone, Stray Dog) — a subtle 1.06x 35mm push-in lens drift when standing near key props or during dialogue will elevate the Janus Films / MUBI camera craft.",
+        "Room 4A's frosted window and steam radiator could breathe more organically with animated exterior snow streaks behind the glass mullions and faint rising radiator heat-shimmer lines.",
+        "The Chapter 01 finale currently fades into a static end card — letting Herman actually cross the snowy curb toward the Berth 14 crane silhouettes with a playable 35mm title-card bridge to Chapter 02 (The Berth 14 Watchman) will make the ending land like a real cinema cut."
       ],
       "next_iteration_targets": [
-        "Diegetic comic ink sound-wave arcs (visible knocks at Door 4A, radiator ping, two-ring rotary bell pulse, dog cough) so muted iPhone play still feels electric.",
-        "Directional dynamic ink shadow cast under Herman reacting live to Room 4A window, 4th-floor bare bulb, vestibule exit bulb, and streetlamp.",
-        "Tactile rotary telephone close-up interaction (drag handset off hook to listen to dead wire & inspect the recurring wall mark).",
-        "Subtle generative sparse cello/piano ambient scheduler during quiet exploration + polish touch-target feedback."
+        "Tactile Box 4A Brine-Envelope close-up panel (drag across the red wax seal / crease to tear open and reveal Nadia's salt-stained Berth 14 crane slip + clue cross-reference).",
+        "Subtle 35mm camera framing push-in (1.0x -> 1.06x slow focal drift + cinema letterbox tighten) during intimate beats and Silence-vs-Interruption dialogues.",
+        "Living Room 4A atmosphere: animated snow drifting outside the frosted window mullions + delicate rising radiator steam/heat lines + subtle hanging-bulb pendulum micro-sway in Zone 2.",
+        "Playable Chapter 01 -> Chapter 02 cinema exit walk past the stray dog toward Berth 14 cranes with an interactive chapter summary dossier showing all choices, silences kept, and clues logged."
       ]
     }
   ]

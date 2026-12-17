@@ -116,26 +116,26 @@
       margin-bottom: 3px;
     }
 
-    /* Stealth / Shadow Alert Strip */
+    /* Binary Stealth Alert Strip */
     #stealth-strip {
       position: absolute;
       top: 14px;
       right: 14px;
-      background: rgba(10, 10, 10, 0.9);
-      border: 1.5px solid #8A2222;
+      background: rgba(10, 10, 10, 0.92);
+      border: 1.5px solid #A42B2B;
       padding: 6px 11px;
       font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
       font-size: 10px;
       letter-spacing: 2px;
       text-transform: uppercase;
-      color: #F2EFE8;
+      color: #F5E6E6;
       z-index: 22;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.3s ease;
     }
     #stealth-strip.show { opacity: 1; }
-    #stealth-strip.safe { border-color: #6B6860; color: #C6C2B9; }
+    #stealth-strip.safe { border-color: #6E6A62; color: #C9C5BC; }
 
     /* 4-Flight Stairwell Descent Interstitial */
     #stairs-cut {
@@ -152,20 +152,10 @@
       transition: opacity 0.28s ease;
     }
     #stairs-cut.active { opacity: 1; pointer-events: auto; }
-    .stairs-floors {
-      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 13px;
-      letter-spacing: 7px;
-      color: #D8D4CB;
-      margin-bottom: 10px;
-    }
-    .stairs-sub {
-      font-size: 12.5px;
-      font-style: italic;
-      color: #88847C;
-    }
+    .stairs-floors { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif; font-size: 13px; letter-spacing: 7px; color: #D8D4CB; margin-bottom: 10px; }
+    .stairs-sub { font-size: 12.5px; font-style: italic; color: #88847C; }
 
-    /* Katana-ZERO Style Silence vs. Interruption Dialogue Overlay */
+    /* Katana-ZERO Style Silence vs. Interruption Dialogue */
     #dialogue-box {
       position: absolute;
       left: 50%;
@@ -214,7 +204,7 @@
     }
     .dlg-btn:hover small { color: #F5D5D5; }
 
-    /* Ink Modal (Mirror Wipe / Desk Casework / Pocket Notebook) */
+    /* Ink Modal (Mirror Wipe / Desk Casework / Pocket Notebook / Tactile Rotary Phone) */
     #panel-modal {
       position: absolute;
       inset: 0;
@@ -247,6 +237,8 @@
     }
     #modal-img { width: 100%; height: 100%; object-fit: cover; display: block; }
     #steam-layer { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; touch-action: none; }
+    #phone-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: none; cursor: grab; touch-action: none; }
+    #phone-canvas:active { cursor: grabbing; }
     #wipe-badge { position: absolute; left: 16px; right: 16px; top: 50%; transform: translateY(-50%); text-align: center; pointer-events: none; transition: opacity 0.4s ease; }
     .wipe-pill { display: inline-block; background: rgba(0, 0, 0, 0.86); border: 1px solid #D8D4CB; padding: 6px 12px; font-size: 10px; letter-spacing: 2.2px; text-transform: uppercase; color: #FFF; }
 
@@ -292,7 +284,7 @@
     .mini-btn:hover { border-color: #B43434; color: #FFF; }
     .mini-btn.lit { border-color: #8A2222; color: #F5E8E8; }
 
-    /* Playable Cold-Open Prologue Overlay */
+    /* Cold-Open Prologue */
     #prologue {
       position: absolute;
       inset: 0;
@@ -364,7 +356,7 @@
 
       <div id="caption">
         <div id="cap-tag" class="cap-tag">10:45 PM &middot; ROOM 4A</div>
-        <div id="cap-text">Tap or drag across the floor to walk. Tap objects directly in the ink to inspect them.</div>
+        <div id="cap-text">Tap or drag across the floor to walk. Drag close to creep quietly; tap objects directly in the ink.</div>
       </div>
 
       <div id="stealth-strip">HEADLIGHTS SWEEPING — HOLD IN SHADOW</div>
@@ -374,7 +366,6 @@
         <div id="stairs-sub" class="stairs-sub">Four flights smelling of boiled cabbage and wet salt.</div>
       </div>
 
-      <!-- Katana-ZERO Style Silence vs. Interruption Dialogue -->
       <div id="dialogue-box">
         <div class="dlg-head">
           <span id="dlg-speaker" class="dlg-speaker">MR. KOWAL</span>
@@ -385,15 +376,15 @@
         <div id="dlg-choices" class="dlg-choices"></div>
       </div>
 
-      <!-- Ink Close-Up Modal (Mirror Wipe / Desk Casework / Pocket Notebook) -->
+      <!-- Unified Ink Panel Modal (Mirror Wipe / Desk Casework / Tactile Rotary Phone / Pocket Notebook) -->
       <div id="panel-modal">
         <div class="ink-card">
           <div class="ink-art">
             <img id="modal-img" src="./assets/ch1_mirror_ink.jpg" alt="Ink panel close-up" />
             <canvas id="steam-layer"></canvas>
+            <canvas id="phone-canvas"></canvas>
             <div id="wipe-badge"><span class="sans wipe-pill">Drag Across Glass to Wipe Steam</span></div>
 
-            <!-- Desk Casework Ledger -->
             <div id="casework-view" class="paper-view">
               <div>
                 <div class="cw-head"><span>CALDER PORT REGISTRY</span><span class="cw-stamp">NIGHT STUB #014</span></div>
@@ -406,7 +397,6 @@
               </div>
             </div>
 
-            <!-- Pocket Notebook Ledger -->
             <div id="notebook-view" class="paper-view">
               <div>
                 <div class="cw-head"><span>HERMAN'S POCKET LEDGER</span><span class="cw-stamp">10:45 PM</span></div>
@@ -428,7 +418,6 @@
         </div>
       </div>
 
-      <!-- Cold-Open Prologue -->
       <div id="prologue">
         <div class="sans pro-kicker" id="pro-kicker">PROLOGUE &middot; TWO WINTERS AGO</div>
         <div class="pro-frame">
@@ -441,7 +430,6 @@
         </div>
       </div>
 
-      <!-- Chapter 01 Complete Card -->
       <div id="chapter-end">
         <div class="sans end-kicker">CHAPTER 01 COMPLETE</div>
         <div class="sans end-title">BALLAST</div>
@@ -458,7 +446,7 @@
     </div>
 
     <div class="bot-bar">
-      <div>MOVE: <span>TAP FLOOR / DRAG TO PACE</span> &nbsp;OR&nbsp; <span>A / D</span></div>
+      <div>MOVE: <span>TAP FLOOR / DRAG TO PACE (CREEP &ndash; WALK)</span> &nbsp;OR&nbsp; <span>A / D</span></div>
       <div>INTERACT: <span>TAP INK OBJECTS / E</span> &nbsp;&middot;&nbsp; LEDGER: <span>N</span></div>
     </div>
   </div>
@@ -470,35 +458,76 @@
     canvas.width = VW;
     canvas.height = VH;
 
-    // --- Drawn Stages & 8 Boot-Aligned Ink Sprites ---
+    // --- Drawn Stages & 8 Boot-Aligned Ink Sprites + Pre-Tinted Silhouette Shadow Cache ---
     const stageA = new Image();
     stageA.src = './assets/ch1_room_stage_clean.jpg';
     const stageB = new Image();
     stageB.src = './assets/ch1_vestibule_curb_ink.jpg';
 
     const sprites = {};
+    const shadowMasks = {}; // Pure black pre-baked silhouette masks for zero-cost directional cast shadows!
+    const stealthMasks = {}; // Mark-of-the-Ninja binary concealed silhouette (ink black + oxblood rim)!
+
     ['herman_f0', 'herman_f1', 'herman_f2', 'herman_f3', 'herman_f4', 'herman_f5', 'herman_reach', 'herman_watch'].forEach(name => {
       const im = new Image();
+      im.onload = () => {
+        // Pre-bake pure black silhouette for directional projected floor shadow
+        const sc = document.createElement('canvas');
+        sc.width = im.naturalWidth; sc.height = im.naturalHeight;
+        const sctx2 = sc.getContext('2d');
+        sctx2.drawImage(im, 0, 0);
+        sctx2.globalCompositeOperation = 'source-in';
+        sctx2.fillStyle = '#050505';
+        sctx2.fillRect(0, 0, sc.width, sc.height);
+        shadowMasks[name] = sc;
+
+        // Pre-bake Mark-of-the-Ninja binary concealed silhouette (crushed black with faint oxblood edge)
+        const mc = document.createElement('canvas');
+        mc.width = im.naturalWidth; mc.height = im.naturalHeight;
+        const mctx = mc.getContext('2d');
+        mctx.shadowColor = 'rgba(178, 44, 44, 0.9)';
+        mctx.shadowBlur = 10;
+        mctx.drawImage(sc, 0, 0);
+        mctx.shadowBlur = 0;
+        mctx.globalAlpha = 0.22;
+        mctx.drawImage(im, 0, 0);
+        stealthMasks[name] = mc;
+      };
       im.src = `./assets/${name}.png`;
       sprites[name] = im;
     });
+
     const WALK_CYCLE = ['herman_f1', 'herman_f4', 'herman_f2', 'herman_f3', 'herman_f5', 'herman_f2'];
 
     const STAGE_A_W = 1660;
     const STAGE_B_X = 1660;
     const STAGE_B_W = 1460;
-    const WORLD_W = STAGE_A_W + STAGE_B_W; // 3120px
+    const WORLD_W = STAGE_A_W + STAGE_B_W;
     const FLOOR_Y = 656;
     const HERMAN_H = 300;
     const WALL_1_X = 842;
     const WALL_2_X = 1660;
     const STREET_X = 2375;
 
+    function getFloorY(x) {
+      if (x >= WALL_2_X && x < STREET_X - 30) return 642;
+      if (x >= STREET_X - 30 && x < STREET_X + 14) return 642 + ((x - (STREET_X - 30)) / 44) * 14;
+      return FLOOR_Y;
+    }
+
+    // Practical light sources in each zone for live directional SpriteShadows projection!
+    const LIGHT_SOURCES = [
+      { x: 435,  minX: 0,        maxX: WALL_1_X, strength: 0.32 }, // Room 4A frosted window
+      { x: 1155, minX: WALL_1_X, maxX: WALL_2_X, strength: 0.44 }, // 4th-floor bare hanging bulb
+      { x: 1965, minX: WALL_2_X, maxX: STREET_X, strength: 0.38 }, // Ground vestibule bare bulb
+      { x: 2635, minX: STREET_X, maxX: WORLD_W,  strength: 0.46 }, // Snowbound curb streetlamp
+    ];
+
     const herman = {
       x: 295,
       vx: 0,
       facing: 1,
-      visualFacing: 1, // Smoothly lerped for natural turn-settle (no sudden cardboard snap!)
+      visualFacing: 1,
       walkTargetX: null,
       pendingBeat: null,
       animPhase: 0,
@@ -508,7 +537,7 @@
       breathTimer: 0,
       lingerSeen: new Set(),
       maxWalk: 198,
-      creepSpeed: 98,
+      creepSpeed: 96,
     };
 
     let cameraX = 0;
@@ -518,20 +547,24 @@
     let stairsBusy = false;
     let ended = false;
 
-    // Story & Stealth State
     let landlordKnocked = false;
     let landlordDone = false;
     let phoneRang = false;
+    let phoneInspected = false;
     let nadiaCalled = false;
     let mirrorCleared = false;
 
-    // Unmarked Port Sedan Stealth State (Zone 3 Vestibule)
-    let sedanPhase = 'idle'; // 'idle' | 'warning' | 'sweeping' | 'passed'
+    let sedanPhase = 'idle';
     let sedanTimer = 0;
-    let spliceTimer = 0;     // 0.85s 35mm Film-Splice Rewind VFX timer!
+    let spliceTimer = 0;
     let spliceCount = 0;
 
-    // Pocket Notebook Clues Map (id -> label)
+    // Sparse Generative Dark Cello Ambient Timer
+    let ambientScoreTimer = 14;
+    const AMBIENT_NOTES = [73.42, 65.41, 58.27, 87.31, 69.30];
+    let lastAmbNote = -1;
+
+    // Clues Map
     const clueEntries = new Map();
     const notesBtn = document.getElementById('notes-btn');
 
@@ -542,17 +575,15 @@
       notesBtn.classList.add('lit');
     }
 
-    // Visual atmosphere particles
+    // Visual effects queues (Mark-of-the-Ninja diegetic sound rings + ripples + snow prints + breath)
+    let soundRings = [];
     let ripples = [];
     let bootprints = [];
     let breathPuffs = [];
 
-    // Mario-64 Foreground Inked Parallax Props (pass IN FRONT of Herman at 1.24x speed!)
-    const fgSilhouettes = [
-      { x: 1085, w: 18, type: 'railing_post' },
-      { x: 1470, w: 22, type: 'railing_post' },
-      { x: 2635, w: 24, type: 'lamp_post' },
-    ];
+    function emitSoundRing(wx, wy, maxR, label = '', accent = false) {
+      soundRings.push({ x: wx, y: wy, r: 8, maxR, a: 0.85, label, accent });
+    }
 
     const beats = [
       { id: 'radiator', x: 435,  y: 515, label: 'Radiator' },
@@ -596,7 +627,7 @@
     }
 
     // =========================================================================
-    // PROCEDURAL DARK NOIR AUDIO ENGINE (Bowed Cello + Felt Piano + Foley + Splice)
+    // PROCEDURAL DARK NOIR AUDIO ENGINE (Cello + Felt Piano + Foley + Dead Wire)
     // =========================================================================
     let audioCtx = null;
     let soundOn = false;
@@ -610,8 +641,7 @@
         const data = buf.getChannelData(0);
         for (let i = 0; i < data.length; i++) data[i] = Math.random() * 2 - 1;
         const src = audioCtx.createBufferSource();
-        src.buffer = buf;
-        src.loop = true;
+        src.buffer = buf; src.loop = true;
         const lp = audioCtx.createBiquadFilter();
         lp.type = 'lowpass'; lp.frequency.value = 240;
         windGain = audioCtx.createGain();
@@ -622,7 +652,7 @@
       if (audioCtx.state === 'suspended') audioCtx.resume();
     }
 
-    function playBowedCello(freq = 73.42, duration = 4.6, peak = 0.085) {
+    function playBowedCello(freq = 73.42, duration = 4.6, peak = 0.08) {
       if (!soundOn) return;
       ensureAudio();
       const t = audioCtx.currentTime;
@@ -636,22 +666,20 @@
       const lfoGain = audioCtx.createGain();
       lfo.frequency.value = 4.4;
       lfoGain.gain.value = freq * 0.008;
-      lfo.connect(lfoGain);
-      lfoGain.connect(osc1.frequency);
-      lfoGain.connect(osc2.frequency);
+      lfo.connect(lfoGain); lfoGain.connect(osc1.frequency); lfoGain.connect(osc2.frequency);
 
       const bodyLP = audioCtx.createBiquadFilter();
       bodyLP.type = 'lowpass';
       bodyLP.frequency.setValueAtTime(340, t);
-      bodyLP.frequency.linearRampToValueAtTime(520, t + duration * 0.45);
-      bodyLP.frequency.linearRampToValueAtTime(260, t + duration);
+      bodyLP.frequency.linearRampToValueAtTime(510, t + duration * 0.45);
+      bodyLP.frequency.linearRampToValueAtTime(250, t + duration);
 
       const bodyPeak = audioCtx.createBiquadFilter();
       bodyPeak.type = 'peaking'; bodyPeak.frequency.value = 230; bodyPeak.Q.value = 2.4; bodyPeak.gain.value = 5.5;
 
       const env = audioCtx.createGain();
       env.gain.setValueAtTime(0.0001, t);
-      env.gain.linearRampToValueAtTime(peak, t + 1.45);
+      env.gain.linearRampToValueAtTime(peak, t + 1.5);
       env.gain.setValueAtTime(peak * 0.85, t + duration * 0.65);
       env.gain.exponentialRampToValueAtTime(0.0004, t + duration);
 
@@ -661,7 +689,7 @@
       osc1.stop(t + duration + 0.1); osc2.stop(t + duration + 0.1); lfo.stop(t + duration + 0.1);
     }
 
-    function playFeltPiano(freq = 293.66, vol = 0.055) {
+    function playFeltPiano(freq = 293.66, vol = 0.05) {
       if (!soundOn) return;
       ensureAudio();
       const t = audioCtx.currentTime;
@@ -671,7 +699,7 @@
       osc.frequency.value = freq; over.frequency.value = freq * 2.002;
       const lp = audioCtx.createBiquadFilter();
       lp.type = 'lowpass';
-      lp.frequency.setValueAtTime(950, t);
+      lp.frequency.setValueAtTime(920, t);
       lp.frequency.exponentialRampToValueAtTime(240, t + 2.4);
       const g = audioCtx.createGain();
       g.gain.setValueAtTime(0.0001, t);
@@ -683,7 +711,7 @@
       osc.stop(t + 2.9); over.stop(t + 2.9);
     }
 
-    function playStep(surface) {
+    function playStep(surface, creeping) {
       if (!soundOn) return;
       ensureAudio();
       const len = surface === 'snow' ? 0.09 : 0.055;
@@ -696,12 +724,14 @@
       filt.type = 'bandpass';
       filt.frequency.value = surface === 'snow' ? 1650 : (surface === 'concrete' ? 1050 : 420);
       const g = audioCtx.createGain();
-      g.gain.value = surface === 'snow' ? 0.095 : 0.075;
+      g.gain.value = (surface === 'snow' ? 0.095 : 0.075) * (creeping ? 0.42 : 1.0);
       src.connect(filt).connect(g).connect(audioCtx.destination);
       src.start();
     }
 
     function playDoorKnock() {
+      emitSoundRing(815, 455, 115, 'knock', true);
+      setTimeout(() => emitSoundRing(815, 455, 128, '', true), 210);
       if (!soundOn) return;
       ensureAudio();
       [0, 0.21, 0.42].forEach(off => {
@@ -719,6 +749,8 @@
     }
 
     function playTwoRings() {
+      emitSoundRing(1170, 412, 135, 'ring', true);
+      setTimeout(() => emitSoundRing(1170, 412, 150, 'ring', true), 950);
       if (!soundOn) return;
       ensureAudio();
       [0, 0.96].forEach(start => {
@@ -731,13 +763,27 @@
           g.gain.setValueAtTime(0.05, t);
           g.gain.exponentialRampToValueAtTime(0.001, t + 0.044);
           osc.connect(g).connect(audioCtx.destination);
-          osc.start(t);
-          osc.stop(t + 0.048);
+          osc.start(t); osc.stop(t + 0.048);
         }
       });
     }
 
+    function playDeadWireHum() {
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      osc.type = 'sine'; osc.frequency.value = 60;
+      const g = audioCtx.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.04, t + 0.12);
+      g.gain.exponentialRampToValueAtTime(0.0004, t + 1.8);
+      osc.connect(g).connect(audioCtx.destination);
+      osc.start(t); osc.stop(t + 1.9);
+    }
+
     function playSedanPass() {
+      emitSoundRing(2420, 560, 175, 'engine', false);
       if (!soundOn) return;
       ensureAudio();
       const t = audioCtx.currentTime;
@@ -755,7 +801,6 @@
       osc.start(t); osc.stop(t + 5.5);
     }
 
-    // Dry 35mm projector click + backward reel whirr
     function playFilmSplice() {
       if (!soundOn) return;
       ensureAudio();
@@ -768,8 +813,7 @@
         g.gain.setValueAtTime(0.07, t + i * 0.09);
         g.gain.exponentialRampToValueAtTime(0.001, t + i * 0.09 + 0.04);
         osc.connect(g).connect(audioCtx.destination);
-        osc.start(t + i * 0.09);
-        osc.stop(t + i * 0.09 + 0.045);
+        osc.start(t + i * 0.09); osc.stop(t + i * 0.09 + 0.045);
       }
     }
 
@@ -791,6 +835,7 @@
     }
 
     function playDogCough() {
+      emitSoundRing(2745, 535, 130, 'cough', true);
       if (!soundOn) return;
       ensureAudio();
       const t = audioCtx.currentTime;
@@ -831,8 +876,8 @@
       if (proIdx >= prologueBeats.length) {
         document.getElementById('prologue').classList.add('done');
         inPrologue = false;
-        playBowedCello(73.42, 5.2, 0.065);
-        setTimeout(triggerLandlordKnock, 2000);
+        playBowedCello(73.42, 5.2, 0.06);
+        setTimeout(triggerLandlordKnock, 1900);
         return;
       }
       const b = prologueBeats[proIdx];
@@ -853,7 +898,7 @@
     });
 
     // =========================================================================
-    // CAPTIONS, DIALOGUE & 4-FLIGHT STAIRWELL TRANSITION
+    // CAPTIONS, STAIRS, REWIND & DIALOGUE
     // =========================================================================
     const capBox = document.getElementById('caption');
     const capTag = document.getElementById('cap-tag');
@@ -875,9 +920,7 @@
     function takeStairs(goingDown) {
       if (stairsBusy) return;
       stairsBusy = true;
-      herman.vx = 0;
-      herman.walkTargetX = null;
-      herman.pendingBeat = null;
+      herman.vx = 0; herman.walkTargetX = null; herman.pendingBeat = null;
       document.getElementById('stairs-floors').innerHTML = goingDown
         ? '4F &nbsp;&rarr;&nbsp; 3F &nbsp;&rarr;&nbsp; 2F &nbsp;&rarr;&nbsp; G'
         : 'G &nbsp;&rarr;&nbsp; 2F &nbsp;&rarr;&nbsp; 3F &nbsp;&rarr;&nbsp; 4F';
@@ -885,7 +928,7 @@
         ? 'Four concrete flights smelling of boiled cabbage and wet salt.'
         : 'Back up the damp stairwell toward Room 4A.';
       stairsCut.classList.add('active');
-      [0, 180, 360, 540].forEach(ms => setTimeout(() => playStep('concrete'), ms));
+      [0, 180, 360, 540].forEach(ms => setTimeout(() => playStep('concrete', false), ms));
       playBowedCello(goingDown ? 65.41 : 73.42, 3.4, 0.055);
       setTimeout(() => {
         herman.x = goingDown ? 1745 : 1445;
@@ -905,15 +948,10 @@
       spliceTimer = 0.88;
       spliceCount++;
       playFilmSplice();
-      herman.vx = 0;
-      herman.walkTargetX = null;
-      herman.pendingBeat = null;
-      // Pull Herman cleanly back into the Ground Vestibule shadow before the sweep!
+      herman.vx = 0; herman.walkTargetX = null; herman.pendingBeat = null;
       setTimeout(() => {
-        herman.x = 1835;
-        herman.facing = 1;
-        sedanPhase = 'warning';
-        sedanTimer = 0.2;
+        herman.x = 1835; herman.facing = 1;
+        sedanPhase = 'warning'; sedanTimer = 0.2;
         showCaption('35MM SPLICE · WAIT', 'Not like that. Stay inside the stairwell shadow until the headlights pass the glass.');
       }, 420);
     }
@@ -923,13 +961,11 @@
     const dlgLine = document.getElementById('dlg-line');
     const dlgChoices = document.getElementById('dlg-choices');
     const tensionFill = document.getElementById('tension-fill');
-
     let dlgTimer = 0, dlgDuration = 7.5, dlgSilenceCb = null;
 
     function openDialogue(cfg) {
       dlgOpen = true;
-      herman.walkTargetX = null;
-      herman.pendingBeat = null;
+      herman.walkTargetX = null; herman.pendingBeat = null;
       dlgSpeaker.textContent = cfg.speaker;
       dlgLine.textContent = cfg.line;
       dlgDuration = cfg.duration || 7.5;
@@ -946,12 +982,7 @@
       tensionFill.style.transform = 'scaleX(1)';
       dlgBox.classList.add('open');
     }
-
-    function closeDialogue() {
-      dlgOpen = false;
-      dlgBox.classList.remove('open');
-      dlgSilenceCb = null;
-    }
+    function closeDialogue() { dlgOpen = false; dlgBox.classList.remove('open'); dlgSilenceCb = null; }
 
     function triggerLandlordKnock() {
       if (landlordKnocked || landlordDone) return;
@@ -968,22 +999,8 @@
         line: '“Fourteen days past, Herman. I see your light under the crack. Either slip the envelope out now or I change the cylinder tomorrow morning—”',
         duration: 8.0,
         options: [
-          {
-            tag: 'INTERRUPT EARLY',
-            label: '“Friday. Not tonight.”',
-            interrupt: true,
-            onPick: () => {
-              showCaption('DOOR 4A', 'A flat grunt behind the wood. Heavy shoes retreat down the landing without another word.');
-              playFeltPiano(220, 0.045);
-            }
-          },
-          {
-            tag: 'QUIET REPLY',
-            label: '“Registry clears Friday. Sorry for the trouble.”',
-            onPick: () => {
-              showCaption('DOOR 4A', '“Always sorry. Friday noon, clerk—not five-fifteen.” His boots creak down the stairs.');
-            }
-          }
+          { tag: 'INTERRUPT EARLY', label: '“Friday. Not tonight.”', interrupt: true, onPick: () => { showCaption('DOOR 4A', 'A flat grunt behind the wood. Heavy shoes retreat down the landing without another word.'); playFeltPiano(220, 0.045); } },
+          { tag: 'QUIET REPLY', label: '“Registry clears Friday. Sorry for the trouble.”', onPick: () => { showCaption('DOOR 4A', '“Always sorry. Friday noon, clerk—not five-fifteen.” His boots creak down the stairs.'); } }
         ],
         onSilence: () => {
           logClue('kowal_silence', 'Canal House Envelope (Silence Reveal)', 'Mr. Kowal grew uneasy in six seconds of quiet and slipped that a woman from Canal House dropped a brass key envelope in Box 4A months ago.');
@@ -1003,25 +1020,8 @@
         line: '“Graveyard desk, come in. Panamanian reefer just drifted into Berth Fourteen with a dead engine room. You awake or staring at the ceiling again?”',
         duration: 7.5,
         options: [
-          {
-            tag: 'INTERRUPT',
-            label: '“Already on the curb, Nadia. Send the berth sheet.”',
-            interrupt: true,
-            onPick: () => {
-              logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'MV Orla drifted in with a dead engine room; Nadia warns the sentry clipboard arrival time was tampered with.');
-              playRadioCrackle();
-              showCaption('BELT RADIO', '“Good. Watch the sentry clipboard—someone shaved twelve hours off the arrival time.”');
-            }
-          },
-          {
-            tag: 'MEASURED',
-            label: '“On my way down to Fourteen. Who called it in?”',
-            onPick: () => {
-              logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'Harbor ambulance called in three frozen men inside a pollock container aboard MV Orla.');
-              playRadioCrackle();
-              showCaption('BELT RADIO', '“Harbor ambulance. Three frozen men in a pollock container—and nobody wants your office logging it.”');
-            }
-          }
+          { tag: 'INTERRUPT', label: '“Already on the curb, Nadia. Send the berth sheet.”', interrupt: true, onPick: () => { logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'MV Orla drifted in with a dead engine room; Nadia warns the sentry clipboard arrival time was tampered with.'); playRadioCrackle(); showCaption('BELT RADIO', '“Good. Watch the sentry clipboard—someone shaved twelve hours off the arrival time.”'); } },
+          { tag: 'MEASURED', label: '“On my way down to Fourteen. Who called it in?”', onPick: () => { logClue('nadia_call', 'Berth 14 Dispatch (Nadia)', 'Harbor ambulance called in three frozen men inside a pollock container aboard MV Orla.'); playRadioCrackle(); showCaption('BELT RADIO', '“Harbor ambulance. Three frozen men in a pollock container—and nobody wants your office logging it.”'); } }
         ],
         onSilence: () => {
           logClue('nadia_call', 'Berth 14 Dispatch (Silent Trust)', 'Only winter wind crossed Herman’s mic. Nadia softened: “Don’t freeze out there, Herman. Bring your pen to Berth Fourteen.”');
@@ -1032,12 +1032,14 @@
     }
 
     // =========================================================================
-    // MODALS: MIRROR WIPE, DESK CASEWORK & POCKET NOTEBOOK
+    // MODALS: MIRROR WIPE, DESK CASEWORK, TACTILE ROTARY PHONE & POCKET LEDGER
     // =========================================================================
     const modal = document.getElementById('panel-modal');
     const modalImg = document.getElementById('modal-img');
     const steamCanvas = document.getElementById('steam-layer');
     const sctx = steamCanvas.getContext('2d');
+    const phoneCanvas = document.getElementById('phone-canvas');
+    const pctx = phoneCanvas.getContext('2d');
     const wipeBadge = document.getElementById('wipe-badge');
     const caseworkView = document.getElementById('casework-view');
     const notebookView = document.getElementById('notebook-view');
@@ -1047,13 +1049,181 @@
     const modalStat = document.getElementById('modal-stat');
     let wiping = false, wipeCount = 0;
 
+    // Tactile Rotary Handset Drag State
+    let handsetLift = 0; // 0 = on cradle, 1 = fully lifted off hook
+    let draggingHandset = false;
+    let handsetStartY = 0;
+
     function hideAllModalModes() {
       modalImg.style.display = 'none';
       steamCanvas.style.display = 'none';
+      phoneCanvas.style.display = 'none';
+      wipeBadge.style.display = 'none';
       wipeBadge.style.opacity = '0';
       caseworkView.classList.remove('active');
       notebookView.classList.remove('active');
     }
+
+    function drawRotaryPhonePanel() {
+      const w = phoneCanvas.width, h = phoneCanvas.height;
+      pctx.clearRect(0, 0, w, h);
+
+      // Peeling plaster monochrome wash + subtle diagonal ink cross-hatching
+      const bg = pctx.createLinearGradient(0, 0, 0, h);
+      bg.addColorStop(0, '#D4D0C6'); bg.addColorStop(1, '#75726B');
+      pctx.fillStyle = bg; pctx.fillRect(0, 0, w, h);
+
+      pctx.strokeStyle = 'rgba(18,18,16,0.12)'; pctx.lineWidth = 1;
+      for (let i = -h; i < w + h; i += 14) {
+        pctx.beginPath(); pctx.moveTo(i, 0); pctx.lineTo(i - h * 0.45, h); pctx.stroke();
+      }
+
+      // Ink cracks & dark plaster shadow
+      pctx.strokeStyle = 'rgba(20,20,18,0.52)'; pctx.lineWidth = 1.6;
+      pctx.beginPath(); pctx.moveTo(45, 0); pctx.lineTo(68, 95); pctx.lineTo(52, 175); pctx.stroke();
+      pctx.beginPath(); pctx.moveTo(w - 50, 20); pctx.lineTo(w - 82, 130); pctx.stroke();
+
+      // REVEALED UNDER HOOK: Faint oxblood wax-pencil tally marks ||| (3 recurring winters!)
+      if (handsetLift > 0.22) {
+        pctx.save();
+        pctx.globalAlpha = Math.min(1, (handsetLift - 0.22) / 0.5);
+        pctx.strokeStyle = '#8C2222';
+        pctx.lineWidth = 3.4;
+        pctx.lineCap = 'round';
+        [w * 0.5 - 18, w * 0.5, w * 0.5 + 18].forEach((tx, idx) => {
+          pctx.beginPath();
+          pctx.moveTo(tx - 2, h * 0.27 + idx * 2);
+          pctx.lineTo(tx + 3, h * 0.36);
+          pctx.stroke();
+        });
+        pctx.font = '700 10px -apple-system, Helvetica, Arial, sans-serif';
+        pctx.fillStyle = '#7A1C1C';
+        pctx.textAlign = 'center';
+        pctx.fillText('THREE WINTERS SCRATCHED IN WAX', w * 0.5, h * 0.21);
+        pctx.restore();
+      }
+
+      // Cast wall shadow behind phone box
+      const bx = w * 0.5 - 64, by = h * 0.42, bw = 128, bh = 138;
+      pctx.fillStyle = 'rgba(0,0,0,0.42)';
+      pctx.fillRect(bx + 10, by + 12, bw, bh);
+
+      // Wall phone body (crisp Max Payne ink silhouette)
+      pctx.fillStyle = '#111110';
+      pctx.fillRect(bx, by, bw, bh);
+      pctx.strokeStyle = '#EAE6DC'; pctx.lineWidth = 2;
+      pctx.strokeRect(bx, by, bw, bh);
+      pctx.strokeStyle = 'rgba(255,255,255,0.22)'; pctx.lineWidth = 1;
+      pctx.strokeRect(bx + 6, by + 6, bw - 12, bh - 12);
+
+      // Rotary dial ring + center card + brass finger-stop
+      const dcx = w * 0.5, dcy = by + 76;
+      pctx.strokeStyle = '#D8D4CB'; pctx.lineWidth = 2.5;
+      pctx.beginPath(); pctx.arc(dcx, dcy, 42, 0, Math.PI * 2); pctx.stroke();
+      pctx.fillStyle = '#1D1C1A';
+      pctx.beginPath(); pctx.arc(dcx, dcy, 22, 0, Math.PI * 2); pctx.fill();
+      pctx.fillStyle = '#EAE6DC';
+      pctx.beginPath(); pctx.arc(dcx, dcy, 15, 0, Math.PI * 2); pctx.fill();
+      pctx.fillStyle = '#111';
+      pctx.font = '700 8px -apple-system, Helvetica, Arial, sans-serif';
+      pctx.textAlign = 'center';
+      pctx.fillText('4F', dcx, dcy + 3);
+      for (let i = 0; i < 10; i++) {
+        const ang = -Math.PI * 0.22 + i * 0.51;
+        pctx.fillStyle = '#EAE6DC';
+        pctx.beginPath();
+        pctx.arc(dcx + Math.cos(ang) * 32, dcy + Math.sin(ang) * 32, 4.4, 0, Math.PI * 2);
+        pctx.fill();
+      }
+      // Finger stop bar
+      pctx.strokeStyle = '#B8B3A6'; pctx.lineWidth = 3;
+      pctx.beginPath(); pctx.moveTo(dcx + 28, dcy + 14); pctx.lineTo(dcx + 44, dcy + 22); pctx.stroke();
+
+      // Brass cradle prongs
+      pctx.fillStyle = '#3B3A36';
+      pctx.fillRect(w * 0.5 - 38, by - 14, 12, 16);
+      pctx.fillRect(w * 0.5 + 26, by - 14, 12, 16);
+      pctx.strokeStyle = '#D6D2C8'; pctx.lineWidth = 1.2;
+      pctx.strokeRect(w * 0.5 - 38, by - 14, 12, 16);
+      pctx.strokeRect(w * 0.5 + 26, by - 14, 12, 16);
+
+      // Coiled Bakelite cord
+      const liftPx = handsetLift * 92;
+      pctx.strokeStyle = '#0D0D0D'; pctx.lineWidth = 2.8;
+      pctx.beginPath();
+      const sx0 = bx + 18, sy0 = by + bh;
+      const sx1 = w * 0.5 - 78, sy1 = by - 8 - liftPx;
+      for (let t = 0; t <= 1; t += 0.04) {
+        const cx = (1 - t) * (1 - t) * sx0 + 2 * (1 - t) * t * (bx - 42) + t * t * sx1;
+        const cy = (1 - t) * (1 - t) * sy0 + 2 * (1 - t) * t * (by + bh + 34 - liftPx * 0.4) + t * t * sy1;
+        const coil = Math.sin(t * Math.PI * 14) * 5;
+        if (t === 0) pctx.moveTo(cx, cy);
+        else pctx.lineTo(cx + coil, cy);
+      }
+      pctx.stroke();
+
+      // Draggable Black Bakelite Handset
+      pctx.save();
+      pctx.translate(w * 0.5, by - 14 - liftPx);
+      pctx.rotate(-handsetLift * 0.14);
+      pctx.fillStyle = '#0A0A0A';
+      pctx.strokeStyle = '#F0EDE6'; pctx.lineWidth = 2;
+      pctx.beginPath();
+      pctx.roundRect(-88, -14, 176, 24, 10);
+      pctx.fill(); pctx.stroke();
+      pctx.beginPath(); pctx.arc(-78, 6, 18, 0, Math.PI * 2); pctx.fill(); pctx.stroke();
+      pctx.beginPath(); pctx.arc(78, 6, 18, 0, Math.PI * 2); pctx.fill(); pctx.stroke();
+      pctx.restore();
+
+      if (handsetLift < 0.15) {
+        pctx.font = '700 10px -apple-system, Helvetica, Arial, sans-serif';
+        pctx.textAlign = 'center';
+        pctx.fillStyle = 'rgba(10,10,10,0.88)';
+        pctx.fillRect(w * 0.5 - 98, by - 68, 196, 24);
+        pctx.strokeStyle = '#A62D2D'; pctx.lineWidth = 1.2;
+        pctx.strokeRect(w * 0.5 - 98, by - 68, 196, 24);
+        pctx.fillStyle = '#F5F2EB';
+        pctx.fillText('▲  DRAG HANDSET UP OFF HOOK', w * 0.5, by - 52);
+      }
+    }
+
+    function openPhoneModal() {
+      modalOpen = true;
+      hideAllModalModes();
+      phoneCanvas.style.display = 'block';
+      modalTag.textContent = 'INK PANEL · 4TH-FLOOR WALL TELEPHONE';
+      modalCopy.textContent = phoneInspected
+        ? 'Dead wire hum. Three oxblood wax marks scratched behind the cradle—same two rings across three winters.'
+        : 'Drag the black bakelite receiver upward off the brass cradle to listen.';
+      modalStat.textContent = phoneInspected ? 'DEAD LINE · 3 MARKS LOGGED' : 'DRAG RECEIVER UP';
+      modal.classList.add('open');
+      setTimeout(() => {
+        const r = phoneCanvas.parentElement.getBoundingClientRect();
+        phoneCanvas.width = Math.max(280, Math.floor(r.width));
+        phoneCanvas.height = Math.max(300, Math.floor(r.height));
+        handsetLift = phoneInspected ? 1 : 0;
+        drawRotaryPhonePanel();
+      }, 30);
+    }
+
+    phoneCanvas.addEventListener('pointerdown', (e) => { draggingHandset = true; handsetStartY = e.clientY; });
+    window.addEventListener('pointerup', () => { draggingHandset = false; });
+    phoneCanvas.addEventListener('pointermove', (e) => {
+      if (!draggingHandset || phoneInspected) return;
+      const dy = handsetStartY - e.clientY;
+      handsetLift = Math.max(0, Math.min(1, dy / 95));
+      drawRotaryPhonePanel();
+      if (handsetLift > 0.85 && !phoneInspected) {
+        phoneInspected = true;
+        handsetLift = 1;
+        drawRotaryPhonePanel();
+        playDeadWireHum();
+        playFeltPiano(196, 0.055);
+        logClue('two_ring_phone', 'Dead Two-Ring Wall Phone (|||)', 'Receiver cold and dead. Behind the cradle, three oxblood wax tally marks are scratched into the plaster.');
+        modalStat.textContent = 'DEAD LINE · 3 MARKS LOGGED';
+        modalCopy.textContent = 'Cold dead hum in the earpiece—and three oxblood wax marks scratched behind the hook. Three winters.';
+      }
+    });
 
     function openMirrorModal() {
       modalOpen = true;
@@ -1082,6 +1252,7 @@
           sctx.fill();
         }
         wipeCount = 0;
+        wipeBadge.style.display = 'block';
         wipeBadge.style.opacity = '1';
         modalStat.textContent = 'WIPE GLASS';
         modalCopy.textContent = 'Cold tap water. Clear the condensation off the wall mirror.';
@@ -1172,10 +1343,11 @@
     steamCanvas.addEventListener('pointermove', (e) => { if (wiping) wipeAt(e.clientX, e.clientY); });
 
     // =========================================================================
-    // BESPOKE DIRECT-TOUCH + DRAG-PACE + KEYBOARD CONTROLS
+    // BESPOKE DIRECT-TOUCH + DRAG-PACE TETHER + KEYBOARD CONTROLS
     // =========================================================================
     const keys = { left: false, right: false };
     let isDraggingFloor = false;
+    let pointerScreen = { x: 0, y: 0 };
 
     function screenToWorld(clientX, clientY) {
       const r = canvas.getBoundingClientRect();
@@ -1198,6 +1370,7 @@
       herman.facing = b.x >= herman.x ? 1 : -1;
 
       if (b.id === 'radiator') {
+        emitSoundRing(435, 535, 95, 'clank', false);
         playDoorKnock();
         showCaption('RADIATOR · ROOM 4A', 'Cast-iron pipe knocks twice. Heat never reaches the glass—only fogs the bottom pane.');
       } else if (b.id === 'mirror') {
@@ -1211,9 +1384,7 @@
           showCaption('STAIRWELL', 'Stepping past Door 4A onto the fourth-floor landing.');
         }
       } else if (b.id === 'phone') {
-        logClue('two_ring_phone', 'Dead Two-Ring Wall Phone', 'Hallway rotary phone rang twice and cut dead—identical cadence to two prior winters.');
-        playFeltPiano(196, 0.05);
-        showCaption('STAIRWELL TELEPHONE', 'Receiver feels cold against your knuckles. Dead line. Two rings and nothing—same as three winters ago.');
+        openPhoneModal();
       } else if (b.id === 'stairsdn') {
         takeStairs(true);
       } else if (b.id === 'mailbox') {
@@ -1231,19 +1402,19 @@
         playBowedCello(58.27, 5.5, 0.09);
         ended = true;
         document.getElementById('end-clues').textContent = `NOTES LOGGED: ${clueEntries.size} / 6` + (spliceCount > 0 ? `  ·  FILM SPLICES: ${spliceCount}` : '');
-        setTimeout(() => document.getElementById('chapter-end').classList.add('show'), 750);
+        setTimeout(() => document.getElementById('chapter-end').classList.add('show'), 900);
       }
     }
 
     canvas.addEventListener('pointerdown', (e) => {
       if (inPrologue || modalOpen || dlgOpen || stairsBusy || spliceTimer > 0 || ended) return;
       const pt = screenToWorld(e.clientX, e.clientY);
+      pointerScreen = { x: pt.sx, y: pt.sy };
 
       const hit = hitBeatAt(pt.sx, pt.sy);
       if (hit) {
-        if (Math.abs(herman.x - hit.x) < 92) {
-          executeBeat(hit);
-        } else {
+        if (Math.abs(herman.x - hit.x) < 92) executeBeat(hit);
+        else {
           herman.walkTargetX = hit.x - (hit.x > herman.x ? 54 : -54);
           herman.pendingBeat = hit;
           ripples.push({ x: hit.x, y: FLOOR_Y - 6, r: 4, a: 0.9, accent: true });
@@ -1260,6 +1431,7 @@
     canvas.addEventListener('pointermove', (e) => {
       if (!isDraggingFloor || inPrologue || modalOpen || dlgOpen || stairsBusy || spliceTimer > 0 || ended) return;
       const pt = screenToWorld(e.clientX, e.clientY);
+      pointerScreen = { x: pt.sx, y: pt.sy };
       herman.walkTargetX = Math.max(150, Math.min(WORLD_W - 140, pt.wx));
     });
 
@@ -1301,6 +1473,21 @@
         return;
       }
 
+      // Sparse Generative Dark Cello / Felt Piano Scheduler (breathes naturally during quiet exploration)
+      if (soundOn && !inPrologue && !dlgOpen && !ended) {
+        ambientScoreTimer -= dt;
+        if (ambientScoreTimer <= 0) {
+          ambientScoreTimer = 18 + Math.random() * 11;
+          let idx = (Math.random() * AMBIENT_NOTES.length) | 0;
+          if (idx === lastAmbNote) idx = (idx + 1) % AMBIENT_NOTES.length;
+          lastAmbNote = idx;
+          playBowedCello(AMBIENT_NOTES[idx], 5.4, 0.048);
+          if (Math.random() > 0.45) {
+            setTimeout(() => playFeltPiano(AMBIENT_NOTES[idx] * 4, 0.032), 1100);
+          }
+        }
+      }
+
       if (dlgOpen) {
         dlgTimer -= dt;
         const pct = Math.max(0, dlgTimer / dlgDuration);
@@ -1314,8 +1501,8 @@
 
       if (herman.reachTimer > 0) herman.reachTimer = Math.max(0, herman.reachTimer - dt);
 
-      // Desired Velocity
       let desiredVx = 0;
+      let isCreeping = false;
       if (!inPrologue && !modalOpen && !dlgOpen && !stairsBusy && !ended) {
         if (keys.left) desiredVx = -herman.maxWalk;
         else if (keys.right) desiredVx = herman.maxWalk;
@@ -1329,8 +1516,8 @@
               executeBeat(b);
             }
           } else {
-            const pace = Math.abs(dx) < 95 ? herman.creepSpeed : herman.maxWalk;
-            desiredVx = Math.sign(dx) * pace;
+            isCreeping = Math.abs(dx) < 110;
+            desiredVx = Math.sign(dx) * (isCreeping ? herman.creepSpeed : herman.maxWalk);
           }
         }
       }
@@ -1339,33 +1526,21 @@
       herman.vx += (desiredVx - herman.vx) * Math.min(1, dt * accel);
       if (Math.abs(herman.vx) < 3 && desiredVx === 0) herman.vx = 0;
 
-      // Smooth turn-settle interpolation (no harsh instant mirror snap)
       herman.visualFacing += (herman.facing - herman.visualFacing) * Math.min(1, dt * 18);
       if (Math.abs(herman.visualFacing) < 0.12) herman.visualFacing = 0.12 * Math.sign(herman.facing);
 
       let nextX = herman.x + herman.vx * dt;
 
-      // Door 4A Landlord Encounter Gate
       if (!landlordDone && nextX > 815) {
-        nextX = 815;
-        herman.vx = 0;
-        herman.walkTargetX = null;
+        nextX = 815; herman.vx = 0; herman.walkTargetX = null;
         startLandlordDialogue();
       }
 
-      // 4th-Floor <-> Ground Vestibule Stairwell Transition
       if (!stairsBusy) {
-        if (herman.x < WALL_2_X && nextX > 1545) {
-          takeStairs(true);
-          return;
-        }
-        if (herman.x >= WALL_2_X && nextX < 1705) {
-          takeStairs(false);
-          return;
-        }
+        if (herman.x < WALL_2_X && nextX > 1545) { takeStairs(true); return; }
+        if (herman.x >= WALL_2_X && nextX < 1705) { takeStairs(false); return; }
       }
 
-      // Clamp inside current floor wing
       if (herman.x < WALL_2_X) nextX = Math.max(150, Math.min(1560, nextX));
       else nextX = Math.max(1695, Math.min(WORLD_W - 140, nextX));
       herman.x = nextX;
@@ -1380,8 +1555,11 @@
           herman.animStep = (herman.animStep + 1) % WALK_CYCLE.length;
           if (herman.animStep === 1 || herman.animStep === 4) {
             const surf = herman.x > STREET_X ? 'snow' : (herman.x > WALL_1_X ? 'concrete' : 'wood');
-            playStep(surf);
-            // Leave fading dark ink bootprints in Zone 3 snow!
+            playStep(surf, isCreeping);
+            // Emit subtle Mark-of-the-Ninja footstep sound ring only on brisk steps (silent when creeping!)
+            if (!isCreeping && speedNorm > 0.65) {
+              emitSoundRing(herman.x, FLOOR_Y - 4, 42, '', false);
+            }
             if (surf === 'snow') {
               bootprints.push({ x: herman.x + (herman.animStep === 1 ? -10 : 10), y: FLOOR_Y - 3, a: 0.62 });
               if (bootprints.length > 26) bootprints.shift();
@@ -1389,29 +1567,19 @@
           }
         }
       } else {
-        herman.animStep = 0;
-        herman.animPhase = 0;
+        herman.animStep = 0; herman.animPhase = 0;
         if (!inPrologue && !modalOpen && !dlgOpen && !stairsBusy && !ended) {
           herman.idleTimer += dt;
-          // Visible cold white winter breath puffs in vestibule & snowy street
           if (herman.x > WALL_2_X) {
             herman.breathTimer += dt;
             if (herman.breathTimer > 2.2) {
               herman.breathTimer = 0;
-              breathPuffs.push({
-                x: herman.x + herman.facing * 20,
-                y: FLOOR_Y - HERMAN_H * 0.84,
-                vx: herman.facing * 12 - 8,
-                vy: -14,
-                r: 4.5,
-                a: 0.36
-              });
+              breathPuffs.push({ x: herman.x + herman.facing * 20, y: FLOOR_Y - HERMAN_H * 0.84, vx: herman.facing * 12 - 8, vy: -14, r: 4.5, a: 0.36 });
             }
           }
         }
       }
 
-      // Zone Pill & Wind Bed
       if (herman.x < WALL_1_X) zonePill.textContent = 'ROOM 4A';
       else if (herman.x < WALL_2_X) zonePill.textContent = '4TH-FLOOR LANDING';
       else if (herman.x < STREET_X) zonePill.textContent = 'GROUND VESTIBULE';
@@ -1422,17 +1590,14 @@
         windGain.gain.setTargetAtTime(targetWind, audioCtx.currentTime, 0.25);
       }
 
-      // Story Spatial Triggers
       if (!phoneRang && herman.x > 980 && herman.x < WALL_2_X) {
         phoneRang = true;
         playTwoRings();
         showCaption('4TH-FLOOR LANDING', 'The wall telephone rings twice cleanly—and dies before you reach the receiver.');
       }
 
-      // Unmarked Port Sedan Headlight Stealth Sequence in Zone 3 Vestibule
       if (sedanPhase === 'idle' && herman.x > 1955 && herman.x < STREET_X + 60) {
-        sedanPhase = 'warning';
-        sedanTimer = 0;
+        sedanPhase = 'warning'; sedanTimer = 0;
         playSedanPass();
         showCaption('GROUND VESTIBULE', 'Low engine crawl outside the propped door. Headlights sweeping—step back into the stairwell shadow.');
       }
@@ -1441,18 +1606,14 @@
         stealthStrip.classList.add('show');
         const hidden = herman.x < 2195;
         stealthStrip.classList.toggle('safe', hidden);
-        stealthStrip.textContent = hidden ? 'IN SHADOW — HOLD STILL' : 'EXPOSED — STEP BACK INTO SHADOW';
-        if (sedanTimer > 1.8) {
-          sedanPhase = 'sweeping';
-          sedanTimer = 0;
-        }
+        stealthStrip.textContent = hidden ? 'CONCEALED IN SHADOW — HOLD' : 'EXPOSED — STEP INTO SHADOW';
+        if (sedanTimer > 1.8) { sedanPhase = 'sweeping'; sedanTimer = 0; }
       } else if (sedanPhase === 'sweeping') {
         sedanTimer += dt;
         stealthStrip.classList.add('show');
         const hidden = herman.x < 2195;
         stealthStrip.classList.toggle('safe', hidden);
-        stealthStrip.textContent = hidden ? 'HEADLIGHTS SWEEPING — HIDDEN' : 'SPOTTED IN HEADLIGHTS!';
-        // Caught in the sweep between 0.6s and 2.5s while standing exposed at open door
+        stealthStrip.textContent = hidden ? 'HEADLIGHTS SWEEPING — CONCEALED' : 'SPOTTED IN HEADLIGHTS!';
         if (!hidden && sedanTimer > 0.55 && sedanTimer < 2.5) {
           stealthStrip.classList.remove('show');
           triggerFilmSpliceRewind();
@@ -1474,7 +1635,6 @@
         startNadiaRadioDialogue();
       }
 
-      // Quiet Linger Thoughts
       if (herman.idleTimer > 3.4 && !inPrologue && !modalOpen && !dlgOpen && !stairsBusy && !ended) {
         const z = zonePill.textContent;
         if (!herman.lingerSeen.has(z)) {
@@ -1484,14 +1644,19 @@
         }
       }
 
-      // Camera Tracking
       const lookAhead = herman.facing * (Math.abs(herman.vx) > 20 ? 85 : 35);
       const minCam = herman.x < WALL_2_X ? 0 : WALL_2_X;
       const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
       const targetCam = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46 + lookAhead));
       cameraX += (targetCam - cameraX) * Math.min(1, dt * 4.6);
 
-      // Update Ripples, Bootprints, Breath, Snow
+      // Update Sound Rings, Ripples, Bootprints, Breath, Snow
+      for (let i = soundRings.length - 1; i >= 0; i--) {
+        const sr = soundRings[i];
+        sr.r += (sr.maxR * 1.45) * dt;
+        sr.a = Math.max(0, 0.85 * (1 - sr.r / sr.maxR));
+        if (sr.r >= sr.maxR) soundRings.splice(i, 1);
+      }
       for (let i = ripples.length - 1; i >= 0; i--) {
         ripples[i].r += 46 * dt; ripples[i].a -= 1.5 * dt;
         if (ripples[i].a <= 0) ripples.splice(i, 1);
@@ -1523,13 +1688,13 @@
       if (stageA.complete) ctx.drawImage(stageA, -cameraX, 0, STAGE_A_W, VH);
       if (stageB.complete) ctx.drawImage(stageB, STAGE_B_X - cameraX, 0, STAGE_B_W, VH);
 
-      // Animated Stairwell Bulb & Vestibule Oxblood Exit Bulb
+      // Practical Light Halos
       const bulb1X = 1155 - cameraX;
       const flk = 0.86 + 0.14 * Math.sin(ts * 0.018) * Math.cos(ts * 0.006);
-      const g1 = ctx.createRadialGradient(bulb1X, 236, 4, bulb1X, 236, 165);
-      g1.addColorStop(0, `rgba(255,252,240,${0.20 * flk})`);
+      const g1 = ctx.createRadialGradient(bulb1X, 236, 4, bulb1X, 236, 170);
+      g1.addColorStop(0, `rgba(255,252,240,${0.22 * flk})`);
       g1.addColorStop(1, 'rgba(255,252,240,0)');
-      ctx.fillStyle = g1; ctx.beginPath(); ctx.arc(bulb1X, 236, 165, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = g1; ctx.beginPath(); ctx.arc(bulb1X, 236, 170, 0, Math.PI * 2); ctx.fill();
 
       const redBulbX = 2368 - cameraX;
       const redPulse = 0.65 + 0.35 * Math.sin(ts * 0.003);
@@ -1538,7 +1703,7 @@
       gr.addColorStop(1, 'rgba(120, 18, 18, 0)');
       ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(redBulbX, 195, 92, 0, Math.PI * 2); ctx.fill();
 
-      // Animated Landlord Boot Shadows Flickering Beneath Door 4A Crack
+      // Door 4A Landlord Boot Shadow
       if (landlordKnocked && !landlordDone) {
         const dx = 822 - cameraX;
         const shift = Math.sin(ts * 0.0045) * 10;
@@ -1548,28 +1713,24 @@
         ctx.fillRect(dx - 12 + shift, FLOOR_Y - 7, 18, 7);
       }
 
-      // Feathered Ink Shadow Recess in Zone 3 Stairwell during Sedan Stealth (no hard box edges!)
+      // Feathered Stairwell Shadow Recess
       if (sedanPhase === 'warning' || sedanPhase === 'sweeping') {
         const ax = 2112 - cameraX;
         const shGrad = ctx.createRadialGradient(ax, 450, 28, ax, 450, 145);
-        shGrad.addColorStop(0, 'rgba(3, 3, 3, 0.52)');
+        shGrad.addColorStop(0, 'rgba(3, 3, 3, 0.54)');
         shGrad.addColorStop(0.65, 'rgba(3, 3, 3, 0.24)');
         shGrad.addColorStop(1, 'rgba(3, 3, 3, 0)');
         ctx.fillStyle = shGrad;
-        ctx.beginPath();
-        ctx.ellipse(ax, 450, 120, 220, 0, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.beginPath(); ctx.ellipse(ax, 450, 120, 220, 0, 0, Math.PI * 2); ctx.fill();
       }
 
-      // Fading Dark Bootprints in Zone 3 Snow
+      // Fading Snow Bootprints
       for (const bp of bootprints) {
         ctx.fillStyle = `rgba(18, 18, 18, ${Math.max(0, bp.a)})`;
-        ctx.beginPath();
-        ctx.ellipse(bp.x - cameraX, bp.y, 11, 3.5, 0, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.beginPath(); ctx.ellipse(bp.x - cameraX, bp.y, 11, 3.5, 0, 0, Math.PI * 2); ctx.fill();
       }
 
-      // Floor Tap Ink Ripples
+      // Floor Tap Ink Ripples + Hairline Drag-Pace Tether (tactile non-generic control clarity!)
       for (const rp of ripples) {
         ctx.save();
         ctx.strokeStyle = rp.accent ? `rgba(195, 52, 52, ${Math.max(0, rp.a)})` : `rgba(235, 232, 224, ${Math.max(0, rp.a)})`;
@@ -1578,7 +1739,29 @@
         ctx.restore();
       }
 
-      // Diegetic World Diamond Markers (drawn behind Herman; text labels drawn AFTER Herman!)
+      const hx = herman.x - cameraX;
+      const hy = getFloorY(herman.x);
+      if (isDraggingFloor && herman.walkTargetX !== null && !inPrologue && !modalOpen && !dlgOpen) {
+        const tx = herman.walkTargetX - cameraX;
+        const dist = Math.abs(herman.walkTargetX - herman.x);
+        const creep = dist < 110;
+        ctx.save();
+        ctx.setLineDash([4, 5]);
+        ctx.strokeStyle = creep ? 'rgba(220,216,208,0.45)' : 'rgba(195,52,52,0.72)';
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.moveTo(hx, hy - 5);
+        ctx.lineTo(tx, getFloorY(herman.walkTargetX) - 5);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.font = '600 9px -apple-system, Helvetica, Arial, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = creep ? 'rgba(225,222,215,0.72)' : '#D85252';
+        ctx.fillText(creep ? 'CREEP' : 'WALK', (hx + tx) * 0.5, hy - 12);
+        ctx.restore();
+      }
+
+      // Diegetic World Diamond Markers
       for (const b of beats) {
         if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
         const sx = b.x - cameraX;
@@ -1586,59 +1769,72 @@
         const near = Math.abs(herman.x - b.x) < 105;
         const bob = Math.sin(ts * 0.0036 + b.x) * 2.5;
         const my = b.y - 24 + bob;
-
         ctx.save();
-        ctx.translate(sx, my);
-        ctx.rotate(Math.PI / 4);
+        ctx.translate(sx, my); ctx.rotate(Math.PI / 4);
         ctx.fillStyle = near ? '#8A2222' : 'rgba(8,8,8,0.78)';
         ctx.strokeStyle = near ? '#FFFFFF' : '#B83434';
         ctx.lineWidth = near ? 2 : 1.3;
         const sz = near ? 8 : 5.5;
-        ctx.fillRect(-sz, -sz, sz * 2, sz * 2);
-        ctx.strokeRect(-sz, -sz, sz * 2, sz * 2);
+        ctx.fillRect(-sz, -sz, sz * 2, sz * 2); ctx.strokeRect(-sz, -sz, sz * 2, sz * 2);
         ctx.restore();
       }
 
-      // 8-Sprite Hand-Inked Herman (6-step walk + reach + watch-check + smooth turn + stride weight!)
+      // 8-Sprite Hand-Inked Herman + REAL-TIME DIRECTIONAL PROJECTED CAST SHADOW!
       let sprName = 'herman_f0';
       if (herman.reachTimer > 0) sprName = 'herman_reach';
       else if (Math.abs(herman.vx) > 14) sprName = WALK_CYCLE[herman.animStep];
       else if (herman.idleTimer > 2.6) sprName = 'herman_watch';
 
       const spr = sprites[sprName];
-      const hx = herman.x - cameraX;
+      const shMask = shadowMasks[sprName];
+      const concealed = (sedanPhase === 'warning' || sedanPhase === 'sweeping') && herman.x < 2195;
 
-      const sg = ctx.createRadialGradient(hx, FLOOR_Y - 2, 4, hx, FLOOR_Y - 2, 44);
-      sg.addColorStop(0, 'rgba(0,0,0,0.72)');
-      sg.addColorStop(1, 'rgba(0,0,0,0)');
-      ctx.fillStyle = sg; ctx.beginPath(); ctx.ellipse(hx, FLOOR_Y - 2, 44, 10, 0, 0, Math.PI * 2); ctx.fill();
+      // Ground contact shadow
+      const sg = ctx.createRadialGradient(hx, hy - 2, 4, hx, hy - 2, 44);
+      sg.addColorStop(0, 'rgba(0,0,0,0.68)'); sg.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = sg; ctx.beginPath(); ctx.ellipse(hx, hy - 2, 44, 10, 0, 0, Math.PI * 2); ctx.fill();
 
-      if (spr && spr.complete && spr.naturalWidth > 0) {
+      // Projected directional silhouette shadow falling physically AWAY from each zone's practical lamp!
+      if (shMask) {
+        const light = LIGHT_SOURCES.find(l => herman.x >= l.minX && herman.x < l.maxX) || LIGHT_SOURCES[0];
+        const dxLight = herman.x - light.x;
+        const skew = Math.max(-1.25, Math.min(1.25, -dxLight / 220));
         const drawH = HERMAN_H;
-        const drawW = (spr.naturalWidth / spr.naturalHeight) * drawH;
+        const drawW = (shMask.width / shMask.height) * drawH;
+        ctx.save();
+        ctx.translate(hx, hy - 2);
+        ctx.globalAlpha = concealed ? 0.14 : light.strength;
+        ctx.transform(1, 0, skew, -0.24, 0, 0);
+        ctx.scale(herman.visualFacing, 1);
+        ctx.drawImage(shMask, -drawW / 2, -drawH, drawW, drawH);
+        ctx.restore();
+      }
+
+      // Draw Herman Sprite (Binary Mark-of-the-Ninja Ink+Oxblood Silhouette when Concealed in Shadow!)
+      const activeSpr = (concealed && stealthMasks[sprName]) ? stealthMasks[sprName] : spr;
+      if (activeSpr && activeSpr.complete !== false && activeSpr.width > 0) {
+        const drawH = HERMAN_H;
+        const drawW = ((activeSpr.naturalWidth || activeSpr.width) / (activeSpr.naturalHeight || activeSpr.height)) * drawH;
         const speedNorm = Math.abs(herman.vx) / herman.maxWalk;
         const walkLean = (herman.vx / herman.maxWalk) * 0.022;
         const strideBob = speedNorm > 0.1 ? Math.abs(Math.sin(herman.animStep * Math.PI / 3)) * 2.5 * speedNorm : 0;
         const breathe = speedNorm < 0.08 ? Math.sin(ts * 0.0024) * 0.006 : 0;
 
         ctx.save();
-        ctx.translate(hx, FLOOR_Y - strideBob);
+        ctx.translate(hx, hy - strideBob);
         ctx.rotate(walkLean);
         ctx.scale(herman.visualFacing, 1 + breathe);
-        if ((sedanPhase === 'warning' || sedanPhase === 'sweeping') && herman.x < 2195) {
-          ctx.filter = 'brightness(0.55) contrast(1.18)';
-        }
-        ctx.drawImage(spr, -drawW / 2, -drawH, drawW, drawH);
+        ctx.drawImage(activeSpr, -drawW / 2, -drawH, drawW, drawH);
         ctx.restore();
       }
 
-      // Cold Winter Breath Puffs
+      // Breath Puffs
       for (const p of breathPuffs) {
         ctx.fillStyle = `rgba(240, 240, 236, ${Math.max(0, p.a)})`;
         ctx.beginPath(); ctx.arc(p.x - cameraX, p.y, p.r, 0, Math.PI * 2); ctx.fill();
       }
 
-      // Soft Feathered Volumetric Headlight Sweep Mist in Zone 3
+      // Feathered Volumetric Headlight Mist Sweep
       if (sedanPhase === 'sweeping') {
         const prog = Math.min(1, sedanTimer / 3.1);
         const beamOriginX = (2980 - prog * 540) - cameraX;
@@ -1649,18 +1845,16 @@
         beamGrad.addColorStop(0.5, 'rgba(230, 232, 226, 0.16)');
         beamGrad.addColorStop(1, 'rgba(220, 220, 215, 0)');
         ctx.fillStyle = beamGrad;
-        ctx.beginPath();
-        ctx.ellipse(beamOriginX - 240, 445, 420, 175, -0.14, 0, Math.PI * 2);
-        ctx.fill();
+        ctx.beginPath(); ctx.ellipse(beamOriginX - 240, 445, 420, 175, -0.14, 0, Math.PI * 2); ctx.fill();
         ctx.restore();
       }
 
-      // Foreground Architecture Walls (clean ink partitions Herman walks behind!)
+      // Foreground Architecture Partitions
       ctx.fillStyle = '#060606';
       ctx.fillRect(WALL_1_X - cameraX - 15, 0, 30, VH);
       ctx.fillRect(WALL_2_X - cameraX - 18, 0, 36, VH);
 
-      // Swirling Snow on Zone 3 Street
+      // Swirling Snow
       for (const f of streetSnow) {
         const sx = f.x - cameraX;
         if (sx < STREET_X - cameraX - 150 || sx > VW + 10) continue;
@@ -1668,7 +1862,36 @@
         ctx.beginPath(); ctx.arc(sx, f.y, f.r, 0, Math.PI * 2); ctx.fill();
       }
 
-      // Crisp Object Labels Drawn IN FRONT of Herman (100% unobstructed legibility!)
+      // Diegetic Comic Ink Sound Rings (Mark of the Ninja visual audio feedback — electric even when muted!)
+      for (const sr of soundRings) {
+        const rx = sr.x - cameraX;
+        if (rx < -180 || rx > VW + 180) continue;
+        ctx.save();
+        ctx.strokeStyle = sr.accent
+          ? `rgba(196, 46, 46, ${sr.a.toFixed(3)})`
+          : `rgba(236, 232, 224, ${(sr.a * 0.72).toFixed(3)})`;
+        ctx.lineWidth = sr.accent ? 2.1 : 1.25;
+        ctx.beginPath(); ctx.arc(rx, sr.y, sr.r, 0, Math.PI * 2); ctx.stroke();
+        if (sr.r > 22) {
+          ctx.globalAlpha = sr.a * 0.45;
+          ctx.beginPath(); ctx.arc(rx, sr.y, sr.r * 0.66, 0, Math.PI * 2); ctx.stroke();
+        }
+        if (sr.label && sr.a > 0.08) {
+          ctx.globalAlpha = Math.min(1, sr.a * 1.35);
+          ctx.font = 'italic 600 11px Georgia, serif';
+          ctx.textAlign = 'center';
+          const lx = rx + sr.r * 0.56;
+          const ly = sr.y - sr.r * 0.56;
+          const lw = ctx.measureText(sr.label).width + 12;
+          ctx.fillStyle = 'rgba(8, 8, 8, 0.82)';
+          ctx.fillRect(lx - lw / 2, ly - 12, lw, 16);
+          ctx.fillStyle = sr.accent ? '#E85A5A' : '#EAE6DD';
+          ctx.fillText(sr.label, lx, ly);
+        }
+        ctx.restore();
+      }
+
+      // Unobstructed Object Labels IN FRONT of Herman
       if (!dlgOpen && !modalOpen && !inPrologue && !stairsBusy) {
         for (const b of beats) {
           if (b.id === 'shadow' && sedanPhase !== 'warning' && sedanPhase !== 'sweeping') continue;
@@ -1676,7 +1899,7 @@
           const sx = b.x - cameraX;
           if (sx < -50 || sx > VW + 50) continue;
           const bob = Math.sin(ts * 0.0036 + b.x) * 2.5;
-          const ly = Math.min(b.y - 54, FLOOR_Y - HERMAN_H - 12) + bob;
+          const ly = Math.min(b.y - 54, hy - HERMAN_H - 12) + bob;
           ctx.save();
           ctx.font = '600 10px -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif';
           ctx.textAlign = 'center';
@@ -1684,8 +1907,7 @@
           const tw = ctx.measureText(lbl).width + 18;
           ctx.fillStyle = 'rgba(8, 8, 8, 0.92)';
           ctx.fillRect(sx - tw / 2, ly - 18, tw, 21);
-          ctx.strokeStyle = '#A62D2D';
-          ctx.lineWidth = 1.3;
+          ctx.strokeStyle = '#A62D2D'; ctx.lineWidth = 1.3;
           ctx.strokeRect(sx - tw / 2, ly - 18, tw, 21);
           ctx.fillStyle = '#F5F2EB';
           ctx.fillText(lbl, sx, ly - 4);
@@ -1695,8 +1917,7 @@
 
       // Vignette + 22fps Print Grain
       const vig = ctx.createRadialGradient(VW / 2, VH / 2, VW * 0.28, VW / 2, VH / 2, VW * 0.68);
-      vig.addColorStop(0, 'rgba(0,0,0,0)');
-      vig.addColorStop(1, 'rgba(0,0,0,0.54)');
+      vig.addColorStop(0, 'rgba(0,0,0,0)'); vig.addColorStop(1, 'rgba(0,0,0,0.54)');
       ctx.fillStyle = vig; ctx.fillRect(0, 0, VW, VH);
 
       ctx.save();
@@ -1704,27 +1925,22 @@
       ctx.drawImage(grainBuf, 0, 0, VW, VH);
       ctx.restore();
 
-      // 35mm CELLULOID FILM-SPLICE REWIND OVERLAY (Sprocket Holes + Vertical Emulsion Scratches + Negative Flash!)
+      // 35mm Celluloid Film-Splice Rewind Overlay
       if (spliceTimer > 0) {
         ctx.save();
-        // Brief monochrome inverted negative flash near peak
         if (spliceTimer > 0.52 && spliceTimer < 0.72) {
           ctx.fillStyle = 'rgba(240, 238, 232, 0.38)';
           ctx.fillRect(0, 0, VW, VH);
         }
-        // Dark film-strip edge rails with scrolling white sprocket perforations
         ctx.fillStyle = '#050505';
-        ctx.fillRect(0, 0, 56, VH);
-        ctx.fillRect(VW - 56, 0, 56, VH);
+        ctx.fillRect(0, 0, 56, VH); ctx.fillRect(VW - 56, 0, 56, VH);
         const scrollY = (ts * 0.9) % 48;
         ctx.fillStyle = '#D8D4CB';
         for (let y = -48; y < VH + 48; y += 48) {
           ctx.fillRect(14, y + scrollY, 26, 18);
           ctx.fillRect(VW - 40, y + scrollY, 26, 18);
         }
-        // Vertical 35mm emulsion scratches
-        ctx.strokeStyle = 'rgba(240, 238, 230, 0.55)';
-        ctx.lineWidth = 1.2;
+        ctx.strokeStyle = 'rgba(240, 238, 230, 0.55)'; ctx.lineWidth = 1.2;
         for (let i = 0; i < 6; i++) {
           const sx = 90 + ((ts * (i + 2) * 0.37) % (VW - 180));
           ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, VH); ctx.stroke();
@@ -1737,13 +1953,11 @@
       }
     }
 
-    // Optional query params (?skip=1&x=2540) for automated multi-zone visual auditing
+    // Optional query params for automated 6-state visual auditing
     const _qp = new URLSearchParams(window.location.search);
     if (_qp.get('skip') === '1') {
       document.getElementById('prologue').classList.add('done');
-      inPrologue = false;
-      landlordDone = true;
-      phoneRang = true;
+      inPrologue = false; landlordDone = true; phoneRang = true;
       const qx = Number(_qp.get('x'));
       if (!Number.isNaN(qx) && qx > 0) {
         herman.x = Math.max(150, Math.min(WORLD_W - 140, qx));
@@ -1752,9 +1966,13 @@
         const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
         cameraX = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46));
       }
-      if (_qp.get('sweep') === '1') {
-        sedanPhase = 'sweeping';
-        sedanTimer = 1.25;
+      if (_qp.get('sweep') === '1') { sedanPhase = 'sweeping'; sedanTimer = 1.25; }
+      if (_qp.get('ring') === '1') {
+        emitSoundRing(1170, 412, 130, 'ring', true);
+        setTimeout(() => emitSoundRing(1170, 412, 125, 'ring', true), 850);
+      }
+      if (_qp.get('open') === 'phone') {
+        setTimeout(() => { openPhoneModal(); }, 120);
       }
     }
 
@@ -1781,20 +1999,19 @@
       herman.lingerSeen.clear();
       cameraX = 0;
       landlordKnocked = false; landlordDone = false;
-      phoneRang = false; nadiaCalled = false;
+      phoneRang = false; phoneInspected = false; nadiaCalled = false;
       mirrorCleared = false; ended = false; stairsBusy = false;
       sedanPhase = 'idle'; sedanTimer = 0; spliceTimer = 0; spliceCount = 0;
       clueEntries.clear();
-      notesBtn.textContent = 'Notes (0)';
-      notesBtn.classList.remove('lit');
-      ripples = []; bootprints = []; breathPuffs = [];
+      notesBtn.textContent = 'Notes (0)'; notesBtn.classList.remove('lit');
+      soundRings = []; ripples = []; bootprints = []; breathPuffs = [];
       closeModal(); closeDialogue();
       stairsCut.classList.remove('active');
       stealthStrip.classList.remove('show');
       document.getElementById('chapter-end').classList.remove('show');
       clockTxt.textContent = '10:45 PM';
       document.querySelectorAll('.cw-row').forEach(r => r.classList.remove('flagged'));
-      showCaption('10:45 PM · ROOM 4A', 'Tap or drag across the floor to walk. Tap objects directly in the ink to inspect them.');
+      showCaption('10:45 PM · ROOM 4A', 'Tap or drag across the floor to walk. Drag close to creep quietly; tap objects directly in the ink.');
       setTimeout(triggerLandlordKnock, 1600);
     }
     document.getElementById('restart-btn').addEventListener('click', resetAll);
