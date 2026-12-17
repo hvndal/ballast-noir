@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 5,
+  "current_iteration": 6,
   "iterations": [
     {
       "iteration": 1,
@@ -66,18 +66,31 @@
         "Upgraded visual auditor to 7 live states (adding envelope_closeup.png and curb_finale.png).",
         "Caught Nadia's oxblood handwritten line ('Check the cold locker before 11. — N.') half-clipped behind the torn envelope flap in envelope_closeup.png; lifted the sliding slip 28px higher and replaced the sine tear with sharp jagged paper-fiber vertices.",
         "Caught Zone 3 snow curb streetlamp light source offset 110px left of the drawn glowing lamp head in curb_finale.png; realigned LIGHT_SOURCES[3].x to 2745."
+      ]
+    },
+    {
+      "iteration": 6,
+      "date": "2026-12-17",
+      "summary": "Added interactive 2-tap Pocket Ledger Clue-Linking (linking the Razor-Scraped 22:10 Stub + Box 4A Crane 04 Slip confirms a red-ink Case Deduction with fountain-pen scratch audio), tactile Bedside Top Drawer ink panel (cracked 10:45 wristwatch crown tick + cold 4-round .38 cylinder spin on a folded cotton handkerchief via Registry Slip / Top Drawer tabs), Zone 2 hallway cold draft frost particles, subtle micro-recoil & haptic pulses on key beats, and side-by-side iPhone landscape (844x390) responsive modals with proportional virtual-canvas scaling.",
+      "research_applied": [
+        "GMTK / Obra Dinn / Golden Idol detective notebook design: cleanly separates scene exploration from deduction, rewarding intentional 2-clue cross-referencing with immediate non-punishing red-ink confirmation.",
+        "Short-viewport landscape modal ergonomics (@media max-height: 480px): horizontal split card with proportional 380x390 virtual canvas scaling so touch dragging on iPhone landscape has zero vertical overflow."
       ],
-      "honest_critique_for_iteration_6": [
-        "Herman's Pocket Ledger (Notes [N]) lists clues nicely, but doesn't yet let the player actively LINK two contradicting clues (e.g., connecting the Razor-Scraped 22:10 Ledger Stub with the Box 4A Crane 04 Slip) to unlock an explicit Case Deduction — adding a simple 2-tap ink-red thread connection inside the Ledger turns clue collecting into real detective work.",
-        "Standing idle in Room 4A or on the Curb checks Herman's watch, yet there's no tactile close-up of his cracked wristwatch (stopped at 10:45 with a subtle manual crown-wind gesture) or the optional 4-round .38 snubby inspection hidden inside his bedside drawer.",
-        "In Zone 2 (4th-floor landing), a faint cold draft sound & visible frost particles blowing in through the stairwell transom door would tie Zone 2 seamlessly into Zone 3's winter storm.",
-        "On iOS Safari touch screens, adding subtle navigator.vibrate / visual ink micro-recoil pulses on wax-seal snap, handset lift, door knock, and 35mm film splice would heighten physical tactility."
+      "self_audit_caught_and_fixed": [
+        "Upgraded visual auditor to 8 live states, verifying Bedside Top Drawer (drawer_closeup.png), iPhone Landscape Envelope Modal (mobile_envelope.png at 844x390), and Confirmed Case Deduction Ledger (ledger_deduction.png).",
+        "Hardened drawRotaryPhonePanel() and drawEnvelopePanel() with proportional 380x390 virtual-canvas scaling so every tactile panel fits cleanly inside iPhone landscape viewports."
+      ],
+      "honest_critique_for_iteration_7": [
+        "Progress through Chapter 01 currently resets on page reload — adding lightweight localStorage save/resume (restoring Herman's zone, clues, deduction, and choices with a clean Restart option) makes iPhone Safari sessions resilient to tab refreshes.",
+        "Zone 1 -> Zone 2 -> Zone 3 lighting mood is atmospheric, but adding subtle dynamic ambient exposure & room-tone transitions (warmer muted paper wash inside Room 4A vs stark cold harbor moonlight tint on the Snowbound Curb) will make stepping outdoors feel visceral.",
+        "During Silence-vs-Interruption dialogues (Kowal & Nadia), adding a subtle live silence-progress ring / ink breath cadence inside the tension bar makes holding silence feel even more deliberate and cinematic.",
+        "When Herman finishes the Case Deduction in his Pocket Ledger, having Nadia's radio line or the Chapter 01 exit caption dynamically acknowledge his 22:10 deduction closes the narrative loop between casework and story."
       ],
       "next_iteration_targets": [
-        "Interactive Pocket Ledger Clue-Linking (tap two contradicting entries — Desk 22:10 Stub + Box 4A Crane Slip — to strike an oxblood ink connection line and unlock a Chapter 01 Case Deduction).",
-        "Tactile Cracked Wristwatch / Bedside Drawer Inspection (inspect Herman's stopped 10:45 watch and the cold 4-bullet .38 cylinder without turning Chapter 01 into an action shooter — pure restrained noir weight).",
-        "Zone 2 hallway draft snow particles drifting through the ajar landing door + micro-haptic/visual recoil pulses on tactile panel milestones.",
-        "Mobile landscape (844x390) audit check for tactile modals (Phone & Envelope) so touch dragging feels effortless on iPhone screens."
+        "Reactive Story Payoff for Case Deduction (Nadia's Belt Radio & Berth 14 exit caption react dynamically if Herman already linked the forged 22:10 timestamps).",
+        "Resilient localStorage Auto-Save / Resume on iPhone Safari (with instant clean wipe on Restart).",
+        "Subtle per-zone 35mm film-stock tonal grading (muted interior tungsten ink vs cold silver-halide snow moonlight on the curb) + refined silence-hold breath pulse in the dialogue tension bar.",
+        "Keyboard accessibility & crisp Esc-to-close / Tab focus polish alongside mobile touch gestures."
       ]
     }
   ]
