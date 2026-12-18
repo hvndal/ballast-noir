@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 9,
+  "current_iteration": 10,
   "iterations": [
     {
       "iteration": 1,
@@ -142,6 +142,19 @@
         "Acoustic space nuance: subtle stairwell/vestibule slapback echo on footsteps and door knocks inside Zones 2–3.",
         "Ultra-subtle 35mm archival celluloid dust specks & hairline vertical scratch flicker (restrained, toggleable via reduced-motion).",
         "Final 9-state verification + clean handoff option to begin Chapter 02: Berth 14 & The Ambulance."
+      ]
+    },
+    {
+      "iteration": 10,
+      "date": "2026-12-18",
+      "summary": "Major playtest-driven overhaul transforming BALLAST into a responsive, story-first interactive noir graphic-novel video game: (1) Replaced the cramped top-left caption box and rushed 7.5s auto-expiring dialogue alerts with a full cinema portrait-framed Graphic-Novel Dialogue Stage (16.5px serif, typewriter ink-cadence reveal with instant tap/Space skip, zero rushed auto-dismiss, explicit [HOLD SILENCE] choice cards, monochrome speaker portraits for Herman/Door 4A/Wall Phone/Nadia Radio); (2) Expanded Chapter 01 into rich multi-turn noir scenes (Room 4A 2-turn intro, Mr. Kowal 3-turn Door 4A confrontation about the harbor-coat man and Katja's wax envelope, 4th-floor Wall Phone 2-turn dead-wire caller scene, and Nadia 3-turn Belt Radio scene) plus a live Story Lead tracker in the HUD and a Story Log tab inside the Ledger; (3) Upgraded video-game feel with tactile hold-to-walk ‹ / › + Creep pads and a dynamic oxblood Context Action button (EXAMINE / ANSWER / LIFT / HIDE [E]), foot-locked stride cadence synced to real distance traveled (zero foot-sliding), turn-pivot weight settle, heel-strike dust/snow boot kicks, look-ahead spring camera, feathered foreground architectural shadows, and 1.38x foreground depth snow.",
+      "self_audit_caught_and_fixed": [
+        "Expanded automated visual auditor to 10 states across desktop, iPhone landscape (844x390), and iPhone portrait (390x844), adding mobile_dialogue.png.",
+        "Caught floating flat foreground parallax bars cutting across Room 4A and the curb in zone1_room4a.png and curb_living.png; replaced with feathered dark-ink architectural edge shadows.",
+        "Caught mid-fade #prologue ghosting in ?skip=1 audit snapshots and trimmed mobile portrait control bar height to 26px."
+      ],
+      "next_iteration_targets": [
+        "Optional Chapter 01 polish (persistent Audio toggle in localStorage + stairwell acoustic slapback echo) OR launch Chapter 02: Berth 14 & The Ambulance."
       ]
     }
   ]

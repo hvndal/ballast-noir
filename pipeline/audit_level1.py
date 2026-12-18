@@ -51,6 +51,7 @@ def run_audit() -> dict:
         "dialogue_silence": (f"{base_uri}?skip=1&x=2540&open=nadia&deduced=1", AUDIT_DIR / "dialogue_silence.png", "1280,800"),
         "curb_living": (f"{base_uri}?skip=1&x=2690&foghorn=1&linkable=1", AUDIT_DIR / "curb_living.png", "1280,800"),
         "mobile_portrait": (f"{base_uri}?skip=1&x=250", AUDIT_DIR / "mobile_portrait.png", "390,844"),
+        "mobile_dialogue": (f"{base_uri}?skip=1&x=790&open=kowal", AUDIT_DIR / "mobile_dialogue.png", "844,390"),
     }
     for _, (u, p, sz) in shots.items():
         snap(u, p, sz)
