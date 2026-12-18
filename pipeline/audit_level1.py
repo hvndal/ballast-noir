@@ -52,6 +52,8 @@ def run_audit() -> dict:
         "curb_living": (f"{base_uri}?skip=1&x=2690&foghorn=1&linkable=1", AUDIT_DIR / "curb_living.png", "1280,800"),
         "mobile_portrait": (f"{base_uri}?skip=1&x=250", AUDIT_DIR / "mobile_portrait.png", "390,844"),
         "mobile_dialogue": (f"{base_uri}?skip=1&x=790&open=kowal", AUDIT_DIR / "mobile_dialogue.png", "844,390"),
+        "mid_stride_walk": (f"{base_uri}?skip=1&x=520&walk=1", AUDIT_DIR / "mid_stride_walk.png", "1280,800"),
+        "ledger_confirmed": (f"{base_uri}?skip=1&x=675&open=ledger&deduced=1", AUDIT_DIR / "ledger_confirmed.png", "1280,800"),
     }
     for _, (u, p, sz) in shots.items():
         snap(u, p, sz)

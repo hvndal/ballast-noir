@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 10,
+  "current_iteration": 11,
   "iterations": [
     {
       "iteration": 1,
@@ -155,6 +155,22 @@
       ],
       "next_iteration_targets": [
         "Optional Chapter 01 polish (persistent Audio toggle in localStorage + stairwell acoustic slapback echo) OR launch Chapter 02: Berth 14 & The Ambulance."
+      ]
+    },
+    {
+      "iteration": 11,
+      "date": "2026-12-18",
+      "summary": "Implemented the 60-Page Level 1 AAA Visual Direction & Art-Engine Bible directly into Chapter 01: (1) 256-slot Mark Ferrari 8-Bit Noir CLUT Color-Cycling Engine (`clutIndexA`/`clutIndexB`, `CLUT_BANDS`, `updateClutPalette`, `renderClutOverlay`) running 6 fractional-blended bands at half-resolution (`830x360` & `730x360`) for Room 4A window sleet (14Hz), radiator steam (6Hz), hallway bare-bulb halation (9Hz), stairwell draft frost (11Hz), vestibule red exit bulb accelerating 3Hz->22Hz on Port Sedan alert, and wet curb slush shimmer (8Hz); (2) Boot-extracted 2D Specular Dynamic Relighting (`buildSpecularMask`) with ink-protection clamp (`lum < 36` preserved black) clipped dynamically inside the swaying 4th-floor bare bulb, red exit bulb, and sweeping Port Sedan headlight mist beam; (3) Plane 0 far Berth 14 gantry cranes (`0.35x` parallax) with a pulsing oxblood aviation beacon clipped inside Room 4A's 6 frosted window panes; (4) Live 60fps animated monochrome dialogue portraits (`drawSpeakerPortrait`) for Nadia's radio waveform + `CH. 6` LED, Kowal's boot shadow & peephole glint, Wall Phone's 60Hz trembling wire behind `|||`, and Herman's subtle breathing drift; (5) Stairwell/vestibule concrete slapback reverb (`playStep` 78ms/155ms lowpass echoes), native WKWebView CoreHaptics bridge (`triggerPulse`), `prefers-reduced-motion` JS guards, Prologue 3-beat progress pips, `cubic-bezier(0.22, 1, 0.36, 1)` architectural easing, and persistent `BALLAST_AUDIO_PREF` in localStorage.",
+      "research_applied": [
+        "Mark Ferrari / Living Worlds 8-bit indexed palette rotation adapted for monochrome silver-halide noir + single physical oxblood pigment, using fractional sub-step RGBA blending so cycling stays velvety at 60fps on mobile Safari.",
+        "Boot-time Sobel luminance ridge extraction (`buildSpecularMask`) with a strict ink-preservation clamp (`lum < 36`) so dynamic headlight sweeps and swaying practical bulbs catch wet plaster and slush edges without bleaching hand-inked silhouettes."
+      ],
+      "self_audit_caught_and_fixed": [
+        "Expanded pipeline/audit_level1.py to 12 deterministic headless Chrome states (adding mid_stride_walk.png and ledger_confirmed.png), passing JS syntax, zero-external-URL, and asset checks.",
+        "Visual inspection of curb_living.png and zone3_stealth.png caught a hard circular outer rim on CLUT Band C (hallway bare bulb) and Band E (vestibule red exit bulb) from checkerboard dithering ending abruptly; fixed with deterministic hash radial dither falloff (`h2(x, y)`) and quadratic/cubic taper, visually re-verified seamless in curb_living.png and zone2_landing.png."
+      ],
+      "next_iteration_targets": [
+        "Playtest Chapter 01 (?v=11) or proceed directly to Chapter 02: Berth 14 & The Ambulance."
       ]
     }
   ]
