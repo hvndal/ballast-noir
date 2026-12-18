@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 8,
+  "current_iteration": 9,
   "iterations": [
     {
       "iteration": 1,
@@ -117,6 +117,31 @@
         "Portrait-orientation iPhone whisper banner ('Rotate for 35mm Widescreen' — non-blocking, auto-hidden in landscape).",
         "Optional Room 4A Iron Bed quiet environmental beat + Zone 3 red exit-bulb surge/buzz cue as the Port Sedan approaches.",
         "End-to-end automated smoke verification across both desktop and iPhone portrait/landscape viewports."
+      ]
+    },
+    {
+      "iteration": 9,
+      "date": "2026-12-18",
+      "summary": "Added 35mm Ken Burns slow focal push-in (scale 1.0 -> 1.075 over 12s with reduced-motion fallback & crisp opacity fade restart) plus radial emulsion vignette inside the Cold-Open Prologue frames, a non-blocking dismissible portrait-orientation iPhone whisper bar ('ROTATE FOR 35MM WIDESCREEN', auto-hidden on desktop and landscape), an optional Room 4A Iron Bed quiet environmental beat (procedural bed-spring creak + grounded psychological detail, zero clue bloat), and a Zone 3 red exit-bulb electrical surge/flicker with procedural 120Hz filament buzz & crimson 'buzz' sound ring when the unmarked Port Sedan approaches.",
+      "research_applied": [
+        "GPU-composited CSS Ken Burns slow focal drift (transform: scale + translate inside overflow:hidden with @media prefers-reduced-motion: reduce and forced-reflow class restart per panel) paired with a delicate radial 35mm lens vignette.",
+        "WCAG 1.3.4 compliant mobile portrait UX: non-blocking dismissible monochrome whisper bar under @media (orientation: portrait) and (max-width: 640px) rather than locking portrait players behind a blocking rotate modal."
+      ],
+      "self_audit_caught_and_fixed": [
+        "Upgraded pipeline/audit_level1.py to 9 live headless Chrome states by adding mobile_portrait.png (390x844 at Room 4A x=250).",
+        "Visual inspection of mobile_portrait.png caught two real portrait defects: (1) #caption expanded over ~45% of the narrow 390px canvas and covered Herman's IRON BED pill; (2) top-bar .mini-btn buttons wrapped unevenly onto 2 lines. Fixed both with white-space: nowrap + consolidated @media (max-width: 520px) rules after base declarations and visually re-verified clean portrait framing.",
+        "Verified surging red exit bulb hot-filament halo + crimson 'buzz' ink sound ring in zone3_stealth.png and crisp Ken Burns emulsion vignette in level1_desktop.png and level1_mobile.png."
+      ],
+      "honest_critique_for_iteration_10": [
+        "The Cold-Open Prologue currently advances linearly without visual beat progress pips (• • •), and toggling Audio On/Off does not yet persist across reloads in localStorage alongside progress.",
+        "Walking across the 4th-floor stairwell landing vs Room 4A floorboards vs slushy snow curb uses distinct sound cues, but adding subtle acoustic space differentiation (a faint tiled-stairwell reverb tail in Zone 2/3 vestibule) and occasional subtle 35mm vertical emulsion hairlines/dust motes across the viewport would elevate the archival Janus Films texture even further.",
+        "With 9 consecutive polish passes completed on Chapter 01, Milestone 10 is the ideal point to cap Level 1's archival polish and keep a clean structural hook ready for Chapter 02 (Berth 14 & The Ambulance) whenever the user wants to move forward."
+      ],
+      "next_iteration_targets": [
+        "Milestone 10 Polish: Cold-Open Prologue subtle 3-beat progress pips (• • •) + persistent Audio preference in localStorage.",
+        "Acoustic space nuance: subtle stairwell/vestibule slapback echo on footsteps and door knocks inside Zones 2–3.",
+        "Ultra-subtle 35mm archival celluloid dust specks & hairline vertical scratch flicker (restrained, toggleable via reduced-motion).",
+        "Final 9-state verification + clean handoff option to begin Chapter 02: Berth 14 & The Ambulance."
       ]
     }
   ]

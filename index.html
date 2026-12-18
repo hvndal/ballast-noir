@@ -95,6 +95,37 @@
     @media (max-width: 680px) {
       .bot-bar { font-size: 8.5px; letter-spacing: 1.1px; }
     }
+    #rotate-hint {
+      display: none;
+      width: min(100vw - 16px, 1180px);
+      margin-top: 8px;
+      padding: 6px 10px;
+      border: 1px solid #2A2926;
+      border-left: 3px solid #8A2222;
+      background: rgba(12, 12, 12, 0.92);
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-size: 9px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #B4AFA6;
+    }
+    #rotate-hint button {
+      background: transparent;
+      border: 1px solid #35332E;
+      color: #8E8980;
+      font-size: 11px;
+      line-height: 1;
+      padding: 2px 7px;
+      cursor: pointer;
+    }
+    #rotate-hint button:hover { color: #FFF; border-color: #8A2222; }
+    #rotate-hint.dismissed { display: none !important; }
+    @media (orientation: portrait) and (max-width: 640px) {
+      #rotate-hint { display: flex; }
+    }
 
     /* Ink Caption Box */
     #caption {
@@ -354,6 +385,7 @@
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
+      white-space: nowrap;
     }
     .mini-btn:hover { border-color: #B43434; color: #FFF; }
     .mini-btn.lit { border-color: #8A2222; color: #F5E8E8; }
@@ -372,6 +404,22 @@
       animation: linkPulse 1.6s ease-in-out infinite;
     }
     @keyframes linkPulse { 0%, 100% { opacity: 0.35; transform: scale(0.85); } 50% { opacity: 1; transform: scale(1.2); } }
+    @media (max-width: 520px) {
+      #caption {
+        top: 6px;
+        left: 6px;
+        max-width: 68%;
+        padding: 4px 7px;
+        font-size: 9px;
+        line-height: 1.26;
+        border-width: 1px;
+        border-left-width: 3px;
+      }
+      .cap-tag { font-size: 7px; letter-spacing: 1.4px; margin-bottom: 1px; }
+      .top-bar { font-size: 8px; letter-spacing: 0.9px; gap: 6px; }
+      .top-right { gap: 4px; }
+      .mini-btn { padding: 4px 6px; font-size: 8px; letter-spacing: 0.9px; }
+    }
 
     /* Cold-Open Prologue */
     #prologue {
@@ -399,7 +447,31 @@
       box-shadow: 0 18px 50px rgba(0, 0, 0, 0.9);
       flex-shrink: 0;
     }
-    #pro-img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; filter: contrast(1.12); transition: transform 6s ease-out, opacity 0.5s ease; }
+    .pro-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0) 52%, rgba(0, 0, 0, 0.56) 100%);
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    }
+    @keyframes proKenBurns {
+      0% { transform: scale(1.0) translate(0%, 0%); }
+      100% { transform: scale(1.075) translate(-1%, -1.4%); }
+    }
+    #pro-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 25%;
+      filter: contrast(1.12);
+      transition: opacity 0.45s ease;
+      will-change: transform;
+    }
+    #pro-img.kenburns { animation: proKenBurns 12s ease-out forwards; }
+    @media (prefers-reduced-motion: reduce) {
+      #pro-img.kenburns { animation: none !important; transform: none !important; }
+    }
     .pro-kicker { font-size: 10px; letter-spacing: 3.5px; color: #A83232; text-transform: uppercase; margin-bottom: 8px; }
     .pro-line { max-width: 520px; text-align: center; font-size: clamp(12.5px, 1.8vw, 15px); line-height: 1.5; color: #EAE7DF; margin: 0 0 14px 0; }
     .pro-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; justify-content: center; }
@@ -536,7 +608,7 @@
       <div id="prologue">
         <div class="sans pro-kicker" id="pro-kicker">PROLOGUE &middot; TWO WINTERS AGO</div>
         <div class="pro-frame">
-          <img id="pro-img" src="./assets/ch1_prologue_port.jpg" alt="Prologue ink panel" />
+          <img id="pro-img" class="kenburns" src="./assets/ch1_prologue_port.jpg" alt="Prologue ink panel" />
         </div>
         <p class="pro-line" id="pro-line">Two winters ago, I signed the accident closure at five-fifteen. Clean margins. Quiet desk.</p>
         <div class="pro-actions">
@@ -569,6 +641,10 @@
     <div class="bot-bar">
       <div>MOVE: <span>TAP FLOOR / DRAG TO PACE (CREEP &ndash; WALK)</span> &nbsp;OR&nbsp; <span>A / D</span></div>
       <div>INTERACT: <span>TAP INK OBJECTS / E</span> &nbsp;&middot;&nbsp; LEDGER: <span>N</span></div>
+    </div>
+    <div id="rotate-hint" role="status" aria-live="polite">
+      <span>&#8635; &nbsp;ROTATE FOR 35MM WIDESCREEN</span>
+      <button id="rotate-dismiss" aria-label="Dismiss rotate hint">&times;</button>
     </div>
   </div>
 
@@ -819,6 +895,7 @@
     }
 
     const beats = [
+      { id: 'bed',      x: 220,  y: 525, label: 'Iron Bed' },
       { id: 'radiator', x: 435,  y: 515, label: 'Radiator' },
       { id: 'mirror',   x: 592,  y: 435, label: 'Sink Mirror' },
       { id: 'notice',   x: 675,  y: 520, label: 'Desk & Drawer' },
@@ -1243,6 +1320,48 @@
       osc.start(t); osc.stop(t + 1.0);
     }
 
+    function playBedSpring() {
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      [310, 418].forEach((freq, i) => {
+        const osc = audioCtx.createOscillator();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, t + i * 0.09);
+        osc.frequency.exponentialRampToValueAtTime(freq * 0.72, t + i * 0.09 + 0.34);
+        const bp = audioCtx.createBiquadFilter();
+        bp.type = 'bandpass'; bp.frequency.value = 540; bp.Q.value = 6.5;
+        const g = audioCtx.createGain();
+        g.gain.setValueAtTime(0.0001, t + i * 0.09);
+        g.gain.linearRampToValueAtTime(0.032, t + i * 0.09 + 0.035);
+        g.gain.exponentialRampToValueAtTime(0.0003, t + i * 0.09 + 0.38);
+        osc.connect(bp).connect(g).connect(audioCtx.destination);
+        osc.start(t + i * 0.09); osc.stop(t + i * 0.09 + 0.4);
+      });
+    }
+
+    function playBulbBuzz() {
+      emitSoundRing(2368, 195, 86, 'buzz', true);
+      if (!soundOn) return;
+      ensureAudio();
+      const t = audioCtx.currentTime;
+      const osc = audioCtx.createOscillator();
+      osc.type = 'sawtooth';
+      osc.frequency.setValueAtTime(120, t);
+      osc.frequency.setValueAtTime(124, t + 0.14);
+      osc.frequency.setValueAtTime(118, t + 0.28);
+      const bp = audioCtx.createBiquadFilter();
+      bp.type = 'bandpass'; bp.frequency.value = 980; bp.Q.value = 4.2;
+      const g = audioCtx.createGain();
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.linearRampToValueAtTime(0.036, t + 0.04);
+      g.gain.setValueAtTime(0.012, t + 0.14);
+      g.gain.linearRampToValueAtTime(0.04, t + 0.2);
+      g.gain.exponentialRampToValueAtTime(0.0003, t + 0.62);
+      osc.connect(bp).connect(g).connect(audioCtx.destination);
+      osc.start(t); osc.stop(t + 0.65);
+    }
+
     // =========================================================================
     // COLD-OPEN PROLOGUE
     // =========================================================================
@@ -1273,7 +1392,13 @@
       }
       const b = prologueBeats[proIdx];
       document.getElementById('pro-kicker').textContent = b.kicker;
-      document.getElementById('pro-img').src = b.img;
+      const proImgEl = document.getElementById('pro-img');
+      proImgEl.style.opacity = '0.18';
+      proImgEl.classList.remove('kenburns');
+      void proImgEl.offsetWidth;
+      proImgEl.src = b.img;
+      proImgEl.classList.add('kenburns');
+      requestAnimationFrame(() => { proImgEl.style.opacity = '1'; });
       document.getElementById('pro-line').textContent = b.line;
       document.getElementById('pro-next-btn').textContent = b.btn;
       playBowedCello(b.note, 4.4, 0.08);
@@ -1287,6 +1412,12 @@
       inPrologue = false;
       setTimeout(triggerLandlordKnock, 1400);
     });
+    const rotateDismissBtn = document.getElementById('rotate-dismiss');
+    if (rotateDismissBtn) {
+      rotateDismissBtn.addEventListener('click', () => {
+        document.getElementById('rotate-hint').classList.add('dismissed');
+      });
+    }
 
     const _savedAtBoot = readSavedProgress();
     const proResumeBtn = document.getElementById('pro-resume-btn');
@@ -2260,7 +2391,11 @@
       herman.reachTimer = 0.62;
       herman.facing = b.x >= herman.x ? 1 : -1;
 
-      if (b.id === 'radiator') {
+      if (b.id === 'bed') {
+        emitSoundRing(220, 525, 76, 'creak', false);
+        playBedSpring();
+        showCaption('IRON BED · ROOM 4A', 'Wool blanket creased along one narrow edge. Since the Helga closure he sleeps on top of the covers with his shoes lined up beside the frame.');
+      } else if (b.id === 'radiator') {
         emitSoundRing(435, 535, 95, 'clank', false);
         playDoorKnock();
         showCaption('RADIATOR · ROOM 4A', 'Cast-iron pipe knocks twice. Heat never reaches the glass—only fogs the bottom pane.');
@@ -2517,7 +2652,8 @@
       if (sedanPhase === 'idle' && herman.x > 1955 && herman.x < STREET_X + 60) {
         sedanPhase = 'warning'; sedanTimer = 0;
         playSedanPass();
-        showCaption('GROUND VESTIBULE', 'Low engine crawl outside the propped door. Headlights sweeping—step back into the stairwell shadow.');
+        playBulbBuzz();
+        showCaption('GROUND VESTIBULE', 'Low engine crawl outside the propped door. The red exit bulb surges—step back into the stairwell shadow.');
       }
       if (sedanPhase === 'warning') {
         sedanTimer += dt;
@@ -2525,7 +2661,7 @@
         const hidden = herman.x < 2195;
         stealthStrip.classList.toggle('safe', hidden);
         stealthStrip.textContent = hidden ? 'CONCEALED IN SHADOW — HOLD' : 'EXPOSED — STEP INTO SHADOW';
-        if (sedanTimer > 1.8) { sedanPhase = 'sweeping'; sedanTimer = 0; }
+        if (sedanTimer > 1.8) { sedanPhase = 'sweeping'; sedanTimer = 0; playBulbBuzz(); }
       } else if (sedanPhase === 'sweeping') {
         sedanTimer += dt;
         stealthStrip.classList.add('show');
@@ -2708,11 +2844,21 @@
       ctx.fillStyle = g1; ctx.beginPath(); ctx.arc(bulb1X, 236, 170, 0, Math.PI * 2); ctx.fill();
 
       const redBulbX = 2368 - cameraX;
-      const redPulse = 0.65 + 0.35 * Math.sin(ts * 0.003);
-      const gr = ctx.createRadialGradient(redBulbX, 195, 3, redBulbX, 195, 92);
-      gr.addColorStop(0, `rgba(198, 42, 42, ${0.42 * redPulse})`);
-      gr.addColorStop(1, 'rgba(120, 18, 18, 0)');
-      ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(redBulbX, 195, 92, 0, Math.PI * 2); ctx.fill();
+      const sedanAlert = (sedanPhase === 'warning' || sedanPhase === 'sweeping');
+      const redPulse = sedanAlert
+        ? (0.64 + 0.36 * Math.abs(Math.sin(ts * 0.044) * Math.cos(ts * 0.017)))
+        : (0.65 + 0.35 * Math.sin(ts * 0.003));
+      const redR = sedanAlert ? 148 : 92;
+      const gr = ctx.createRadialGradient(redBulbX, 195, 3, redBulbX, 195, redR);
+      if (sedanAlert) {
+        gr.addColorStop(0, `rgba(255, 190, 178, ${0.72 * redPulse})`);
+        gr.addColorStop(0.24, `rgba(214, 46, 46, ${0.62 * redPulse})`);
+        gr.addColorStop(1, 'rgba(120, 18, 18, 0)');
+      } else {
+        gr.addColorStop(0, `rgba(198, 42, 42, ${0.42 * redPulse})`);
+        gr.addColorStop(1, 'rgba(120, 18, 18, 0)');
+      }
+      ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(redBulbX, 195, redR, 0, Math.PI * 2); ctx.fill();
 
       // Door 4A Landlord Boot Shadow
       if (landlordKnocked && !landlordDone) {
@@ -3002,7 +3148,10 @@
         const maxCam = herman.x < WALL_2_X ? (STAGE_A_W - VW) : (WORLD_W - VW);
         cameraX = Math.max(minCam, Math.min(maxCam, herman.x - VW * 0.46));
       }
-      if (_qp.get('sweep') === '1') { sedanPhase = 'sweeping'; sedanTimer = 1.25; }
+      if (_qp.get('sweep') === '1') {
+        sedanPhase = 'sweeping'; sedanTimer = 1.25;
+        setTimeout(() => emitSoundRing(2368, 195, 86, 'buzz', true), 900);
+      }
       if (_qp.get('ring') === '1') {
         emitSoundRing(1170, 412, 130, 'ring', true);
         setTimeout(() => emitSoundRing(1170, 412, 125, 'ring', true), 850);
