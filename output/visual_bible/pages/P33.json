@@ -1,0 +1,50 @@
+{
+  "page_number": 33,
+  "part_number": 6,
+  "part_roman": "VI",
+  "part_title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+  "title": "Graphic-Novel Dialogue Stage & Monochrome Speaker Portrait Framing",
+  "diagram": null,
+  "kicker": "PART VI · GRAPHIC-NOVEL DIALOGUE STAGE & PORTRAITS",
+  "core_directive": "Dialogue is the beating heart of BALLAST — elevate it from a floating web popup into a dramatic lower-third graphic-novel panel anchored by a monochrome speaker portrait plate, clean choice grid, and simultaneous 35mm cinema letterbox push-in.",
+  "design_principles": [
+    {
+      "heading": "Asymmetric Portrait-Left Framing",
+      "detail": "Anchor a crisp `94×118px` monochrome ink portrait canvas on the left (`68×86px` iPhone landscape; auto-collapsed under `< 480px` narrow portrait to maximize prose width) with a 4px oxblood corner tab and subtle radial lens vignette. Herman displays his shadowed mirror gaze; Kowal displays Door 4A's brass peephole and light crack; Wall Phone displays the Bakelite receiver and `|||` wax marks; Nadia displays the cracked harbor radio grille."
+    },
+    {
+      "heading": "Zero Competing UI Layers",
+      "detail": "Opening `#dialogue-box` toggles `.in-dialogue` on `#viewport`, smoothly fading out bottom subtitles, walk pads, and world labels while pushing the 35mm camera gently in (`1.0x -> 1.055x`) with soft 16px cinema letterbox bars."
+    },
+    {
+      "heading": "Multi-Turn Graphic-Novel Rhythm",
+      "detail": "Every major character encounter runs 2–3 dramatic beats (`SCENE 1 / 3 -> SCENE 2 / 3 -> SCENE 3 / 3`) so conversations breathe, escalate, react dynamically to your tone or clues, and reveal genuine investigative leads."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Dialogue Panel Width",
+        "value": "min(94%, 800px) anchored bottom: 16px (8px landscape)"
+      },
+      {
+        "key": "Portrait Plate Canvas",
+        "value": "188×236 Retina backing (94×118 CSS desktop, 68×86 landscape)"
+      },
+      {
+        "key": "Choice Grid Layout",
+        "value": "auto-fit minmax(220px, 1fr) desktop · 2-col landscape · 1-col portrait"
+      },
+      {
+        "key": "Cinema Framing Hook",
+        "value": "Simultaneous 1.055× focal zoom + 16px black letterbox bars"
+      }
+    ],
+    "implementation_notes": "Color-code choice intent subtly via border grammar: standard measured replies use `#4D4A43` ash ink, sharp interruptions/deductions use `#A42E2E` oxblood, and silence choices use dashed `#6B675E` borders."
+  },
+  "anti_patterns": [
+    "Leaving the top-left exploration tutorial caption visible while a dialogue box opens below it.",
+    "Writing 1-line throwaway NPC barks instead of reactive multi-beat dramatic scenes."
+  ],
+  "executable_prompt": "GRAPHIC-NOVEL DIALOGUE STAGE SPEC: Build a lower-third cinema dialogue panel (min(94%, 800px)) featuring a left-anchored 94x118 Retina monochrome portrait canvas, uppercase oxblood speaker & beat-counter header, generous serif prose, and a clean bordered choice grid distinguishing measured, interrupt/deduction (oxblood), and silence (dashed) replies. Auto-hide all exploration HUD while open."
+}

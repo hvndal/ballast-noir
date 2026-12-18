@@ -1,0 +1,50 @@
+{
+  "page_number": 17,
+  "part_number": 3,
+  "part_roman": "III",
+  "part_title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+  "title": "Zone 3A: Ground Vestibule — Red Exit Bulb Surge & Shadow Sanctuary",
+  "diagram": null,
+  "kicker": "PART III · ZONE 3A — GROUND VESTIBULE STEALTH ARENA",
+  "core_directive": "The Ground Vestibule is a masterclass in transparent noir stealth readability: one glance tells the player where the danger comes from (the propped glass street door), where the warning lives (the surging red exit bulb overhead), and where safety hides (the deep feathered stairwell recess).",
+  "design_principles": [
+    {
+      "heading": "Binary Stealth Silhouette Clarity",
+      "detail": "Adopt Mark of the Ninja's ironclad stealth rule: no ambiguous 50% stealth meters. When Herman steps left of x=2195 into the stairwell shadow recess during the Port Sedan pass, his entire sprite snaps into a dramatic crushed-obsidian silhouette outlined by a crisp 2px oxblood rim — instantly confirming 'CONCEALED' even on a muted phone."
+    },
+    {
+      "heading": "Diegetic Red Exit Bulb Surge Warning",
+      "detail": "Mounted right above the propped street door (x=2368, y=195), the red exit bulb pulses slowly at 3Hz while idle. The moment the unmarked sedan crawls into range, CLUT Band E surges to 22Hz erratic filament flicker with a hot rose-white core (r=92→148px), a 120Hz electrical buzz, and a crimson 'buzz' comic sound ring."
+    },
+    {
+      "heading": "Volumetric Headlight Sweep Across Glass",
+      "detail": "As the sedan glides past outside, a feathered, diagonal volumetric mist beam sweeps from right to left across the 6 frosted street-door panes and brick floor — catching the specular bump mask on the brick mortar without bleaching out the black ink linework."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Zone Bounds & Slab",
+        "value": "x: 1660..2375 · Raised concrete floorY = 642px"
+      },
+      {
+        "key": "Shadow Sanctuary Zone",
+        "value": "x < 2195 (feathered elliptical ink recess at x=2112)"
+      },
+      {
+        "key": "Red Exit Bulb Alert",
+        "value": "x=2368, y=195 · radius 92px idle / 148px surge + 120Hz buzz"
+      },
+      {
+        "key": "Sedan Sweep Window",
+        "value": "1.8s warning -> 3.1s headlight sweep (0.55–2.5s detection window)"
+      }
+    ],
+    "implementation_notes": "Stage Box 4A's protruding wax-sealed envelope at x=1890 right beside the shadow alcove so curious players discover the crimson wax envelope naturally before triggering the street-door stealth tension."
+  },
+  "anti_patterns": [
+    "Using hard-edged geometric translucent gray boxes to mark stealth hiding zones.",
+    "Punishing caught players with a 'GAME OVER — RETRY' screen instead of the 0.88s 35mm film-splice rewind."
+  ],
+  "executable_prompt": "ZONE 3A VESTIBULE STEALTH SPEC: Damp concrete vestibule (x=1660..2375, floorY=642) with rusted row of mailboxes (Box 4A showing red-wax envelope at x=1890), deep feathered stairwell shadow recess (x<2195), red caged exit bulb overhead (x=2368, y=195) that surges and buzzes when an unmarked sedan approaches, and a propped-open wood-and-glass street door washed by feathered volumetric headlight mist."
+}

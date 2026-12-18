@@ -1,0 +1,50 @@
+{
+  "page_number": 5,
+  "part_number": 1,
+  "part_roman": "I",
+  "part_title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+  "title": "Ink Weight Hierarchy, Drybrush Falloff & Negative-Space Composition",
+  "diagram": null,
+  "kicker": "PART I · INK WEIGHT & NEGATIVE SPACE",
+  "core_directive": "Every drawn surface obeys traditional brush-and-nib hierarchy: heavy Sumi brush silhouettes define foreground architecture and Herman's coat, medium dip-pen strokes sculpt mid-ground furniture, and broken hairline cross-hatching dissolves distant crane towers into snow.",
+  "design_principles": [
+    {
+      "heading": "Three-Tier Line Weight Discipline",
+      "detail": "Tier 1 (3.0–4.5px solid brush): wall partitions, Herman's outer coat contour, iron bedframe posts, heavy doorway frames. Tier 2 (1.5–2.2px technical nib): floorboards, cracked plaster edges, rotary phone dial, brick seams. Tier 3 (0.7–1.1px broken drybrush): rain streaks, far harbor cranes, frost condensation."
+    },
+    {
+      "heading": "Drybrush Transition Into Solid Black",
+      "detail": "Never fade objects into darkness using smooth digital airbrushes alone. Break shadow edges with irregular drybrush bristles and parallel engraving hatches so light feels carved out of woodcut ink."
+    },
+    {
+      "heading": "Negative Space as Psychological Pressure",
+      "detail": "Leave upper ceilings, deep stairwell shafts, and the winter harbor sky uncluttered and heavy with black ink. Negative space gives the eye rest and makes Herman's small upright posture feel solitary and relentless."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Foreground Brush Weight",
+        "value": "3.0–4.5 px logical (solid #050505)"
+      },
+      {
+        "key": "Midground Nib Weight",
+        "value": "1.5–2.2 px logical (#141412)"
+      },
+      {
+        "key": "Background Hairline",
+        "value": "0.7–1.1 px logical (broken strokes, 45%–70% alpha)"
+      },
+      {
+        "key": "Hatching Angle Lock",
+        "value": "Consistent 38° / -52° architectural cross-hatch bias"
+      }
+    ],
+    "implementation_notes": "Procedural Canvas 2D close-up panels (rotary phone, Box 4A envelope, bedside top drawer, speaker portraits) must draw subtle 1px diagonal hatching washes over gradients to match hand-inked stage art."
+  },
+  "anti_patterns": [
+    "Uniform 1px vector outlines across all depths — flattens perspective and reads like Flash clipart.",
+    "Over-detailing dark ceiling corners with busy noise that destroys visual hierarchy."
+  ],
+  "executable_prompt": "INK LINE WEIGHT SPEC: Render Level 1 with strict three-tier pen-and-brush hierarchy — 4px solid Sumi brush for foreground silhouettes and Herman's coat perimeter, 1.8px dip-pen nib for room props and floorboards, and 0.9px broken drybrush hatching for distant Berth 14 cranes. Transition shadows via 38-degree cross-hatching, never smooth digital airbrush fog."
+}

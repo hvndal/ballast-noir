@@ -1,0 +1,50 @@
+{
+  "page_number": 20,
+  "part_number": 4,
+  "part_roman": "IV",
+  "part_title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+  "title": "12-Frame Packed Ink Sprite Atlas & Boot-Origin Registration Spec",
+  "diagram": null,
+  "kicker": "PART IV · 12-FRAME PACKED INK SPRITE ATLAS",
+  "core_directive": "Upgrade Herman from loose separate PNGs into a single tightly packed, boot-registered 12-frame monochrome ink sprite atlas (`380×593` per cell, 1 HTTP request) with dedicated creep, turn-pivot, and shadow-alcove poses for true AAA animation fidelity.",
+  "design_principles": [
+    {
+      "heading": "Complete 12-Frame Pose Roster",
+      "detail": "F0: Upright idle (coat calm). F1–F6: 6-phase weighted walk cycle (contact, down-absorb, passing, high-point, opposite contact, recover). F7–F8: Quiet creep stride (slight forward crouch, narrowed step). F9: Turn-pivot coat-swing intermediate (eliminates abrupt mirror-flip snapping!). F10: Reach/inspect pose (one hand extended from pocket toward desk/phone/envelope). F11: Quiet idle watch-check (chin dipped slightly toward cracked 10:45 wrist)."
+    },
+    {
+      "heading": "Sub-Pixel Boot-Sole Registration",
+      "detail": "Every cell is alpha-cropped and anchored strictly so the lowest boot heel pixel sits at exact `y = cellHeight - 4` and torso centerline sits at `x = cellWidth * 0.50`. Zero floating boots, zero horizontal jitter between walk frames."
+    },
+    {
+      "heading": "Zero Chroma-Key Fringe Pipeline",
+      "detail": "Run an automated monochrome ink despill + edge-alpha cleanup pass during atlas packing so zero green/white halo pixels ever contaminate dark obsidian rooms."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Atlas Packing",
+        "value": "12 cells in 4×3 grid · single compressed PNG (~240 KB)"
+      },
+      {
+        "key": "Boot Anchor Lock",
+        "value": "Exact pivot (0.50, 0.993) across all 12 frames"
+      },
+      {
+        "key": "Derived GPU Masks",
+        "value": "Boot-baked solid-black shadow mask + oxblood stealth rim mask"
+      },
+      {
+        "key": "Turn Interpolation",
+        "value": "F9 turn-pivot frame + damped visualFacing scale (-1 <-> +1)"
+      }
+    ],
+    "implementation_notes": "Keep a JSON frame descriptor beside the atlas so any future outfit variation (e.g., snow-dusted shoulders in Chapter 02) drops in without changing renderer code."
+  },
+  "anti_patterns": [
+    "Using only 3–4 walk frames — produces obvious choppy stop-motion skating across wide rooms.",
+    "Instant 1-frame horizontal flip (-1 to +1) on direction reversal without a turn-pivot ease or coat-swing settle."
+  ],
+  "executable_prompt": "SPRITE ATLAS SPEC: Pack 12 hand-inked transparent monochrome frames of Herman into a single boot-aligned sprite sheet: idle (1), weighted walk cycle (6), stealth creep (2), turn-pivot coat swing (1), inspect reach (1), wristwatch check (1). Register boot soles identically at y=99.3% and run monochrome edge despill for zero fringe against #050505 shadows."
+}

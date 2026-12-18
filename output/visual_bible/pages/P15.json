@@ -1,0 +1,50 @@
+{
+  "page_number": 15,
+  "part_number": 3,
+  "part_roman": "III",
+  "part_title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+  "title": "Zone 2: 4th-Floor Landing — Swinging Bulb Chiaroscuro & Peeling Plaster",
+  "diagram": null,
+  "kicker": "PART III · ZONE 2 — 4TH-FLOOR LANDING VISUAL DIRECTION",
+  "core_directive": "Stepping outside Door 4A opens vertical space and cold drafts: a single bare filament bulb hangs on twisted cloth wire, swinging subtly in the stairwell draft and driving live pendulum shadow drift across peeling lime plaster and the black Bakelite rotary wall telephone.",
+  "design_principles": [
+    {
+      "heading": "Pendulum Bulb & Living Shadow Drift",
+      "detail": "Anchor the bare hanging bulb at x=1155, y=236 with a gentle 0.22Hz pendulum sway (±9px). Bind LIGHT_SOURCES[1].x directly to the swinging bulb so Herman's projected floor shadow slowly sweeps across the landing planks even when he stands completely motionless!"
+    },
+    {
+      "heading": "Peeling Plaster & Stairwell Depth",
+      "detail": "Show both the ascending upper banister plunging into pure obsidian darkness and the descending concrete stairwell framing the right boundary (x=1505). Draft frost particles (CLUT Band D) blow softly leftward from the ajar stairwell void."
+    },
+    {
+      "heading": "The Wall Phone as Graphic Focal Anchor",
+      "detail": "Render the heavy black Bakelite wall phone (x=1170, y=425) in stark high-contrast silhouette against pale cracked plaster directly beneath the swaying bulb — when it rings twice, concentric crimson comic ink sound-rings ('ring') ripple outward across the wall."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Zone Bounds & Light",
+        "value": "x: 842..1660 · Swinging Bare Bulb x=1155 ±9px, y=236 (strength 0.44)"
+      },
+      {
+        "key": "CLUT Cycling Active",
+        "value": "Band C (bulb tungsten filament 9Hz) + Band D (stairwell draft frost 11Hz)"
+      },
+      {
+        "key": "Phone Sound Ring",
+        "value": "2× crimson rings r=130px ('ring') on first approach x > 980"
+      },
+      {
+        "key": "Floor Surface Audio",
+        "value": "Hollow concrete/timber echo slapback"
+      }
+    ],
+    "implementation_notes": "Sync bulb cord sway angle visually with the radial halo center so the cord, filament glow, and Herman's floor shadow move as one unified physical pendulum."
+  },
+  "anti_patterns": [
+    "Static lifeless hallway lighting that feels identical to Room 4A's warm window light.",
+    "Hiding the stairwell exit too far off-screen without clear architectural leading lines (handrail pointing downward)."
+  ],
+  "executable_prompt": "ZONE 2 4TH-FLOOR LANDING SPEC: Cracked plaster landing (x=842..1660) lit by a single bare tungsten bulb swinging ±9px on cloth cord at x=1155, y=236. Steep wooden banisters ascend into pure black above and descend right toward x=1505. Mount a heavy black Bakelite rotary telephone on the pale plaster wall beneath the bulb with cold draft frost blowing inward from the stairs."
+}

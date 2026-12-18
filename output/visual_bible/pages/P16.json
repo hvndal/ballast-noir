@@ -1,0 +1,50 @@
+{
+  "page_number": 16,
+  "part_number": 3,
+  "part_roman": "III",
+  "part_title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+  "title": "Transition Cut: The 4-Flight Concrete Stairwell (4F to G Montage)",
+  "diagram": null,
+  "kicker": "PART III · 4-FLIGHT STAIRWELL TRANSITION CUT",
+  "core_directive": "Descending four floors must feel like a deliberate 35mm Nouvelle Vague / Bresson elliptical film cut — never a cheap fade-to-black loading screen and never an instantaneous jarring teleport.",
+  "design_principles": [
+    {
+      "heading": "Rhythmic 4-Beat Floor Montage (0.90s)",
+      "detail": "On entering the stairwell (x > 1545), cut cleanly to matte 35mm black (#040404) with crisp wide-tracked archival floor stamps (`4F → 3F → 2F → G`) illuminating one step per bootfall (0ms, 180ms, 360ms, 540ms) synchronized to four descending concrete footsteps and a low bowed cello C2 swell."
+    },
+    {
+      "heading": "Sensory Anchoring Caption",
+      "detail": "Beneath the floor sequence, display one brief italic concrete-sensory line (*'Four concrete flights smelling of boiled cabbage and wet salt.'*) while advancing the narrative clock from `10:45 PM` to `10:49 PM`."
+    },
+    {
+      "heading": "Bidirectional Continuity",
+      "detail": "Players can walk back upstairs at any time (G → 2F → 3F → 4F) to re-examine Room 4A's desk or mirror — preserving physical world truth and non-linear detective agency."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Cut Duration",
+        "value": "900 ms total (280ms ink fade-in, 4×180ms step beats, 220ms reveal)"
+      },
+      {
+        "key": "Clock Advance",
+        "value": "10:45 PM -> 10:49 PM on first descent"
+      },
+      {
+        "key": "Acoustic Cadence",
+        "value": "4× concrete bootfalls with descending pitch resonance + C2 cello"
+      },
+      {
+        "key": "Camera Re-Lock",
+        "value": "Instant snap to Zone 3A vestibule floor (x=1745, floorY=642)"
+      }
+    ],
+    "implementation_notes": "Lock movement input cleanly during the 900ms cut (`stairsBusy = true`) and clear walkTargetX so Herman enters the ground vestibule poised and alert rather than blindly sprinting into the sedan headlights."
+  },
+  "anti_patterns": [
+    "Using a spinning loader icon or generic 'LOADING LEVEL...' text — destroys 35mm film immersion.",
+    "Allowing players to accidentally sprint straight through the vestibule into exposure before seeing the ground floor."
+  ],
+  "executable_prompt": "STAIRWELL MONTAGE SPEC: Implement the 4F-to-G transition as a 900ms 35mm cinema ellipsis cut on pure #040404 matte black: highlight '4F -> 3F -> 2F -> G' sequentially across four 180ms echoing concrete footsteps, advance the clock to 10:49 PM, and drop Herman cleanly onto the raised concrete ground vestibule slab."
+}

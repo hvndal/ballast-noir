@@ -1,0 +1,50 @@
+{
+  "page_number": 46,
+  "part_number": 8,
+  "part_roman": "VIII",
+  "part_title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+  "title": "Motion Curve & Timing Bible (Cubic-Bezier & Exponential Decay Reference)",
+  "diagram": "diagram_motion_curves",
+  "kicker": "PART VIII · MOTION CURVE & TIMING BIBLE",
+  "core_directive": "Every UI panel, ink ripple, Ken Burns drift, and character pivot must share one unified physical temperament: crisp, weighted, zero bouncy cartoon overshoots, and decisive exponential settling.",
+  "design_principles": [
+    {
+      "heading": "Ban Elastic & Spring-Bounce Overshoots",
+      "detail": "Elastic bounce curves (`cubic-bezier(0.34, 1.56, 0.64, 1)`) belong in casual puzzle games, never in dark noir. Use decisive architectural deceleration (`cubic-bezier(0.22, 1, 0.36, 1)`) so dialogue panels, Context Action buttons, and ink cards arrive crisply and stop dead with paper weight."
+    },
+    {
+      "heading": "Calibrated Duration Ladder",
+      "detail": "Micro-feedback (button press / hover / Context Action): `140ms–180ms`. Dialogue & Modal Reveal: `250ms–300ms`. Narration Strip Fade: `350ms`. 35mm Prologue Transition: `450ms–800ms`. Ken Burns Slow Focal Push: `12,000ms ease-out` (`scale 1.0 -> 1.075`)."
+    },
+    {
+      "heading": "Exponential Decay Physics for Canvas Motion",
+      "detail": "Drive all real-time canvas animations (`vx`, `visualFacing`, `cameraX`, `camZoom`, `recoilAmp`) using `dt`-scaled exponential decay so motion remains identically weighted across 60Hz and 120Hz displays."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Primary UI Easing",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1) (crisp ease-out, 0 overshoot)"
+      },
+      {
+        "key": "Action Button Entrance",
+        "value": "180 ms translateY(6px -> 0) + opacity"
+      },
+      {
+        "key": "Dialogue Stage Reveal",
+        "value": "250 ms translateY(18px -> 0) + opacity"
+      },
+      {
+        "key": "Ken Burns Prologue Push",
+        "value": "12,000 ms ease-out scale(1.0 -> 1.075) translate(-1%, -1.4%)"
+      }
+    ],
+    "implementation_notes": "Only animate GPU-composited CSS properties (`transform`, `opacity`) — never animate `top`, `left`, `width`, or `height` on overlays so mobile Safari stays locked at 60fps."
+  },
+  "anti_patterns": [
+    "Using playful bouncy spring animations on dialogue cards or Ledger drawers.",
+    "Animating `height` or `margin-top` on mobile overlays — triggers costly layout reflows every frame."
+  ],
+  "executable_prompt": "MOTION CURVE BIBLE: Restrict all UI transitions to GPU-composited transform/opacity using crisp ease-out deceleration (cubic-bezier(0.22, 1, 0.36, 1)) with zero bouncy overshoots: 160ms button feedback, 250ms dialogue/modal entrance, 12s GPU Ken Burns prologue push, and dt-scaled exponential decay for all canvas physics."
+}

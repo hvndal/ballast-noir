@@ -1,0 +1,50 @@
+{
+  "page_number": 22,
+  "part_number": 4,
+  "part_roman": "IV",
+  "part_title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+  "title": "Secondary Motion — Coat Hem, Dust/Snow Kicks, Bootprints & Cold Breath",
+  "diagram": null,
+  "kicker": "PART IV · SECONDARY MOTION & GROUNDING EFFECTS",
+  "core_directive": "Secondary physical reactions sell weight far more than extra sprite frames. Every footfall, pause, and cold exhale leaves delicate transient traces in the room and snow — grounding Herman inside the hand-inked world.",
+  "design_principles": [
+    {
+      "heading": "Heel-Strike Surface Kicks",
+      "detail": "On wooden floorboards and concrete, each brisk contact frame kicks up 2 subtle dust motes (`rgba(180,175,165,0.26)`) drifting slightly backward with soft gravity. On the Snowbound Curb, each bootfall kicks up 4 crisp white snow-slush flecks (`rgba(245,244,240,0.52)`) and stamps a fading dark bootprint elliptical depression in the slush."
+    },
+    {
+      "heading": "Idle Breathing & Cold-Air Exhale Plumes",
+      "detail": "When stationary, apply an almost imperceptible 0.7% ribcage breath scale (`Math.sin(ts * 0.0024) * 0.007`). Once downstairs in the cold vestibule or outside on the snow curb, Herman exhales a soft pale vapor plume every 2.2 seconds drifting upward and downwind from his collar."
+    },
+    {
+      "heading": "Brisk vs. Silent Creep Visual Telegraph",
+      "detail": "Walking briskly emits a subtle 42px white-ink acoustic ripple ring at Herman's heel; engaging `CREEP` silences the ring completely — visually teaching players the stealth difference without a single tutorial paragraph."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Snow Bootprint Pool",
+        "value": "Max 26 active depressions, fade rate -0.045 alpha/s"
+      },
+      {
+        "key": "Foot-Kick Particles",
+        "value": "2 dust motes indoors / 4 snow kicks outdoors, gravity +38 px/s²"
+      },
+      {
+        "key": "Breath Vapor Cadence",
+        "value": "Every 2.2s idle in Zones 3A/3B; expands +9px/s, fades -0.16/s"
+      },
+      {
+        "key": "Creep Sound Ring",
+        "value": "Suppressed completely when isCreeping === true"
+      }
+    ],
+    "implementation_notes": "Cap particle arrays strictly (`< 40` active puffs) and pool/reuse or splice cleanly to guarantee zero garbage-collection stutters on mobile Safari."
+  },
+  "anti_patterns": [
+    "Spawning oversized cartoon smoke clouds behind Herman's feet on every step.",
+    "Leaving permanent infinite bootprint arrays that degrade performance over long sessions."
+  ],
+  "executable_prompt": "SECONDARY MOTION SPEC: Emit subtle heel-strike particles on contact frames (2 dim dust motes indoors, 4 crisp snow flecks + fading dark slush bootprints outdoors). Add 0.7% idle breathing scale and cold vapor breath plumes every 2.2s in cold zones. Suppress heel acoustic rings automatically whenever Herman creeps."
+}

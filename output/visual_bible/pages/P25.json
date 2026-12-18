@@ -1,0 +1,50 @@
+{
+  "page_number": 25,
+  "part_number": 5,
+  "part_roman": "V",
+  "part_title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+  "title": "The Zero-Plastic UI Principle — Archival Ink & Brass Chrome Language",
+  "diagram": null,
+  "kicker": "PART V · THE ZERO-PLASTIC UI PRINCIPLE",
+  "core_directive": "Nothing shatters an AAA noir mood faster than rounded glossy web buttons, drop-shadow Tailwind cards, or generic mobile HUD overlays. Every pixel of UI in BALLAST must look printed in carbon ink, cut with razor-sharp 0px corners, and bordered by 1.5px archival brass-ivory or oxblood rules.",
+  "design_principles": [
+    {
+      "heading": "Sharp 0px Archival Geometry",
+      "detail": "Ban `border-radius` pills on all panels, buttons, dialogue stages, and modals (reserve circles strictly for real physical gauges like the wristwatch dial, revolver chambers, and pager LED). Crisp 90-degree corners echo comic-book panel borders and 1930s harbor registry ledgers."
+    },
+    {
+      "heading": "Tactile Material Palette for Chrome",
+      "detail": "UI surfaces use deep archival matte obsidian (`rgba(8, 8, 8, 0.94)`), warm unbleached newsprint ivory borders (`#DDD9D0`), muted ledger-ink secondary borders (`#3D3B36`), and decisive oxblood accent rules (`3px–4px solid #A42B2B`) strictly to mark active focus or narrative urgency."
+    },
+    {
+      "heading": "Context-Aware Auto-Retreat",
+      "detail": "Controls and subtitles obey strict mutual exclusion via viewport state classes (`.in-prologue`, `.in-dialogue`, `.in-modal`). The instant a dialogue or close-up panel opens, exploration controls and subtitles dissolve smoothly to 0% opacity — zero competing boxes ever."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Corner Radius Policy",
+        "value": "0px strictly across all HUD chrome, modals & dialogue frames"
+      },
+      {
+        "key": "HUD Matte Surface",
+        "value": "rgba(8, 8, 8, 0.93) with 1.5px #3B3934 / #E4E0D7 ink rules"
+      },
+      {
+        "key": "Accent Focus Rule",
+        "value": "3px–4px left or top oxblood bar (#A42B2B)"
+      },
+      {
+        "key": "State Exclusion Classes",
+        "value": ".in-prologue, .in-dialogue, .in-modal on #viewport"
+      }
+    ],
+    "implementation_notes": "Hover and active touch states shift border contrast to pure paper white (#FFFFFF) with subtle oxblood wash (#7E1E1E) and 0.96 micro-scale press feedback."
+  },
+  "anti_patterns": [
+    "Using rounded bubbly iOS system blue buttons or frosted glassmorphism blur over hand-inked art.",
+    "Leaving exploration captions or walk pads visible underneath an open dialogue panel."
+  ],
+  "executable_prompt": "ZERO-PLASTIC UI SPEC: Build all UI chrome with strict 0px architectural corners, matte obsidian ink fills (rgba(8,8,8,0.94)), hairline ivory/ash borders, and 3–4px oxblood focus bars. Enforce strict mutual exclusion via .in-prologue / .in-dialogue / .in-modal viewport classes so exploration controls, narration strips, dialogues, and modals never overlap."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 54,
+  "part_number": 9,
+  "part_roman": "IX",
+  "part_title": "Visual Storytelling Architecture & Environmental Narrative",
+  "title": "Anti-Cliché Visual & Prose Guardrails (Forbidden Tropes Checklist)",
+  "diagram": null,
+  "kicker": "PART IX · ANTI-CLICHÉ VISUAL & PROSE GUARDRAILS",
+  "core_directive": "What you ruthlessly cut defines prestige art more than what you add. Enforce an automated zero-tolerance guardrail list banning cheap AI noir clichés, neon cyberpunk contamination, and amateur game-UI crutches.",
+  "design_principles": [
+    {
+      "heading": "Forbidden Visual Tropes",
+      "detail": "OUTLAWED: neon magenta/cyan rain streaks, floating holographic quest markers, glossy rounded web buttons, VHS RGB chromatic glitches, fedoras & tommy-gun cartoon mobsters, exaggerated weeping character portraits, glowing green health bars, and flat grayscale filters slapped onto evenly lit scenes."
+    },
+    {
+      "heading": "Forbidden Prose & Ideological Labels",
+      "detail": "OUTLAWED phrases (enforced in automated script validators): 'neon-drenched', 'concrete jungle', 'demons of his past', 'the city never sleeps', 'a web of lies', 'little did he know', 'shadows danced', 'cold steel', 'symphony of violence', 'deafening silence'. Also strictly forbid overt philosophical/ideological name-dropping ('Faustian', 'Kafkaesque', 'Nietzschean', 'existential', 'nihilism') — express relentless absurd endurance purely through concrete behavior."
+    },
+    {
+      "heading": "The MUBI / Janus Films Litmus Test",
+      "detail": "Before keeping any line, prop, or UI effect, ask: 'Would this survive in a 1963 Akira Kurosawa / Carol Reed / Jean-Pierre Melville film frame?' If it feels noisy, corny, or mobile-gamey, cut it immediately."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Banned Cliché Validator",
+        "value": "Automated regex scan in pipeline compile & CI check (0 allowed)"
+      },
+      {
+        "key": "Forbidden UI Widgets",
+        "value": "0 XP bars, 0 star ratings, 0 floating arrows, 0 rounded pills"
+      },
+      {
+        "key": "Prose Discipline",
+        "value": "Concrete sensory nouns; zero melodramatic speechifying"
+      },
+      {
+        "key": "External URL Check",
+        "value": "0 http:// or https:// strings permitted in index.html"
+      }
+    ],
+    "implementation_notes": "Run the cliché and zero-external-URL checks automatically inside `pipeline/audit_level1.py` and `pipeline/compile_visual_bible.py` so regressions fail loudly before deployment."
+  },
+  "anti_patterns": [
+    "Sneaking in 'neon-lit' or 'shadows danced' during rapid iteration passes.",
+    "Adding gamified 'CLUE FOUND +50 PTS!' popups that destroy cinematic stillness."
+  ],
+  "executable_prompt": "ANTI-CLICHE GUARDRAIL SPEC: Reject all neon/cyberpunk color bleed, VHS RGB glitches, fedora clichés, melodramatic crying faces, arcade score popups, overt ideological labels, and banned AI noir clichés ('neon-drenched', 'concrete jungle', 'shadows danced', 'cold steel', 'web of lies'). Every frame and sentence must pass the 35mm Janus Films restraint test."
+}

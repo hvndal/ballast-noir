@@ -1,0 +1,50 @@
+{
+  "page_number": 1,
+  "part_number": 1,
+  "part_roman": "I",
+  "part_title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+  "title": "Apple Design Award Benchmark & Visual North Star",
+  "diagram": "diagram_north_star",
+  "kicker": "PART I · NORTH STAR & MARKET BENCHMARK",
+  "core_directive": "BALLAST Level 1 must look unmistakable in a 0.5-second App Store preview: not a retro pixel toy, not a mobile UI skin, and never a desaturated 3D game. It must read as a living, hand-inked 35mm Janus Films print you physically steer with one thumb.",
+  "design_principles": [
+    {
+      "heading": "The 0.5-Second Silhouette Test",
+      "detail": "At iPhone thumbnail size (120px wide), Room 4A must immediately communicate three nested planes: pure-black ceiling/wall shadows framing the room, a glowing six-pane frosted window illuminating Herman's wool trenchcoat silhouette, and a single muted oxblood paper edge on the bedside desk."
+    },
+    {
+      "heading": "App Store Top-Chart Craft Lineage",
+      "detail": "Synthesize the spatial weight and look-ahead camera of INSIDE, the tactile panel-craft of Gorogoa, the archival editorial reading pleasure of Disco Elysium, and the stark brush-ink chiaroscuro of Sin City and Max Payne (2001)."
+    },
+    {
+      "heading": "Art Carries the Frame First",
+      "detail": "At least 88% of the 16:9 viewport stays pure unobstructed artwork during exploration. Chrome retreats to razor-thin 1px archival ink rules outside or flush against the safe-area edges."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Target Canvas Aspect",
+        "value": "16:9 letterboxed 35mm matte (1280×720 logical, 2× Retina DPR)"
+      },
+      {
+        "key": "Active Frame Budget",
+        "value": "60 fps locked (< 8.5 ms JS+GPU per frame on iPhone 13+)"
+      },
+      {
+        "key": "Unobstructed Art Ratio",
+        "value": ">= 88% viewport area during exploration"
+      },
+      {
+        "key": "Visual Accent Discipline",
+        "value": "Monochrome Silver-Halide + 1 physical pigment (#8A2222)"
+      }
+    ],
+    "implementation_notes": "All visual pipelines target native 2× Retina sharpness with imageSmoothingEnabled controlled selectively: crisp ink edges on sprites, soft atmospheric gradients on practical lamp cones."
+  },
+  "anti_patterns": [
+    "Covering the opening room with floating tutorial modals or arcade D-pad clusters that hide the artwork.",
+    "Mixing photorealistic AI portraits with flat vector icons — every pixel must obey one hand-inked material grammar."
+  ],
+  "executable_prompt": "ACT AS PRINCIPAL ART DIRECTOR FOR AN APPLE DESIGN AWARD NOIR GAME. Design Level 1 (Room 4A, 4th-Floor Landing, Ground Vestibule, Snowbound Curb) as a playable 35mm black-and-white Janus Films graphic novel. Enforce 88%+ unobstructed art ratio, crushed obsidian shadows, razor-sharp hand-inked silhouettes, and strictly one physical accent color: muted oxblood red (#8A2222)."
+}

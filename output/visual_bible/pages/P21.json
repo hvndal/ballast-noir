@@ -1,0 +1,50 @@
+{
+  "page_number": 21,
+  "part_number": 4,
+  "part_roman": "IV",
+  "part_title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+  "title": "Foot-Locked Locomotion Physics, Acceleration Curves & Weight Dip",
+  "diagram": null,
+  "kicker": "PART IV · FOOT-LOCKED LOCOMOTION PHYSICS",
+  "core_directive": "The single fastest way to make a 2D game feel amateur is foot-sliding. Herman's animation phase must NEVER run on a blind wall-clock timer — it must advance strictly by exact world pixels traveled (`stepDist`), paired with snappy inertia, velocity lean, and heel-strike weight absorption.",
+  "design_principles": [
+    {
+      "heading": "Distance-Locked Stride Cadence",
+      "detail": "Track `dxMoved = Math.abs(herman.x - prevX)` every frame and accumulate `herman.stepDist += dxMoved`. Advance `animStep` strictly every 34 world pixels (28px when creeping). Whether walking briskly at 232 px/s, creeping at 92 px/s, or decelerating to a halt, Herman's boots lock physically onto floorboards and snow with zero skating."
+    },
+    {
+      "heading": "Responsive Snappy Momentum",
+      "detail": "Avoid floaty ice physics. Accelerate with exponential approach `accel = 15.0` (reaching full stride in ~180ms) and decelerate crisply with `decel = 18.0` (planting boots cleanly in ~140ms) so stopping right inside the stairwell shadow alcove feels razor-precise."
+    },
+    {
+      "heading": "Micro-Weight Physics (Lean, Dip & Turn Squash)",
+      "detail": "Apply subtle rotational forward lean proportional to velocity (`walkLean = (vx / maxWalk) * 0.034 rad`, ~2°), sinusoidal vertical heel-strike lift (`Math.sin((stepDist / 34) * Math.PI) * 4.2px`), and a brief 2.6% vertical compression (`turnBounce`) on direction reversal so Herman carries unmistakable physical mass."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Walk / Creep Speed",
+        "value": "232 px/s brisk walk · 92 px/s silent creep"
+      },
+      {
+        "key": "Accel / Stop Damping",
+        "value": "accel = 15.0/s · stop decel = 18.0/s"
+      },
+      {
+        "key": "Stride Lock Distance",
+        "value": "34 world px per walk frame (zero foot-sliding)"
+      },
+      {
+        "key": "Body Lean & Bob",
+        "value": "±0.034 rad velocity lean · 4.2 px sinusoidal stride lift"
+      }
+    ],
+    "implementation_notes": "Trigger surface footstep audio (`wood`, `concrete`, `snow`), heel-strike dust/snow kick puffs, and snow bootprints strictly on exact contact frames (`animStep === 1 || animStep === 4`) so audio and visual footfalls align to the single millisecond."
+  },
+  "anti_patterns": [
+    "Advancing walk frames on a fixed `setInterval` or `dt * 8` timer independent of real horizontal movement.",
+    "Sluggish low-acceleration movement that makes tapping left/right feel underwater."
+  ],
+  "executable_prompt": "LOCOMOTION PHYSICS SPEC: Lock Herman's walk animation strictly to horizontal pixels traveled (advance frame every 34 world px; zero foot-sliding). Use 232 px/s walk / 92 px/s creep with snappy exponential accel=15.0 and stop decel=18.0, ±2-degree velocity forward lean, 4.2px stride arc lift, and turn-pivot squash. Fire surface footsteps and boot particles strictly on contact frames 1 and 4."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 2,
+  "part_number": 1,
+  "part_roman": "I",
+  "part_title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+  "title": "Why 'Colored Noir on Top' Fails — The 40% Pure-Black Ink Law",
+  "diagram": "diagram_value_histogram",
+  "kicker": "PART I · TRUE CHIAROSCURO VS. FAKE NOIR",
+  "core_directive": "Real noir is NOT a full-color scene with a grayscale filter dropped on top. Real noir is architectural darkness carved by violent, localized pools of practical light — where 40% to 52% of the screen drops cleanly into pure 0% obsidian ink.",
+  "design_principles": [
+    {
+      "heading": "The 40% Obsidian Ink Floor",
+      "detail": "A grayscale photo clusters pixels in muddy 35%–70% mid-grays. BALLAST enforces a bimodal value histogram: >= 40% deep ink blacks (#040404–#111110), <= 18% sharp specular highlights (#ECE8DF–#FFFFFF), and disciplined sculpted mid-tones reserved strictly for faces, coats, and floor perspective."
+    },
+    {
+      "heading": "Hard-Edge Shadow Geometry",
+      "detail": "Shadows are graphic design elements, not soft ambient occlusion fog. Window mullions, stairwell banisters, and doorframes throw razor-edged diagonal bands across floorboards and plaster walls."
+    },
+    {
+      "heading": "Wet Specular Rim Separation",
+      "detail": "Because dark wool blends into dark walls, Herman and key props earn crisp 1.5px–2px rim-light ink strokes strictly on the edge facing the zone's single practical lamp (window, bare bulb, or curb streetlamp)."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Pure Black Coverage",
+        "value": "40%–52% of frame luminance <= L*12 (#040404–#121210)"
+      },
+      {
+        "key": "Paper Highlight Ceiling",
+        "value": "12%–18% of frame luminance >= L*85 (#DDD9D0–#F8F6F0)"
+      },
+      {
+        "key": "Ambient Fill Cap",
+        "value": "Max 8% flat ambient fill — all readability comes from practical lamps"
+      },
+      {
+        "key": "Figure-Ground Contrast",
+        "value": ">= 7:1 silhouette separation between Herman and wall plane"
+      }
+    ],
+    "implementation_notes": "Reject soft uniform flood lighting during asset generation and shader compositing. Enforce curves with crushed shadows (input 0–28 mapped to 0) and crisp S-curve midtone snap."
+  },
+  "anti_patterns": [
+    "Taking a flat evenly lit scene and applying CSS filter: grayscale(1) — creates lifeless gray oatmeal with zero noir tension.",
+    "Using uniform drop-shadows around characters instead of directional shadows cast away from practical light fixtures."
+  ],
+  "executable_prompt": "ENFORCE TRUE SILVER-HALIDE CHIAROSCURO: Reject flat grayscale filters. Compose every frame with 42% pure black obsidian ink (#050505), hard diagonal shadow beams from a single practical fixture per zone, and crisp 2px rim-light edges separating Herman's wool coat from shadowed walls. Never fill dark corners with ambient gray fog."
+}

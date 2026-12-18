@@ -1,0 +1,50 @@
+{
+  "page_number": 35,
+  "part_number": 6,
+  "part_roman": "VI",
+  "part_title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+  "title": "Silence as Visual & Typographic Grammar ([HOLD SILENCE] Choreography)",
+  "diagram": null,
+  "kicker": "PART VI · SILENCE AS VISUAL & TYPOGRAPHIC GRAMMAR",
+  "core_directive": "In pure European and Japanese noir, saying nothing is the sharpest weapon in the room. Make `[HOLD SILENCE]` an iconic, visually distinct typographic and audio-visual ritual rather than an accidental timeout.",
+  "design_principles": [
+    {
+      "heading": "Dashed-Border Silence Card Grammar",
+      "detail": "Whenever silence can rattle an interlocutor (Mr. Kowal through Door 4A, listening to Crane 04's winch bell on the Dead Wire, letting winter wind cross Nadia's mic), render an explicit dashed-border option (`border-style: dashed; border-color: #6B675E`) labeled `[HOLD SILENCE]` — signaling restraint visually."
+    },
+    {
+      "heading": "Sensory Reward for Restraint",
+      "detail": "Choosing silence triggers a low solo cello sustain (`C2 65.41Hz`), slightly deepens the 35mm letterbox vignette, and unlocks exclusive character slips (Kowal admitting Katja's brass tag/red wax in Box 4A; catching Crane 04's winch clang on the hallway phone; earning Nadia's quiet trust)."
+    },
+    {
+      "heading": "Dossier Psychological Reflection",
+      "detail": "Track Herman's conversational posture (`INTERRUPTED`, `QUIET REPLY`, `KEPT SILENCE`, `22:10 DEDUCTION`) and print it cleanly in the Chapter 01 End Dossier — rewarding distinct psychological playstyles without cheesy morality meters."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Silence Card Style",
+        "value": "1.5px dashed #6B675E -> hover solid #EAE6DD on #262522"
+      },
+      {
+        "key": "Acoustic Signature",
+        "value": "Solo bowed cello sustain (65.41 Hz / 73.42 Hz, 4.4s decay)"
+      },
+      {
+        "key": "Story Log Notation",
+        "value": "HERMAN: (Holds silence.)"
+      },
+      {
+        "key": "Exclusive Clues Unlocked",
+        "value": "Canal House Envelope Reveal · Crane 04 Winch Bell Audio"
+      }
+    ],
+    "implementation_notes": "Never label silence as 'Passive' or 'Weak' — frame it in sharp concrete phrasing (*'Say nothing. Let the quiet press on them.'* or *'Hold the earpiece tight and listen to the background noise.'*)."
+  },
+  "anti_patterns": [
+    "Using Paragon/Renegade blue-and-red morality bars.",
+    "Making silence a dead-end empty response instead of an active psychological pressure tactic."
+  ],
+  "executable_prompt": "SILENCE GRAMMAR SPEC: Present silence as an intentional, dashed-border choice card ([HOLD SILENCE]) across major Level 1 conversations. Pair silence picks with a low solo bowed cello sustain and reward restraint with exclusive psychological reveals and environmental clues."
+}

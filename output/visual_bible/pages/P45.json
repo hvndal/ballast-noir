@@ -1,0 +1,50 @@
+{
+  "page_number": 45,
+  "part_number": 8,
+  "part_roman": "VIII",
+  "part_title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+  "title": "Restrained Focal Push-In (1.0x to 1.055x) & Soft Matte Letterbox Bars",
+  "diagram": null,
+  "kicker": "PART VIII · RESTRAINED FOCAL PUSH-IN & LETTERBOX BARS",
+  "core_directive": "Mark emotional intimacy and narrative turns with an almost subconscious 35mm focal push-in (`1.0x -> 1.055x`) paired with soft 16px cinema matte letterbox bars — turning every dialogue confrontation and the Berth 14 finale into a true widescreen movie frame.",
+  "design_principles": [
+    {
+      "heading": "Three-Tier Optical Zoom States",
+      "detail": "Exploration (`1.000x`, 0px bars): full open architectural canvas. Quiet Intimate Lingering (`1.032x`, 0px bars): when Herman pauses still within 95px of Door 4A, the Wall Phone, or the Stray Dog, the lens leans subtly 3.2% closer. Dialogue & Berth 14 Exit Walk (`1.055x`, 16px top/bottom matte bars): locks into full theatrical 2.05:1 cinema framing."
+    },
+    {
+      "heading": "Edge-Locked Eye-Line Pivot",
+      "detail": "Center the zoom transform cleanly near Herman's upper torso/eye-line (`camPivotX = clamp(herman.x - cameraX, 220, VW - 220)`, `camPivotY = clamp(hy - HERMAN_H*0.52, 220, VH - 180)`) and convert touch/click coordinates back through the inverse zoom transform inside `screenToWorld()` so clicking objects stays pixel-exact even while zoomed!"
+    },
+    {
+      "heading": "Velvet Damping (Never Snappy)",
+      "detail": "Ease `camZoom` at `dt * 2.2` and `letterboxH` at `dt * 3.0` so the player feels the room tighten emotionally before they even consciously notice the bars."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Zoom Tiers",
+        "value": "1.000x explore · 1.032x intimate linger · 1.055x dialogue/exit"
+      },
+      {
+        "key": "Cinema Letterbox Bars",
+        "value": "0px explore -> 16px top & bottom #050505 during dialogue/finale"
+      },
+      {
+        "key": "Zoom & Bar Easing",
+        "value": "camZoom dt*2.2 · letterboxH dt*3.0 · pivot dt*2.6"
+      },
+      {
+        "key": "Inverse Touch Transform",
+        "value": "sx = camPivotX + (rawX - camPivotX) / camZoom"
+      }
+    ],
+    "implementation_notes": "Always call `ctx.restore()` to exit the zoom matrix BEFORE drawing screen-space tonal grades, cinema letterbox bars, vignette, and 22fps film grain."
+  },
+  "anti_patterns": [
+    "Zooming 1.4x into raster ink art — blurs hand-drawn linework and crops out the room context.",
+    "Forgetting inverse zoom coordinate mapping in pointer events — makes object taps miss when slightly zoomed."
+  ],
+  "executable_prompt": "FOCAL PUSH-IN & LETTERBOX SPEC: Smoothly damp camZoom (1.0x explore -> 1.032x quiet linger -> 1.055x dialogue & Berth 14 exit) around Herman's clamped eye-line pivot alongside 16px #050505 matte letterbox bars. Apply exact inverse zoom mapping inside screenToWorld() and draw grain/bars strictly in unzoomed screen space."
+}

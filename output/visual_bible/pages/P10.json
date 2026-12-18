@@ -1,0 +1,50 @@
+{
+  "page_number": 10,
+  "part_number": 2,
+  "part_roman": "II",
+  "part_title": "The Genius Retro Engine — 8-Bit CLUT Color Cycling & Token-Saving Illusions",
+  "title": "2D Luminance & Normal-Map Dynamic Relighting on Static Ink Art",
+  "diagram": null,
+  "kicker": "PART II · 2D NORMAL & LUMINANCE RELIGHTING TRICK",
+  "core_directive": "Pair each static hand-inked stage with a single lightweight procedural luminance/bump pass so swinging bare bulbs, the surging red exit lamp, and sweeping unmarked sedan headlights dynamically sculpt brick, peeling plaster, and wet snow in real time.",
+  "design_principles": [
+    {
+      "heading": "Automatic Height-From-Ink Extraction (Zero Extra Artist Hours)",
+      "detail": "At load time, compute a fast Sobel edge/luminance gradient map directly from the hand-inked stage image on an offscreen canvas. Dark ink cracks become recessed crevices; bright plaster ridges catch directional grazing light from moving lamps."
+    },
+    {
+      "heading": "Three Live Practical Lights in Level 1",
+      "detail": "Light 1: Swinging 4th-floor bare bulb (pendulum sine sway ±9px, warm tungsten tint). Light 2: Vestibule red exit bulb (stationary, erratic voltage surge radius 92px→156px during sedan alert). Light 3: Unmarked Port Sedan dual headlights (traveling across the vestibule glass from x=2980→2440 with volumetric dust mist)."
+    },
+    {
+      "heading": "Chiaroscuro Multiply + Specular Add Split",
+      "detail": "Never wash out black ink strokes with additive light! Apply dynamic light masks with a luminance-clamped `screen` / `soft-light` pass that brightens midtone plaster and rim edges while keeping 0% ink lines razor-black."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Height/Normal Derivation",
+        "value": "One-time boot Sobel pass on 640×360 downscale (< 6 ms once)"
+      },
+      {
+        "key": "Dynamic Lights Active",
+        "value": "Max 2 concurrent per viewport frame"
+      },
+      {
+        "key": "Ink Protection Clamp",
+        "value": "Preserve pixels with base luminance < 14 at pure ink black"
+      },
+      {
+        "key": "Sedan Beam Angle",
+        "value": "-8° downward sweep across propped door panes & floor"
+      }
+    ],
+    "implementation_notes": "Even without WebGL, pre-baking a high-contrast specular highlight mask (threshold > 155 from stage ink) and drawing it masked inside a radial light cone makes brick mortar and wet ice sparkle realistically when headlights sweep across!"
+  },
+  "anti_patterns": [
+    "Drawing opaque white triangles for headlights that bleach out the hand-inked brick and door frames underneath.",
+    "Simulating expensive 3D raytraced shadows when 2D specular-masked light cones + SpriteShadows deliver superior graphic-novel clarity."
+  ],
+  "executable_prompt": "DYNAMIC INK RELIGHTING SPEC: Extract a one-time boot highlight/specular mask from the hand-inked stage art. Whenever the 4th-floor bulb sways, the red exit bulb surges, or sedan headlights sweep the vestibule glass, clip the specular mask to the moving light cone so brick edges, glass muntins, and wet floorboards catch crisp directional grazing light while deep ink blacks stay completely unbleached."
+}

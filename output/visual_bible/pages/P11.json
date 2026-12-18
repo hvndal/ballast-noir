@@ -1,0 +1,54 @@
+{
+  "page_number": 11,
+  "part_number": 2,
+  "part_roman": "II",
+  "part_title": "The Genius Retro Engine — 8-Bit CLUT Color Cycling & Token-Saving Illusions",
+  "title": "Fake-3D Theater Flats, Billboards & 5-Plane Parallax Illusions",
+  "diagram": "diagram_parallax",
+  "kicker": "PART II · FAKE-3D, BILLBOARDS & 5-PLANE PARALLAX",
+  "core_directive": "Borrow Mario 64's genius billboard workarounds and Kentucky Route Zero's theatrical depth flats: construct Level 1 as 5 stacked 2.5D depth planes so walking horizontally creates unmistakable physical parallax without a single 3D polygon mesh.",
+  "design_principles": [
+    {
+      "heading": "The 5-Plane Noir Stage Stack",
+      "detail": "Plane 0 (0.35× scroll): Far Berth 14 harbor crane silhouettes & winter storm clouds (seen through Room 4A frosted window and beyond the snowbound curb). Plane 1 (0.72× scroll): Mid-distant dockside warehouses & opposing canal tenement roofs. Plane 2 (1.00× scroll): Main playable stage (Room 4A, 4th-Floor Landing, Ground Vestibule, Snowbound Curb) + cast shadows + Herman. Plane 3 (1.18× scroll): Feathered foreground ceiling overhangs, dark room-edge jamb shadows, and stairwell newel silhouettes. Plane 4 (1.38× scroll): Out-of-focus foreground blizzard sleet flakes sweeping rapidly across the lens."
+    },
+    {
+      "heading": "Zero Floating Rectangles Rule",
+      "detail": "Foreground parallax elements must NEVER read as flat translucent geometric bars cutting across the middle of a room. Anchor foreground silhouettes strictly to architectural edges (far-left jambs, top rafters, stairwell divider posts) with organic feathered ink edges."
+    },
+    {
+      "heading": "Perspective Floor-Plane Grounding",
+      "detail": "Use a per-zone baseline function `getFloorY(x)` (e.g., 656px indoors, 642px raised vestibule concrete slab, smooth 44px threshold step down to 656px snow curb) so Herman's boots physically step down from concrete onto snow."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Plane 0 — Harbor Horizon",
+        "value": "0.35× cameraX parallax · hairline broken ink"
+      },
+      {
+        "key": "Plane 1 — Mid Warehouses",
+        "value": "0.72× cameraX parallax · muted silver mist"
+      },
+      {
+        "key": "Plane 2 — Playable World",
+        "value": "1.00× cameraX · Herman + interactive props + shadows"
+      },
+      {
+        "key": "Plane 3 — Architectural Edge",
+        "value": "1.18× cameraX · feathered dark ink overhangs"
+      },
+      {
+        "key": "Plane 4 — Lens Sleet",
+        "value": "1.38× cameraX · blurred large snow bokeh outdoors"
+      }
+    ],
+    "implementation_notes": "Clipping Plane 0 harbor cranes strictly inside Room 4A's 6 frosted window panes (x=388..502, y=250..420) makes the outside world shift realistically behind the muntins as Herman walks across his room!"
+  },
+  "anti_patterns": [
+    "Rendering the entire scene on 1 flat scrolling JPEG so walking feels like sliding a cutout sticker across wallpaper.",
+    "Placing hard-edged semi-transparent vertical bars over central art planes."
+  ],
+  "executable_prompt": "5-PLANE 2.5D PARALLAX ARCHITECTURE: Separate Level 1 into 5 scroll planes — 0.35x far Berth 14 cranes (clipped inside Room 4A's window panes and open on the curb), 0.72x dockside silhouettes, 1.00x playable hand-inked architecture & Herman with stepped getFloorY(x) baseline, 1.18x feathered architectural ink overhangs, and 1.38x large blurred foreground sleet flakes."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 43,
+  "part_number": 8,
+  "part_roman": "VIII",
+  "part_title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+  "title": "The 35mm Prime Lens Grammar — Horizon Lock & Architectural Framing",
+  "diagram": null,
+  "kicker": "PART VIII · THE 35MM PRIME LENS GRAMMAR",
+  "core_directive": "Never move the camera like a jittery arcade platformer. Treat the 16:9 viewport as an actual 35mm European/Japanese cinema prime lens mounted on a heavy studio dolly: locked eye-level horizon, disciplined headroom, calm momentum, and composed negative space.",
+  "design_principles": [
+    {
+      "heading": "Eye-Level Horizon & Classical Rule-of-Thirds",
+      "detail": "Lock the camera vertically (`y = 0..720`) so floorboards stay rock-steady and architectural verticals never warp or tilt. Keep Herman resting slightly off-center (`46%` horizontally plus look-ahead) so the space he walks INTO holds the dominant two-thirds of the frame."
+    },
+    {
+      "heading": "Architectural Framing Inside the Frame",
+      "detail": "Use Room 4A's tall doorframe, the 4th-floor stairwell railing, and the propped vestibule doorway as natural Ozu / Kurosawa sub-frames — letting Herman walk cleanly through dark foreground portals into bright light pools."
+    },
+    {
+      "heading": "Restraint Over Gimbal Fireworks",
+      "detail": "No Dutch angles, no whip-pans, no springy zoom-bounces on clicks. Every single camera shift earns its keep emotionally: gliding ahead of Herman's curiosity, leaning quietly closer during intimate confrontations, and opening wide on the snowbound harbor."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Virtual Focal Feel",
+        "value": "35mm–40mm spherical prime (flat verticals, deep depth separation)"
+      },
+      {
+        "key": "Horizontal Framing Bias",
+        "value": "Herman anchored at 0.46×VW + directional look-ahead"
+      },
+      {
+        "key": "Vertical Camera Axis",
+        "value": "Locked horizon (zero nausea-inducing vertical bob)"
+      },
+      {
+        "key": "Matte Border Frame",
+        "value": "1.5px #282724 archival cinema frame around 16:9 viewport"
+      }
+    ],
+    "implementation_notes": "Never let `cameraX` expose blank canvas outside `[0, STAGE_A_W - VW]` upstairs or `[WALL_2_X, WORLD_W - VW]` downstairs — even when `camZoom` pushes in to `1.055x`!"
+  },
+  "anti_patterns": [
+    "Center-locking Herman rigidly at 50% of the screen so the background jerks instantly on every tap.",
+    "Adding vertical jump/bob oscillation to the camera itself."
+  ],
+  "executable_prompt": "35MM PRIME LENS CAMERA SPEC: Treat the 16:9 viewport as a studio dolly 35mm prime lens with locked vertical horizon, 0.46x horizontal framing bias, zero jittery arcade zooms, and strict mathematical edge clamping so no black gaps ever leak at zone walls."
+}

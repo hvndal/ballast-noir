@@ -1,0 +1,50 @@
+{
+  "page_number": 24,
+  "part_number": 4,
+  "part_roman": "IV",
+  "part_title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+  "title": "Secondary Cast Visual Presence Without Sprite Bloat (Kowal, Nadia, Dog, Sedan)",
+  "diagram": null,
+  "kicker": "PART IV · SECONDARY CAST PRESENCE WITHOUT BLOAT",
+  "core_directive": "Great noir cinema makes unseen characters loom larger than full-body sprites. Represent every supporting presence in Level 1 through sharp, iconic visual synecdoche — saving dozens of animation sheets while sharpening psychological dread.",
+  "design_principles": [
+    {
+      "heading": "Mr. Kowal — Door 4A Boots & Peephole Plate",
+      "detail": "Never show Kowal standing awkwardly in Room 4A. Represent him in-world strictly through shifting heavy boot shadows silhouetted across the warm 5px light crack under Door 4A, and in dialogue via a high-contrast dark-wood peephole portrait plate."
+    },
+    {
+      "heading": "Nadia Kowalski — Belt Radio Transceiver & Waveform",
+      "detail": "Nadia enters Level 1 as a voice through freezing sleet. Her dialogue portrait renders a crisp hand-inked harbor radio speaker grille with a blinking oxblood `CH. 6` LED and live-styled crimson audio waveform."
+    },
+    {
+      "heading": "The Stray Dog & Unmarked Port Sedan",
+      "detail": "The curb stray dog sits baked cleanly into the ink curb stage, brought alive solely by slow pale winter breath puffs rising from its snout (2712, 512) and a dry cough sound ring. The Port Authority sedan never needs a clunky 2D car sprite — its menacing volumetric headlights sweeping across the vestibule glass + tire splash audio feel infinitely scarier."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Extra NPC Sprite Sheets",
+        "value": "0 sheets (100% atmospheric & portrait synecdoche)"
+      },
+      {
+        "key": "Kowal Boot Oscillation",
+        "value": "shift = sin(ts * 0.0045) * 10px across Door 4A threshold"
+      },
+      {
+        "key": "Stray Dog Snout Origin",
+        "value": "World (2712, 512) · breath every 2.8–3.9s"
+      },
+      {
+        "key": "Sedan Visual Presence",
+        "value": "Volumetric mist beam sweeping x=2980 -> 2440 over 3.1s"
+      }
+    ],
+    "implementation_notes": "Every unseen character still receives a bespoke 188×236 procedural monochrome ink portrait plate inside the Graphic-Novel Dialogue Stage so every conversation feels visually grounded."
+  },
+  "anti_patterns": [
+    "Dropping stiff static NPC mannequins onto the curb just to have someone to stand next to.",
+    "Drawing a cartoonish 2D car rolling past the glass when pure volumetric headlights evoke real 35mm cinema dread."
+  ],
+  "executable_prompt": "SECONDARY CAST VISUAL SPEC: Convey supporting characters through restrained 35mm noir synecdoche rather than extra NPC sprite sheets — Mr. Kowal via shifting threshold boot shadows & Door 4A peephole portrait, Nadia via cracked harbor transceiver portrait & oxblood CH.6 LED, the stray dog via rhythmic muzzle vapor at (2712, 512), and the unmarked sedan solely via sweeping volumetric headlights."
+}

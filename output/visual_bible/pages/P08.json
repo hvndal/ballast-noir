@@ -1,0 +1,54 @@
+{
+  "page_number": 8,
+  "part_number": 2,
+  "part_roman": "II",
+  "part_title": "The Genius Retro Engine — 8-Bit CLUT Color Cycling & Token-Saving Illusions",
+  "title": "Level 1 Exact 256-Slot CLUT Palette Map & Cycle Frequencies",
+  "diagram": "diagram_clut_palette",
+  "kicker": "PART II · EXACT 256-SLOT LEVEL 1 CLUT ARCHITECTURE",
+  "core_directive": "Every single slot in Level 1's 256-entry Color Look-Up Table is engineered with mathematical precision: 160 static tonal anchors guarantee crisp ink clarity, while 6 independent cycling ranges drive distinct physical phenomena at different tempos and reverse/ping-pong modes.",
+  "design_principles": [
+    {
+      "heading": "Static Core (Slots 0–159)",
+      "detail": "Slots 0–15: Crushed obsidian blacks (#040404–#0E0E0D). Slots 16–127: 112 fine silver-halide midtone steps sculpted with an S-curve for plaster cracks, floorboards, and brick. Slots 128–143: Crisp highlight paper tones (#DFDBD2–#FAF7F0). Slots 144–159: Static dried oxblood tones (#4A1010–#B43434) for fixed props."
+    },
+    {
+      "heading": "Six Independent Animated Cycle Bands (Slots 160–255)",
+      "detail": "Band A (160–175, 16 slots, 14Hz forward): Frosted Room 4A window sleet streaks sliding diagonally down the 6 panes. Band B (176–191, 16 slots, 6Hz upward): Cast-iron radiator steam wisps curling smoothly above the coils. Band C (192–207, 16 slots, 9Hz ping-pong): 4th-floor bare hanging bulb filament surge & radial halation breath. Band D (208–223, 16 slots, 11Hz forward): Cold stairwell draft frost drifting past the ajar door. Band E (224–239, 16 slots, dynamic 3Hz→22Hz): Ground vestibule red exit bulb voltage pulse (accelerates automatically during Port Sedan alert!). Band F (240–255, 16 slots, 8Hz forward): Wet snowbound curb asphalt & puddle specular ripples catching streetlamp and headlight beams."
+    },
+    {
+      "heading": "Fractional Sub-Step Blending (Zero 8-Bit Stepping)",
+      "detail": "Instead of snapping discrete integers like a 1991 VGA card, linearly interpolate (lerp) each cycling slot between current index i and next index (i+1) using fractional phase (0.0–1.0). The result is silky 60fps cinema motion with zero visible banding."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Band A — Window Sleet",
+        "value": "Slots 160–175 · 14 Hz forward · diagonal streak ramp"
+      },
+      {
+        "key": "Band B — Radiator Steam",
+        "value": "Slots 176–191 · 6 Hz upward · soft ivory sine pulse"
+      },
+      {
+        "key": "Band C — Hallway Bulb",
+        "value": "Slots 192–207 · 9 Hz ping-pong · warm tungsten flicker"
+      },
+      {
+        "key": "Band E — Red Exit Surge",
+        "value": "Slots 224–239 · 3 Hz idle / 22 Hz sedan alert · oxblood core"
+      },
+      {
+        "key": "Band F — Curb Puddle",
+        "value": "Slots 240–255 · 8 Hz forward · wet silver-halide shimmer"
+      }
+    ],
+    "implementation_notes": "Store each cycle band as { start, end, rateHz, mode: 'forward'|'pingpong', phase: 0 }. Multiplying Band E's rateHz by 6.5 during sedanPhase === 'warning' turns the palette engine itself into a gameplay stealth telegraph!"
+  },
+  "anti_patterns": [
+    "Running all cycle bands at the same frequency — makes the whole room throb artificially in unison.",
+    "Skipping fractional interpolation on slow steam/bulb bands — causes obvious choppy step artifacts on Retina displays."
+  ],
+  "executable_prompt": "LEVEL 1 256-SLOT CLUT TABLE: Partition palette indices 0–159 for static silver-halide ink and fixed oxblood props, and indices 160–255 into 6 independent cycling bands (Window Sleet 160–175 @14Hz, Radiator Steam 176–191 @6Hz, Hallway Bulb 192–207 @9Hz ping-pong, Stairwell Draft 208–223 @11Hz, Red Exit Bulb 224–239 @3Hz idle / 22Hz alert, Curb Puddle Specular 240–255 @8Hz). Apply fractional linear blending between adjacent CLUT slots every frame for 60fps cinema smoothness."
+}

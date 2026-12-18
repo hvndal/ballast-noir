@@ -1,0 +1,50 @@
+{
+  "page_number": 49,
+  "part_number": 9,
+  "part_roman": "IX",
+  "part_title": "Visual Storytelling Architecture & Environmental Narrative",
+  "title": "Environmental Storytelling — Every Room 4A Prop as Silent Biography",
+  "diagram": null,
+  "kicker": "PART IX · ENVIRONMENTAL STORYTELLING WITHOUT EXPOSITION",
+  "core_directive": "Every object inside Room 4A and the boardinghouse tells Herman's biography without a single paragraph of backstory dump. Visual props speak through physical wear, habits, and quiet contradictions.",
+  "design_principles": [
+    {
+      "heading": "Room 4A's Five Silent Biographical Details",
+      "detail": "(1) Iron Bed: wool blanket creased along one narrow outer edge, shoes lined neatly beside the iron frame — he hasn't slept under covers since the Helga inquiry closed. (2) Radiator: rusty cast-iron knocking twice, fogging the glass without warming the room. (3) Sink Mirror: condensation hiding everything except shadowed eyes and a blinking red belt pager. (4) Bedside Desk: an overdue rent notice squared obsessively parallel to the desk edge next to a razor-scraped `10:15 -> 22:10` manifest. (5) Top Drawer: a cracked wristwatch frozen at `10:45` resting beside a cold blued-steel `.38` cylinder holding strictly 4 brass rounds and 2 empty chambers on a folded cotton handkerchief."
+    },
+    {
+      "heading": "Concrete Sensory Economy (< 28 Words)",
+      "detail": "Every environmental caption stays lean, tangible, and concrete — wet wool, boiled cabbage, dry salt, rusted iron, cracked crystal — never abstract psychological lectures."
+    },
+    {
+      "heading": "Rewarding Curiosity Without Padding",
+      "detail": "Optional environmental beats (Iron Bed, Radiator, Top Drawer) deepen character psychology and atmosphere without cluttering the mandatory mystery chain."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Caption Word Cap",
+        "value": "<= 28 words per environmental beat (sharp concrete nouns)"
+      },
+      {
+        "key": "Mandatory vs Optional",
+        "value": "5 core story beats + 7 deep investigative/atmospheric beats"
+      },
+      {
+        "key": "Prop Consistency Rule",
+        "value": "All time props lock to 10:45 PM at start, advancing chronologically"
+      },
+      {
+        "key": "Clue Quality Bar",
+        "value": "Every logged Ledger clue directly anchors a mystery thread"
+      }
+    ],
+    "implementation_notes": "Keep all environmental prose free of overt philosophical/ideological labels — let Herman's relentless habit of squaring paper edges and walking into sleet express his temperament visually."
+  },
+  "anti_patterns": [
+    "Writing long 120-word exposition walls explaining Herman's teenage years or personal philosophy.",
+    "Adding generic filler props ('Just a dusty chair. Nothing here.')."
+  ],
+  "executable_prompt": "ENVIRONMENTAL STORYTELLING SPEC: Express Herman's interior history strictly through concrete Room 4A physical details (single crease on top of wool bedcovers, obsessively squared red overdue notice, cracked 10:45 watch, 4-of-6 loaded .38 cylinder on cotton handkerchief, razor-scraped 22:10 manifest). Keep every observation under 28 concrete sensory words."
+}

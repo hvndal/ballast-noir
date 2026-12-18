@@ -1,0 +1,50 @@
+{
+  "page_number": 30,
+  "part_number": 5,
+  "part_roman": "V",
+  "part_title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+  "title": "Pocket Ledger & Story Log — Cotton-Rag Paper & Red-Ink Clue Linking",
+  "diagram": null,
+  "kicker": "PART V · POCKET LEDGER & STORY LOG PRINT DESIGN",
+  "core_directive": "Herman's Pocket Ledger is a physical investigative instrument, not an inventory grid: styled as unbleached cotton-rag registry paper (`#E8E4DA`) stamped in typewriter monospace with interactive 2-tap red-ink clue linking and a full chronological Story Log tab.",
+  "design_principles": [
+    {
+      "heading": "Obra Dinn / Golden Idol Deduction Clarity",
+      "detail": "Inside the `Case Clues` tab, players tap any two logged clues to cross-reference contradictions. Linking `Razor-Scraped Berth 14 Time` (upstairs desk) with `Berth 14 Crane Slip` (downstairs Box 4A) triggers a fountain-pen scratch, low cello swell, and permanent red-ink `CASE DEDUCTION CONFIRMED` stamp — immediately unlocking exclusive story payoffs with Nadia and an altered Berth 14 exit."
+    },
+    {
+      "heading": "Chronological Story Log Reader",
+      "detail": "The companion `Story Log` tab archives every dialogue exchange, silent choice, and environmental observation in clean Georgia serif with oxblood speaker headers — letting players re-read the noir narrative at leisure like flipping back through a graphic novel."
+    },
+    {
+      "heading": "Non-Punishing Feedback",
+      "detail": "Linking two unrelated clues never penalizes or scolds; it plays a dry watch-tick and offers a restrained clue nudge (*'Compare arrival times and port paperwork.'*)."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Paper Stock & Ink",
+        "value": "#E8E4DA cotton-rag background · #151412 carbon ink · #7A1C1C stamp"
+      },
+      {
+        "key": "Clue Linking Pair",
+        "value": "scraped_stub + mailbox_envelope -> caseDeduced = true"
+      },
+      {
+        "key": "Story Log Buffer",
+        "value": "Up to 48 deduplicated narrative beats, persisted in localStorage"
+      },
+      {
+        "key": "Quick Toggle Key",
+        "value": "Press [N] or tap Ledger (N) from anywhere during exploration"
+      }
+    ],
+    "implementation_notes": "Persist both `clues` and `storyLog` in defensive try/catch `localStorage` (`BALLAST_CH1_SAVE_V1`) so returning iPhone players keep their complete detective paper trail."
+  },
+  "anti_patterns": [
+    "Using dark neon database tables or RPG grid slots for a 1930s-inspired harbor clerk's pocket notebook.",
+    "Letting important spoken lines vanish forever once a dialogue panel closes."
+  ],
+  "executable_prompt": "POCKET LEDGER & STORY LOG SPEC: Style the Ledger modal as aged cotton-rag paper (#E8E4DA) with carbon-ink rules and two tabs — 'Case Clues' (supporting 2-tap non-punishing red-ink clue linking that confirms the forged 22:10 timestamp deduction) and 'Story Log' (chronological serif transcript of all spoken lines and Room 4A observations)."
+}

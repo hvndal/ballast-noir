@@ -1,0 +1,50 @@
+{
+  "page_number": 32,
+  "part_number": 6,
+  "part_roman": "VI",
+  "part_title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+  "title": "Responsive Type Scale, Optical Measure & WCAG AAA Contrast Spec",
+  "diagram": null,
+  "kicker": "PART VI · RESPONSIVE TYPE SCALE & WCAG AAA CONTRAST",
+  "core_directive": "Every word of story must be readable in a glance on a moving train in bright daylight or a dark bedroom at midnight. Enforce WCAG AAA contrast (`>= 12:1`), comfortable 45–68 character line lengths, and dedicated responsive breakpoints across desktop, iPhone landscape, and iPhone portrait.",
+  "design_principles": [
+    {
+      "heading": "No Squinting — Generous Reading Sizes",
+      "detail": "Dialogue prose renders at `16.5px / 1.58` on desktop (`14px / 1.44` iPhone landscape, `12.5px / 1.42` narrow portrait). Reply choices render at `14px` desktop (`12.2px` landscape) with crisp uppercase choice tags (`[1] INTERRUPT`, `[2] PRESS HER`, `[3] HOLD SILENCE`). Bottom cinema subtitles render at `15px / 1.52`."
+    },
+    {
+      "heading": "Warm Ivory on Deep Matte Obsidian (Zero Halation Burn)",
+      "detail": "Pure `#FFFFFF` on `#000000` causes astigmatic eye-halation during dark-room reading. Set primary story text to warm archival ivory `#FAF7F0` on `#080808` (contrast ratio `18.3:1` — well above WCAG AAA `7:1` while staying soft on the eyes)."
+    },
+    {
+      "heading": "Optimal 55-Character Measure",
+      "detail": "Constrain the dialogue text column inside `min(94%, 800px)` minus the 94px left portrait plate so prose wraps cleanly at 52–68 characters per line — never sprawling edge-to-edge across ultrawide monitors."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Primary Prose Contrast",
+        "value": "#FAF7F0 on #080808 (18.3:1 WCAG AAA)"
+      },
+      {
+        "key": "Speaker Header Contrast",
+        "value": "#D44A4A on #080808 (5.1:1 crisp oxblood accent)"
+      },
+      {
+        "key": "Dialogue Size Ladder",
+        "value": "16.5px desktop -> 14px iPhone landscape -> 12.5px portrait"
+      },
+      {
+        "key": "Line Measure Target",
+        "value": "52–68 characters per line (leading 1.52–1.58)"
+      }
+    ],
+    "implementation_notes": "Use explicit dark backing (`rgba(8, 8, 8, 0.96)`) behind all dialogue and subtitle boxes so bright white snow on the Snowbound Curb NEVER bleeds through behind light text."
+  },
+  "anti_patterns": [
+    "Printing light gray `#777` text over transparent backgrounds on top of bright snow art.",
+    "Cramming 11px body dialogue into tiny modal boxes that force players to squint on phones."
+  ],
+  "executable_prompt": "TYPOGRAPHY & CONTRAST SPEC: Render dialogue prose in #FAF7F0 warm ivory on rgba(8,8,8,0.96) matte obsidian (18.3:1 contrast) at 16.5px/1.58 desktop, 14px/1.44 iPhone landscape, and 12.5px/1.42 portrait. Constrain line length to 52–68 characters and never let bright snow or window art lower text contrast."
+}

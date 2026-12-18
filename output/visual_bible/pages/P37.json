@@ -1,0 +1,50 @@
+{
+  "page_number": 37,
+  "part_number": 7,
+  "part_roman": "VII",
+  "part_title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+  "title": "Multi-Modal Control Unity — Hold Pads, Direct Floor Tether & Keyboard",
+  "diagram": null,
+  "kicker": "PART VII · MULTI-MODAL iOS & DESKTOP CONTROL UNITY",
+  "core_directive": "Controls must feel immediately unmistakable on second zero without forcing the user to pick a control mode. Unify tactile on-screen Hold Pads, Direct Floor Tap/Drag-Pace Tether, and Desktop Keyboard into one frictionless locomotion layer.",
+  "design_principles": [
+    {
+      "heading": "Three Effortless Input Paths Working Together",
+      "detail": "(1) Hold-to-Walk Pads (`‹`, `›`, `CREEP` bottom-left) + Dynamic Context Action (`EXAMINE [E]` bottom-right) for instant video-game thumb control. (2) Direct Floor Tap & Drag-Pace Tether anywhere on the canvas (tap near = creep quietly; tap/drag far = brisk walk; tap any object = auto-walk & interact, visualized by a hairline dashed floor tether). (3) Desktop Keyboard (`A/D` or `←/→`, `Shift` creep, `E`/`Space` interact, `N` Ledger, `1–4` dialogue)."
+    },
+    {
+      "heading": "Instant Input Priority Handoff",
+      "detail": "Pressing a directional pad or keyboard arrow immediately cancels any active `walkTargetX` auto-walk so Herman never fights the player's thumb. Releasing a pad stops Herman smoothly within 140ms."
+    },
+    {
+      "heading": "Pointer-Capture & Edge-Release Safety",
+      "detail": "Bind `pointerup`, `pointerleave`, `pointercancel`, and global `window.pointerup` cleanup on hold buttons so sliding a thumb off the screen edge NEVER leaves Herman stuck walking forever."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Hold Pad Minimum Size",
+        "value": "44×38 px desktop/landscape · 28×26 px narrow portrait"
+      },
+      {
+        "key": "Direct Drag Creep Zone",
+        "value": "Drag distance < 105 px from Herman -> silent creep (92 px/s)"
+      },
+      {
+        "key": "Floor Ripple Feedback",
+        "value": "Ivory elliptical ink ripple on floor tap; crimson ripple on object tap"
+      },
+      {
+        "key": "Keyboard Map",
+        "value": "A/D/Arrows move · Shift creep · E/Space act · N Ledger · 1–4 reply"
+      }
+    ],
+    "implementation_notes": "Stop event propagation (`e.stopPropagation()`) on all `#game-controls` buttons so tapping `‹`, `›`, or `EXAMINE` never accidentally triggers a canvas floor tap underneath."
+  },
+  "anti_patterns": [
+    "Forcing players to use ONLY tap-to-walk (feels passive like a point-and-click slideshow) OR ONLY tiny arcade buttons.",
+    "Failing to clear held movement flags when a dialogue or modal opens (causes Herman to walk during cutscenes)."
+  ],
+  "executable_prompt": "MULTI-MODAL CONTROL SPEC: Unify bottom-left translucent ‹ / › hold pads + CREEP toggle, bottom-right dynamic Context Action button, direct canvas tap/drag-pace floor tether with elliptical ink ripples, and full A/D/Shift/E/N/1-4 keyboard support. Cancel auto-walk immediately on manual input and bind pointercancel/window pointerup to prevent stuck movement."
+}

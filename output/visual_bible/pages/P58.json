@@ -1,0 +1,50 @@
+{
+  "page_number": 58,
+  "part_number": 10,
+  "part_roman": "X",
+  "part_title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+  "title": "Executable Prompt #4 — AAA iOS HUD, Dialogue Stage & Haptic/Audio Engine",
+  "diagram": null,
+  "kicker": "PART X · EXECUTABLE PROMPT #4 — AAA iOS UI, DIALOGUE & AUDIO",
+  "core_directive": "Use this production prompt to build the complete Apple Design Award iOS interface layer: zero-plastic archival chrome, portrait-framed player-paced multi-turn dialogues, tactile close-up panels, Ledger + Story Log, CoreHaptics bridge, and procedural chamber Web Audio.",
+  "design_principles": [
+    {
+      "heading": "Complete UI & Control Architecture",
+      "detail": "Top 30px matte cinema header (Title, live clock, oxblood `LEAD`, `Ledger (N)` with pulsing ready-to-link dot, `Audio`, `Restart`); bottom-center readable serif narration strip (auto-hidden in dialogue/modals); tactile bottom-left `‹` / `›` / `CREEP` hold pads + bottom-right dynamic oxblood `Context Action [E]` button; direct floor tap/drag tether; and non-blocking dismissible portrait rotate whisper bar."
+    },
+    {
+      "heading": "Readable Multi-Turn Graphic-Novel Dialogue Stage",
+      "detail": "Lower-third matte ink panel with left Retina monochrome speaker portrait plate, `16.5px` Georgia serif typewriter reveal (52 chars/sec, instant tap/Space finish, zero rushed auto-dismiss), clear bordered choice grid including dashed `[HOLD SILENCE]` cards, automatic archival into `Ledger -> Story Log`, and deep 2–3 turn scenes for Room 4A Intro, Mr. Kowal, Dead-Wire Wall Phone, and Nadia Kowalski."
+    },
+    {
+      "heading": "Tactile Panels, Haptics & Procedural Noir Score",
+      "detail": "Proportional `380×390` side-by-side iPhone landscape modals (Mirror Wipe, Desk Slip + Top Drawer, Rotary Wall Phone, Box 4A Envelope Tear, Pocket Ledger), unified `triggerPulse()` CoreHaptics/vibration/recoil bridge, defensive `localStorage` autosave, and 100% procedural bowed cello, felt piano, harbor foghorn, and Foley Web Audio."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Viewport Safe Areas",
+        "value": "100dvh + viewport-fit=cover + env(safe-area-inset-*)"
+      },
+      {
+        "key": "Dialogue Readability",
+        "value": "18.3:1 WCAG AAA contrast · 0 auto-close timers"
+      },
+      {
+        "key": "Multi-Turn Scenes",
+        "value": "Room 4A (2) · Kowal (3) · Wall Phone (2) · Nadia (3)"
+      },
+      {
+        "key": "Offline Persistence",
+        "value": "Defensive try/catch localStorage autosave + Prologue Resume"
+      }
+    ],
+    "implementation_notes": "Keep all UI rules 100% local CSS with 0px archival corners, zero external font/CDN URLs, and full `prefers-reduced-motion` + keyboard parity."
+  },
+  "anti_patterns": [
+    "Rushing players out of dialogue with a short countdown bar.",
+    "Leaving exploration captions, walk pads, and dialogues overlapping on the same screen."
+  ],
+  "executable_prompt": "PROMPT #4 — AAA iOS UI, DIALOGUE & AUDIO: Implement BALLAST's zero-plastic archival iOS interface (0px corners, env(safe-area-inset-*), top LEAD header, tactile ‹/›/CREEP pads + dynamic Context Action button, non-blocking portrait whisper bar), player-paced portrait-framed multi-turn graphic-novel dialogue stage (52 chars/sec typewriter, zero auto-dismiss, explicit dashed [HOLD SILENCE] cards), proportional 380x390 tactile close-up panels, Ledger + Story Log with 2-tap red-ink clue linking, CoreHaptics bridge, and 100% procedural Web Audio chamber noir score."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 18,
+  "part_number": 3,
+  "part_roman": "III",
+  "part_title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+  "title": "Zone 3B: Snowbound Curb — Cold Moonlight, Puddle Specular & Berth 14 Horizon",
+  "diagram": null,
+  "kicker": "PART III · ZONE 3B — SNOWBOUND CURB & BERTH 14 HORIZON",
+  "core_directive": "Pushing past the propped brick into February sleet must feel like inhaling cold harbor air: the film stock shifts cleanly into silver-halide moonlight, foreground blizzard snow sweeps across the lens, wet curb puddles shimmer via CLUT Band F, and the massive Berth 14 gantry cranes tower in broken hairline ink.",
+  "design_principles": [
+    {
+      "heading": "Immediate Thermal & Chromatic Shift",
+      "detail": "Within 44px of crossing x=2375, Herman's boots step down 14px onto wet snow (`getFloorY` 642→656), footsteps switch from hollow concrete to crunchy slush with fading black bootprints, wind hiss rises, and the silver-halide moonlight multiply pass cools the highlights."
+    },
+    {
+      "heading": "Living Harbor Scale",
+      "detail": "Under the glowing streetlamp (x=2745), a thin black stray dog sits hunched on the curb with slow rhythmic winter breath puffs drifting from its muzzle (x=2712, y=512). Off the distant crane horizon (x=2935, y=318), low detuned 55Hz foghorn fifths roll in paired with a faint distant 'foghorn' ink ring."
+    },
+    {
+      "heading": "Wet Asphalt Specular Puddle Cycling",
+      "detail": "CLUT Band F (slots 240–255) subtly animates broken silver specular reflections inside the melted slush puddle beneath the streetlamp — making the street feel freezing, slick, and alive with zero extra sprite draws."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Zone Bounds & Lamp",
+        "value": "x: 2375..3120 · Streetlamp Practical Light at x=2745 (strength 0.46)"
+      },
+      {
+        "key": "Snow Depth Layers",
+        "value": "125 midground flakes (1.0x) + 34 blurred foreground flakes (1.38x)"
+      },
+      {
+        "key": "Living Details",
+        "value": "Fading snow bootprints + dog muzzle breath (2712,512) + horizon foghorn"
+      },
+      {
+        "key": "Berth 14 Exit Trigger",
+        "value": "x > 2940 after dog beat -> cinema letterbox exit walk"
+      }
+    ],
+    "implementation_notes": "Align LIGHT_SOURCES[3].x strictly to 2745 (directly beneath the drawn lamp head) so Herman's cast snow shadow swings cleanly behind him as he passes under the streetlamp toward the stray dog."
+  },
+  "anti_patterns": [
+    "Drawing uniform round white dots for snow across the whole screen without wind-angle drift or foreground/midground depth separation.",
+    "Leaving the curb silent and static once Nadia's radio call finishes."
+  ],
+  "executable_prompt": "ZONE 3B SNOWBOUND CURB SPEC: Exterior winter harbor street (x=2375..3120, floorY=656) graded in cold silver-halide moonlight. Overhead streetlamp at x=2745 illuminates slick puddle ripples (CLUT Band F) and a hunched black stray dog exhaling pale breath puffs at (2712, 512). Frame towering Berth 14 gantry cranes in broken hairline ink across the far storm horizon with 2-layer diagonal sleet."
+}

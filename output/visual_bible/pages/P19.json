@@ -1,0 +1,50 @@
+{
+  "page_number": 19,
+  "part_number": 4,
+  "part_roman": "IV",
+  "part_title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+  "title": "Herman's Visual Archetype — Shadowed Restraint Over Sad-Face Acting",
+  "diagram": null,
+  "kicker": "PART IV · HERMAN'S VISUAL ARCHETYPE",
+  "core_directive": "Herman (28) is NOT an action-hero tank and NOT a weeping caricature of sadness. Visually, he carries the lean, quiet, slightly worn silhouette of a mature clerk who refuses to quit — heavy unbuttoned wool trenchcoat, hands buried deep in coat pockets, dark hair damp with sleet, and shadowed eyes that stay unreadable in the mirror.",
+  "design_principles": [
+    {
+      "heading": "Psychology Over Sad-Face Acting",
+      "detail": "Never draw exaggerated frowns, downturned eyebrows, or dramatic tears. Convey relentless quiet exhaustion purely through posture and framing: narrow upright shoulders tucked inside a stiff collar, measured unhurried stride, pausing to glance down at a cracked wristwatch stopped at 10:45."
+    },
+    {
+      "heading": "Iconic Readable Coat Geometry",
+      "detail": "At 300px tall on 1280×720 (and ~90px tall on iPhone portrait), Herman's silhouette must remain instantly legible: crisp triangular overcoat flare down to mid-calf, solid ink dress boots, white shirt-collar notch breaking the black coat at the throat, and sharp 2px rim highlight along the brow and shoulder."
+    },
+    {
+      "heading": "Zero Photorealistic Uncanny Mismatch",
+      "detail": "Herman's sprite and close-up mirror portrait share the exact same dip-pen cross-hatching and black-ink shadow pools as the room architecture — never composite a smooth photographic face onto an ink drawing."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Logical Sprite Height",
+        "value": "300 px (41.6% of 720px viewport height — cinema medium-wide scale)"
+      },
+      {
+        "key": "Proportions",
+        "value": "Realistic 7.5-head mature clerk build (lean, not bulky)"
+      },
+      {
+        "key": "Signature Rim Accent",
+        "value": "2px stark paper-white highlight on lamp-facing coat & jaw edge"
+      },
+      {
+        "key": "Idle Watch Check",
+        "value": "Triggers after 2.6s stillness (subtle glance at stopped 10:45 wrist)"
+      }
+    ],
+    "implementation_notes": "Maintain consistent head-to-boot ratio across every frame of the sprite atlas so turning or stepping never causes Herman to shrink or bob unevenly."
+  },
+  "anti_patterns": [
+    "Putting a literal 35mm camera in Herman's hand (the 35mm look is the film aesthetic, not a prop).",
+    "Drawing glowing eyes, cartoon stubble, or overly broad superhero shoulders."
+  ],
+  "executable_prompt": "CHARACTER VISUAL SPEC — HERMAN (28): Hand-inked noir side-profile protagonist, lean mature clerk proportions, heavy dark wool overcoat with upturned collar, hands tucked inside coat pockets, crisp white collar notch, solid black leather boots. Shadowed unreadable eyes; zero exaggerated sad facial expressions. Strong 3px Sumi outer contour with 2px rim highlight along lamp-facing shoulder."
+}

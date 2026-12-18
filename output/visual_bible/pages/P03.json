@@ -1,0 +1,50 @@
+{
+  "page_number": 3,
+  "part_number": 1,
+  "part_roman": "I",
+  "part_title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+  "title": "Silver-Halide Film Emulsion & Split-Tone Chemistry (Tungsten vs. Moonlight)",
+  "diagram": "diagram_split_tone",
+  "kicker": "PART I · SILVER-HALIDE EMULSION & SPLIT-TONING",
+  "core_directive": "True monochrome cinema is never sterile neutral `#808080`. Level 1 transitions physically across two classic 35mm darkroom paper stocks: warm tungsten cream-ivory indoors (`Room 4A` & `4th-Floor Landing`) shifting into cold silver-halide blue-black moonlight on the `Snowbound Curb`.",
+  "design_principles": [
+    {
+      "heading": "Zone-Driven Paper Base Chemistry",
+      "detail": "Inside Room 4A and the 4th-floor hall, highlights carry a warm aged-rag undertone (#F2ECE0 with a subtle 8% multiply wash of rgba(255,245,224,0.08)). Once Herman steps through the propped vestibule door onto February snow, the paper base turns cold cyan-silver (rgba(196,216,244,0.13)), making the exterior temperature immediately physical."
+    },
+    {
+      "heading": "Tri-X 400 Film Grain at 22fps",
+      "detail": "Never render sterile digital gradients or noisy 60fps TV static. Pre-bake a 256×256 organic Tri-X 400 chloride grain buffer and rotate/offset it at authentic cinema cadence (22–24fps) via screen/overlay blend at 6%–9% opacity."
+    },
+    {
+      "heading": "Halation Around Practical Filaments",
+      "detail": "Bright practical lamps (4th-floor bare bulb, curb streetlamp, sweeping sedan headlights) exhibit a delicate optical bloom halation ring — a tight hot core surrounded by a wide, feathered soft veil across floating dust or sleet."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Interior Highlight Paper",
+        "value": "#F2ECE0 (Warm Tungsten Multiply 0.08)"
+      },
+      {
+        "key": "Vestibule Transition",
+        "value": "#DCE4EC (Cold Damp Plaster Multiply 0.07)"
+      },
+      {
+        "key": "Exterior Snow Curb",
+        "value": "#C4D8F4 (Silver-Halide Moonlight Multiply 0.13)"
+      },
+      {
+        "key": "Grain Buffer Cadence",
+        "value": "22 fps tiled 256×256 buffer (<= 0.15ms drawImage)"
+      }
+    ],
+    "implementation_notes": "Apply tonal multiply passes strictly in screen-space AFTER world lighting and sprites, BEFORE UI chrome and cinema letterbox bars so HUD blacks remain pure #040404."
+  },
+  "anti_patterns": [
+    "Heavy sepia filters or saturated teal-and-orange Hollywood color grading that destroys monochrome discipline.",
+    "Re-generating per-pixel Math.random() noise every frame at 1280×720 — wastes mobile battery and feels like digital static."
+  ],
+  "executable_prompt": "SPLIT-TONE 35MM FILM STOCK SPEC: Render interior zones (Room 4A, 4th-Floor Landing) on warm silver-gelatin ivory paper (#F2ECE0 highlights, #060605 shadows) and exterior Snowbound Curb on cold silver-halide moonlight paper (#D6E3F0 highlights, #040507 shadows). Overlay a pre-baked Tri-X 400 grain tile stepped at 22fps with soft filament halation around bare bulbs."
+}

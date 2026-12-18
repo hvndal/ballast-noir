@@ -1,0 +1,50 @@
+{
+  "page_number": 56,
+  "part_number": 10,
+  "part_roman": "X",
+  "part_title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+  "title": "Executable Prompt #2 — Generating & Packing Herman's 12-Frame Ink Atlas",
+  "diagram": null,
+  "kicker": "PART X · EXECUTABLE PROMPT #2 — 12-FRAME HERMAN INK ATLAS",
+  "core_directive": "Use this production prompt and Python packing pipeline to generate, despill, boot-register, and pack Herman's upgraded 12-frame ink sprite atlas into one single zero-fringe PNG with automatic boot-baked shadow and stealth masks.",
+  "design_principles": [
+    {
+      "heading": "Consistent Character Sheet Prompting",
+      "detail": "Generate on a solid flat chromakey-free stark white (`#FFFFFF`) or solid mid-gray matte backdrop in strict matching side-profile orthographic scale: lean 28-year-old harbor clerk in heavy dark wool overcoat, upturned collar, hands in pockets, dark damp hair, crisp white shirt notch, leather boots, stark 3px Sumi outer contour and 2px shoulder rim-light."
+    },
+    {
+      "heading": "Automated Python Atlas Packing & Registration",
+      "detail": "Use Pillow (`PIL`) to segment each cell, run monochrome ink despill (clamping RGB channels strictly to grayscale `L` so zero colored fringe ever leaks), align every pose's lowest boot heel pixel to `y = 589` inside a `380×593` cell, center torso mass at `x = 190`, and output one 4×3 atlas PNG + JSON frame map."
+    },
+    {
+      "heading": "Zero-Cost Derived Masks",
+      "detail": "At game boot in JS, slice each cell onto tiny offscreen canvases to synthesize solid `#050505` directional floor shadow masks and crushed-obsidian + 10px oxblood-rim stealth masks automatically."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Atlas Layout",
+        "value": "4 cols × 3 rows (12 poses × 380×593px) -> 1 packed PNG"
+      },
+      {
+        "key": "Poses Included",
+        "value": "Idle, 6-frame Walk, 2-frame Creep, Turn-Pivot, Reach, Watch-Check"
+      },
+      {
+        "key": "Monochrome Despill",
+        "value": "Strict R=G=B luminance clamp + crisp alpha threshold >= 18"
+      },
+      {
+        "key": "Boot Heel Lock",
+        "value": "Exact y = cellH - 4 across all 12 frames (0px vertical jitter)"
+      }
+    ],
+    "implementation_notes": "Validate every frame by overlaying all 12 cells at 30% alpha in a single debug PNG — boot soles and crown heights must align cleanly within ±3px."
+  },
+  "anti_patterns": [
+    "Using AI background removal that leaves fuzzy 3px white or green fringes around black trenchcoat edges.",
+    "Allowing Herman's coat length or head size to change between Idle and Walk frames."
+  ],
+  "executable_prompt": "PROMPT #2 — HERMAN 12-FRAME INK ATLAS: Generate a cohesive orthographic side-profile monochrome ink sprite sheet of Herman (28, lean mature clerk, dark wool overcoat, hands in pockets, shadowed eyes, leather dress boots, Max Payne / Sin City brush-ink linework, 3px solid outer contour) across 12 frames: Idle, 6-step weighted Walk, 2-step Creep, Turn-Pivot coat swing, Reach/Inspect, and 10:45 Watch-Check. Post-process via Python Pillow with strict grayscale despill and identical y=99.3% boot-sole registration."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 9,
+  "part_number": 2,
+  "part_roman": "II",
+  "part_title": "The Genius Retro Engine — 8-Bit CLUT Color Cycling & Token-Saving Illusions",
+  "title": "Zero-Dependency Canvas 2D / WebGL CLUT Renderer (< 0.4ms/frame)",
+  "diagram": null,
+  "kicker": "PART II · ZERO-DEPENDENCY CLUT RENDERER SPEC",
+  "core_directive": "Implement the Color-Cycling Engine in under 90 lines of zero-dependency vanilla JavaScript (Canvas 2D `Uint32Array` buffer OR optional WebGL 1-fragment shader) so it runs seamlessly inside a single self-contained HTML5/iOS WebView bundle with sub-millisecond frame times.",
+  "design_principles": [
+    {
+      "heading": "Dual-Path Rendering: WebGL Shader + Canvas 2D Fallback",
+      "detail": "Primary path (WebGL): upload the static indexed stage ONCE as a single `LUMINANCE` / `R8` texture (`uIndexMap`) and upload the tiny 256×1 `RGBA` palette (`uPalette`) each frame (`gl.texSubImage2D` — 1 KB upload!). Fragment shader does a single dependent texture lookup: `gl_FragColor = texture2D(uPalette, vec2(idx, 0.5))`. Zero CPU pixel loops, 0.08ms GPU cost!"
+    },
+    {
+      "heading": "Hybrid Overlay Strategy for Existing High-Res Ink Art",
+      "detail": "You do NOT need to degrade crisp high-res JPEG backgrounds to 8-bit! Keep full-resolution hand-inked stages as the base plate, and overlay lightweight half-resolution (`640×360`) transparent CLUT-cycled effect masks (index 0 = transparent, indices 160–255 = cycling sleet/steam/flicker/puddle pixels) composited via `screen` or `lighter` blend."
+    },
+    {
+      "heading": "Dirty-Region & Offscreen Caching",
+      "detail": "On Canvas 2D fallback, only iterate pixels inside the active viewport camera slice (`cameraX` to `cameraX + VW`) and write directly into a cached `Uint32Array(imageData.data.buffer)` for 10× faster throughput than per-channel byte writes."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "WebGL Fragment Shader",
+        "value": "6 lines GLSL · 1 KB palette upload/frame · ~0.08 ms GPU"
+      },
+      {
+        "key": "Hybrid CLUT Mask Res",
+        "value": "640×360 indexed Uint8Array (230 KB raw, ~18 KB gzipped)"
+      },
+      {
+        "key": "Canvas 2D Fallback",
+        "value": "Uint32Array direct ABGR write · ~0.38 ms on iPhone A15+"
+      },
+      {
+        "key": "External Libraries",
+        "value": "ZERO (pure browser WebGL / Canvas2D API)"
+      }
+    ],
+    "implementation_notes": "Using a hybrid transparent CLUT atmospheric overlay over full-res hand-inked stages gives the best of both worlds: Retina 2× pen-and-ink crispness PLUS Mark Ferrari living 60fps palette-cycled rain, steam, flicker, and puddle speculars."
+  },
+  "anti_patterns": [
+    "Quantizing fine 1px cross-hatching into blocky 8-bit dithered JPEGs — destroys Janus Films sharpness.",
+    "Calling ctx.fillRect() 40,000 times per frame instead of writing into a single ImageData Uint32Array or WebGL palette texture."
+  ],
+  "executable_prompt": "CODE SPEC — HYBRID CLUT OVERLAY ENGINE: Preserve full-resolution hand-inked stage backgrounds and composite a lightweight 640×360 indexed Uint8Array atmospheric mask layer (0 = transparent, 160–255 = CLUT cycling bands) via a 6-line WebGL fragment shader (or Uint32Array Canvas2D fallback) updating a 256×1 RGBA palette every frame with fractional interpolation."
+}

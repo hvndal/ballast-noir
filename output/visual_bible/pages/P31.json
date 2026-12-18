@@ -1,0 +1,50 @@
+{
+  "page_number": 31,
+  "part_number": 6,
+  "part_roman": "VI",
+  "part_title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+  "title": "Zero-CDN 3-Voice Editorial Font Pairing (Literary Serif, Archival Sans, Registry Mono)",
+  "diagram": null,
+  "kicker": "PART VI · ZERO-CDN 3-VOICE EDITORIAL FONT STACK",
+  "core_directive": "Typography IS half of the graphic-novel aesthetic. Pair three distinct native editorial voices — Literary Book Serif for spoken dialogue and Herman's voice, Wide-Tracked Archival Sans for timecodes and HUD stamps, and Mechanical Monospace for physical harbor registry paperwork — with zero external font downloads.",
+  "design_principles": [
+    {
+      "heading": "Voice 1 — Literary Serif (Georgia / New York / Baskerville)",
+      "detail": "Used exclusively for spoken lines, Herman's inner voice, reply choices, and the Cold-Open Prologue. High x-height and crisp bracketed serifs feel printed in a 1960s Criterion booklet and stay effortless to read at 14px–17px on Retina iPhones."
+    },
+    {
+      "heading": "Voice 2 — Archival Geometric Sans (-apple-system / Helvetica Neue)",
+      "detail": "Used strictly uppercase with generous tracking (`1.7px–3.5px`) for cinema timecodes (`10:45 PM`), speaker headers (`NADIA KOWALSKI · BELT RADIO CH. 6`), Story Leads, and 35mm splice warnings."
+    },
+    {
+      "heading": "Voice 3 — Registry Typewriter Monospace (Courier New)",
+      "detail": "Reserved exclusively for physical in-world paperwork inside the Desk Registry Slip, Pocket Ledger clues, and Berth 14 crane stamps — creating immediate tactile separation between lived speech and cold bureaucracy."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Dialogue / Story Font",
+        "value": "Georgia, \"Times New Roman\", serif (zero FOUT/network delay)"
+      },
+      {
+        "key": "HUD / Stamp Font",
+        "value": "-apple-system, BlinkMacSystemFont, \"Helvetica Neue\", sans-serif"
+      },
+      {
+        "key": "Paperwork Font",
+        "value": "\"Courier New\", Courier, monospace (10.5–11px dark carbon)"
+      },
+      {
+        "key": "External Font Requests",
+        "value": "0 (instant first-paint, 100% offline iOS PWA safe)"
+      }
+    ],
+    "implementation_notes": "Keep optical letter-spacing tight (`0px`) on Georgia body prose so words flow smoothly, while opening letter-spacing (`1.8px–3.5px`) strictly on all-caps Sans labels."
+  },
+  "anti_patterns": [
+    "Using kitschy 'detective comic' display fonts or distressed grunge typefaces that wreck legibility on 6-inch phone screens.",
+    "Loading Google Fonts over HTTPS when the game must pass zero-external-URL offline PWA audits."
+  ],
+  "executable_prompt": "EDITORIAL FONT STACK SPEC: Use zero external web fonts. Assign Georgia serif exclusively to dialogue, narration, and player choices; uppercase wide-tracked (-apple-system / Helvetica Neue, 1.8–3.2px tracking) to HUD chrome, speaker plates, and Story Leads; and Courier New monospace strictly to physical registry paperwork and Pocket Ledger clue stamps."
+}

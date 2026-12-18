@@ -1,0 +1,50 @@
+{
+  "page_number": 39,
+  "part_number": 7,
+  "part_roman": "VII",
+  "part_title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+  "title": "User Interference Mechanics — Interrupting, Wiping, Lifting, Tearing & Spinning",
+  "diagram": null,
+  "kicker": "PART VII · USER INTERFERENCE & TACTILE AGENCY",
+  "core_directive": "Differentiate BALLAST from passive visual novels by letting the user physically INTERFERE with moments in progress — interrupting speakers mid-sentence, physically manipulating props with drag gestures, timing stealth concealment against live headlights, and cross-referencing contradictions.",
+  "design_principles": [
+    {
+      "heading": "Conversational Interference (Interrupt vs. Silence)",
+      "detail": "Let Herman cut directly across Mr. Kowal's threat or Nadia's banter with oxblood-bordered `[INTERRUPT]` options, press for buried details, confront Nadia with a player-assembled `[22:10 DEDUCTION]`, or exert cold `[HOLD SILENCE]` pressure."
+    },
+    {
+      "heading": "Direct-Manipulation Tactile Gestures",
+      "detail": "Every Zone 1–3 close-up demands a distinct physical hand gesture rather than repetitive 'Next' clicks: circular/sweeping finger rub (Mirror Steam), precise tap-to-flag contradiction (Desk Registry Slip), dual discrete mechanical taps (Top Drawer Watch & `.38` Cylinder spin), vertical upward lift (Wall Phone Receiver), and horizontal tear drag (Box 4A Wax Seal)."
+    },
+    {
+      "heading": "Spatial Stealth Interference",
+      "detail": "In the Ground Vestibule, the environment actively intrudes on Herman: the red bulb surges and an unmarked sedan sweeps the glass — forcing the player to physically pull Herman left into the stairwell shadow before the headlight cone crosses x=2195."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Distinct Interaction Verbs",
+        "value": "7 verbs: Walk/Creep, Wipe, Flag, Spin/Tick, Lift, Tear, Link Clues, Shadow Hide"
+      },
+      {
+        "key": "Gesture Variety Rule",
+        "value": "No two consecutive close-up props repeat the exact same touch gesture"
+      },
+      {
+        "key": "Sedan Detection Window",
+        "value": "herman.x >= 2195 during sedanTimer 0.55s–2.50s"
+      },
+      {
+        "key": "Deduction Payoff Hook",
+        "value": "Player-linked 22:10 pair unlocks exclusive Nadia option + Berth 14 coal steps"
+      }
+    ],
+    "implementation_notes": "Always display a minimal 4-word diegetic gesture prompt inside tactile panels (`▲ DRAG HANDSET UP`, `DRAG RIGHT TO TEAR SEAL →`) that fades cleanly away the moment the user starts dragging."
+  },
+  "anti_patterns": [
+    "Repeating identical 'Click OK to inspect' modal dialogs for every object in the room.",
+    "Hiding interactive drag affordances with zero visual cue on mobile touchscreens."
+  ],
+  "executable_prompt": "USER INTERFERENCE SPEC: Ensure every major Level 1 beat features a distinct tactile or narrative interference mechanic — conversational interruption vs silence, finger steam-wipe, document contradiction tap, .38 cylinder spin, upward handset drag, horizontal wax-seal tear, 2-tap clue linking, and real-time shadow concealment during the headlight sweep."
+}

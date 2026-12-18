@@ -1,0 +1,50 @@
+{
+  "page_number": 41,
+  "part_number": 7,
+  "part_roman": "VII",
+  "part_title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+  "title": "iOS Haptic Choreography Matrix (CoreHaptics & Web Vibration Fallback)",
+  "diagram": null,
+  "kicker": "PART VII · iOS HAPTIC CHOREOGRAPHY MATRIX",
+  "core_directive": "On an iOS flagship device, haptics are the invisible tactile bridge between ink and fingertips. Map every distinct physical material in Level 1 to a restrained, authentic haptic impulse (CoreHaptics when wrapped natively in WKWebView/Swift, graceful `navigator.vibrate` + visual micro-recoil fallback in mobile Safari).",
+  "design_principles": [
+    {
+      "heading": "Material-Specific Tactile Signatures",
+      "detail": "Never spam heavy buzzes on every tap. Assign whisper-light precision pulses: Watch Escapement Tick (`sharpness 0.9, intensity 0.25, 8ms`), Revolver Cylinder Ratchet (`sharpness 0.85, intensity 0.45, 14ms`), Wax-Seal Paper Rip (`continuous textured flutter 12ms per fiber snap`), Door 4A Knuckle Knock (`3× medium thuds 18ms`), Fountain-Pen Clue Deduction (`smooth double-pulse`), and 35mm Film Splice (`heavy mechanical snap 28ms + 3.2px screen recoil`)."
+    },
+    {
+      "heading": "Visual Micro-Recoil Parity for Non-Haptic Devices",
+      "detail": "Because desktop browsers and iOS Safari limit Web Vibration API, mirror key heavy impacts (cylinder click, paper tear peak, film splice, door knock) with an ultra-subtle damped camera micro-recoil (`1.2px–3.2px` decaying via `Math.exp(-dt * 16)`) disabled automatically under `prefers-reduced-motion`."
+    },
+    {
+      "heading": "Native Swift WKWebView Haptic Bridge Hook",
+      "detail": "Route all haptic calls through one tiny wrapper `triggerPulse(amp, ms, style)` that posts cleanly to `window.webkit?.messageHandlers?.haptic?.postMessage(style)` whenever packaged inside an iOS App Store wrapper — making native CoreHaptics plug-and-play!"
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Light Mechanical (Watch)",
+        "value": "UIImpactFeedbackGenerator(.light) / 8ms · recoil 0.4px"
+      },
+      {
+        "key": "Crisp Steel (.38 Cylinder)",
+        "value": "UIImpactFeedbackGenerator(.medium) / 14ms · recoil 1.4px"
+      },
+      {
+        "key": "Organic Tear (Box 4A)",
+        "value": "3× transient fiber snaps / 12ms each · recoil 1.2px"
+      },
+      {
+        "key": "Heavy Splice / Knock",
+        "value": "UIImpactFeedbackGenerator(.heavy) / 28ms · recoil 3.2px"
+      }
+    ],
+    "implementation_notes": "Guard all vibration calls in `try { if (navigator.vibrate) ... } catch (_) {}` so strict Safari privacy policies never throw runtime exceptions."
+  },
+  "anti_patterns": [
+    "Vibrating the phone on every single footstep — drains battery and numbs tactile impact.",
+    "Violent 12px arcade explosions/screen-shake on subtle noir beats."
+  ],
+  "executable_prompt": "HAPTIC CHOREOGRAPHY SPEC: Route all tactile impacts through a unified triggerPulse(amp, ms, style) helper bridging optional native iOS WKWebView CoreHaptics, navigator.vibrate fallback, and subtle damped visual micro-recoil (0.4–3.2px, honoring prefers-reduced-motion) tuned specifically to watch ticks, .38 clicks, wax paper snaps, door knocks, and 35mm splices."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 27,
+  "part_number": 5,
+  "part_roman": "V",
+  "part_title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+  "title": "Top Cinema Strip, Timecode & Live Story Lead Indicator",
+  "diagram": null,
+  "kicker": "PART V · TOP CINEMA STRIP & LIVE STORY LEAD",
+  "core_directive": "Keep navigation and story direction effortless with a razor-slim 28px matte film header outside the 16:9 canvas: title & live narrative clock on the left, dynamic oxblood Story Lead pill in the center, and single-row Ledger/Audio/Restart actions on the right.",
+  "design_principles": [
+    {
+      "heading": "Live Story Lead Compass",
+      "detail": "Players must always feel narrative momentum without immersion-breaking quest arrows. A subtle centered `#lead-pill` (`LEAD · ANSWER KNOCK AT DOOR 4A` → `LEAD · LIFT THE HALLWAY WALL PHONE` → `LEAD · HIDE IN STAIRWELL SHADOW` → `LEAD · WALK PAST TOWARD BERTH 14`) updates dynamically at every milestone and moves neatly to the bottom strip on narrow portrait screens."
+    },
+    {
+      "heading": "Pulsing Red-Ink 'Ready to Link' Indicator",
+      "detail": "The instant Herman holds both forged `22:10` documents (`scraped_stub` + `mailbox_envelope`), a subtle 5px oxblood beacon pulses gently inside `Ledger (N)` — wordlessly signaling that a major deduction can now be cross-referenced."
+    },
+    {
+      "heading": "Single-Line No-Wrap Discipline",
+      "detail": "Apply `white-space: nowrap` across all header buttons and scale padding cleanly under `@media (max-width: 520px)` so header chrome NEVER wraps into ragged two-line buttons on 390px screens."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Header Height Budget",
+        "value": "28–34 px outside canvas (0 px vertical art loss)"
+      },
+      {
+        "key": "Narrative Clock Stamps",
+        "value": "10:45 PM (Room) -> 10:49 PM (Vestibule) -> 10:51 PM (Nadia) -> 10:54 PM (Berth 14)"
+      },
+      {
+        "key": "Ready-to-Link Pulse",
+        "value": "5px #D94040 dot, 1.6s ease-in-out opacity 0.35 <-> 1.0"
+      },
+      {
+        "key": "Button Wrap Guard",
+        "value": "white-space: nowrap on all .mini-btn elements"
+      }
+    ],
+    "implementation_notes": "Reserve the live `#zone-pill` badge for wide viewports (`> 860px`) and gracefully collapse it first on phones so the Story Lead and Ledger button retain top priority."
+  },
+  "anti_patterns": [
+    "Floating chunky semi-transparent HUD bars on top of the room's ceiling art when clean 35mm matte letterbox margin exists above the frame.",
+    "Showing '0/12 COLLECTIBLES' arcade counters instead of diegetic Ledger & Story Lead cues."
+  ],
+  "executable_prompt": "TOP CINEMA HEADER SPEC: Place a slim 30px matte header above the 16:9 canvas containing: left title & live narrative clock (10:45 PM -> 10:54 PM), center dynamic oxblood-bordered LEAD indicator, and right single-line nowrap buttons (Ledger with pulsing ready-to-link dot, Audio toggle, Restart). Collapse secondary zone pills cleanly on narrow mobile viewports."
+}

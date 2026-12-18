@@ -1,0 +1,50 @@
+{
+  "page_number": 38,
+  "part_number": 7,
+  "part_roman": "VII",
+  "part_title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+  "title": "One-Way Clicks, Irreversible Thresholds & Tactile Story Gravity",
+  "diagram": null,
+  "kicker": "PART VII · ONE-WAY CLICKS, THRESHOLDS & STORY GRAVITY",
+  "core_directive": "Interactive graphic novels earn dramatic weight through deliberate 'one-way clicks' — irreversible tactile thresholds where committing an action physically alters the world, permanently changes a prop, or locks a narrative branch without ever creating frustrating soft-locks.",
+  "design_principles": [
+    {
+      "heading": "Physical Irreversibility on Key Props",
+      "detail": "Once Herman tears open the oxblood wax seal on Box 4A's envelope, the seal stays visibly torn and Nadia's slip remains pulled out on future inspections. Once Herman clears steam off the mirror, the wiped glass stays clear. Once Herman confirms the `22:10` deduction in red ink, the red stamp stays inked permanently in the Ledger."
+    },
+    {
+      "heading": "Threshold Commit Points With Clear Telegraphing",
+      "detail": "Walking right past Door 4A (x > 815) commits the Mr. Kowal confrontation. Stepping past the propped street door onto the curb commits Nadia's Belt Radio dispatch. Walking past the coughing stray dog beyond x > 2940 commits the Chapter 01 Berth 14 cinema exit walk."
+    },
+    {
+      "heading": "No-Soft-Lock Safety Invariant",
+      "detail": "One-way narrative clicks NEVER break completion. Whether Herman interrupts Kowal, stays silent, skips optional Room 4A props, or links the `22:10` slips before reaching the curb, Level 1 ALWAYS resolves cleanly into a tailored Berth 14 finale reflecting what he uncovered."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Irreversible World States",
+        "value": "mirrorCleared, landlordDone, phoneStoryDone, envOpened, caseDeduced, nadiaCalled"
+      },
+      {
+        "key": "Commit Visual Feedback",
+        "value": "Micro-recoil pulse + haptic tap + instant autosave to localStorage"
+      },
+      {
+        "key": "Soft-Lock Risk",
+        "value": "0% (bidirectional stairwell + guaranteed Berth 14 path)"
+      },
+      {
+        "key": "Choice Permanence",
+        "value": "Logged in Chapter 01 End Dossier & carried into Chapter 02 save"
+      }
+    ],
+    "implementation_notes": "Trigger `saveProgress()` immediately at every one-way milestone so closing Safari mid-chapter preserves irreversible world changes accurately."
+  },
+  "anti_patterns": [
+    "Adding 'Are you sure you want to tear this envelope? [Yes] [No]' confirmation popups that destroy noir immersion.",
+    "Resetting torn envelopes or wiped mirrors back to untouched state every time the player re-opens them."
+  ],
+  "executable_prompt": "ONE-WAY CLICK & COMMIT SPEC: Design key Level 1 actions (wiping the mirror, tearing Box 4A's wax seal, linking the 22:10 red-ink deduction, confronting Kowal, stepping onto the snow curb) as permanent, irreversible physical state changes persisted immediately to localStorage — reinforced by haptic recoil and audio cues, with zero immersion-breaking confirmation popups and zero soft-locks."
+}

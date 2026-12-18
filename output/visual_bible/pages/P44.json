@@ -1,0 +1,50 @@
+{
+  "page_number": 44,
+  "part_number": 8,
+  "part_roman": "VIII",
+  "part_title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+  "title": "Spring-Damped Look-Ahead Camera, Deadzones & Zone Partition Clamps",
+  "diagram": null,
+  "kicker": "PART VIII · SPRING-DAMPED LOOK-AHEAD & ZONE CLAMPS",
+  "core_directive": "A responsive look-ahead camera makes a 2D side-scroller immediately feel like an AAA console title: as Herman walks right, the dolly glides smoothly ahead so threats, ringing phones, and Berth 14 cranes enter frame BEFORE he reaches them.",
+  "design_principles": [
+    {
+      "heading": "Velocity-Scaled Directional Look-Ahead",
+      "detail": "Compute `lookAhead = herman.facing * (Math.abs(herman.vx) > 25 ? 105 : 42)`. While walking briskly, the camera opens 105px of forward sightline ahead of Herman; when he pauses to inspect a prop, it relaxes gently back to 42px so the room settles calmly around him."
+    },
+    {
+      "heading": "Exponential Frame-Rate-Independent Damping",
+      "detail": "Follow `targetCam` with smooth exponential damping `cameraX += (targetCam - cameraX) * Math.min(1, dt * 5.2)` — identical buttery feel at 60Hz iPhone, 120Hz ProMotion iPad, or 144Hz desktop monitors."
+    },
+    {
+      "heading": "Hard Discontinuity Clamps Across Floors",
+      "detail": "Upstairs (`herman.x < WALL_2_X`) clamps strictly inside `[0, STAGE_A_W - VW]`. Downstairs (`herman.x >= WALL_2_X`) clamps strictly inside `[WALL_2_X, WORLD_W - VW]`. This preserves complete illusion of a multi-story building inside one single continuous coordinate engine."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Moving Look-Ahead",
+        "value": "±105 world px in Herman's walking direction"
+      },
+      {
+        "key": "Idle Settle Look-Ahead",
+        "value": "±42 world px in Herman's facing direction"
+      },
+      {
+        "key": "Camera Damping Factor",
+        "value": "dt × 5.2 exponential smooth follow (60Hz/120Hz invariant)"
+      },
+      {
+        "key": "Floor Clamp Ranges",
+        "value": "Upstairs [0..380] · Downstairs [1660..1840]"
+      }
+    ],
+    "implementation_notes": "Snap `cameraX` directly (no lerp sweep) ONLY on hard cinema cuts: stairwell 4F→G arrival, 35mm splice rewind reset, and session resume from `localStorage`."
+  },
+  "anti_patterns": [
+    "Using fixed per-frame `cameraX += (target - cameraX) * 0.08` without multiplying by `dt` — runs twice as fast on 120Hz iPhone ProMotion displays!",
+    "Letting the camera pan continuously across the 4F→G wall divider."
+  ],
+  "executable_prompt": "LOOK-AHEAD CAMERA SPEC: Drive cameraX with frame-rate-independent exponential damping (dt * 5.2) toward herman.x - 0.46*VW + velocity-scaled lookAhead (±105px moving, ±42px idle), hard-clamped per floor across WALL_2_X so upstairs and downstairs remain visually sealed."
+}

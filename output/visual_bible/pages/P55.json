@@ -1,0 +1,50 @@
+{
+  "page_number": 55,
+  "part_number": 10,
+  "part_roman": "X",
+  "part_title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+  "title": "Executable Prompt #1 — Generating & CLUT-Indexing Level 1 Ink Stages",
+  "diagram": null,
+  "kicker": "PART X · EXECUTABLE PROMPT #1 — CLUT-INDEXED INK STAGES",
+  "core_directive": "Use this self-contained production prompt and Python quantization workflow whenever generating or upgrading Level 1's two master wide stage plates (`Stage A: Room 4A + Landing`, `Stage B: Vestibule + Snowbound Curb`) and their companion CLUT color-cycling effect masks.",
+  "design_principles": [
+    {
+      "heading": "Stage Generation Prompt Formula",
+      "detail": "Lock 16:9 side-view architectural cutaway perspective, true orthographic horizontal floor line (`y = 656px` / `642px`), 42%+ crushed pure black shadows, heavy Sumi brush partitions at exact comic-gutter coordinates (`x=842`, `x=1660`), crisp dip-pen plaster/brick/wood linework, zero characters inside the stage plate, and strictly one muted oxblood spot per zone."
+    },
+    {
+      "heading": "Companion CLUT Atmospheric Mask Authoring",
+      "detail": "Generate a paired `640×360` indexed `Uint8Array` mask (`stageA_clut.bin`, `stageB_clut.bin`) where `0` = transparent and sequential index bands paint exact hand-crafted paths for window sleet (`160–175`), radiator steam (`176–191`), bare bulb halation (`192–207`), stairwell draft (`208–223`), red exit bulb surge (`224–239`), and wet curb puddle ripples (`240–255`)."
+    },
+    {
+      "heading": "Boot Specular-Mask Extraction",
+      "detail": "Derive the dynamic relighting specular highlight layer automatically at boot via a 15-line luminance-threshold offscreen canvas pass — zero extra image files required."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Stage A Resolution",
+        "value": "1660 × 720 (Room 4A 0..842 + 4th-Floor Landing 842..1660)"
+      },
+      {
+        "key": "Stage B Resolution",
+        "value": "1460 × 720 (Ground Vestibule 0..715 + Snowbound Curb 715..1460)"
+      },
+      {
+        "key": "CLUT Mask Format",
+        "value": "640 × 360 indexed 8-bit PNG/Uint8Array (~18 KB gzipped each)"
+      },
+      {
+        "key": "Character Cleanliness",
+        "value": "0 foreground people baked in (stray dog baked at x=2745 curb only)"
+      }
+    ],
+    "implementation_notes": "Always verify exact pixel alignment of props (`x=220` Bed, `435` Radiator/Window, `592` Mirror, `675` Desk, `800` Door 4A, `1170` Phone, `1890` Box 4A, `2368` Red Bulb, `2745` Streetlamp) immediately after updating stage plates."
+  },
+  "anti_patterns": [
+    "Generating perspective fish-eye rooms where floorboards slope steeply — makes side-scrolling boots float awkwardly.",
+    "Baking Herman into the static room background image."
+  ],
+  "executable_prompt": "PROMPT #1 — MASTER STAGE ART + CLUT MASK: Generate a side-view 2D architectural cutaway ink stage for BALLAST Level 1 (1660x720 Stage A: Room 4A & 4th-Floor Landing; 1460x720 Stage B: Ground Vestibule & Snowbound Curb). Pure 35mm black-and-white Sin City / Max Payne brush-and-nib chiaroscuro, flat horizontal walk floor baseline, >=42% pure #050505 black ink shadows, strictly muted oxblood (#8A2222) on the desk notice, Box 4A wax seal, and vestibule exit bulb ONLY. Zero protagonist inside the plate. Pair with a 640x360 indexed CLUT atmospheric mask encoding Bands A–F (slots 160–255)."
+}

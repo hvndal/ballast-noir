@@ -1,0 +1,50 @@
+{
+  "page_number": 57,
+  "part_number": 10,
+  "part_roman": "X",
+  "part_title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+  "title": "Executable Prompt #3 — Zero-Dependency CLUT + Normal-Map 60fps Renderer",
+  "diagram": null,
+  "kicker": "PART X · EXECUTABLE PROMPT #3 — CLUT + LIGHTING RENDERER",
+  "core_directive": "Use this architectural code prompt to build the rebuilt Level 1 rendering core: combining full-res hand-inked stages, Mark Ferrari 8-bit CLUT palette cycling, specular dynamic lamp relighting, 5-plane parallax, and zero-slide locomotion inside a single zero-dependency engine.",
+  "design_principles": [
+    {
+      "heading": "Exact 10-Layer Render Stack Order",
+      "detail": "1. Camera world transform (recoil + clamped focal push-in). 2. Plane 0/1 far parallax cranes (clipped inside Room 4A window & open on curb). 3. Full-res Hand-Inked Stage A/B. 4. Hybrid 640×360 CLUT Palette-Cycled Atmospheric Overlay (Bands A–F with fractional interpolation). 5. Specular-masked dynamic lamp cones (swinging bare bulb, surging red exit bulb, sweeping headlights). 6. Ground contact shadow + away-from-lamp directional silhouette shadow. 7. Boot-locked Herman sprite (velocity lean, stride arc, turn squash, stealth mask) + heel-strike dust/snow kicks + breath. 8. Feathered architectural edge parallax + 1.38x foreground lens sleet. 9. Diegetic sound rings & unobstructed object tags. 10. Screen-space per-zone silver-halide split-tone multiply, 16px cinema letterbox bars, radial lens vignette, 22fps Tri-X grain, and 35mm splice overlay."
+    },
+    {
+      "heading": "Sub-Millisecond CLUT Engine",
+      "detail": "Implement WebGL dependent-texture CLUT lookup (`uIndexMap` + 256×1 `uPalette`) with automatic seamless fallback to `Uint32Array` Canvas 2D buffer blitting if WebGL context is unavailable."
+    },
+    {
+      "heading": "Strict 60fps & Reduced-Motion Invariants",
+      "detail": "Clamp `dt <= 0.05`, cull off-screen zone effects, cache all masks at boot, and honor `prefers-reduced-motion` across flicker, flashes, and camera recoil."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Render Stack Layers",
+        "value": "10 strictly ordered world-space & screen-space cinema passes"
+      },
+      {
+        "key": "CLUT Cycle Speed",
+        "value": "6 independent bands · fractional lerp · < 0.4ms/frame"
+      },
+      {
+        "key": "Locomotion Math",
+        "value": "stepDist += dxMoved; advance stride every 34 world px"
+      },
+      {
+        "key": "Dependencies",
+        "value": "0 external JS/CSS libraries (100% vanilla HTML5)"
+      }
+    ],
+    "implementation_notes": "Keep the entire renderer cleanly modularized inside one self-contained `index.html` (or 3 clean local ES modules bundled cleanly) so GitHub Pages and iOS WKWebView deploy identically with zero build-tool fragility."
+  },
+  "anti_patterns": [
+    "Drawing UI text inside the zoomed world-space transform so HUD fonts blur or shift during focal push-ins.",
+    "Pulling in 3 MB Three.js or PixiJS bundles for a crisp 2.5D ink renderer that runs faster in 400 lines of native Canvas/WebGL."
+  ],
+  "executable_prompt": "PROMPT #3 — 60FPS CLUT + NOIR RENDERER: Build a zero-dependency HTML5 Canvas/WebGL renderer executing the 10-layer BALLAST cinema stack: 5-plane 2.5D parallax, full-res hand-inked stages, a 256-slot Mark Ferrari CLUT color-cycling atmospheric overlay (Bands A–F with fractional blending), specular-masked dynamic lamp & headlight relighting, directional SpriteShadows, foot-locked 12-frame Herman locomotion with heel-strike particles, diegetic sound rings, silver-halide split-tone grading, and 22fps Tri-X grain under an 8.5ms mobile frame budget."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 48,
+  "part_number": 8,
+  "part_roman": "VIII",
+  "part_title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+  "title": "Cold-Open Ken Burns Prologue & Berth 14 Exit-Walk Cinema Pacing",
+  "diagram": null,
+  "kicker": "PART VIII · PROLOGUE & BERTH 14 FINALE CINEMA PACING",
+  "core_directive": "Bookend Level 1 like a prestige Criterion release: open with a haunting 3-panel Ken Burns montage that establishes the crime, the lost coat hook, and the two hallway rings — and close with a playable letterboxed walk into the Berth 14 crane blizzard leading into an archival Case Dossier.",
+  "design_principles": [
+    {
+      "heading": "3-Panel Ken Burns Cold-Open Prologue",
+      "detail": "Each panel sits framed inside a stark 2px ivory border with radial 35mm emulsion vignette, slowly pushing `1.0 -> 1.075` over 12s with a gentle opacity cross-fade on advance, accompanied by bowed solo cello chords (`D2 -> C2 -> Bb1`) and the first double hallway ring on Panel 3. Returning players see a live oxblood `Resume [Zone]` button right alongside `Begin With Cello & Sound`."
+    },
+    {
+      "heading": "Playable Berth 14 Cinema Exit Walk",
+      "detail": "Rather than cutting abruptly to a title card when Herman meets the stray dog, let the player walk past x > 2940: cinema letterbox bars descend smoothly, the lens pushes to `1.055x`, a deep `Bb1` cello bow swells, and Herman walks deliberately into the crane shadows while tailored closing prose reflects whether he deduced the forged `22:10` coal-steps bypass."
+    },
+    {
+      "heading": "Archival Chapter 01 Dossier End Card",
+      "detail": "Fade cleanly to pure obsidian (`#050505`) presenting wide-tracked `BALLAST`, an oxblood divider bar, dynamic closing prose, a crisp 2×2 Dossier grid (`NOTES LOGGED`, `CASE DEDUCTION`, `DOOR 4A (KOWAL)`, `BELT RADIO (NADIA)`), `Play Chapter 01 Again`, and direct access to the novel PDF."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Prologue Frame Ratio",
+        "value": "16:9 · height min(48%, 310px) · Ken Burns 12s ease-out"
+      },
+      {
+        "key": "Exit Walk Duration",
+        "value": "2,100 ms playable letterbox walk -> 1,000ms dossier fade"
+      },
+      {
+        "key": "Dynamic End Prose",
+        "value": "2 bespoke variants (Coal Steps 22:10 Deduction vs Standard Gate)"
+      },
+      {
+        "key": "Session Resume UX",
+        "value": "Auto-detects BALLAST_CH1_SAVE_V1 -> live Resume pill on Prologue"
+      }
+    ],
+    "implementation_notes": "Ensure the Prologue fits 100% cleanly without scrolling on both 1280×800 desktop and 844×390 iPhone landscape (`height: min(48%, 310px); aspect-ratio: 16 / 9;`)."
+  },
+  "anti_patterns": [
+    "Forcing returning players to replay the entire prologue every time they refresh Safari.",
+    "Cutting abruptly to a scoreboard with 'POINTS: 450 / S-RANK!' — completely shatters MUBI noir tone."
+  ],
+  "executable_prompt": "PROLOGUE & FINALE PACING SPEC: Bookend Level 1 with a 3-panel Ken Burns 35mm prologue (12s slow focal drift, radial emulsion vignette, solo cello progression, live Resume button when saved state exists) and a 2.1s letterboxed Berth 14 exit walk into a stark obsidian Chapter 01 Dossier tracking clues, red-ink deduction, and dialogue choices."
+}

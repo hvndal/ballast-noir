@@ -1,0 +1,50 @@
+{
+  "page_number": 51,
+  "part_number": 9,
+  "part_roman": "IX",
+  "part_title": "Visual Storytelling Architecture & Environmental Narrative",
+  "title": "Visual Tension Curve Across Level 1's 10-Minute Arc",
+  "diagram": null,
+  "kicker": "PART IX · VISUAL TENSION CURVE ACROSS 10 MINUTES",
+  "core_directive": "Choreograph Level 1's brightness, spatial width, camera zoom, palette temperature, and CLUT cycling speed as a single ascending musical score from quiet tungsten stillness to freezing harbor momentum.",
+  "design_principles": [
+    {
+      "heading": "Act I (Minutes 0–3 · Room 4A): Warm Claustrophobia",
+      "detail": "Warm ivory multiply wash, tight room walls, slow CLUT Band B steam (6Hz), calm felt piano single notes. Tension rises gently when Mr. Kowal's boot shadows appear under Door 4A and the camera leans in `1.055x` for the 3-turn confrontation."
+    },
+    {
+      "heading": "Act II (Minutes 3–6 · Landing & Vestibule): Vertical Exposure & Stealth Spike",
+      "detail": "Cooler plaster tones, swinging bare bulb shifting Herman's shadow, crimson phone sound rings, dead-wire warning voice, rhythmic 4F→G concrete descent, then PEAK visual spike: red exit bulb surging at 22Hz + sweeping headlights + binary obsidian/oxblood stealth silhouette."
+    },
+    {
+      "heading": "Act III (Minutes 6–10 · Snowbound Curb): Cold Expanse & Resolve",
+      "detail": "Sudden architectural release onto the wide silver-halide snow street, layered blizzard sleet, Nadia's 3-turn radio exchange, distant foghorn rings, stray dog's quiet breath, and the letterboxed Berth 14 exit walk."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Tonal Progression",
+        "value": "Warm Tungsten -> Damp Neutral -> Surging Oxblood Alert -> Cold Moonlight"
+      },
+      {
+        "key": "CLUT Energy Curve",
+        "value": "6Hz calm steam -> 9Hz bulb sway -> 22Hz red surge -> 8Hz wide curb sleet"
+      },
+      {
+        "key": "Spatial Framing Arc",
+        "value": "Tight Box -> Vertical Shaft -> Stealth Trap -> Open Harbor Horizon"
+      },
+      {
+        "key": "Target First-Play Runtime",
+        "value": "7–10 minutes of rich, unhurried exploration and dialogue"
+      }
+    ],
+    "implementation_notes": "Ensure no two adjacent zones share identical lighting temperature or primary vertical geometry so progression feels physically rewarding."
+  },
+  "anti_patterns": [
+    "Flat unchanging visual energy from minute 1 to minute 10.",
+    "Triggering the stealth spike inside Room 4A before establishing quiet noir atmosphere."
+  ],
+  "executable_prompt": "VISUAL TENSION ARC SPEC: Escalate Level 1 visually across three movements — Act I warm tungsten claustrophobia in Room 4A, Act II swinging-bulb stairwell tension peaking in the 22Hz red exit bulb & volumetric headlight stealth trap, and Act III sudden cold silver-halide release onto the snowbound curb facing Berth 14's gantry cranes."
+}

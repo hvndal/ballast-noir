@@ -1,0 +1,50 @@
+{
+  "page_number": 34,
+  "part_number": 6,
+  "part_roman": "VI",
+  "part_title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+  "title": "Typewriter Ink-Cadence Reveal & Zero-Rush Reading Ergonomics",
+  "diagram": null,
+  "kicker": "PART VI · TYPEWRITER INK-CADENCE & ZERO-RUSH READING",
+  "core_directive": "Players must NEVER have a sentence ripped off the screen before they finish reading. Replace stressful auto-expiring timers with a crisp typewriter ink-cadence reveal that waits patiently for player choice — with instant 1-tap or Spacebar reveal for fast readers.",
+  "design_principles": [
+    {
+      "heading": "52 Chars/Sec Rhythmic Ink Reveal",
+      "detail": "Reveal dialogue characters smoothly at ~52 chars/sec (~2.2 seconds for a sharp 20-word noir line) so prose arrives with measured spoken weight rather than dumping a cold wall of text instantaneously."
+    },
+    {
+      "heading": "Instant Skip Without Accidental Pick",
+      "detail": "Tapping the dialogue line, clicking any choice button while typing, or pressing `Space`/`Enter` completes the full sentence immediately (`finishDialogueTyping()`) WITHOUT accidentally firing a choice on the first tap — preventing accidental misclicks on mobile touchscreens."
+    },
+    {
+      "heading": "Zero Auto-Dismiss Stress",
+      "detail": "Keep choice buttons softly dimmed (`opacity: 0.45`) only during the 1.5s–2s typing reveal, then snap to crisp 100% contrast and wait indefinitely until the player decides. Reading noir should feel meditative and tense by craft, never frantic by countdown."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Typewriter Velocity",
+        "value": "52 characters / second (auto-instant in headless audit mode)"
+      },
+      {
+        "key": "Accidental-Click Guard",
+        "value": "First click/key during typing finishes text; second selects"
+      },
+      {
+        "key": "Auto-Close Timer",
+        "value": "NONE (100% player-paced reading)"
+      },
+      {
+        "key": "Keyboard Quick Picks",
+        "value": "Keys [1]–[4] select choices; [Space]/[Enter] skips reveal"
+      }
+    ],
+    "implementation_notes": "Every line displayed in dialogue or bottom subtitles is automatically archived via `recordStory(speaker, text)` into the Ledger's `Story Log` tab so players can revisit any clue-heavy line later."
+  },
+  "anti_patterns": [
+    "Using a 7-second countdown bar that auto-closes dialogue while a phone user is still reading the second sentence.",
+    "Playing loud mechanical typewriter clacks on every single character — grows irritating within 10 seconds."
+  ],
+  "executable_prompt": "PLAYER-PACED TYPEWRITER SPEC: Reveal dialogue prose at 52 chars/sec with zero auto-expiring countdowns. Protect players from accidental mis-taps by having the first tap/Space during typing finish the sentence cleanly before choice selection activates. Archive every spoken beat and player choice automatically into the Ledger Story Log."
+}

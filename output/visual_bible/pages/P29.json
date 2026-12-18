@@ -1,0 +1,50 @@
+{
+  "page_number": 29,
+  "part_number": 5,
+  "part_roman": "V",
+  "part_title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+  "title": "Tactile Close-Up Modals as Full Graphic-Novel Panels (iPhone Landscape)",
+  "diagram": null,
+  "kicker": "PART V · TACTILE CLOSE-UP GRAPHIC-NOVEL PANELS",
+  "core_directive": "Every major inspection in Level 1 transforms the viewport into an intimate tactile comic-book close-up panel — letting the player's finger physically wipe steam, lift a Bakelite handset, tear dried sealing wax, tap a forged ledger stub, or spin a cold four-round revolver cylinder.",
+  "design_principles": [
+    {
+      "heading": "Five Signature Physical Micro-Panels in Level 1",
+      "detail": "(1) Sink Mirror: `destination-out` radial steam wiping revealing Herman's shadowed eyes and blinking belt pager LED. (2) Bedside Desk (`Registry Slip` / `Top Drawer` tabs): tap the razor-scraped `10:15 -> 22:10` contradiction, or switch to the drawer to tick the cracked `10:45` wristwatch and spin the 4-round `.38` cylinder on a folded cotton handkerchief. (3) 4th-Floor Wall Phone: drag the receiver upward off the brass hook to expose three oxblood wax tally marks `|||` scratched in plaster. (4) Box 4A Envelope: drag rightward across the cracked oxblood wax seal to tear jagged paper fibers and slide out Nadia's `22:10` Crane 04 slip."
+    },
+    {
+      "heading": "Proportional Virtual-Canvas Scaling",
+      "detail": "Render all procedural tactile close-ups inside a centered `380×390` virtual coordinate space (`sc = Math.min(cw/380, ch/390)`) over full-bleed textured ink backgrounds so artwork NEVER clips or squashes whether on a 4:4.2 desktop card or a short 312px-tall iPhone landscape split card."
+    },
+    {
+      "heading": "Clean State Reset Between Modals",
+      "detail": "Centralize all mode hiding inside `hideAllModalModes()` (`display: none` on every canvas, tab strip, paper view, and wipe badge) so zero UI fragments ever ghost across panels."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Virtual Canvas Space",
+        "value": "380 × 390 centered proportional scale over full-bleed backdrop"
+      },
+      {
+        "key": "Mirror Wipe Threshold",
+        "value": "22 radial destination-out strokes -> pager alert clue"
+      },
+      {
+        "key": "Phone Lift / Envelope Tear",
+        "value": "95 px vertical handset drag · 125 px horizontal jagged tear"
+      },
+      {
+        "key": "Modal Backdrop Dim",
+        "value": "rgba(4, 4, 4, 0.84) with 2.5px #EAE6DD comic-panel frame"
+      }
+    ],
+    "implementation_notes": "Pair every tactile threshold with immediate synthesized audio + haptic micro-recoil (paper-fiber rip noise, dead-wire 60Hz hum, watch escapement tick, blued-steel cylinder ratchet click)."
+  },
+  "anti_patterns": [
+    "Replacing physical touch gestures with boring text popups saying 'You look in the mirror and wipe the steam.'",
+    "Letting modal text or sliding envelopes clip behind the bottom edge on 390px-tall iPhone landscape screens."
+  ],
+  "executable_prompt": "TACTILE CLOSE-UP PANEL SPEC: Implement Level 1 inspections as framed graphic-novel close-ups with direct touch manipulation — mirror steam wipe, tabbed desk registry contradiction + top drawer watch/.38 cylinder, upward drag rotary handset revealing wax marks |||, and horizontal drag wax-seal paper tear. Render inside a proportional 380x390 virtual canvas with synchronized procedural sound and haptics."
+}

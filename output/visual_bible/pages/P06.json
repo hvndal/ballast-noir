@@ -1,0 +1,50 @@
+{
+  "page_number": 6,
+  "part_number": 1,
+  "part_roman": "I",
+  "part_title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+  "title": "Master Art-Direction System Prompt (Production Lock)",
+  "diagram": null,
+  "kicker": "PART I · PRODUCTION SYSTEM LOCK",
+  "core_directive": "Lock every AI illustrator, shader engineer, and UI developer to a single canonical Visual Manifesto Prompt so zero stylistic drift occurs between Room 4A, the close-up ink panels, Herman's sprite atlas, and the iOS interface.",
+  "design_principles": [
+    {
+      "heading": "Immutable Visual DNA Header",
+      "detail": "Every generation call (image asset, procedural canvas routine, or CSS stylesheet) opens with the exact same 6-line aesthetic anchor: 35mm Janus Films / MUBI monochrome noir, Sin City / Max Payne hand-inked chiaroscuro, 40%+ pure black shadows, warm-interior to cold-curb silver-halide paper shift, and strictly one physical pigment (#8A2222)."
+    },
+    {
+      "heading": "Negative Constraint Enforcement",
+      "detail": "Explicitly ban electric sci-fi cyan/magenta glows, anime cel-shading, painterly color splashes, soft HDR bloom, generic arcade HUD buttons, and exaggerated weeping/melancholic facial acting."
+    },
+    {
+      "heading": "Visual Verification Gate",
+      "detail": "No asset enters Level 1 until audited at both 1280×800 desktop and 844×390 iPhone landscape for silhouette clarity, 40% black floor, and zero color contamination."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Canonical Palette Lock",
+        "value": "#040404, #141412, #6E6A62, #E8E4DA, #FAF7F0, #8A2222"
+      },
+      {
+        "key": "Style Reference Anchors",
+        "value": "The Third Man (1949), High and Low (1963), Sin City, Max Payne (2001), INSIDE"
+      },
+      {
+        "key": "Prohibited Color Channels",
+        "value": "Zero neon cyan, zero magenta, zero saturated amber/green"
+      },
+      {
+        "key": "Audit Resolution Gates",
+        "value": "1280×800, 844×390 (iPhone Landscape), 390×844 (iPhone Portrait)"
+      }
+    ],
+    "implementation_notes": "Store this canonical prompt inside pipeline/visual_bible_prompts.py and prepend it automatically to all future Level 1–10 art and code generation tasks."
+  },
+  "anti_patterns": [
+    "Writing ad-hoc visual prompts per asset that drift in stroke thickness, paper tint, or character proportions.",
+    "Approving art assets only on a 27-inch monitor without inspecting them at real 6.1-inch iPhone scale."
+  ],
+  "executable_prompt": "MASTER SYSTEM LOCK — BALLAST LEVEL 1 VISUAL DIRECTION: Hand-inked 35mm monochrome noir graphic-novel game (Janus Films / MUBI cinema restraint meets Max Payne 2001 & Sin City brush-ink chiaroscuro). 42%+ pure obsidian black shadows (#040404), crisp dip-pen linework, Tri-X 400 grain, warm tungsten ivory indoors (#F2ECE0) shifting to cold silver-halide moonlight outdoors (#D6E3F0), and STRICTLY ONE physical accent color: dried Oxblood Red (#8A2222). Zero neon, zero plastic web UI, zero melodrama."
+}

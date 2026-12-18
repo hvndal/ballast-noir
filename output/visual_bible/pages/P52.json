@@ -1,0 +1,50 @@
+{
+  "page_number": 52,
+  "part_number": 9,
+  "part_roman": "IX",
+  "part_title": "Visual Storytelling Architecture & Environmental Narrative",
+  "title": "Visual Payoffs for Player Deduction (Red-Ink Confirmation & Berth 14 Shift)",
+  "diagram": null,
+  "kicker": "PART IX · VISUAL PAYOFFS FOR PLAYER DEDUCTION",
+  "core_directive": "When a player spots a real contradiction and links it in their Pocket Ledger, the game must celebrate their intelligence visibly across UI, dialogue, and the chapter finale — never bury deductions in silent hidden variables.",
+  "design_principles": [
+    {
+      "heading": "The Four-Step Visual Payoff Chain",
+      "detail": "(1) Discovery: once Herman logs both `scraped_stub` (Desk) and `mailbox_envelope` (Box 4A), a subtle crimson dot begins pulsing on `Ledger (N)`. (2) Confirmation: tapping both clues inside the Ledger draws a bold red-ink `CASE DEDUCTION CONFIRMED` stamp box with fountain-pen scratch audio and low cello swell. (3) Dialogue Unlock: Nadia's Belt Radio opens an exclusive top-slot oxblood card `[1] 22:10 DEDUCTION` revealing the unguarded coal steps behind Crane 04. (4) Finale Rewrite: both the Berth 14 exit walk subtitle and Chapter 01 End Dossier update dynamically (`CONFIRMED (22:10)` in oxblood ink)."
+    },
+    {
+      "heading": "Zero-Spoiler Organic Guidance",
+      "detail": "Never flash a tutorial popup saying 'OPEN YOUR LEDGER NOW TO LINK CLUES!'. The pulsing 5px oxblood beacon on `Ledger` plus the clean ledger header `LINK CLUES` lets observant players feel like genuine detectives."
+    },
+    {
+      "heading": "Carry-Forward State Hook for Chapter 02",
+      "detail": "Persist `caseDeduced`, `landlordStyle`, and `nadiaStyle` inside the chapter state object so Chapter 02 (Berth 14 & The Ambulance) immediately opens on either the main sentry gate or the unguarded coal steps."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Trigger Pair",
+        "value": "scraped_stub (Room 4A Desk) + mailbox_envelope (Vestibule Box 4A)"
+      },
+      {
+        "key": "HUD Signal",
+        "value": "5px #D94040 pulse dot on Ledger button (auto-clears once deduced)"
+      },
+      {
+        "key": "Dialogue Payoff",
+        "value": "Unlocks exclusive [1] 22:10 DEDUCTION card in Nadia Turn 1"
+      },
+      {
+        "key": "Dossier Payoff",
+        "value": "Red-ink CONFIRMED (22:10) stamp + rewritten Berth 14 closing prose"
+      }
+    ],
+    "implementation_notes": "Verify both the standard path and deduced path visually in the automated audit (`?open=nadia&deduced=1`)."
+  },
+  "anti_patterns": [
+    "Rewarding detective work only with an invisible '+10 XP' toast.",
+    "Spoiling the deduction automatically without letting the player make the 2-tap connection themselves."
+  ],
+  "executable_prompt": "DEDUCTION PAYOFF SPEC: Reward cross-referencing Room 4A's scraped 22:10 desk stub with Box 4A's 22:10 crane slip through a 4-stage visual chain: pulsing oxblood Ledger beacon -> red-ink CASE DEDUCTION CONFIRMED stamp -> exclusive oxblood [22:10 DEDUCTION] dialogue option with Nadia -> rewritten Berth 14 coal-steps exit walk and Dossier."
+}

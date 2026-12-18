@@ -1,0 +1,50 @@
+{
+  "page_number": 23,
+  "part_number": 4,
+  "part_roman": "IV",
+  "part_title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+  "title": "Real-Time Projected Cast Shadows & Binary Stealth Silhouette Rim",
+  "diagram": null,
+  "kicker": "PART IV · PROJECTED CAST SHADOWS & STEALTH RIM",
+  "core_directive": "A 2D sprite without a live directional cast shadow always looks pasted onto the screen. Pre-bake black silhouette masks from Herman's sprite atlas at boot and project them dynamically across the floor physically AWAY from each zone's practical light fixture.",
+  "design_principles": [
+    {
+      "heading": "True Away-From-Lamp Projection Matrix",
+      "detail": "Because Herman draws upward from his boots (`y: 0 -> -HERMAN_H`), apply affine floor projection `ctx.transform(1, 0, skew, -0.24, 0, 0)` where `skew = clamp(-dxLight / 220, -1.25, 1.25)`. As Herman walks past the 4th-floor swaying bare bulb or curb streetlamp, his long noir shadow swings smoothly across the floorboards directly away from the bulb!"
+    },
+    {
+      "heading": "Soft Contact Occlusion Anchor",
+      "detail": "Pair the projected silhouette with a tight radial ground-contact shadow (`ellipse 44×10px`, 68% black center) directly beneath Herman's heels so his boots remain visually glued to the floor even when standing directly beneath a light source."
+    },
+    {
+      "heading": "Binary Shadow-Alcove Stealth Silhouette",
+      "detail": "Pre-bake a stealth mask for every sprite frame: crush Herman's interior to 92% obsidian black with a crisp 10px oxblood glow rim (`rgba(178,44,44,0.9)`) and 22% line-art ghosting. Swapping to this mask inside the stairwell shadow recess creates an unforgettable graphic-novel stealth visual."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Shadow Skew Formula",
+        "value": "skew = clamp(-(herman.x - light.x) / 220, -1.25, 1.25)"
+      },
+      {
+        "key": "Floor Flatten Factor",
+        "value": "-0.24 vertical projection scale anchored at getFloorY(x) - 2"
+      },
+      {
+        "key": "Zone Shadow Opacity",
+        "value": "Room 0.32 · Landing 0.44 · Vestibule 0.38 · Curb 0.46 (0.14 concealed)"
+      },
+      {
+        "key": "Stealth Rim Color",
+        "value": "rgba(178, 44, 44, 0.90) · 10px pre-baked contour glow"
+      }
+    ],
+    "implementation_notes": "Pre-computing `shadowMasks[name]` and `stealthMasks[name]` once during sprite load turns real-time directional shadows into a single cheap `ctx.drawImage()` call per frame."
+  },
+  "anti_patterns": [
+    "Inverting the skew sign (+dxLight instead of -dxLight) — causes shadows to fall impossibly TOWARD the lamp.",
+    "Applying live ctx.shadowBlur every frame on Herman's sprite — severely degrades mobile Safari FPS."
+  ],
+  "executable_prompt": "DIRECTIONAL SHADOW & STEALTH SPEC: Boot-bake solid black silhouette masks and oxblood-rimmed stealth masks for every frame of Herman's atlas. Project directional floor shadows using ctx.transform(1, 0, clamp(-(herman.x - light.x)/220, -1.25, 1.25), -0.24, 0, 0) away from each zone's live practical lamp, paired with a grounded 44x10 contact shadow."
+}

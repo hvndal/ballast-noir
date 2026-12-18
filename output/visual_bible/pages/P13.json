@@ -1,0 +1,50 @@
+{
+  "page_number": 13,
+  "part_number": 3,
+  "part_roman": "III",
+  "part_title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+  "title": "3,120px Master Spatial Choreography & Zone Rhythm Map",
+  "diagram": "diagram_level1_map",
+  "kicker": "PART III · 3,120PX MASTER SPATIAL CHOREOGRAPHY",
+  "core_directive": "Level 1 unfolds as a single continuous horizontal emotional arc — moving from warm claustrophobic paralysis inside Room 4A (`x = 0–842`) through cold vertical descent (`x = 842–2375`) out into the vast silver-halide winter harbor (`x = 2375–3120`).",
+  "design_principles": [
+    {
+      "heading": "Spatial Compression & Release",
+      "detail": "Room 4A is visually tight (low ceiling, dark left jamb, closed Door 4A at x=842). Stepping onto the 4th-Floor Landing opens vertical stairwell height; descending 4 flights compresses Herman into the low concrete Ground Vestibule stealth trap; pushing past the propped brick finally breaks the frame wide open onto the sweeping cranes of Berth 14."
+    },
+    {
+      "heading": "Sightline Pacing (Every 280px Holds a Visual Hook)",
+      "detail": "Never leave an empty dead corridor. Space focal props rhythmically: Iron Bed (x=220) → Radiator & Window (x=435) → Sink Mirror (x=592) → Bedside Desk (x=675) → Door 4A (x=800) → Wall Phone (x=1170) → Stairwell (x=1505) → Box 4A Mail (x=1890) → Shadow Alcove (x=2110) → Street Door (x=2335) → Stray Dog (x=2745) → Berth 14 Horizon (x=2985)."
+    },
+    {
+      "heading": "Architectural Framing Dividers",
+      "detail": "Solid 30px–36px pure-black wall cross-sections at x=842 and x=1660 act like comic-book panel gutters right inside the live 2D world — preserving the graphic-novel page rhythm even while walking freely."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Total Playable Width",
+        "value": "3,120 px across 4 distinct lighting/acoustic zones"
+      },
+      {
+        "key": "Comic-Gutter Partitions",
+        "value": "x = 842 (30px black wall), x = 1660 (36px stairwell cut)"
+      },
+      {
+        "key": "Stepped Floor Baseline",
+        "value": "Room/Landing 656px -> Vestibule Slab 642px -> Curb Snow 656px"
+      },
+      {
+        "key": "Interactive Beats",
+        "value": "12 curated spatial beats (~250px average cadence)"
+      }
+    ],
+    "implementation_notes": "Clamp camera horizontally at the stairwell cut (WALL_2_X = 1660) so the upstairs world and downstairs world never bleed visibly across the 4-flight discontinuity."
+  },
+  "anti_patterns": [
+    "Long featureless hallways requiring 10 seconds of empty walking between interactions.",
+    "Showing Ground Floor vestibule simultaneously on screen while Herman is still upstairs on Floor 4."
+  ],
+  "executable_prompt": "LEVEL 1 SPATIAL BLUEPRINT: Lay out 3,120px across 4 zones divided by comic-gutter architectural cross-sections (x=842, x=1660): Zone 1 Room 4A (0–842, tight warm claustrophobia), Zone 2 4th-Floor Landing (842–1660, vertical stairwell & wall phone), Zone 3A Ground Vestibule (1660–2375, raised concrete slab & stealth recess), Zone 3B Snowbound Curb (2375–3120, wide silver-halide harbor expanse)."
+}

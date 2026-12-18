@@ -1,0 +1,50 @@
+{
+  "page_number": 28,
+  "part_number": 5,
+  "part_roman": "V",
+  "part_title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+  "title": "Diegetic World Affordances & Contextual Action Trigger Grammar",
+  "diagram": null,
+  "kicker": "PART V · DIEGETIC AFFORDANCES & CONTEXT ACTION",
+  "core_directive": "Eliminate 'pixel hunting' completely without turning the room into a glowing Christmas tree. Combine restrained crimson ink diamond pips in-world with a crisp, unmistakable bottom-right Context Action trigger that illuminates the instant Herman enters reach.",
+  "design_principles": [
+    {
+      "heading": "Three-Stage Proximity Escalation",
+      "detail": "Far (> 112px): a quiet 5.5px dark ink diamond bordered in muted oxblood rests subtly on interactive props. Near (< 112px): the diamond blooms to 8px oxblood with white hairline edge, a crisp uppercase ink tag (`DESK & DRAWER`) floats unobstructed IN FRONT of Herman's silhouette, AND the bottom-right `#act-btn` slides up smoothly (`EXAMINE · DESK & DRAWER [E]`)."
+    },
+    {
+      "heading": "Action-Verb Precision",
+      "detail": "Tailor the Context Action verb to the physical gesture: `ANSWER · DOOR 4A`, `LIFT · WALL PHONE`, `DESCEND · 4F → G`, `TEAR · BOX 4A MAIL`, `HIDE · SHADOW ALCOVE`, `PUSH · STREET DOOR`, `WALK · BERTH 14` — making every interaction feel tactile and narrative."
+    },
+    {
+      "heading": "Direct Tap Auto-Approach",
+      "detail": "Tapping any world object directly from across the room still works seamlessly: Herman emits a crimson floor ripple, walks smoothly into interaction range, and executes the beat automatically upon arrival."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Proximity Trigger Radius",
+        "value": "112 world px (auto-activates #act-btn and object tag)"
+      },
+      {
+        "key": "Direct Tap Hit Radius",
+        "value": "62 world px forgiving touch hit-circle around prop center"
+      },
+      {
+        "key": "Label Z-Order Rule",
+        "value": "Always rendered AFTER Herman sprite & shadows (zero occlusion)"
+      },
+      {
+        "key": "Action Button Entrance",
+        "value": "180ms translateY(6px -> 0) + opacity 0 -> 1"
+      }
+    ],
+    "implementation_notes": "Hide world diamonds and labels immediately during dialogue, modals, stairwell cuts, and the Berth 14 cinema exit walk so dramatic moments stay 100% pure cinema."
+  },
+  "anti_patterns": [
+    "Drawing interactive labels BEHIND Herman's sprite so his head covers the word 'RADIATOR'.",
+    "Requiring exact 10px pixel clicks on a mobile touchscreen without a generous 62px hit circle and dedicated Context Action button."
+  ],
+  "executable_prompt": "DIEGETIC AFFORDANCE SPEC: Mark interactive objects with subtle 5.5px dark/oxblood ink diamonds at distance. Within 112px, render crisp uppercase tags in front of Herman and illuminate a bottom-right oxblood Context Action button with bespoke physical verbs (ANSWER, LIFT, TEAR, HIDE, EXAMINE) plus 62px forgiving direct-tap auto-walk."
+}

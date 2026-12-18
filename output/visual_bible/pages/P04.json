@@ -1,0 +1,50 @@
+{
+  "page_number": 4,
+  "part_number": 1,
+  "part_roman": "I",
+  "part_title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+  "title": "The Single Physical Pigment Law — Oxblood #8A2222 Material Budget",
+  "diagram": null,
+  "kicker": "PART I · SINGLE PHYSICAL PIGMENT LAW",
+  "core_directive": "Color in Level 1 is rationed like blood on snow. Only ONE accent hue exists in the entire chapter — dried Oxblood Red (`#8A2222`, specular `#D44A4A`, deep `#4A1010`) — and it is strictly outlawed from appearing on anything that is not physically red in the real world.",
+  "design_principles": [
+    {
+      "heading": "The Five Permitted Physical Red Objects",
+      "detail": "In Level 1, oxblood may ONLY inhabit: (1) the red overdue rent notice / razor-scraped registry ink on Herman's bedside desk, (2) the blinking belt pager LED in the mirror, (3) the three wax-pencil tally marks (|||) behind the wall phone cradle, (4) the cracked wax seal & Nadia's handwriting on Box 4A's envelope, and (5) the surging red exit bulb above the vestibule door."
+    },
+    {
+      "heading": "Narrative Signal Through Scarcity",
+      "detail": "Because 97% of the screen is strict ink-and-paper monochrome, even a 6px oxblood wax dot or a 2px crimson stealth rim immediately pulls the player's eye across a 6.7-inch iPhone display without needing garish floating arrows."
+    },
+    {
+      "heading": "Desaturated Dried-Pigment Saturation Cap",
+      "detail": "Never use electric #FF0000 or neon crimson. Keep HSV saturation capped between 58% and 74% with muted value so the red feels like iron oxide, dried sealing wax, and aged tungsten glass."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Primary Oxblood Base",
+        "value": "#8A2222 (HSV 0°, 75%, 54%)"
+      },
+      {
+        "key": "Oxblood Highlight / LED",
+        "value": "#D44A4A (HSV 0°, 65%, 83%)"
+      },
+      {
+        "key": "Deep Dried-Wax Shadow",
+        "value": "#4A1010 (HSV 0°, 78%, 29%)"
+      },
+      {
+        "key": "Max Screen Coverage",
+        "value": "<= 3.5% total pixels (except red exit bulb alert surge <= 6%)"
+      }
+    ],
+    "implementation_notes": "HUD interactive affordances inherit the exact same oxblood token (#A42B2B borders, #D44A4A active focus) so UI chrome feels cut from the same ink bottle as the physical props."
+  },
+  "anti_patterns": [
+    "Adding secondary accent colors (cyan rain, amber streetlamps, green UI badges) inside Level 1 — breaks the Sin City / single-pigment discipline.",
+    "Using glowing neon red bloom filters that bleed into cyberpunk territory."
+  ],
+  "executable_prompt": "SINGLE PIGMENT RULE: Restrict 100% of chromatic pixels in Level 1 to dried Oxblood Red (#8A2222 base, #D44A4A highlight, #4A1010 shadow) covering <= 3.5% of the frame. Apply oxblood exclusively to physical story objects (desk notice, pager LED, wax phone marks |||, Box 4A wax seal, vestibule exit bulb) and razor-thin active UI borders."
+}

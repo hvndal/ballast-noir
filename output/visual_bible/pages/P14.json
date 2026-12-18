@@ -1,0 +1,50 @@
+{
+  "page_number": 14,
+  "part_number": 3,
+  "part_roman": "III",
+  "part_title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+  "title": "Zone 1: Room 4A — Claustrophobic Tungsten & Frosted Mullion Geometry",
+  "diagram": null,
+  "kicker": "PART III · ZONE 1 — ROOM 4A VISUAL DIRECTION",
+  "core_directive": "Room 4A is a psychological portrait before a single line of dialogue appears: damp harbor wallpaper peeling near the plaster ceiling, a narrow iron bed slept strictly on top of the wool covers, radiator steam ghosting across frosted glass, and one oxblood notice squared with obsessive precision on the bedside desk.",
+  "design_principles": [
+    {
+      "heading": "Primary Light Architecture",
+      "detail": "A single cold winter light cone enters through the 6-pane frosted window (x=388–502, y=250–420), throwing crisp rectangular floorboard highlights toward Herman's boots while leaving the upper ceiling beams and left bed corner in 45% pure black ink."
+    },
+    {
+      "heading": "CLUT Living Details in Room 4A",
+      "detail": "CLUT Band A animates diagonal February sleet strictly clipped behind the 6 frosted panes (zero snow bleeding into the room). CLUT Band B curls faint ivory radiator steam 45px upward from the cast-iron ribs directly across the lower windowpane."
+    },
+    {
+      "heading": "Visual Clue Staging",
+      "detail": "The sink mirror displays wet condensation; the bedside desk holds the lone oxblood paper corner (#8A2222) that draws the eye immediately; Door 4A at x=822 glows with a thin 5px strip of warm corridor light underneath where Mr. Kowal's dark boot shadows shift impatiently."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Zone Bounds & Light",
+        "value": "x: 0..842 · Window Practical Light at x=435 (strength 0.32)"
+      },
+      {
+        "key": "Paper Tonal Wash",
+        "value": "Warm tungsten ivory multiply rgba(255,245,224,0.08)"
+      },
+      {
+        "key": "Window Clip Rect",
+        "value": "x: 388..502, y: 250..420 (CLUT Band A sleet + 0.35x crane parallax)"
+      },
+      {
+        "key": "Door 4A Boot Shadow",
+        "value": "x: 822, y: 650 (oscillating boot silhouette over warm threshold crack)"
+      }
+    ],
+    "implementation_notes": "Spawn Herman at x=295 facing right toward the illuminated window and Door 4A so the composition obeys classical left-to-right comic reading flow."
+  },
+  "anti_patterns": [
+    "Cluttering Room 4A with modern clutter (laptops, neon signs, bookshelves) that ruins the timeless 35mm European/Japanese noir isolation.",
+    "Letting window snowflakes spill outside the window muntin clip boundary."
+  ],
+  "executable_prompt": "ZONE 1 ROOM 4A ART SPEC: Narrow 1930s harbor boardinghouse room (x=0..842). Narrow iron bed with neatly creased blanket on left, 6-pane frosted window center-left with diagonal CLUT sleet behind glass and rising cast-iron radiator steam, cracked wall sink mirror, bedside desk holding one squared oxblood notice, and Door 4A on right with a razor-thin warm light strip beneath the threshold."
+}

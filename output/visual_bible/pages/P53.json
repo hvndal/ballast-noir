@@ -1,0 +1,50 @@
+{
+  "page_number": 53,
+  "part_number": 9,
+  "part_roman": "IX",
+  "part_title": "Visual Storytelling Architecture & Environmental Narrative",
+  "title": "Audio-Visual Synchronization Map (Cello, Felt Piano, Foghorn & Silence)",
+  "diagram": null,
+  "kicker": "PART IX · AUDIO-VISUAL SYNCHRONIZATION MAP",
+  "core_directive": "Sound in a 35mm noir game is half the lighting. Synchronize procedural Web Audio directly to visual cues — bowed solo cello for psychological weight, sparse muted felt piano for realizations, mechanical physical Foley for touch gestures, and brave pockets of near-silence.",
+  "design_principles": [
+    {
+      "heading": "Procedural Chamber Score (Zero Looped Elevator Muzak)",
+      "detail": "Never loop a generic 30-second jazz saxophone track. Run a sparse generative ambient scheduler (every 18–29 seconds) bowing a single low cello harmonic (`D2 73.42Hz`, `C2 65.41Hz`, `Bb1 58.27Hz`, `F2 87.31Hz`) occasionally answered 1.1s later by a single muted felt-piano resonance — leaving generous silent room tone between notes."
+    },
+    {
+      "heading": "Spatialized Outdoor Harbor Soundscape",
+      "detail": "As Herman approaches and crosses the street door (`x > STREET_X - 180`), smoothly cross-fade winter wind hiss (`0.012 -> 0.055`), unlock distant detuned low-brass harbor foghorns (`55Hz / 55.45Hz + 82.41Hz fifth` paired with horizon `'foghorn'` ink rings), and mix cold iron anchor-chain creaks."
+    },
+    {
+      "heading": "1-to-1 Mechanical Foley Lock",
+      "detail": "Every tactile motion triggers bespoke synthesized Foley on the exact visual frame: surface footsteps (`wood`/`concrete`/`snow`), radiator knocks, spring bed creak, 120Hz exit-bulb buzz, dead-wire 60Hz hum, jagged paper-fiber tear noise, watch escapement tick, `.38` cylinder ratchet click, and fountain-pen scratch."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Ambient Score Interval",
+        "value": "18–29s sparse cello + optional 1.1s felt piano answer"
+      },
+      {
+        "key": "Harbor Foghorn Synth",
+        "value": "55.0 + 55.45 Hz detuned sawtooth + 82.41 Hz fifth triangle (4.8s)"
+      },
+      {
+        "key": "Wind Gain Spatial Ramp",
+        "value": "Room 0.012 -> Vestibule 0.028 -> Snow Curb 0.055 (0.25s tau)"
+      },
+      {
+        "key": "iOS Audio Unlock",
+        "value": "Clean AudioContext.resume() on first Prologue/Sound user gesture"
+      }
+    ],
+    "implementation_notes": "Persist the user's `Audio: On/Off` preference politely and ensure first-tap Prologue launch unlocks iOS Safari Web Audio seamlessly without glitches."
+  },
+  "anti_patterns": [
+    "Playing continuous cliché smoky-bar jazz saxophone loops over a freezing Nordic/European winter boardinghouse.",
+    "Leaving Web Audio unlocked or throwing console warnings before first user interaction on iOS Safari."
+  ],
+  "executable_prompt": "AUDIO-VISUAL SYNERGY SPEC: Synthesize 100% of Level 1 sound via Web Audio with zero external audio files — sparse generative solo bowed cello + muted felt piano every 18–29s, spatially ramped winter wind + detuned 55Hz harbor foghorns outdoors, and frame-locked tactile Foley (surface footsteps, 120Hz bulb buzz, paper-fiber tear, .38 cylinder click, 35mm splice snap)."
+}

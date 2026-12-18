@@ -1,0 +1,50 @@
+{
+  "page_number": 7,
+  "part_number": 2,
+  "part_roman": "II",
+  "part_title": "The Genius Retro Engine — 8-Bit CLUT Color Cycling & Token-Saving Illusions",
+  "title": "8-Bit Indexed Palette Cycling (CLUT Rotation) Reborn for Noir",
+  "diagram": null,
+  "kicker": "PART II · MARK FERRARI COLOR CYCLING REBORN",
+  "core_directive": "To achieve breathtaking, living 60fps environments while using near-zero API tokens and minimal memory, BALLAST revives the most ingenious trick of 1990s computer art: 8-bit Indexed Palette Cycling (CLUT Rotation) — re-engineered for monochrome 35mm noir.",
+  "design_principles": [
+    {
+      "heading": "Why Color Cycling Is Pure Visual Alchemy",
+      "detail": "Instead of generating 24 animated sprite sheets for falling rain, swirling sleet, rising steam, flickering bulbs, and shimmering wet asphalt, you paint ONE static 8-bit indexed artwork where every pixel stores a slot index (0–255). At 60fps, the engine simply rotates small ranges of colors inside the tiny 256-entry Look-Up Table (CLUT). Every affected pixel across the entire 1280×720 screen animates simultaneously without changing a single pixel of art."
+    },
+    {
+      "heading": "Why Monochrome Noir Makes CLUT Cycling Even Stronger",
+      "detail": "Classic 1990s games had to split 256 slots across grass, sky, skin, and water. Because BALLAST is pure monochrome plus one oxblood accent, we have 160 rich static ink-and-paper tones PLUS 96 dedicated animated cycling slots — producing film-grade subtle luminance motion that looks completely indistinguishable from hand-animated cel cinema!"
+    },
+    {
+      "heading": "Massive Token & Payload Savings",
+      "detail": "One indexed stage map (~180 KB compressed PNG) + one 1 KB JSON CLUT table replaces 15+ MB of video loops or dozens of generative AI frame calls — cutting generation token cost by 90%+ while running effortlessly at 60fps on any iPhone."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Total Palette Entries",
+        "value": "256 slots (160 static ink/paper + 96 cycling ramps)"
+      },
+      {
+        "key": "Extra Art Frames Needed",
+        "value": "0 frames — 100% environmental motion from 1 indexed layer"
+      },
+      {
+        "key": "CLUT Table Size",
+        "value": "1,024 bytes (Uint32Array[256])"
+      },
+      {
+        "key": "Per-Frame CPU Cost",
+        "value": "< 0.4 ms on iPhone Safari (ImageData LUT blit or WebGL 1D texture)"
+      }
+    ],
+    "implementation_notes": "Author environmental motion masks (window sleet streaks, radiator steam ribbons, bulb halation rings, curb puddle sheen) directly as sequential index bands (e.g., 160→175) so rotating the palette array shifts luminance smoothly along exact hand-drawn ink paths."
+  },
+  "anti_patterns": [
+    "Using rainbow or garish 1980s neon palette cycling — our CLUT cycles strictly across delicate silver-halide grays and dried oxblood luminance curves.",
+    "Animating every raindrop as hundreds of separate DOM nodes or heavy alpha-blended sprite draws when indexed CLUT ramps handle atmospheric flow natively."
+  ],
+  "executable_prompt": "IMPLEMENT 8-BIT NOIR CLUT COLOR CYCLING: Represent Level 1's animated atmosphere (window sleet, radiator steam, bare bulb filament flicker, stairwell draft, red exit bulb electrical surge, curb puddle specular reflection) as 6 dedicated sequential index bands inside a 256-entry silver-halide + oxblood Look-Up Table. Animate at 60fps purely by rotating palette entries with smooth fractional cross-fading between adjacent slots."
+}

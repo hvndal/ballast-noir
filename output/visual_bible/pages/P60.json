@@ -1,0 +1,50 @@
+{
+  "page_number": 60,
+  "part_number": 10,
+  "part_roman": "X",
+  "part_title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+  "title": "Level 1 Full Rebuild Execution Blueprint & Creative Sign-Off Gate",
+  "diagram": null,
+  "kicker": "PART X · LEVEL 1 FULL REBUILD EXECUTION ROADMAP",
+  "core_directive": "This 60-page Bible is now the binding visual and technical contract for rebuilding BALLAST Level 1 into a flagship iOS noir interactive graphic novel. Execute the rebuild cleanly across 5 verifiable phases once you approve this direction.",
+  "design_principles": [
+    {
+      "heading": "Phase 1 — Hybrid 8-Bit CLUT Color-Cycling & Dynamic Specular Engine",
+      "detail": "Build the 256-slot silver-halide + oxblood CLUT cycling engine (`Bands A–F` with fractional sub-step blending) + boot-extracted specular highlight mask for live swinging-bulb, surging red exit bulb, and sweeping headlight relighting across Stage A and Stage B."
+    },
+    {
+      "heading": "Phase 2 — 12-Frame Packed Herman Ink Atlas & 5-Plane Parallax Polish",
+      "detail": "Upgrade Herman's sprites into one packed boot-registered 12-frame atlas (adding dedicated creep and turn-pivot coat-swing frames) and clip Plane 0 Berth 14 crane silhouettes inside Room 4A's frosted window panes for true multi-plane depth."
+    },
+    {
+      "heading": "Phase 3–5 — Editorial UI Polish, Tactile Micro-Details & 12-State Audit Launch",
+      "detail": "Refine archival 0px chrome, speaker portrait live subtle breathing/waveform animation, persistent Audio preference in `localStorage`, stairwell acoustic slapback reverb, complete 12-state headless visual QA pass, and push live to GitHub Pages (plus ready-to-wrap iOS WKWebView/CoreHaptics project structure)."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Phase 1 Deliverable",
+        "value": "Live 6-band 256-slot CLUT color cycling + specular dynamic relighting"
+      },
+      {
+        "key": "Phase 2 Deliverable",
+        "value": "Packed 12-frame Herman atlas + true 5-plane window/curb parallax"
+      },
+      {
+        "key": "Phase 3 Deliverable",
+        "value": "Animated dialogue portraits + persistent audio + stairwell reverb"
+      },
+      {
+        "key": "Phase 4–5 Deliverable",
+        "value": "12-state visual audit green + live GitHub Pages deployment"
+      }
+    ],
+    "implementation_notes": "Every phase preserves 100% backward compatibility with `BALLAST_CH1_SAVE_V1`, stays strictly under the 1.8 MB payload cap, and passes all anti-cliché and zero-external-URL checks."
+  },
+  "anti_patterns": [
+    "Jumping straight into Chapter 02 before Level 1 establishes an unforgettable Apple Design Award visual and interactive benchmark.",
+    "Rewriting working physics or story systems from scratch instead of upgrading modularly against this 60-page spec."
+  ],
+  "executable_prompt": "SIGN-OFF EXECUTION GATE — REBUILD LEVEL 1 TO BIBLE SPEC: Following all 60 pages of the BALLAST Level 1 Visual Direction Bible, execute Phase 1 (256-slot Mark Ferrari CLUT color-cycling atmospheric engine + specular dynamic ink relighting), Phase 2 (12-frame packed boot-registered Herman atlas + 5-plane window/curb parallax), Phase 3 (live portrait animations + stairwell acoustic reverb + persistent audio), and Phase 4–5 (12-state visual self-audit across desktop/iPhone landscape/portrait + live deployment)."
+}

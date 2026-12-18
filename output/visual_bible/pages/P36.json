@@ -1,0 +1,50 @@
+{
+  "page_number": 36,
+  "part_number": 6,
+  "part_roman": "VI",
+  "part_title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+  "title": "Diegetic Onomatopoeia & Visual Sound-Ring Typography for Muted Play",
+  "diagram": null,
+  "kicker": "PART VI · DIEGETIC ONOMATOPOEIA & VISUAL SOUND RINGS",
+  "core_directive": "Over 60% of iOS mobile sessions happen on silent/muted phones. Borrow Mark of the Ninja's and Sin City's graphic sound language: every crucial sound ripples visibly across the ink canvas as concentric expanding rings paired with crisp italic serif comic cues.",
+  "design_principles": [
+    {
+      "heading": "Dual-Color Acoustic Classification",
+      "detail": "Neutral environmental sounds emit crisp paper-white double ink rings (`rgba(236,232,224,0.72)`): brisk footsteps (r=42px, no text), radiator `'clank'` (r=95px), iron bed `'creak'` (r=76px), distant harbor `'foghorn'` off Berth 14 cranes (r=175px). Narrative alerts & threats emit bold 2.1px oxblood crimson rings (`rgba(196,46,46,0.85)`): Door 4A `'knock'`, hallway wall phone `'ring'`, and vestibule red exit bulb `'buzz'`."
+    },
+    {
+      "heading": "Graphic-Novel Italic Cue Tags",
+      "detail": "Anchor the lowercase italic Georgia word (`knock`, `ring`, `buzz`, `foghorn`, `creak`) neatly on the upper-right arc of the expanding ring inside a razor-tight matte obsidian pill (`rgba(8,8,8,0.82)`) so it stays 100% legible over bright plaster or snow."
+    },
+    {
+      "heading": "Zero Audio Dependency",
+      "detail": "Fire `emitSoundRing()` BEFORE checking `if (!soundOn) return;` inside every audio function so muted players still FEEL the two hallway rings, the exit-bulb buzz warning, and the distant harbor foghorn!"
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Ring Expansion Rate",
+        "value": "maxR × 1.45 px/s · dual concentric ring (1.0× and 0.66×)"
+      },
+      {
+        "key": "Neutral vs Alert Ink",
+        "value": "Paper ivory 1.25px vs Oxblood #C42E2E 2.1px"
+      },
+      {
+        "key": "Typography Tag",
+        "value": "italic 600 11px Georgia on rgba(8,8,8,0.82) backing"
+      },
+      {
+        "key": "Muted Play Parity",
+        "value": "100% of stealth & story audio cues mirrored visually"
+      }
+    ],
+    "implementation_notes": "Keep maximum concurrent sound rings <= 8 and fade alpha smoothly to 0 as radius reaches maxR so the frame never feels cluttered like an arcade bullet-hell."
+  },
+  "anti_patterns": [
+    "Oversized yellow comic-book 'BAM!!' / 'KRAAK!!' bursts that break mature European noir tone.",
+    "Gating visual sound rings behind `if (soundOn)` — defeats accessibility for muted iPhone users."
+  ],
+  "executable_prompt": "DIEGETIC SOUND-RING SPEC: Emit concentric ink rings with small lowercase italic Georgia tags ('knock', 'ring', 'buzz', 'clank', 'creak', 'foghorn') directly from world sound origins — ivory for ambience, 2.1px oxblood for threats/story alerts — firing unconditionally even when mobile audio is muted."
+}

@@ -1,0 +1,50 @@
+{
+  "page_number": 59,
+  "part_number": 10,
+  "part_roman": "X",
+  "part_title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+  "title": "12-State Automated Visual Self-Audit & Apple Design Award QA Rubric",
+  "diagram": null,
+  "kicker": "PART X · 12-STATE VISUAL AUDIT & APPLE DESIGN QA RUBRIC",
+  "core_directive": "Never ship visual upgrades blind. Expand the automated headless Chrome visual & runtime auditor (`pipeline/audit_level1.py`) to verify 12 deterministic game states across desktop, iPhone landscape, and iPhone portrait — plus automated checks for JS syntax, zero external URLs, CLUT cycle integrity, and WCAG contrast.",
+  "design_principles": [
+    {
+      "heading": "The 12 Mandatory Visual Audit Captures",
+      "detail": "1. Desktop Ken Burns Prologue (1280×800). 2. iPhone Landscape Prologue (844×390). 3. Room 4A Exploration + CLUT Window Sleet/Steam + Controls (1280×800). 4. Room 4A Mid-Stride Walking + Boot Dust + Cast Shadow (1280×800). 5. 4th-Floor Landing Swinging Bulb + Phone Sound Ring (1280×800). 6. Ground Vestibule Stealth Concealed + Surging Red Bulb + Buzz Ring (1280×800). 7. Snowbound Curb Silver-Halide + Foghorn + Puddle CLUT + Dog Breath (1280×800). 8. Desktop Nadia 3-Turn Graphic-Novel Dialogue + Portrait (1280×800). 9. iPhone Landscape Kowal Dialogue + Peephole Portrait (844×390). 10. iPhone Landscape Side-by-Side Drawer/Envelope Modal (844×390). 11. Pocket Ledger Confirmed Red-Ink Deduction & Story Log (1280×800). 12. iPhone Portrait Room 4A + Controls + Non-Blocking Whisper Bar (390×844)."
+    },
+    {
+      "heading": "Human Visual Inspection Gate",
+      "detail": "Passing script exit code 0 is NOT enough — visually inspect every newly touched screenshot to verify: zero clipped text, zero floating parallax bars, zero modal badge bleed, correct away-from-lamp shadow direction, and 40%+ pure-black noir balance."
+    },
+    {
+      "heading": "Apple Design Award Polish Checklist",
+      "detail": "Score every release across 6 gates: Visual Unity (ink consistency), Atmospheric Depth (CLUT + parallax + grain), Locomotion Weight (zero foot-sliding), Reading Comfort (WCAG AAA, zero rush), Tactile Agency (7 distinct verbs), and Mobile Ergonomics (safe areas + portrait grace + < 1.8 MB payload)."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Automated Audit States",
+        "value": "12 headless Chrome PNG captures across 3 device viewports"
+      },
+      {
+        "key": "Static Code Checks",
+        "value": "node --check JS syntax · 0 missing assets · 0 external URLs · 0 banned clichés"
+      },
+      {
+        "key": "Performance Verification",
+        "value": "< 8.5ms frame time · < 1.8 MB total payload"
+      },
+      {
+        "key": "Visual Inspection Rule",
+        "value": "Every changed state visually verified before git push"
+      }
+    ],
+    "implementation_notes": "Use `?skip=1` query hooks (setting `_isAuditMode = true` and hiding `#prologue` immediately with `display:none`) so automated captures never pollute user `localStorage` and never show mid-fade prologue ghosts."
+  },
+  "anti_patterns": [
+    "Shipping CSS or Canvas edits without inspecting actual mobile landscape (844×390) and mobile portrait (390×844) renders.",
+    "Allowing even a single external CDN URL or SVG xmlns string to slip into offline-first HTML."
+  ],
+  "executable_prompt": "12-STATE QA AUDIT SPEC: Run an automated headless Chrome visual and runtime auditor capturing 12 deterministic states across 1280x800, 844x390, and 390x844 (Prologue, Room 4A, Mid-Stride Walk, Landing Phone, Vestibule Stealth, Snowbound Curb, Desktop & Mobile Dialogues, Tactile Modal, Confirmed Ledger, Portrait UX), verifying JS syntax, zero missing assets, zero external URLs, zero banned clichés, and human visual inspection before every deploy."
+}

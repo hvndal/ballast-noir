@@ -1,0 +1,50 @@
+{
+  "page_number": 47,
+  "part_number": 8,
+  "part_roman": "VIII",
+  "part_title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+  "title": "60fps Mobile Frame-Budget & Layered Micro-Motion Allocation",
+  "diagram": null,
+  "kicker": "PART VIII · 60FPS MOBILE FRAME-BUDGET ALLOCATION",
+  "core_directive": "Visual poetry dies immediately if an iPhone drops to 24fps or heats up in two minutes. Partition every 16.6ms frame into a strict, measurable GPU/CPU rendering budget so Level 1 glides at locked 60fps even on older mobile hardware.",
+  "design_principles": [
+    {
+      "heading": "Hard 8.5ms Render Ceiling (50% Thermal Headroom)",
+      "detail": "Budget every 60fps frame tightly: Base stage blit (`0.9ms`) + Hybrid CLUT atmospheric palette cycle (`0.4ms`) + Practical lamps & directional shadow blit (`1.1ms`) + Herman sprite & particles (`0.8ms`) + Parallax snow & sound rings (`0.9ms`) + Screen-space tonal multiply, vignette & cached 22fps grain (`1.4ms`) = `~5.5ms` typical, leaving massive thermal headroom on iOS."
+    },
+    {
+      "heading": "Zero Per-Frame Allocations & Pre-Baked Offscreen Caches",
+      "detail": "Pre-allocate snow arrays, grain buffers, shadow masks, and stealth masks once at boot. Never call `document.createElement('canvas')`, `new Image()`, or heavy `ctx.shadowBlur` inside `requestAnimationFrame`."
+    },
+    {
+      "heading": "Smart Off-Screen Culling",
+      "detail": "Skip drawing Room 4A window snow & radiator steam whenever `cameraX >= WALL_1_X`; skip hallway draft frost outside Zone 2; skip foreground curb snow whenever `cameraX + VW < STREET_X - 40`."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Target Frame Time",
+        "value": "<= 8.5 ms JS+Canvas (60 fps locked on iPhone 12+ Safari)"
+      },
+      {
+        "key": "Max Active Particles",
+        "value": "125 mid snow + 34 fg snow + 28 win snow + 28 draft + <= 40 puffs"
+      },
+      {
+        "key": "Grain Buffer Refresh",
+        "value": "Throttled strictly to 45 ms intervals (~22 fps)"
+      },
+      {
+        "key": "Delta-Time Safety Clamp",
+        "value": "dt = Math.min(0.05, (ts - lastTs) / 1000) (tab-switch safe)"
+      }
+    ],
+    "implementation_notes": "Pause audio scheduling and save state cleanly on `visibilitychange === 'hidden'` and `pagehide` so backgrounded Safari tabs consume zero CPU."
+  },
+  "anti_patterns": [
+    "Applying live CSS `backdrop-filter: blur(20px)` across fullscreen overlays over an active 60fps canvas on mobile Safari.",
+    "Drawing all 3 zones' particles even when off-screen."
+  ],
+  "executable_prompt": "60FPS FRAME BUDGET SPEC: Maintain <= 8.5ms frame time on mobile Safari via boot-cached offscreen shadow/stealth/grain buffers, 22fps throttled grain updates, strict viewport frustum culling per zone, zero per-frame DOM/canvas allocations, and dt <= 0.05s clamping."
+}

@@ -1,0 +1,401 @@
+{
+  "project": "BALLAST",
+  "scope": "Level 1 — Chapter 01: The Room & The Stairs (Visual Direction & Art-Engine Bible)",
+  "total_parts": 10,
+  "total_pages": 60,
+  "banned_cliches": [
+    "neon-drenched",
+    "concrete jungle",
+    "demons of his past",
+    "the city never sleeps",
+    "a web of lies",
+    "little did he know",
+    "shadows danced",
+    "cold steel",
+    "symphony of violence",
+    "deafening silence",
+    "cyberpunk neon"
+  ],
+  "parts": [
+    {
+      "part": 1,
+      "roman": "I",
+      "title": "True Noir vs. Grayscale Filter — Silver-Halide Chiaroscuro Manifesto",
+      "focus": "Why authentic noir is architectural shadow & light geometry rather than a B&W tint, establishing the 40% obsidian black budget, silver-halide split-toning, ink weight hierarchy, and the single physical Oxblood Red pigment rule.",
+      "pages": [
+        {
+          "page_number": 1,
+          "title": "Apple Design Award Benchmark & Visual North Star",
+          "diagram": "diagram_north_star"
+        },
+        {
+          "page_number": 2,
+          "title": "Why 'Colored Noir on Top' Fails — The 40% Pure-Black Ink Law",
+          "diagram": "diagram_value_histogram"
+        },
+        {
+          "page_number": 3,
+          "title": "Silver-Halide Film Emulsion & Split-Tone Chemistry (Tungsten vs. Moonlight)",
+          "diagram": "diagram_split_tone"
+        },
+        {
+          "page_number": 4,
+          "title": "The Single Physical Pigment Law — Oxblood #8A2222 Material Budget",
+          "diagram": null
+        },
+        {
+          "page_number": 5,
+          "title": "Ink Weight Hierarchy, Drybrush Falloff & Negative-Space Composition",
+          "diagram": null
+        },
+        {
+          "page_number": 6,
+          "title": "Master Art-Direction System Prompt (Production Lock)",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "roman": "II",
+      "title": "The Genius Retro Engine — 8-Bit CLUT Color Cycling & Token-Saving Illusions",
+      "focus": "Adapting Mark Ferrari's legendary 1990s indexed palette cycling to monochrome 35mm noir so rain, radiator steam, bulb flicker, red exit surges, and wet puddle reflections animate at 60fps from ONE static image with zero extra sprite frames or API tokens.",
+      "pages": [
+        {
+          "page_number": 7,
+          "title": "8-Bit Indexed Palette Cycling (CLUT Rotation) Reborn for Noir",
+          "diagram": null
+        },
+        {
+          "page_number": 8,
+          "title": "Level 1 Exact 256-Slot CLUT Palette Map & Cycle Frequencies",
+          "diagram": "diagram_clut_palette"
+        },
+        {
+          "page_number": 9,
+          "title": "Zero-Dependency Canvas 2D / WebGL CLUT Renderer (< 0.4ms/frame)",
+          "diagram": null
+        },
+        {
+          "page_number": 10,
+          "title": "2D Luminance & Normal-Map Dynamic Relighting on Static Ink Art",
+          "diagram": null
+        },
+        {
+          "page_number": 11,
+          "title": "Fake-3D Theater Flats, Billboards & 5-Plane Parallax Illusions",
+          "diagram": "diagram_parallax"
+        },
+        {
+          "page_number": 12,
+          "title": "Token & Asset Payload Budget (< 1.8 MB AAA Delivery Spec)",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "roman": "III",
+      "title": "Level 1 Spatial Architecture — Zone-by-Zone Visual & Lighting Blueprint",
+      "focus": "Complete architectural framing, light-cone geometry, practical lamp placement, surface textures, and horizon transitions across the 3,120px Level 1 journey.",
+      "pages": [
+        {
+          "page_number": 13,
+          "title": "3,120px Master Spatial Choreography & Zone Rhythm Map",
+          "diagram": "diagram_level1_map"
+        },
+        {
+          "page_number": 14,
+          "title": "Zone 1: Room 4A — Claustrophobic Tungsten & Frosted Mullion Geometry",
+          "diagram": null
+        },
+        {
+          "page_number": 15,
+          "title": "Zone 2: 4th-Floor Landing — Swinging Bulb Chiaroscuro & Peeling Plaster",
+          "diagram": null
+        },
+        {
+          "page_number": 16,
+          "title": "Transition Cut: The 4-Flight Concrete Stairwell (4F to G Montage)",
+          "diagram": null
+        },
+        {
+          "page_number": 17,
+          "title": "Zone 3A: Ground Vestibule — Red Exit Bulb Surge & Shadow Sanctuary",
+          "diagram": null
+        },
+        {
+          "page_number": 18,
+          "title": "Zone 3B: Snowbound Curb — Cold Moonlight, Puddle Specular & Berth 14 Horizon",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "roman": "IV",
+      "title": "Character Visual Design, Silhouette Psychology & Zero-Slide Locomotion",
+      "focus": "Making Herman feel like a weighted, grounded, playable film protagonist through silhouette economy, boot-locked stride math, secondary motion, and directional cast shadows.",
+      "pages": [
+        {
+          "page_number": 19,
+          "title": "Herman's Visual Archetype — Shadowed Restraint Over Sad-Face Acting",
+          "diagram": null
+        },
+        {
+          "page_number": 20,
+          "title": "12-Frame Packed Ink Sprite Atlas & Boot-Origin Registration Spec",
+          "diagram": null
+        },
+        {
+          "page_number": 21,
+          "title": "Foot-Locked Locomotion Physics, Acceleration Curves & Weight Dip",
+          "diagram": null
+        },
+        {
+          "page_number": 22,
+          "title": "Secondary Motion — Coat Hem, Dust/Snow Kicks, Bootprints & Cold Breath",
+          "diagram": null
+        },
+        {
+          "page_number": 23,
+          "title": "Real-Time Projected Cast Shadows & Binary Stealth Silhouette Rim",
+          "diagram": null
+        },
+        {
+          "page_number": 24,
+          "title": "Secondary Cast Visual Presence Without Sprite Bloat (Kowal, Nadia, Dog, Sedan)",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "roman": "V",
+      "title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+      "focus": "Replacing generic web buttons with archival paper, brass hairline rules, Dynamic Island safe-zone discipline, diegetic world callouts, and tactile close-up graphic-novel panels.",
+      "pages": [
+        {
+          "page_number": 25,
+          "title": "The Zero-Plastic UI Principle — Archival Ink & Brass Chrome Language",
+          "diagram": null
+        },
+        {
+          "page_number": 26,
+          "title": "iOS Safe-Zone, Dynamic Island & One-Thumb Reachability Blueprint",
+          "diagram": "diagram_ios_safezone"
+        },
+        {
+          "page_number": 27,
+          "title": "Top Cinema Strip, Timecode & Live Story Lead Indicator",
+          "diagram": null
+        },
+        {
+          "page_number": 28,
+          "title": "Diegetic World Affordances & Contextual Action Trigger Grammar",
+          "diagram": null
+        },
+        {
+          "page_number": 29,
+          "title": "Tactile Close-Up Modals as Full Graphic-Novel Panels (iPhone Landscape)",
+          "diagram": null
+        },
+        {
+          "page_number": 30,
+          "title": "Pocket Ledger & Story Log — Cotton-Rag Paper & Red-Ink Clue Linking",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "roman": "VI",
+      "title": "Typography, Editorial Hierarchy & Graphic-Novel Readability",
+      "focus": "Designing effortless, zero-strain reading across iPhone portrait, iPhone landscape, and desktop using a 3-voice native editorial type stack, generous spacing, and player-paced dialogue cadence.",
+      "pages": [
+        {
+          "page_number": 31,
+          "title": "Zero-CDN 3-Voice Editorial Font Pairing (Literary Serif, Archival Sans, Registry Mono)",
+          "diagram": null
+        },
+        {
+          "page_number": 32,
+          "title": "Responsive Type Scale, Optical Measure & WCAG AAA Contrast Spec",
+          "diagram": null
+        },
+        {
+          "page_number": 33,
+          "title": "Graphic-Novel Dialogue Stage & Monochrome Speaker Portrait Framing",
+          "diagram": null
+        },
+        {
+          "page_number": 34,
+          "title": "Typewriter Ink-Cadence Reveal & Zero-Rush Reading Ergonomics",
+          "diagram": null
+        },
+        {
+          "page_number": 35,
+          "title": "Silence as Visual & Typographic Grammar ([HOLD SILENCE] Choreography)",
+          "diagram": null
+        },
+        {
+          "page_number": 36,
+          "title": "Diegetic Onomatopoeia & Visual Sound-Ring Typography for Muted Play",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "roman": "VII",
+      "title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+      "focus": "Multi-modal controls, irreversible tactile commit moments, player interruption/interference mechanics, thematic 35mm failure recovery, CoreHaptics signatures, and universal user access.",
+      "pages": [
+        {
+          "page_number": 37,
+          "title": "Multi-Modal Control Unity — Hold Pads, Direct Floor Tether & Keyboard",
+          "diagram": null
+        },
+        {
+          "page_number": 38,
+          "title": "One-Way Clicks, Irreversible Thresholds & Tactile Story Gravity",
+          "diagram": null
+        },
+        {
+          "page_number": 39,
+          "title": "User Interference Mechanics — Interrupting, Wiping, Lifting, Tearing & Spinning",
+          "diagram": null
+        },
+        {
+          "page_number": 40,
+          "title": "Zero-Friction Failure — The 0.88s 35mm Celluloid Film-Splice Rewind",
+          "diagram": null
+        },
+        {
+          "page_number": 41,
+          "title": "iOS Haptic Choreography Matrix (CoreHaptics & Web Vibration Fallback)",
+          "diagram": null
+        },
+        {
+          "page_number": 42,
+          "title": "Universal User Access — Portrait Grace, Reduced Motion & 44pt Touch Targets",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 8,
+      "roman": "VIII",
+      "title": "Camera Choreography, Graphics Motion & 35mm Cinematography",
+      "focus": "Treating the 2D viewport as an authentic 35mm Janus Films prime lens with spring-damped look-ahead, restrained focal push-ins, disciplined easing curves, and strict 60fps budgets.",
+      "pages": [
+        {
+          "page_number": 43,
+          "title": "The 35mm Prime Lens Grammar — Horizon Lock & Architectural Framing",
+          "diagram": null
+        },
+        {
+          "page_number": 44,
+          "title": "Spring-Damped Look-Ahead Camera, Deadzones & Zone Partition Clamps",
+          "diagram": null
+        },
+        {
+          "page_number": 45,
+          "title": "Restrained Focal Push-In (1.0x to 1.055x) & Soft Matte Letterbox Bars",
+          "diagram": null
+        },
+        {
+          "page_number": 46,
+          "title": "Motion Curve & Timing Bible (Cubic-Bezier & Exponential Decay Reference)",
+          "diagram": "diagram_motion_curves"
+        },
+        {
+          "page_number": 47,
+          "title": "60fps Mobile Frame-Budget & Layered Micro-Motion Allocation",
+          "diagram": null
+        },
+        {
+          "page_number": 48,
+          "title": "Cold-Open Ken Burns Prologue & Berth 14 Exit-Walk Cinema Pacing",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 9,
+      "roman": "IX",
+      "title": "Visual Storytelling Architecture & Environmental Narrative",
+      "focus": "Letting objects, lighting shifts, recurring visual rhymes, and sound-visual choreography carry emotional weight without over-explaining.",
+      "pages": [
+        {
+          "page_number": 49,
+          "title": "Environmental Storytelling — Every Room 4A Prop as Silent Biography",
+          "diagram": null
+        },
+        {
+          "page_number": 50,
+          "title": "Visual Motif Continuity & Déjà Vu Rhymes (Wax |||, Two Rings, Red LED)",
+          "diagram": null
+        },
+        {
+          "page_number": 51,
+          "title": "Visual Tension Curve Across Level 1's 10-Minute Arc",
+          "diagram": null
+        },
+        {
+          "page_number": 52,
+          "title": "Visual Payoffs for Player Deduction (Red-Ink Confirmation & Berth 14 Shift)",
+          "diagram": null
+        },
+        {
+          "page_number": 53,
+          "title": "Audio-Visual Synchronization Map (Cello, Felt Piano, Foghorn & Silence)",
+          "diagram": null
+        },
+        {
+          "page_number": 54,
+          "title": "Anti-Cliché Visual & Prose Guardrails (Forbidden Tropes Checklist)",
+          "diagram": null
+        }
+      ]
+    },
+    {
+      "part": 10,
+      "roman": "X",
+      "title": "Production Implementation Prompts, QA Rubric & Level 1 Rebuild Roadmap",
+      "focus": "Ready-to-execute prompt specifications for asset generation, CLUT palette quantization, renderer architecture, UI implementation, and a 12-state automated visual QA gate.",
+      "pages": [
+        {
+          "page_number": 55,
+          "title": "Executable Prompt #1 — Generating & CLUT-Indexing Level 1 Ink Stages",
+          "diagram": null
+        },
+        {
+          "page_number": 56,
+          "title": "Executable Prompt #2 — Generating & Packing Herman's 12-Frame Ink Atlas",
+          "diagram": null
+        },
+        {
+          "page_number": 57,
+          "title": "Executable Prompt #3 — Zero-Dependency CLUT + Normal-Map 60fps Renderer",
+          "diagram": null
+        },
+        {
+          "page_number": 58,
+          "title": "Executable Prompt #4 — AAA iOS HUD, Dialogue Stage & Haptic/Audio Engine",
+          "diagram": null
+        },
+        {
+          "page_number": 59,
+          "title": "12-State Automated Visual Self-Audit & Apple Design Award QA Rubric",
+          "diagram": null
+        },
+        {
+          "page_number": 60,
+          "title": "Level 1 Full Rebuild Execution Blueprint & Creative Sign-Off Gate",
+          "diagram": null
+        }
+      ]
+    }
+  ]
+}

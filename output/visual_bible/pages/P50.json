@@ -1,0 +1,50 @@
+{
+  "page_number": 50,
+  "part_number": 9,
+  "part_roman": "IX",
+  "part_title": "Visual Storytelling Architecture & Environmental Narrative",
+  "title": "Visual Motif Continuity & Déjà Vu Rhymes (Wax |||, Two Rings, Red LED)",
+  "diagram": null,
+  "kicker": "PART IX · VISUAL MOTIF CONTINUITY & DÉJÀ VU RHYMES",
+  "core_directive": "Build an uncanny, hypnotic sense that this winter night has already swelled once before by threading subtle geometric and chromatic rhymes across all four zones of Level 1.",
+  "design_principles": [
+    {
+      "heading": "The Four Recurring Level 1 Visual Rhymes",
+      "detail": "(1) The Red Point of Tension: Belt Pager LED in Mirror -> Oxblood Wax Tally Marks `|||` behind Wall Phone -> Oxblood Wax Seal on Box 4A -> Surging Red Exit Bulb over Street Door -> Oxblood CH.6 Radio LED. (2) The Number Two / Three Cadence: Two clean phone rings before dead air; two empty chambers in the `.38`; three wax marks for three winters; three frozen men aboard *MV Orla*. (3) The Frozen Threshold: Frosted Room 4A window -> Draft frost in Landing -> Brick propping open the winter door -> Slush curb beneath Berth 14 cranes. (4) The Coughing Stray Dog: Same thin black silhouette and dry cough from three winters ago."
+    },
+    {
+      "heading": "Subtlety Over Heavy-Handed Symbolism",
+      "detail": "Never underline these motifs with glowing arrows or narrator explanations ('Just like my fractured psyche...'). Let the player's own eye feel the echo as the red exit bulb mirrors the belt pager."
+    },
+    {
+      "heading": "Visual Continuity Across Media",
+      "detail": "Ensure the `|||` tally marks, cracked watch crystal, and red wax seal match visually across world art, close-up canvases, and dialogue portrait plates."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Chromatic Motif Thread",
+        "value": "5 sequential oxblood focal anchors from Room 4A to Curb"
+      },
+      {
+        "key": "Temporal Motif",
+        "value": "10:45 cracked watch · 22:10 forged logs · 3 winters (|||)"
+      },
+      {
+        "key": "Spatial Rhyme",
+        "value": "Window glass -> Peephole -> Street door glass -> Crane horizon"
+      },
+      {
+        "key": "Dialogue Portrait Sync",
+        "value": "Phone portrait echoes exact ||| oxblood tally geometry"
+      }
+    ],
+    "implementation_notes": "Reference the exact same `#8A2222 / #D44A4A` pigment values across every recurring motif so subconscious visual cohesion holds across all 4 zones."
+  },
+  "anti_patterns": [
+    "Over-explaining visual metaphors inside narration boxes.",
+    "Changing prop details between world stage art and close-up modal renders."
+  ],
+  "executable_prompt": "VISUAL MOTIF CONTINUITY SPEC: Thread five subtle oxblood visual rhymes across Level 1 (belt pager LED -> wall-phone wax marks ||| -> Box 4A wax seal -> surging red exit bulb -> Nadia's CH.6 radio LED) alongside recurring glass thresholds and the 10:45 / 22:10 time motif, never over-explained in prose."
+}

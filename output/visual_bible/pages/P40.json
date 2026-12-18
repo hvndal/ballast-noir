@@ -1,0 +1,50 @@
+{
+  "page_number": 40,
+  "part_number": 7,
+  "part_roman": "VII",
+  "part_title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+  "title": "Zero-Friction Failure — The 0.88s 35mm Celluloid Film-Splice Rewind",
+  "diagram": null,
+  "kicker": "PART VII · ZERO-FRICTION 35MM FILM-SPLICE REWIND",
+  "core_directive": "Getting caught in the unmarked sedan's headlights must NEVER dump the player onto an immersion-breaking 'YOU DIED / GAME OVER' menu. Instead, splice the 35mm celluloid strip backward in 0.88 seconds — turning failure itself into a haunting Katana-ZERO-style déjà vu motif.",
+  "design_principles": [
+    {
+      "heading": "Authentic 35mm Archival Celluloid VFX (Zero Neon Glitch)",
+      "detail": "Reject clichés like RGB chromatic-aberration VHS static. For 0.88 seconds, render black cinema film-gate borders with rapidly scrolling white sprocket perforations (56px wide left/right), a 2-frame overexposed negative emulsion flash (`0.52s–0.72s`), 6 jittering vertical cellulose emulsion scratches, a crisp centered oxblood stamp (`◀◀ 35MM SPLICE — REWINDING`), and a mechanical projector shutter snap."
+    },
+    {
+      "heading": "Instant Spatial Reset (Zero Tedious Backtracking)",
+      "detail": "At the 420ms midpoint flash, quietly reset Herman 270px back to the safe vestibule threshold (`x = 1835`), re-arm `sedanPhase = 'warning'` (`timer = 0.2s`), and drop one dry inner-voice nudge: *'Not like that. Pull back into the stairwell shadow until the headlights clear the glass.'*"
+    },
+    {
+      "heading": "Thematic Reinforcement",
+      "detail": "Because Herman already feels this winter night has happened before, the 35mm film-splice rewind fuses game mechanics directly into psychological narrative."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Total Rewind Duration",
+        "value": "880 ms (420ms snap-back midpoint · zero loading screen)"
+      },
+      {
+        "key": "Sprocket Perforation Spec",
+        "value": "56px matte black rails · 26×18px ivory holes scrolling 900px/s"
+      },
+      {
+        "key": "Negative Emulsion Flash",
+        "value": "rgba(240, 238, 232, 0.38) window 0.52s–0.72s"
+      },
+      {
+        "key": "Haptic + Audio Signature",
+        "value": "3.2px micro-recoil + 28ms vibrate + mechanical shutter splice sound"
+      }
+    ],
+    "implementation_notes": "Respect `@media (prefers-reduced-motion: reduce)` by skipping the bright negative flash and scrolling sprocket flicker while retaining a clean 500ms matte cross-fade back to x=1835."
+  },
+  "anti_patterns": [
+    "Using rainbow RGB VHS glitch shaders — visually clashes with 1930s–60s 35mm monochrome cinema.",
+    "Sending caught players all the way back to Room 4A or forcing a slow menu reload."
+  ],
+  "executable_prompt": "35MM SPLICE REWIND SPEC: When Herman is exposed in the vestibule headlight beam, execute a 0.88s 35mm celluloid rewind (scrolling ivory sprocket rails, brief negative emulsion flash, vertical emulsion scratches, projector click, 28ms haptic tap) that snaps Herman seamlessly back to x=1835 with zero Game Over menu."
+}

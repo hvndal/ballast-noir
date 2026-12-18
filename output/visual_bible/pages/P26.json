@@ -1,0 +1,50 @@
+{
+  "page_number": 26,
+  "part_number": 5,
+  "part_roman": "V",
+  "part_title": "AAA iOS UI Architecture, Chrome Economy & Diegetic HUD",
+  "title": "iOS Safe-Zone, Dynamic Island & One-Thumb Reachability Blueprint",
+  "diagram": "diagram_ios_safezone",
+  "kicker": "PART V · iOS SAFE-ZONE & ONE-THUMB REACHABILITY",
+  "core_directive": "Design Level 1 natively for an iPhone held horizontally in two thumbs (844×390 / 852×393) while remaining effortlessly playable vertically in one-handed portrait (390×844) and edge-to-edge on desktop monitors.",
+  "design_principles": [
+    {
+      "heading": "Dynamic Island & Home Indicator Immunity",
+      "detail": "Set `viewport-fit=cover` and pad the root shell using `max(8px, env(safe-area-inset-*))`. Never place buttons, leads, or dialogue close icons inside the left/right notch sweep or bottom home-bar swipe zone."
+    },
+    {
+      "heading": "Lower-Corner Thumb Arc Ergonomics",
+      "detail": "Place the tactile movement cluster (`‹`, `›`, `CREEP`) in the bottom-left thumb arc and the dynamic Context Action trigger (`EXAMINE · [OBJECT]`) in the bottom-right thumb arc — both hitting Apple HIG's ergonomic reach zone without blocking Herman's waist-to-head sightline."
+    },
+    {
+      "heading": "Side-by-Side Short-Viewport Modals",
+      "detail": "Whenever `max-height: 480px` (iPhone landscape), all close-up modals automatically pivot from vertical card layout to a horizontal 56%/44% split (`ink-art` left, `ink-side` text + close button right) with proportional `380×390` virtual-canvas scaling so touch gestures never clip or scroll off-screen."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Safe-Area Padding",
+        "value": "max(8px, env(safe-area-inset-top/right/bottom/left))"
+      },
+      {
+        "key": "iPhone Landscape Breakpoint",
+        "value": "@media (max-height: 480px) -> 56/44 side-by-side modal split"
+      },
+      {
+        "key": "iPhone Portrait Breakpoint",
+        "value": "@media (max-width: 520px) -> compact 26px rail + whisper bar"
+      },
+      {
+        "key": "Touch Action Lock",
+        "value": "touch-action: none on canvas & hold pads (blocks Safari scroll bounce)"
+      }
+    ],
+    "implementation_notes": "Ship a standalone landscape `manifest.webmanifest` + monochrome oxblood `180×180` Apple touch icon (`ballast_icon.png`) so adding BALLAST to the iOS Home Screen launches true full-screen without Safari URL chrome."
+  },
+  "anti_patterns": [
+    "Using fixed `100vh` instead of `100dvh` on iOS Safari — causes the bottom bar to vanish under Safari's collapsing toolbar.",
+    "Blocking portrait phones with an aggressive fullscreen 'ROTATE YOUR PHONE!' lock modal."
+  ],
+  "executable_prompt": "iOS SAFE-ZONE & ERGONOMICS SPEC: Use 100dvh + viewport-fit=cover + env(safe-area-inset-*) padding. Anchor Walk/Creep pads in the bottom-left thumb arc and dynamic Context Action in the bottom-right arc with touch-action: none. Automatically pivot modals to 56%/44% side-by-side layout under @media (max-height: 480px) with proportional 380x390 virtual canvas scaling."
+}

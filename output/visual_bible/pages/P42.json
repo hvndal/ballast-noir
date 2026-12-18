@@ -1,0 +1,50 @@
+{
+  "page_number": 42,
+  "part_number": 7,
+  "part_roman": "VII",
+  "part_title": "Interaction Design, One-Way Clicks, User Interference & Accessibility",
+  "title": "Universal User Access — Portrait Grace, Reduced Motion & 44pt Touch Targets",
+  "diagram": null,
+  "kicker": "PART VII · UNIVERSAL USER ACCESS & PORTRAIT GRACE",
+  "core_directive": "Top-charting Apple Design Award games never lock out players for holding their phone vertically, turning off sound, preferring reduced motion, or navigating by keyboard. Bake universal user access directly into Level 1's visual architecture.",
+  "design_principles": [
+    {
+      "heading": "WCAG 1.3.4 Portrait Grace (Zero Orientation Lock)",
+      "detail": "Never trap vertical phone users behind a blocking 'Turn Phone Sideways' wall. Render the full playable 16:9 game cleanly in portrait with single-row header buttons, compact 26px touch controls, and a sleek, non-blocking, dismissible monochrome whisper bar beneath the canvas (`↻ ROTATE FOR 35MM WIDESCREEN [×]`) that auto-hides in landscape and desktop."
+    },
+    {
+      "heading": "Full `prefers-reduced-motion` Compliance",
+      "detail": "Detect `window.matchMedia('(prefers-reduced-motion: reduce)')` in both CSS and JS: disable Prologue Ken Burns zoom, suppress camera micro-recoil & 35mm negative flashes, and slow erratic bulb flicker to calm steady illumination — preserving 100% of the noir mood with zero motion sickness."
+    },
+    {
+      "heading": "Complete Keyboard, Muted & High-Readability Parity",
+      "detail": "Every single feature (Prologue advance, walking, creeping, inspecting, dialogue typing skip, choices 1–4, Ledger toggle, modal close via `Esc`) works 100% via keyboard, touch, or mouse; every critical audio cue is mirrored via diegetic comic sound rings; and all prose exceeds WCAG AAA contrast."
+    }
+  ],
+  "technical_spec": {
+    "metrics": [
+      {
+        "key": "Orientation Policy",
+        "value": "WCAG 1.3.4 compliant — playable in portrait + landscape, dismissible hint"
+      },
+      {
+        "key": "Reduced Motion Gate",
+        "value": "@media (prefers-reduced-motion: reduce) + JS matchMedia guard"
+      },
+      {
+        "key": "Audio Independence",
+        "value": "100% of stealth & story sound cues mirrored via visual sound rings"
+      },
+      {
+        "key": "Touch Target Ergonomics",
+        "value": "Generous 44×38pt landscape controls + 62px forgiving world hit-circles"
+      }
+    ],
+    "implementation_notes": "Include proper `aria-label` attributes on icon-only controls (`‹`, `›`, `×`), `role='status' aria-live='polite'` on non-blocking notifications, and defensive `localStorage` autosave so users can pause/resume across short sessions."
+  },
+  "anti_patterns": [
+    "Blocking vertical mobile users with an undismissable rotate overlay.",
+    "Ignoring `prefers-reduced-motion` during rapid headlight flashes or film-splice rewinds."
+  ],
+  "executable_prompt": "ACCESSIBILITY & USER ACCESS SPEC: Guarantee WCAG 1.3.4 orientation freedom (playable portrait with dismissible monochrome rotate whisper bar, auto-hidden in landscape), full prefers-reduced-motion support across CSS & Canvas VFX, 100% muted-play parity via diegetic sound rings, WCAG AAA dialogue contrast, and full keyboard/touch/mouse control."
+}
