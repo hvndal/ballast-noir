@@ -1,0 +1,17 @@
+{
+  "page": 22,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "Steam Deck & 4K Legibility Laws (Zero Squinting Guarantee)",
+  "subtitle": "Enforcing Valve's Steam Deck Verified minimums, optimal 46-56 character reading measure, and contrast discipline.",
+  "feel_mandate": "Reading must feel effortless and cinematic — never fatiguing. A player curled up on a couch with a Steam Deck at midnight must absorb every line of noir prose in one fluid eye sweep without leaning closer to the screen.",
+  "research_anchor": "Valve Steamworks Compatibility Review rejects Verified status if ANY glyph drops below 9px at 1280x800 and recommends >= 12px. Editorial typography standards (Bringhurst) confirm 45-60 characters per line maximizes reading comprehension speed and reduces eye return-sweep fatigue.",
+  "specs": [
+    "Steam Deck 1280x800 Lock: HUD floor `13px`, Choice cards `17px`, Dialogue body `19px`, Chapter Title `34px`, Measure capped at `52 ch`.",
+    "Desktop 1080p / 4K Scaling: Fluid `clamp()` + viewport-height scaling (`24px` body at 1080p -> `48px` body at 4K) so text never shrinks into tiny ants on 4K monitors.",
+    "WCAG AAA Contrast Lock: Dialogue bone `#F1ECE0` sits over a `94%` opaque printer's black ink matte (`#070709`) yielding an `18.1:1` contrast ratio — completely immune to bright snow or headlight glare behind the box.",
+    "User Text-Size Slider: Instant live toggle (`Standard 100%` / `Large 115%` / `Cinema 130%`) stored in user preferences and immediately respected by Steam Deck Verified reviewers."
+  ],
+  "ai_master_prompt": "LEGIBILITY GUARDRAIL DIRECTIVE: Implement responsive root scaling and a `textScale` multiplier (`1.0`, `1.15`, `1.30`) across the Dialogue Stage, Pocket Ledger, and world interaction pills. Enforce `max-width: 54ch` on all narrative prose blocks and `>= 13px` computed font-size on every interactive label at 1280x800.",
+  "optimization_hack": "Scaling typography via CSS custom properties (`--type-scale`) and a single MSDF shader uniform requires 0 extra font files and 0 bitmap re-rasterization across all resolutions.",
+  "pass_fail_gate": "Automated Playwright/Chrome DOM audit at 1280x800 checks every visible text node: `0` elements under `12.5px` computed height and `0` horizontal text overflows at `130%` text scale."
+}

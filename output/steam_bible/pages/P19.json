@@ -1,0 +1,17 @@
+{
+  "page": 19,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "MSDF Font Atlas Engineering: Infinite Sharpness in 95 KB",
+  "subtitle": "Multi-Channel Signed Distance Field typography that stays razor-crisp from 12px Steam Deck to 4K title cards.",
+  "feel_mandate": "Every letter of Herman's inner monologue and every ledger clue must look letterpress-printed on cotton stock — knife-sharp serifs with zero blurry bitmap upscaling, zero fuzzy gray anti-aliasing halos, and zero font stutter when zooming into an evidence slip.",
+  "research_anchor": "Red Blob Games / Valve / Chlumsky MSDF research: storing signed outline distances across R, G, and B channels and sampling `median(r, g, b)` preserves razor-sharp mitered serif corners at any magnification inside a single tiny 512x512 RGB texture (~95-110 KB KTX2 UASTC).",
+  "specs": [
+    "3 Font Atlases Total (`320 KB` combined disk): (1) `serif_editorial_msdf.ktx2` (EB Garamond / Newsreader — literary dialogue & chapter titles); (2) `mono_dossier_msdf.ktx2` (IBM Plex Mono / JetBrains Mono — timestamps `22:10`, radio `CH. 6`, Steam HUD metadata); (3) `hand_margin_msdf.ktx2` (Caveat / Reenie Beanie Ink — Nadia's handwritten Crane 04 slip & Pocket Ledger margin scribbles).",
+    "Atlas Generation Spec: `msdf-atlas-gen -type msdf -size 42 -pxrange 4 -dimensions 512 512` covering Latin-1 + smart quotes + em-dash + tally symbols (`|`).",
+    "Diegetic World Text: Render 3D world labels (Room `4A` brass door plate, `EXIT` glass stencil, `BERTH 14` stencil, floating comic sound-rings `'knock'`, `'buzz'`, `'foghorn'`) directly in WebGL using the exact same MSDF shader!",
+    "Hybrid Crispness Rule: For HTML/DOM accessibility overlays (Settings, Steam Deck dialogue stage), load WOFF2 subsetted fonts (`unicode-range` Latin-1 only, ~22 KB per face) matching the exact MSDF family."
+  ],
+  "ai_master_prompt": "MSDF TYPOGRAPHY PIPELINE DIRECTIVE: Add a build script `build_msdf_fonts.py` that subsets the 3 open-source OFL font files (Newsreader, IBM Plex Mono, Reenie Beanie) to Latin-1 + typographic punctuation, generates 512x512 MSDF PNG/KTX2 atlases + JSON glyph metric tables, and outputs a matching `<65 KB` total WOFF2 subset bundle for crisp DOM dialogue rendering.",
+  "optimization_hack": "Subsetting fonts to Latin-1 + noir punctuation and packing into 3x 512px MSDF atlases cuts typography storage from 18.5 MB down to 0.32 MB (-98.3%) while looking sharper than 4K bitmaps.",
+  "pass_fail_gate": "Zoom any world stencil or chapter title to 400% scale: serif corners remain razor-sharp with zero rounding or pixelation; total font assets <= 350 KB."
+}

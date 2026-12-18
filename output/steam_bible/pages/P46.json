@@ -1,0 +1,17 @@
+{
+  "page": 46,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Zone 3B: Snowbound Street Curb & Cold Harbor Split-Toning",
+  "subtitle": "Y = -0.35m — Stepping outside into wind-driven 3D snow, wet slush CLUT shimmer, and distant low-brass foghorns.",
+  "feel_mandate": "Immediate visual and acoustic relief mixed with vast cold dread. Pushing open the vestibule door drops Herman down two icy granite steps onto the street curb. The warm indoor tungsten ink paper shifts into cold silver-halide harbor moonlight, 3D snow whips across depth layers, boots crunch in wet slush leaving fading prints, and a distant low-brass foghorn rolls off Berth 14.",
+  "research_anchor": "Color-temperature paper-base split-toning (The Lighthouse, Cold War) creates an immediate emotional horizon shift upon exiting indoors without violating strict monochrome noir discipline.",
+  "specs": [
+    "Outdoor Architectural Transition (`X: 29.5 -> 42.0m, Y: 0.0m -> -0.35m` down 2 real granite stoop steps!): Camera smoothly shifts paper-base split-tone uniform from warm interior `#EDE6D6` to cold harbor silver `#E2E7EC` over 900ms.",
+    "Living 3D Harbor Snow & Slush: 600 GPU-instanced 3D snow flakes blowing diagonally across foreground (`1.38x` depth), mid-curb, and far harbor planes; CLUT Band F shimmers subtly along wet black curb slush puddles; Herman leaves fading wet snow bootprints (`12`-print ring buffer) and visible cold winter breath wisps every 3.4s.",
+    "Streetlamp Chiaroscuro Anchor (`X=35.8m, Y=4.8m`): One tall wrought-iron curb streetlamp casts a crisp high-contrast circular silver pool onto the slush, leaving everything east toward Berth 14 swallowed by harbor fog except the towering crane truss silhouettes and their pulsing `#8A2222` aviation beacon.",
+    "Harbor Soundscape Mix: Procedurally synthesized detuned low-brass foghorn (`55Hz/55.45Hz` sawtooth + `82.41Hz` fifth through sweeping `140->260->115Hz` LPF) + cold anchor-chain creak every 18-26s paired with a faint horizon `'foghorn'` ink sound ring."
+  ],
+  "ai_master_prompt": "SNOWBOUND CURB SCENE DIRECTIVE: Construct Zone 3B (`X 29.5..42.0m, Y -0.35m`) with 2 climbable granite stoop steps from the vestibule door, real curb streetlamp spotlight at `(35.8, 4.8, -0.4)`, CLUT Band F wet-slush puddle shimmer, 600 GPU-instanced 3D wind-blown snow flakes, fading snow bootprint decals, winter breath wisps, and far Berth 14 gantry cranes with pulsing `#8A2222` aviation beacon.",
+  "optimization_hack": "Snow bootprints use a single 12-slot instanced decal ring buffer (1 draw call) that recycles oldest prints smoothly — zero array growth and zero GC.",
+  "pass_fail_gate": "Step outside Vestibule door: paper tone cools cleanly to silver-halide, footsteps switch immediately to wet slush crunch, bootprints appear behind heels, and distant foghorn rings visibly off Berth 14."
+}

@@ -1,0 +1,17 @@
+{
+  "page": 44,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Interaction 3.3 — Stealth Retry & The Existential Déjà Vu Loop",
+  "subtitle": "Turning stealth failure into narrative reinforcement — Herman feels this exact winter night has ballooned before.",
+  "feel_mandate": "Instead of breaking immersion with failure shame, getting caught deepens the mystery. Each 0.88-second celluloid splice feels like a tiny tear in Herman's memory — a physical jolt that makes you wonder how many times he has stood at the foot of these exact concrete stairs.",
+  "research_anchor": "Narrative-mechanics alignment (Inscryption, Return of the Obra Dinn, Katana ZERO): when the retry mechanic directly serves the protagonist's psychological obsession, players actively remember and talk about it in Steam reviews.",
+  "specs": [
+    "Splice #1 Whisper: After the first rewind locks back into the stairwell foot, a quiet italic top-whisper fades in for 3.2s: `'The same tires on wet salt. I already stood on this step.'`",
+    "Splice #2+ Restraint: Subsequent rewinds stay stark and silent (just the projector clack and cold breath) so the mechanic never annoys a player practicing timing.",
+    "Zero Progress Loss: Any Mailbox 4A slip or Ledger deduction already completed stays permanently preserved across splices; the sedan cycle cleanly resets to 3.0s before the next warning so the player has immediate breathing room.",
+    "Steam Achievement / Dossier Hook: Completing Chapter 01 with `0` splices logs `'UNSEEN PASSAGE'` on the final Dossier; triggering `>= 1` splice logs `'CELLULOID RECURRENCE'` — both feel like authored noir outcomes."
+  ],
+  "ai_master_prompt": "DEJA VU SPLICE INTEGRATION DIRECTIVE: Wire `state.spliceCount` inside `triggerFilmSpliceRewind()` so splice #1 emits the single restrained whisper line, splice #2+ stay silent, sedan patrol resets cleanly to a safe 3.0s grace offset, and the Chapter 01 Dossier adapts its archival stamp based on `spliceCount`.",
+  "optimization_hack": "Zero level reload or scene teardown on retry — instant in-place position + timer reset keeps memory flat and retry latency strictly at 880ms.",
+  "pass_fail_gate": "Trigger 2 consecutive splices while holding Nadia's Crane 04 slip: slip remains in Pocket Ledger, whisper plays only once, and zero memory/listener leaks occur."
+}

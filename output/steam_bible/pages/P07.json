@@ -1,0 +1,17 @@
+{
+  "page": 7,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Visual-Novel Prestige Without the 1,000-Scene Trap",
+  "subtitle": "How the 44-Asset Modular Economy delivers 5 full noir chapters with zero filler backgrounds.",
+  "feel_mandate": "Every room must feel handcrafted and rich with narrative clues, yet the player must never feel stuck clicking through static slideshows. Because the 3D cutaway diorama IS a live 35mm film set, simply moving the camera and shifting the light turns one modeled hallway into six distinct dramatic story compositions.",
+  "research_anchor": "Pure VNs require 180-350+ unique painted backgrounds to sustain a 5-chapter mystery. By contrast, Signalis (2 devs) and Inscryption (1 dev) proved modular 3D sets paired with ~15-20 bespoke 2D close-up illustrations deliver higher emotional density at 1/8th the art production cost.",
+  "specs": [
+    "Tier 1 — Modular 3D Ink-Kit (18 total meshes for entire 5-chapter game): Stair flight, iron banister, plaster wall, doorway arch, 6-pane frosted window, radiator, bare ceiling bulb, wall pipe, pillar, snow curb, streetlamp, harbor crane, sedan body, pier bollard, corrugated bulkhead, ambulance shell, metal catwalk, desk/table block.",
+    "Tier 2 — Flat 2D Hand-Inked Cutout Sheets (10 sheets): Herman (8-pose), Mr. Kowal, Nadia, 3 syndicate lieutenants, main antagonist, stray black dog, interior clutter props, dock props.",
+    "Tier 3 — Bespoke Graphic-Novel Close-Ups & Script Scribbles (16 high-craft panels): Reserved strictly for emotional peaks, tactile evidence inspection, and Pocket Ledger deduction sketches.",
+    "Camera Multiplication Factor: Each modular room yields 4-6 distinct cinematic angles (Wide Cutaway, Over-Shoulder Doorway, Low-Angle Stairwell, Tight Evidence Push-In) at 0 KB extra asset cost."
+  ],
+  "ai_master_prompt": "ASSET REUSE ARCHITECTURE DIRECTIVE: Author all Level 1 3D geometry strictly as modular, snapping prefabs aligned to a `0.5m` architectural grid (`wall_2m`, `stair_flight_13step`, `banister_2m`, `door_frame`, `window_6pane`, `pillar_square`, `lamp_pendant`). Build Chapter 01 by assembling instances from a JSON level manifest (`level1_layout.json`) so Chapters 02-05 (Berth 14, Cold Locker, Ferry Terminal, Lighthouse) reuse >70% of the exact same shader and modular kit.",
+  "optimization_hack": "JSON-driven instanced level manifests take <12 KB per chapter; an entire 5-chapter city layout fits in under 60 KB of text while loading instantaneously.",
+  "pass_fail_gate": "Verify Chapter 01 uses <= 18 unique mesh primitives and 0 baked room wallpapers, yet displays >= 5 distinct cinematic framings across its 20-minute runtime."
+}

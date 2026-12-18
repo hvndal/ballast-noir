@@ -1,0 +1,17 @@
+{
+  "page": 5,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Architectural Cutaway Grammar (22° Tilted Diorama Math)",
+  "subtitle": "Fusing Don't Starve's half-billboard paper cutouts with Kentucky Route Zero's multi-story theatrical cross-sections.",
+  "feel_mandate": "The tenement must feel like an intimate wooden architectural scale model carved by a film noir set designer: close enough to feel the damp wool on Herman's shoulders, yet angled just high enough that you see the depth of the floorboards, the drop of the stairwell below, and the street curb waiting outside.",
+  "research_anchor": "Klei's Don't Starve engineering postmortem documents that 2.5D upright sprites break if camera pitch is too steep (sprites foreshorten/lie flat) or too low (you cannot see behind objects or south of the character). The sweet spot for architectural interiors with climbable stairs is 20–24 deg downward pitch with 34 deg FOV.",
+  "specs": [
+    "Camera Projection: Perspective camera at 34 deg vertical FOV (35mm cinema telephoto compression, avoiding wide-angle fish-eye distortion), pitched -22 deg on X axis, tracking smoothly on a damped spring rig.",
+    "Half-Billboard Orientation: Upright 2D ink cutouts (Herman, furniture, phone, dog) tilt backward by 11 deg (half the camera pitch) rather than full 22 deg billboarding so boots stay planted squarely on stair treads without floating.",
+    "Architectural Cutaway Shell: Front (+Z) exterior wall of the tenement is cleanly sliced away with a thick pure-black cross-section ink border (2.5px screen-space cap), revealing interior plaster, stair stringers, and recessed alcoves.",
+    "Real Z-Occlusion: Stairwell railings, doorway jambs, vestibule concrete pillars, and Herman's desk sit at true Z coordinates (`Z = +0.4m` to `+1.8m`) so Herman naturally walks BEHIND handrails and hides BEHIND pillars."
+  ],
+  "ai_master_prompt": "CAMERA & BILLBOARD MATH DIRECTIVE: Implement a Three.js PerspectiveCamera(34, aspect, 0.5, 140) positioned at `(camX, camY + 4.8, 12.2)` looking at `(camX, camY + 1.1, 0.0)` yielding an exact ~22 deg downward tilt. For every 2D cutout sprite quad, anchor pivot strictly at bottom-center `(0.5, 0.0)` (boot soles), set `rotation.x = -0.19` rad (half-pitch compensation), enable `alphaTest: 0.45`, and enable `castShadow = true` with a custom depthMaterial so Herman casts crisp silhouette shadows onto 3D floors and angled stair risers.",
+  "optimization_hack": "Reuse one shared plane geometry (`1x1` quad) scaled per sprite instance with UV sub-rect uniforms from a single sprite atlas — zero per-sprite geometry buffers.",
+  "pass_fail_gate": "Walk Herman past the 4th-floor iron banister and behind the vestibule pillar: boots touch every stair riser with zero clipping, and railings cleanly occlude his coat in real 3D Z-order."
+}

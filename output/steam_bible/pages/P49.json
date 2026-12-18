@@ -1,0 +1,17 @@
+{
+  "page": 49,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Beat 10 — The Berth 14 Walk-Off & Chapter 01 Case Dossier",
+  "subtitle": "Slow 35mm crane-horizon pull-back, reactive closing prose, archival stats, and a zero-cheese Steam Wishlist CTA.",
+  "feel_mandate": "Like the unforgettable final tracking shot of a classic French/Japanese noir. Herman turns his collar into the blowing sleet and walks east past the coughing stray dog as the camera slowly pulls back, dwarfing him beneath the towering white-ink gantry cranes of Berth 14 — then hard-cuts to an archival paper Case Dossier summarizing the night's choices and inviting the player to Wishlist the full 5-chapter case on Steam.",
+  "research_anchor": "Steam Next Fest conversion benchmarks confirm an authored, emotionally resonant end-of-demo screen with a direct in-game Wishlist CTA lifts demo-to-wishlist conversion by +4% to +8% over an abrupt fade to menu.",
+  "specs": [
+    "Playable Exit Walk (`X: 37.5 -> 41.5m`): Player still holds control as Herman walks into the freezing sleet; cinema letterbox bars glide gently to 24px; camera slowly dollies backward (`FOV 34 -> 40`, `Z 12.2 -> 16.5m`) revealing the scale of the harbor cranes and pulsing `#8A2222` aviation beacon; solo bowed cello swells once then holds a single unresolved fifth.",
+    "Reactive Closing Line: Standard route: `'Collar turned into harbor sleet. The cranes of Berth 14 rise ahead in white ink.'` Deduction route: `'Past the coughing dog toward the dark coal steps behind Crane 04. This time, Herman reaches the cold locker first.'`",
+    "Chapter 01 Case Dossier Card: Archival bone-on-black dossier stamped `CHAPTER 01 COMPLETE — THE ROOM & THE STAIRS` showing: (1) Kowal Stance (`Pressed / Lied / Held Silence`), (2) Clues Logged (`X / 5`), (3) `22:10` Forgery Status (`CONFIRMED` red stamp or `UNLINKED`), (4) `35mm Splices`, and (5) Berth 14 Entry (`Coal Steps` vs `Lighted Quay`).",
+    "Diegetic Steam Wishlist CTA: Crisp oxblood-bordered `[WISHLIST BALLAST ON STEAM]` button (opens Steam Overlay `ActivateGameOverlayToStore` in Steam builds / store URL in web preview) + `[REPLAY CHAPTER 01]`."
+  ],
+  "ai_master_prompt": "CHAPTER 01 FINALE & DOSSIER DIRECTIVE: Implement the playable Berth 14 exit-walk camera pull-back from `X=37.5m -> 41.5m`, dynamically selecting closing prose from `state.berth14Route`, transitioning cleanly into the archival Chapter 01 Dossier overlay with live player statistics, Steam Overlay Wishlist hook, and full gamepad/KBM/touch navigation.",
+  "optimization_hack": "The final Dossier reuses the exact Pocket Ledger paper-grain CSS & MSDF serif typography — 0 KB new art.",
+  "pass_fail_gate": "Complete full run from Prologue to Dossier: closing camera pull-back holds 60fps, all 5 Dossier metrics accurately reflect player choices, and Replay cleanly resets `localStorage` / Steam save state."
+}

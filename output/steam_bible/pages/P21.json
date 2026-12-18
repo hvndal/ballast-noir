@@ -1,0 +1,17 @@
+{
+  "page": 21,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "Editorial Font Architecture: How Every Typeface Should Feel",
+  "subtitle": "Open-source Steam-safe font pairing that evokes Criterion subtitles, police ledgers, and wet fountain-pen notes.",
+  "feel_mandate": "Typography in BALLAST is never generic 'game UI.' Dialogue must read like a cold European paperback printed in 1962; timestamps and radio frequencies must feel like mechanical harbor teletype; handwritten clues must feel scribbled in a freezing stairwell with cold fingers.",
+  "research_anchor": "Pentiment and Disco Elysium proved typography itself carries half the emotional atmosphere of narrative games. Using SIL Open Font License (OFL) typefaces eliminates commercial Steam licensing fees ($0) while enabling legal MSDF baking and Latin-1 WOFF2 subsetting.",
+  "specs": [
+    "Voice 1 — Literary Narrative & Dialogue (`Newsreader` / `EB Garamond`, OFL): High-contrast old-style editorial serif with crisp italic emphasis for Herman's unspoken internal thoughts. Tracking `+0.01em`, leading `1.48`.",
+    "Voice 2 — Police Dossier, Radio & HUD Telemetry (`IBM Plex Mono`, OFL): Architectural grotesque monospace for `22:10`, `CH. 6`, `4F LANDING`, `LEAD:`, and gamepad/key glyphs (`[E]`, `[A]`, `[LB]`). Uppercase tracked `+0.14em`.",
+    "Voice 3 — Evidence Marginalia & 'Script Scribbles' (`Reenie Beanie` / custom inked SVG glyphs, OFL): Tilted -4 deg, rendered in dried oxblood `#8A2222` or graphite `#3A3835` exclusively on physical paper clues (Nadia's Crane 04 slip, Herman's Pocket Ledger links).",
+    "Strict Font Restraint: Never exceed 3 typefaces anywhere in the engine; never apply rainbow gradients, outer drop glows, or bold comic-book bubble fonts."
+  ],
+  "ai_master_prompt": "TYPOGRAPHY SYSTEM DIRECTIVE: Configure CSS/MSDF design tokens `--font-serif` (Newsreader, Georgia fallback), `--font-mono` (IBM Plex Mono, monospace fallback), and `--font-hand` (Reenie Beanie / SVG ink strokes). Style internal monologue in italic serif `#CFC9BC`, spoken dialogue in regular bone `#F1ECE0` with smart typographic quotes, and mechanical dossier timestamps in tracked uppercase mono `#9E988C`.",
+  "optimization_hack": "Three OFL fonts subsetted to 110 glyphs each compress into 62 KB total WOFF2 + 320 KB MSDF atlases — zero external Google Fonts HTTP requests (strictly 100% offline Steam/iOS build).",
+  "pass_fail_gate": "Display a dialogue scene, a Ledger deduction, and a HUD prompt simultaneously: all 3 typographic voices are immediately distinguishable by role without any color-coding needed."
+}

@@ -1,0 +1,17 @@
+{
+  "page": 3,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Steam Capsule Art Direction (231x87px Readability Law)",
+  "subtitle": "Engineering the single highest-leverage click magnet on Steam so BALLAST pops at postage-stamp scale.",
+  "feel_mandate": "At 231x87 pixels surrounded by saturated rainbow fantasy and sci-fi capsules on Steam, BALLAST must hit like a vintage Criterion / Janus Films lithograph poster: stark black wool coat, diagonal snow slashes, one piercing oxblood light source, and razor-legible serif title lettering.",
+  "research_anchor": "Steam store conversion studies confirm Capsule Art is the #1 click-through lever. Over 65% of Steam discovery impressions happen at Small Capsule (231x87px) and Search List (184x69px) sizes where cluttered scenes collapse into muddy gray noise.",
+  "specs": [
+    "Required Valve Asset Matrix: Small Capsule (231x87), Header Capsule (460x215), Main Capsule (616x353), Vertical Library (600x900), Hero Banner (3840x1240).",
+    "Value Silhouette Rule: Split frame into 3 unmistakable mass shapes — pure black coat/stairwell mass (55%), paper-bone sleet/window void (40%), single oxblood red exit-bulb/wax accent (<=5%).",
+    "Title Placement: High-contrast uppercase tracked serif 'BALLAST' occupying 38-45% of horizontal width on Header/Small capsules, zero thin hairlines that break below 231px.",
+    "Squint Test: Blur capsule to 8px Gaussian — Herman's collared silhouette, the tilted stair geometry, and the crimson point light must remain immediately readable."
+  ],
+  "ai_master_prompt": "IMAGE GENERATION PROMPT — STEAM HEADER CAPSULE (460x215 & 616x353 MASTER AT 2464x1412): Stark high-contrast 35mm black-and-white hand-inked noir graphic-novel illustration in the discipline of Eduardo Risso, Frank Miller's Sin City, and vintage Janus Films woodcut posters. Right third: a 28-year-old man in a damp dark wool trenchcoat standing on a steep iron-railed tenement staircase looking down toward harbor snow, face half-submerged in hard ink shadow with quiet, restrained eyes (never melodramatic). Left two-thirds: dramatic diagonal stairwell shadow cut by one small muted oxblood-red (#8A2222) glowing vestibule bulb and sparse white sleet streaks, leaving clean dark-ink negative space on upper-left for crisp bone-white serif typography. Pure black ink (#070709), warm silver-gelatin paper (#E9E4D8), diagonal copperplate crosshatching, zero color other than the single muted oxblood bulb. --no neon, cyan, rain puddles rainbow, cyberpunk, photorealistic CGI, 3D plastic, text, watermark.",
+  "optimization_hack": "Author one master 3840x2160 layered ink composition (foreground Herman cutout, mid stairwell, background crane mist, vector title) and batch-crop all 5 Steam capsule aspect ratios automatically via a Python Pillow script.",
+  "pass_fail_gate": "Downscale capsule to 184x69px inside a mock Steam search grid of 12 colorful indie games; title and genre mood must read cleanly in under 0.5 seconds at arm's length."
+}

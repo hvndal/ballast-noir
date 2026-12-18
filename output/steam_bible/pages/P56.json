@@ -1,0 +1,17 @@
+{
+  "page": 56,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "AI Prompt Sheet #5 — Seamless Crosshatch & Architectural Ink Tiles",
+  "subtitle": "Generating the 512px tileable pen-hatching channels and plaster grain that power the entire 5-chapter shader.",
+  "feel_mandate": "Even the bare concrete walls and shadowed stair risers must carry genuine steel-nib tooth and darkroom paper warmth — never sterile procedural math lines that feel computer-generated.",
+  "research_anchor": "Replacing sterile sine-wave shader lines with real hand-inked tileable crosshatch strokes packed into RGB is the #1 visual differentiator between an amateur toon shader and a gallery-grade graphic novel.",
+  "specs": [
+    "Tile 1 (`hatch_45_light`, -> R channel): Seamless 512x512 square of even, hand-drawn 45 deg diagonal fine dip-pen parallel ink lines on `#FFFFFF` white (~25% black ink coverage, subtle organic nib pressure wobble).",
+    "Tile 2 (`hatch_neg45_med`, -> G channel): Seamless 512x512 square of slightly heavier -45 deg diagonal dip-pen ink strokes (~45% ink coverage) designed to cross Tile 1 into lush copperplate diamond crosshatching.",
+    "Tile 3 (`hatch_dense_stipple`, -> B channel): Seamless 512x512 square of dense woodcut vertical/horizontal shadow hatching and dry-brush ink tooth (~72% ink coverage) for deep shadow transitions.",
+    "Tile 4 (`plaster_paper_grain`, -> ORM/Paper): Seamless 512x512 archival cold-press cotton paper + subtle damp tenement plaster micro-tooth (high-pass normalized to 50% gray so it adds tactile print warmth without muddying blacks)."
+  ],
+  "ai_master_prompt": "READY-TO-PASTE IMAGE PROMPT (SEAMLESS 45-DEG DIP-PEN HATCH TILE): Seamless tileable 512x512 monochrome engraving texture, flat orthographic top-down scan of hand-drawn 45-degree parallel diagonal black India ink pen hatching lines on pure #FFFFFF white paper, uniform medium-light stroke spacing (~25% ink coverage), authentic subtle steel-nib organic wobble, zero vignette, zero gradient, zero border, perfectly seamless wrapping edges on all four sides. --no color, gray smudge, vignette, perspective, frame, shadows.",
+  "optimization_hack": "Pack Tiles 1+2+3 into R, G, B of ONE single `512x512` KTX2 UASTC file (`~190 KB`) that shades every building, staircase, dock, and warehouse across all 5 chapters!",
+  "pass_fail_gate": "Tile `noir_hatch_rgb.ktx2` 4x4 across a 1920x1080 gray ramp: transitions seamlessly from bone paper -> 45 deg pen hatch -> diamond crosshatch -> dense stipple -> pure black with zero visible seam grid."
+}

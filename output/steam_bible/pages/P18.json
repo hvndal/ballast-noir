@@ -1,0 +1,17 @@
+{
+  "page": 18,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "Audio Architecture: 64 kbps Opus Stems + 0 KB Procedural DSP",
+  "subtitle": "Delivering museum-grade bowed cello, stairwell concrete reverb, and tactile foley in 3.4 MB total.",
+  "feel_mandate": "Sound is half of noir. Every timber creak in Room 4A, every echoing concrete heel-strike descending the 4-flight stairwell, the dry tear of heavy paper around a wax seal, and the distant low-brass Berth 14 foghorn must sit in distinct acoustic space — sparse, lonely, never wallpaper music.",
+  "research_anchor": "2026 audio codec benchmarks confirm Opus at 64-96 kbps delivers near-transparent quality for solo acoustic instruments and filtered radio voice at ~12x smaller footprint than 48kHz/24-bit WAV, while Web Audio DSP synthesizes transient foley with 0 KB storage and infinite non-repeating pitch variation.",
+  "specs": [
+    "Opus Music & Ambience Stems (`3.40 MB` total for Chapter 01): (1) Bowed solo cello drone stem (`64 kbps` stereo, seamless loop); (2) Sparse felt-piano motif layers (`64 kbps`, triggered dynamically on clues/deductions); (3) Filtered harbor wind & distant dock rain (`48 kbps`).",
+    "0 KB Procedural Web Audio DSP Foley Bank: Footsteps dynamically synthesized per surface (`wood_creak` in Room 4A, `concrete_slapback` with 78ms & 155ms lowpass echo tails on the 4-flight stairs, `wet_slush_crunch` on Curb); radiator iron pipe knock; rotary phone dial-tone + mechanical cradle clack; touch-drag-synced paper-fiber rip (1850Hz HPF + sweeping 3.4-4.5kHz BPF); 120Hz exit-bulb filament buzz; 35mm projector shutter splice click; distant detuned 55Hz/82.4Hz low-brass harbor foghorn.",
+    "Spatial Acoustic Morphing: Continuously crossfade stairwell slapback wet-mix (`0.0 -> 0.55 -> 0.12`) directly from Herman's real 3D `Y` elevation and `X` zone coordinates.",
+    "Audio Comfort & Persistence: Persist Mute/Volume in `localStorage` (`BALLAST_AUDIO_PREF`) + Steam config JSON; apply soft -1.5 dB master brickwall limiter so foley spikes never clip on headphones."
+  ],
+  "ai_master_prompt": "AUDIO ENGINE DIRECTIVE: Implement a hybrid `NoirAudioEngine` combining Web Audio API `AudioBuffer` decoding for 3 seamless Opus ambient/cello stems with zero-disk procedural DSP synthesizers for all footsteps, stairwell slapback reverb (dual delay taps at 78ms/155ms routed through 1.4kHz LPF), paper-tear drag foley, rotary cradle clack, bulb buzz, and harbor foghorn. Tie reverb wet-level and outdoor harbor wind gain continuously to Herman's 3D `(X, Y)` coordinate.",
+  "optimization_hack": "Synthesizing all 18 tactile foley SFX procedurally in Web Audio eliminates 75+ MB of multi-variation WAV foley banks AND guarantees no two footsteps ever sound identically canned.",
+  "pass_fail_gate": "Total audio folder <= 3.6 MB, zero audible loop seams on cello/wind stems, and distinct floorboard vs. echoing stairwell concrete vs. curb slush footstep acoustics verified during live descent."
+}

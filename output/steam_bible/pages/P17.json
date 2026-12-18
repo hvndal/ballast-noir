@@ -1,0 +1,17 @@
+{
+  "page": 17,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "Mark Ferrari 8-Bit CLUT Color Cycling Inside WebGL2",
+  "subtitle": "Animating sleet streaks, radiator steam, bulb halation, and wet curb slush via a 1 KB rotating palette.",
+  "feel_mandate": "Even when Herman stands completely still reading a note, the winter room breathes: cold sleet glides down the six frosted panes, radiator steam curls lazily upward, the vestibule red exit bulb hums nervously, and wet curb slush glints in the dark — hypnotically alive without noisy modern particle bloat.",
+  "research_anchor": "Adapting Mark Ferrari's iconic 1990s 8-bit indexed palette rotation (Living Worlds / Loom) into a modern WebGL2 fragment pass: a single `256x1` RGBA palette texture rotated with fractional sub-step interpolation delivers zero-CPU-cost silky 60fps environmental animation.",
+  "specs": [
+    "6 Independent CLUT Bands Packed into Slots 160–255: Band A (160–175, 14Hz) Room 4A frosted-window sleet streaks; Band B (176–191, 6Hz) rising radiator steam plumes; Band C (192–207, 9Hz) feathered hallway bare-bulb halation; Band D (208–223, 11Hz) stairwell draft frost motes; Band E (224–239, 3Hz idle -> 22Hz Port Sedan alert surge) vestibule oxblood exit bulb aura; Band F (240–255, 8Hz) wet curb puddle specular shimmer.",
+    "Feathered Radial Falloff Rule: Circular bulb bands (C & E) MUST use deterministic spatial hash radial dither (`hash2(xy)` quadratic/cubic taper) so light halos dissolve organically into film grain with zero hard circular rings.",
+    "GPU Execution: Upload only the 1,024-byte `256x1` palette `DataTexture` once per frame (`gl.texSubImage2D` takes <0.01 ms) and look up static half-res `R8` index masks directly inside the WebGL2 composite shader.",
+    "Accessibility Guard: Under `prefers-reduced-motion`, throttle all 6 CLUT band speeds by 75% and clamp Band E surge frequency to <= 4Hz."
+  ],
+  "ai_master_prompt": "WEBGL2 CLUT PASS DIRECTIVE: Port BALLAST's 6-band Mark Ferrari CLUT color-cycling system into a WebGL2 shader uniform (`sampler2D uClutPalette` of size 256x1 RGBA8 + `sampler2D uClutIndexMap` of size R8). Advance each band's fractional phase on CPU, write blended RGBA entries into a pre-allocated 1024-byte `Uint8Array`, upload via `needsUpdate = true`, and composite over the ink scene using additive-screen clamped by ink-outline protection.",
+  "optimization_hack": "Replaces 95 MB of 24-frame PNG weather/steam flipbooks with a 140 KB R8 index map + 1 KB live palette texture — a 99.85% storage reduction.",
+  "pass_fail_gate": "Verify smooth sub-pixel cycling across all 6 bands at 60fps with zero visible circular ring seams around the hallway or vestibule bulbs in headless audit captures."
+}

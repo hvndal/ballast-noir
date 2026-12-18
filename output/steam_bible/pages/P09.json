@@ -1,0 +1,17 @@
+{
+  "page": 9,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Multi-Display Layout Matrix: Steam Deck, Desktop 4K & iOS",
+  "subtitle": "Engineering one responsive 35mm viewport that earns the green Steam Deck Verified badge on Day 1.",
+  "feel_mandate": "Whether played 12 inches from the face on a 7-inch Steam Deck OLED, across a 4K living-room monitor, or on an iPhone in landscape, the framing feels bespoke — never squished, never cropped, and never forcing the player to squint at microscopic detective notes.",
+  "research_anchor": "Official Valve Steamworks Steam Deck Verification rules require native 1280x800 (16:10) support, controller glyph auto-switching, and zero glyphs under 9px height at 1280x800 (Valve recommends >= 12px minimum plus user-configurable text scaling).",
+  "specs": [
+    "Aspect Ratio Framing: Native fluid camera FOV scaling supporting 16:9 (1920x1080 / 4K), 16:10 (Steam Deck 1280x800), 21:9 ultrawide (expanded harbor cutaway margins, zero stretching), and iOS landscape safe-area insets.",
+    "Steam Deck Text Floor: Smallest HUD label clamped to >= 13px at 1280x800 (beating Valve's 9px minimum by +44%); dialogue body sits at 19px serif with a +20% Large Text accessibility toggle.",
+    "Safe Margin Discipline: All HUD pips, Lead bar, and Dialogue stage sit inside a 4% inner title-safe frame on Desktop/Deck and `env(safe-area-inset-*)` on iOS.",
+    "Dynamic Resolution Scaler: Maintains locked 60.0fps on Steam Deck battery (7W TDP cap!) by keeping internal 3D render target at native 1280x800 while keeping MSDF text and ink UI razor-sharp at native screen resolution."
+  ],
+  "ai_master_prompt": "RESPONSIVE VIEWPORT & STEAM DECK DIRECTIVE: Implement a ViewportManager that detects aspect ratio, DPR (clamped to <= 2.0 on mobile/Deck for thermal efficiency), and active input device (Gamepad / KBM / Touch). Enforce minimum MSDF font scale `max(13px, viewportHeight * 0.0165)` for HUD metadata and `max(19px, viewportHeight * 0.024)` for dialogue prose. Expose a Settings toggle for Text Scale (`100% / 115% / 130%`).",
+  "optimization_hack": "Cap WebGL backing buffer DPR at 1.5x-2.0x while keeping crisp DOM/MSDF UI at full native DPR — cuts GPU fragment fill-rate by 44% on 4K/Retina screens with zero loss of ink sharpness.",
+  "pass_fail_gate": "Run automated viewport captures at 1280x800 (Steam Deck), 1920x1080, 2560x1080, and 844x390 (iPhone): zero clipped buttons, zero text below 12px, and >= 60fps across all four."
+}

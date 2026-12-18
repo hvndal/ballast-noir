@@ -1,0 +1,17 @@
+{
+  "page": 13,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "Channel Packing Mastery: 1-Texture Crosshatch & ORM Maps",
+  "subtitle": "Stuffing 3 independent ink hatching directions into RGB of a single 512px texture — zero wasted texture fetches.",
+  "feel_mandate": "Shadowed plaster walls, concrete stair risers, and damp brick should never look like flat digital gray polygons. As light falls off across a wall, delicate diagonal pen lines thicken naturally into crosshatching and finally merge into velvety solid India ink.",
+  "research_anchor": "Industry-proven Moebius/noir shader optimization (documented in Unity/Godot/WebGL graphics research): packing three monochrome hatching densities into the R, G, and B channels of one tileable texture reduces fragment texture lookups from 3 to 1 and VRAM by 67%.",
+  "specs": [
+    "Texture #1 — `noir_hatch_rgb.ktx2` (512x512 UASTC, ~190 KB): R channel = sparse 45 deg diagonal pen strokes (light midtones); G channel = denser -45 deg cross-strokes (deep midtones); B channel = heavy 0 deg / 90 deg woodcut stipple (near-black shadow fringe).",
+    "Texture #2 — `noir_orm_mask.ktx2` (512x512 UASTC, ~190 KB): R = baked architectural Ambient Occlusion (stair riser creases, ceiling corners); G = Surface Wetness / Specular Roughness (wet slush curb, polished brass phone, frosted glass); B = Oxblood Material Mask (1.0 only on red exit bulb / wax / beacon).",
+    "Screen-Space Stability Trick: Sample `noir_hatch_rgb` in view-aligned screen UV coordinates offset subtly by camera world XY so hatching feels printed onto the film frame without dizzying 3D 'shower-door' swimming.",
+    "Zero Diffuse Albedo Textures Needed: Base wall/floor/stair colors are driven by vertex color + procedural plaster micro-noise in the fragment shader."
+  ],
+  "ai_master_prompt": "CHANNEL PACKER & HATCHING DIRECTIVE: Write a Python Pillow/NumPy script `pack_noir_maps.py` that takes three seamless grayscale hand-inked hatching strokes (45 deg light, -45 deg medium, 0/90 deg heavy) and merges them into R, G, B of `noir_hatch_rgb.png` -> KTX2 UASTC. Verify each channel has balanced 50% mean stroke distribution and tileable wrap borders (0px seam delta across opposite edges).",
+  "optimization_hack": "Packing 6 grayscale artistic maps (3 hatch layers + AO + Wetness + Oxblood Mask) into just TWO 512px textures cuts fragment bandwidth by 66% on integrated Steam Deck and mobile GPUs.",
+  "pass_fail_gate": "Inspect lit concrete stairs in RenderDoc/browser: only 2 material texture bindings active for all 3D architecture, with zero visible tiling seams across 4 floors."
+}

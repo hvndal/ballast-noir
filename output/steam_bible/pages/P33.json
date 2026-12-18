@@ -1,0 +1,17 @@
+{
+  "page": 33,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Zone 1: Room 4A — Establishing Space, Window Cranes & Opening Beat",
+  "subtitle": "Y = 12.0m — Damp wool, radiator steam, six frosted panes looking out to Berth 14's far crane silhouettes.",
+  "feel_mandate": "Small, lived-in, cold enough to see your own breath near the window. Room 4A must immediately teach the player everything about BALLAST without a single tutorial popup: move left/right in real 3D depth, notice the distant crane beacon moving in parallax outside the frosted panes, and feel the radiator ping.",
+  "research_anchor": "Silent-tutorial spatial design (Inside, Kentucky Route Zero): place the player between two intriguing tactile objects (Steamed Mirror left, Desk Slip right) with Door 4A visibly pulsing from Kowal's knock at the east edge.",
+  "specs": [
+    "Room 4A Spatial Beats (`X: 0.0 -> 9.0m, Y: 12.0m`): Herman spawns at `X=3.8m, Z=0.0m` facing the frosted window. Plane 0 distant Berth 14 gantry cranes (`0.35x` parallax) with a faint pulsing oxblood aviation beacon sit strictly clipped outside the 6 frosted window panes behind CLUT Band A diagonal sleet.",
+    "Living Environmental Loops: CLUT Band B rising radiator steam (`X=5.0m`), occasional dry iron pipe `'ping'` ink ring every 11-16s, faint desk-lamp warm tungsten pool illuminating scattered registry papers.",
+    "2-Turn Opening Inner Beat (Non-Blocking / Fast-Advance): Establishes why Herman is still dressed in his wet coat — the Helga closure file on his desk has a razor-scraped timestamp, and his belt pager just buzzed once.",
+    "Active Objective Lead (`HUD Top`): `'Inspect Room 4A — check the mirror, the desk slip, or answer Door 4A.'`"
+  ],
+  "ai_master_prompt": "ROOM 4A SCENE BUILD DIRECTIVE: Construct Zone 1 (`X 0..9m, Y 12m, Z -2..2m`) with wood-plank floor normals (subtle creak sound on steps), recessed 6-pane frosted window opening onto deep harbor fog + distant Plane 0 crane truss mesh + oxblood beacon point, cast-iron radiator prop with CLUT Band B steam overlay, unmade iron bed, desk cutout + warm tungsten spot light, and heavy Chain-Bolted Door 4A at `X=8.8m`.",
+  "optimization_hack": "Render the distant Berth 14 cranes as 1 simple 32-triangle silhouette truss placed at `Z=-28m` — real 3D perspective gives effortless organic parallax through the 6 window panes at 0 extra code cost.",
+  "pass_fail_gate": "Walk Herman from `X=1.0m` to `X=8.0m` inside Room 4A: distant cranes shift visibly across the 6 window mullions, radiator steam drifts cleanly behind Herman's coat, and wood floorboards creak softly."
+}

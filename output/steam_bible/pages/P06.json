@@ -1,0 +1,17 @@
+{
+  "page": 6,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "True Silver-Halide Chiaroscuro vs. Cheap Grayscale Filters",
+  "subtitle": "Hard value discipline, bimodal black-and-white ink histograms, and the 1.5% Oxblood Pigment Cap.",
+  "feel_mandate": "Never look like a color game with a desaturation slider slapped on top. The image must feel printed on heavy silver-gelatin darkroom paper (Ilford HP5 pushed two stops) and inked with waterproof India sumi ink — deep, velvety blacks that swallow corners, sculptural bone-white rim highlights, and crosshatched midtones.",
+  "research_anchor": "Classic 35mm monochrome cinema (The Third Man, High and Low, Cold War, The Lighthouse) and Sin City maintain strictly bimodal luminance distributions: 45-60% crushed shadow mass, 20-30% structured midtone texture, and 10-20% specular highlight islands. Mid-gray mush is the #1 visual killer of noir indies.",
+  "specs": [
+    "Strict 4-Stop Value Palette: Ink Void `#070709` (L < 0.08), Deep Charcoal `#1B1B1F` (L 0.08-0.28), Crosshatch Silver `#78756E` (L 0.28-0.68), Silver-Gelatin Bone `#E9E4D8` (L > 0.68).",
+    "Single Physical Pigment Rule (Level 1): Muted Oxblood `#8A2222` (lit peak `#B83232`, dried wax `#5C1414`) may occupy at most 1.5% of total viewport pixels at any moment.",
+    "Permitted Oxblood Carriers in Chapter 01 ONLY: (1) Pager reflection LED in bathroom mirror, (2) Wax tally marks `|||` behind rotary phone cradle, (3) Mailbox 4A wax seal + Nadia's pen ink, (4) Vestibule red exit bulb filament, (5) Distant Berth 14 crane aviation beacon.",
+    "Banned Visual Clichés: Zero blue moonlight tints, zero glowing cyan/magenta sci-fi edges, zero rainbow puddle reflections, zero soft Gaussian UI drop-shadows."
+  ],
+  "ai_master_prompt": "SHADER COLOR & HISTOGRAM DIRECTIVE: In the final WebGL post-composite fragment shader, convert lit diffuse luminance via Rec.709 weights, apply an S-curve filmic toe/shoulder (`toe=0.14, shoulder=0.86`), quantize midtones through the RGB crosshatch mask, and clamp pure shadows to `#070709`. Bypass desaturation ONLY when the G-buffer material-ID channel equals `MAT_OXBLOOD (1.0)`, tinting that pixel strictly within `#5C1414 -> #B83232`. Apply subtle zone paper-base split toning: warm tungsten bone (`#EDE6D6`) indoors in Zones 1-2, shifting smoothly to cold harbor silver (`#E2E7EC`) outdoors on Zone 3B's snowy curb.",
+  "optimization_hack": "Encode the 4-stop tonal curve + indoor/outdoor split-tone temperature into a single `256x2` 1D lookup strip (2 KB) sampled in 1 texture fetch instead of expensive per-pixel pow()/color-matrix chains.",
+  "pass_fail_gate": "Automated Python histogram check on all 16 audit frames: >= 42% pixels below lum 40, <= 1.8% pixels carrying chromatic saturation, and zero unintended blue/green color cast."
+}

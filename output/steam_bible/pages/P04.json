@@ -1,0 +1,19 @@
+{
+  "page": 4,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "The 3-Second Trailer Hook & 75-Second Gameplay Cut",
+  "subtitle": "Shot-by-shot Steam storefront trailer blueprint — zero studio logos, live 2.5D stair descent on Frame 1.",
+  "feel_mandate": "The viewer should hear one dry radiator knock and a bowed solo cello note while watching Herman step down a live crosshatched 3D staircase as moving banister shadows rake across his coat. No voiceover explaining the plot — pure cinema rhythm that leaves the viewer wondering how a hand-inked drawing moves in real 3D.",
+  "research_anchor": "Steam trailer retention data shows 50%+ of browsers scrub away within 5 seconds if greeted by studio logos, fade-from-black title cards, or slow landscape pans. High-converting indie trailers open on Frame 1 live gameplay and finish under 75-90 seconds.",
+  "specs": [
+    "00:00–00:03 (THE HOOK): Hard cut straight into live 60fps gameplay — Herman descending Flight 2 of the cutaway 3D concrete stairwell, swinging overhead bulb throwing live bar shadows, snow drifting past the cutaway exterior.",
+    "00:03–00:14 (TACTILE WORLD): Quick 2-second cuts — thumb wiping fog off Room 4A's mirror revealing the oxblood pager LED; cracking the wax seal on Box 4A with crisp paper-rip audio; spinning the 4-round .38 cylinder in the bedside drawer.",
+    "00:14–00:28 (STORY & SILENCE): Camera dollies into Door 4A as Mr. Kowal's boot shadows shift under the crack; typewriter ink dialogue reveals choice cards including dashed [HOLD SILENCE].",
+    "00:28–00:46 (STEALTH & SPLICE): Ground vestibule red bulb accelerates 3Hz->22Hz; Port Authority sedan headlights sweep through frosted glass; Herman gets caught -> 0.88s 35mm celluloid sprocket-hole film-splice rewind -> ducks into real 3D pillar shadow alcove.",
+    "00:46–01:02 (DEDUCTION & SCALE): Pocket Ledger red-ink line connects the razor-scraped 22:10 stub to Crane 04; camera pulls back to reveal the entire 4-story tenement cutaway shrinking beneath Berth 14 harbor gantry cranes.",
+    "01:02–01:15 (END CARD): Stark bone-white 'BALLAST' title + 'PLAY CHAPTER 01 DEMO — WISHLIST ON STEAM' stamped in muted oxblood ink."
+  ],
+  "ai_master_prompt": "TRAILER CAPTURE & CAMERA SCRIPT DIRECTIVE: Build a deterministic `?trailer=1` debug camera choreography mode in the WebGL engine that captures 60fps lossless frame sequences of 6 scripted micro-scenes (stair descent, mirror wipe, Kowal door interrogation, sedan headlight splice rewind, ledger link, cutaway pull-back) at 1920x1080 with HUD hidden except diegetic ink prompts, ready for FFmpeg assembly into a 75-second Steam trailer.",
+  "optimization_hack": "Capture directly from the 8.97 MB live engine via headless Chromium frame-stepping + FFmpeg H.264/VP9 — zero external motion-graphics studio cost and 100% honest gameplay representation.",
+  "pass_fail_gate": "Watch the first 5 seconds muted on a phone screen: player can immediately identify genre (noir detective), visual USP (2.5D inked cutaway stairs), and core mechanic (tactile investigation + stealth)."
+}

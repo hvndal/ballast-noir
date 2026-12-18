@@ -1,0 +1,17 @@
+{
+  "page": 36,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Interaction 1.3 — The Desk: Razor-Scraped Slip & Top Drawer",
+  "subtitle": "Two tactile tabs in one close-up: spotting the forged 22:10 harbor timestamp and inspecting the cracked 10:45 watch & .38.",
+  "feel_mandate": "Tactile, forensic, and weighted with steel and paper. On the blotter sits a damp harbor registry stub where someone physically scraped out a digit with a razor blade; pulling open the wooden top drawer reveals a wristwatch frozen at 10:45 beside a cold 4-round `.38` snub-nose resting on a folded cotton handkerchief.",
+  "research_anchor": "Signalis and Return of the Obra Dinn show players love physically manipulating personal artifacts — spinning a revolver cylinder or tapping a watch crown makes an investigator's quiet readiness tangible without forcing arcade shootouts in Chapter 01.",
+  "specs": [
+    "Tab 1 — `REGISTRY SLIP`: High-contrast ink close-up of Berth 14 Dock Slip #409. Moving the loupe/cursor over the ink smudge at `22:10` reveals razor-thinned paper fibers and an underlined `22:10` mismatch -> tap/click to circle in dry ink and log Clue #1: `[Razor-Scraped 22:10 Stub]`.",
+    "Tab 2 — `TOP DRAWER` (Slide wooden drawer open with dry wood-on-wood scrape audio): Contains two tactile objects on folded white cotton — (a) Cracked wristwatch stopped at `10:45` (tap crown for faint jammed escapement tick + brief déjà vu line); (b) Cold `.38` revolver with 4 brass rims visible (drag/flick to spin cylinder with crisp 4-click steel ratchet audio — Herman checks the chambers and leaves it pocketed, establishing grounded restraint).",
+    "No Arcade Gunplay Trap: Herman carries weight and capability without turning Chapter 01 into a shooting gallery; checking the `.38` is pure psychological characterization.",
+    "Responsive Split Layout: On Steam Deck 800p / iPhone landscape, draw the tactile inspection canvas cleanly on the left (`55%`) and concise crisp editorial controls/notes on the right (`45%`)."
+  ],
+  "ai_master_prompt": "DESK & TOP DRAWER CLOSE-UP DIRECTIVE: Build a dual-tab tactile inspection panel (`REGISTRY SLIP` / `TOP DRAWER`) with procedural wooden drawer slide sound, razor-scrape hotspot highlight at `22:10`, interactive cracked watch crown click, and physics-damped `.38` cylinder rotation driven by pointer drag or gamepad Right Stick with synchronized metallic pawl-click Web Audio ticks.",
+  "optimization_hack": "Compose the Registry Slip, Watch dial, and `.38` cylinder from crisp vector canvas paths + 1 shared paper-grain tile — under 45 KB total yet infinitely sharp at 4K.",
+  "pass_fail_gate": "Inspecting `22:10` logs Clue #1 cleanly; sliding to Top Drawer lets player both tap the watch crown and spin the `.38` cylinder with damped angular momentum and exact click-per-chamber audio."
+}

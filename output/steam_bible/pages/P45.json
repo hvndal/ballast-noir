@@ -1,0 +1,17 @@
+{
+  "page": 45,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Interaction 3.4 — Pocket Ledger Cross-Reference (22:10 Forgery)",
+  "subtitle": "Connecting the razor-scraped desk stub and Nadia's brine slip in red ink to unlock the hidden Berth 14 route.",
+  "feel_mandate": "Pure detective satisfaction. No forced pop-up forcing you to solve a puzzle; if you notice both documents contradict the `22:10` harbor timeline, you open your Pocket Ledger, tap/select both entries, hear the dry scratch of oxblood fountain pen ink connecting them across the page, and earn a genuine tactical secret.",
+  "research_anchor": "GMTK / Obra Dinn detective design law: optional-yet-meaningful deduction rewards observant players with exclusive dialogue branches and alternate prose without hard-gating casual story players.",
+  "specs": [
+    "Trigger Readiness: Once both `[Razor-Scraped 22:10 Stub]` (Room 4A Desk) and `[Nadia's Crane 04 Slip]` (Box 4A) are collected, a delicate 6px `#8A2222` pulsing dot appears beside `[Y] LEDGER`.",
+    "2-Tap / 2-Click Link Action: Select Clue A -> highlights in crisp ink frame (`SELECT SECOND CLUE TO LINK`) -> Select Clue B -> SVG red-ink stroke draws organically between their two margin scribbles (420ms ease-out + fountain-pen scratch DSP audio) -> stamps `CONFIRMED: FORGED 22:10 SHIFT LOG`.",
+    "Immediate Narrative Insight: Herman's dry deduction note appears in red-margin italics: `'Someone scraped the 22:10 manifest AFTER Nadia wrote her slip. The main gate at Berth 14 is a trap.'`",
+    "Optionality Preserved: A player who walks straight out to the curb without linking can still finish Chapter 01 via the standard Berth 14 road — while a detective who links the forgery unlocks Nadia's secret coal-steps shortcut!"
+  ],
+  "ai_master_prompt": "DEDUCTION LINKING DIRECTIVE: Implement `attemptClueLink(idA, idB)` inside `PocketLedger` matching the pair `('desk_stub_2210', 'box4a_crane04_slip')`. Animate an SVG Bézier oxblood pen stroke between both clue cards, play procedural fountain-pen-on-cotton scratch DSP audio, set `state.deductionConfirmed = true`, clear the HUD ready dot, and unlock branch `[1] 22:10 DEDUCTION` in Nadia's radio scene.",
+  "optimization_hack": "Zero external animation assets — SVG `stroke-dasharray` + 20 lines of procedural band-limited noise create tactile fountain-pen feedback in <1 KB.",
+  "pass_fail_gate": "Link wrong clue pair -> polite 1-line Herman dismissal, no penalty. Link the 22:10 pair -> animated red ink stroke persists on reload and unlocks Nadia's exclusive coal-steps radio choice."
+}

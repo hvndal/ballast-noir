@@ -1,0 +1,17 @@
+{
+  "page": 37,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Interaction 1.4 — Door 4A & Mr. Kowal's Boots (3-Turn Interrogation)",
+  "subtitle": "Heavy knocks, shifting boot shadows under the door crack, and a tense 3-turn exchange where silence speaks loudest.",
+  "feel_mandate": "Claustrophobic tension through an inch-wide door crack. You never see Mr. Kowal's full face — only his wet leather boots shifting uneasily in the sliver of hallway light under Door 4A, and the brass peephole glinting when he leans in to mention the man in the harbor coat asking about Herman's mail.",
+  "research_anchor": "Alfred Hitchcock & Max Payne tension principle: withholding an NPC's full face while animating concrete physical tells (shifting boot shadows, heavy breathing, muffled knock cadence) doubles suspense at 1/5th the character animation cost.",
+  "specs": [
+    "Approach Trigger (`X >= 7.6m`): Heavy double knuckle-knock (`knock · knock`) spawns a crisp bone-white comic sound ring at Door 4A + tiny 0.05m camera micro-recoil + animated boot silhouettes shuffling under the 3D doorframe light slit.",
+    "3-Turn Branching Interrogation: (Turn 1) Kowal demands back rent & drops that a stranger in a salt-crusted harbor coat paid cash to ask if Herman was home. Choices: `[1] Press him on the harbor coat`, `[2] Lie about leaving town`, `[3] [HOLD SILENCE]`. (Turn 2) Holding silence makes Kowal nervous — he admits the stranger lingered by Mailbox 4A and left an envelope sealed in red wax. (Turn 3) Final parting warning about a black sedan idling across the slushy street -> unlocks Door 4A chain latch (`clack-slide` metallic audio).",
+    "Live Animated Doorway Portrait: 112x112px monochrome portrait frame shows the sliver of floor beneath Door 4A with Kowal's wet boots subtly shifting weight whenever he hesitates or lies.",
+    "Consequence Tracking: Whether Herman spoke, lied, or held silence is recorded in `state.json` and alters both Nadia's radio reaction and the Chapter 01 Dossier summary."
+  ],
+  "ai_master_prompt": "DOOR 4A INTERROGATION DIRECTIVE: Implement the 3-turn Mr. Kowal dialogue tree at `X=8.8m`, paired with a live 60fps doorway-crack portrait canvas (animated shifting boot shadows + peephole glint), heavy wood-door knock DSP audio, explicit dashed `[HOLD SILENCE]` choices on Turns 1 and 2, and a physical 3D hinged Door 4A mesh that swings smoothly inward (`0 -> 78 deg`) with brass chain-unlatch foley once Kowal leaves.",
+  "optimization_hack": "Animated boot silhouettes beneath a door crack + live procedural portrait require 0 full-body NPC rigging while creating the most memorable interrogation frame in Chapter 01.",
+  "pass_fail_gate": "Verify all 3 dialogue turns + `[HOLD SILENCE]` path complete cleanly, Door 4A physically swings open in 3D space, and Herman can walk seamlessly through the open threshold onto the 4th-floor landing."
+}

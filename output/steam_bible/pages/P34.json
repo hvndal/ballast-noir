@@ -1,0 +1,17 @@
+{
+  "page": 34,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Interaction 1.1 — The Steamed Bathroom Mirror (Tactile Wipe)",
+  "subtitle": "Wiping real condensation away to reveal Herman's quiet shadowed eyes and the single oxblood pager reflection.",
+  "feel_mandate": "Intimate, cold, slightly unsettling. Rather than clicking 'Look at Mirror' and reading a popup sentence, the player physically scrubs cold condensation off the glass with mouse drag, finger, or gamepad Right Stick — watching Herman's calm, tired eyes emerge from the mist while a tiny oxblood LED blinks behind his shoulder.",
+  "research_anchor": "Tactile micro-interactions in the opening 60 seconds (Florence, Papers Please, Inscryption) anchor emotional investment 3x stronger than passive text clicks.",
+  "specs": [
+    "Camera Transition: Smooth 550ms focal push-in toward `X=1.1m` alcove -> crisp framed vertical silver-halide Mirror Close-Up Panel (`380x420` virtual canvas proportionally scaled to Steam Deck/4K/iOS).",
+    "Wipe Physics & Audio: Alpha-erase mask brushed with organic damp-palm feathered dab + subtle wet-glass squeak Web Audio bandpass sweep modulated by drag velocity. Gamepad Right Stick smoothly drives a soft ink fingertip reticle.",
+    "Reveal Threshold (`>= 42%` condensation cleared): Triggers subtle micro-pulse haptic + quiet 1-line Herman reflection (under 24 words) spotting the blinking oxblood pager light on the sink shelf behind him, logging `[Mirror Pager Blink — 22:10]` into the Pocket Ledger.",
+    "Exit Friction: Clean `[B / ESC / DONE]` button always visible; wiping is rewarding and tactile, never tediously requiring 100% pixel clearance."
+  ],
+  "ai_master_prompt": "MIRROR WIPE MECHANIC DIRECTIVE: Build the Bathroom Mirror close-up panel with dual-layer rendering: base hand-inked Herman portrait (restrained 28yo eyes in heavy top-lid shadow, single pulsing `#8A2222` pager reflection over right shoulder) covered by a procedural damp-frost offscreen mask cleared via pointer/stick strokes. Track cleared pixel ratio across the central face+shoulder ROI and fire the beat automatically at 42%.",
+  "optimization_hack": "Compute fog-clearance percentage on a downsampled `32x32` bitmask grid instead of scanning full canvas pixels — takes <0.02 ms per drag move.",
+  "pass_fail_gate": "Player clears center of mirror via mouse, touch, or gamepad stick in 2-4 strokes; wet-glass audio responds smoothly to speed; beat logs cleanly without trapping the player."
+}

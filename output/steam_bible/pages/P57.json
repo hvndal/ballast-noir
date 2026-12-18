@@ -1,0 +1,17 @@
+{
+  "page": 57,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "Python Asset-Cooking & Post-Processing Automation Pipeline",
+  "subtitle": "Zero manual Photoshop drudgery: `process_ai_sheets.py` auto-cleans, slices, vectorizes, packs atlases, and cooks KTX2.",
+  "feel_mandate": "You should spend your creative energy directing shots and story beats — NEVER manually erasing white pixels around 60 sprites or renaming PNGs by hand.",
+  "research_anchor": "Automated asset cookers are the backbone of high-output solo/small-team studios: changing a raw AI sheet and running one Python command automatically regenerates clean, budget-verified game assets in <8 seconds.",
+  "specs": [
+    "Stage 1 — White-Paper Alpha Extraction (`despill_white_ink`): Converts `#FFFFFF` ground cleanly to transparent alpha using smooth ink-curve thresholding (`lum > 238 -> alpha 0`, `lum < 48 -> alpha 255` pure `#070709`), while preserving explicit `#8A2222` oxblood pixels where hue sits in `[348..14 deg]` and chroma > 0.25!",
+    "Stage 2 — Connected-Component Contact-Sheet Slicer: Automatically detects each sprite/scribble bounding box via morphological dilation, trims transparent padding to `2px` bleed margin, aligns character feet to bottom-center pivot `(0.5, 0.0)`, and emits clean named cutouts.",
+    "Stage 3 — Vector Scribble Tracer: Runs `potrace` + `svgo` on Sheet #3 marginalia to emit `<6 KB` SVG files with `viewBox` normalized and `fill='currentColor'` so UI can tint them black or oxblood dynamically.",
+    "Stage 4 — Shelf-Pack Atlas + KTX2 Cooker: Packs trimmed cutouts into `2048x2048` power-of-two atlas PNG + `atlas_uv.json`, invokes `toktx --t2 --bcmp` (ETC1S) or `--uastc --zcmp 18` (UASTC), and writes a strict size-budget report."
+  ],
+  "ai_master_prompt": "ASSET COOKER SCRIPT DIRECTIVE: Write `pipeline/cook_assets.py` in clean Python 3 (Pillow + NumPy + optional `potrace`/`toktx` CLI wrappers with WebP fallback) implementing: (1) pure-white background ink extraction with `#8A2222` oxblood preservation, (2) contact-sheet auto-slicing & foot-baseline alignment, (3) RGB crosshatch channel packer, (4) shelf-packed sprite atlas + UV JSON export, and (5) automated VRAM/disk budget assertion failing if total cooked assets exceed 10.0 MB.",
+  "optimization_hack": "Premultiplying transparent pixel RGB to `#070709` during Stage 1 eliminates white bilinear mipmap fringes forever AND lets ETC1S compress transparent blocks near zero bytes.",
+  "pass_fail_gate": "Feed any raw generated contact sheet into `python3 pipeline/cook_assets.py`: exits `0`, outputs clean UV JSON + compressed atlas/SVGs with zero white fringe when composited over `#070709`."
+}

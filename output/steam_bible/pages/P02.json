@@ -1,0 +1,17 @@
+{
+  "page": 2,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Steam Store Funnel & Next Fest Conversion Engineering",
+  "subtitle": "Designing Chapter 01 as an 18-to-25-minute Next Fest demo engineered for 18%+ Demo-to-Wishlist conversion.",
+  "feel_mandate": "Chapter 01 must feel complete enough to haunt the player after the screen fades to black, yet sharp enough at the Berth 14 crane cliffhanger that clicking 'Wishlist Full Game' feels like an immediate reflex rather than a marketing interruption.",
+  "research_anchor": "2026 Steam Next Fest benchmark data (How To Market A Game / SteamPageAnalyzer / Gamosy): average demo-to-wishlist conversion sits at 10-15%; below 5% indicates store/demo mismatch; 15-20% is strong; >20% signals breakout trending velocity among 4,000+ festival neighbors. Optimal demo runtime is 15-30 minutes.",
+  "specs": [
+    "Store Conversion Chain: Thumbnail Capsule CTR -> 3-Second Trailer Retention -> First-2-Minute Demo Hook -> End-of-Chapter Dossier Wishlist CTA.",
+    "Target Demo Length: 18-25 minutes covering Room 4A awakening, Mr. Kowal interrogation, Wall Phone tally mystery, 4-flight stair descent, Port Sedan stealth, 22:10 Ledger deduction, and Berth 14 walk-off.",
+    "Zero Dead Air Rule: First interactive touch/input must occur within 18 seconds of pressing 'New Night' (optional 3-frame prologue is skippable per-beat, never unskippable).",
+    "Tag Discipline (Top 5 Steam Tags): Noir, Detective, Story Rich, Atmospheric, Stylized (avoid diluting algorithmic neighbors with generic 'Visual Novel' or 'Action' tags)."
+  ],
+  "ai_master_prompt": "STEAM DEMO PACING DIRECTIVE: Structure Chapter 01 into 10 tightly timed playable beats totaling 20 minutes at unhurried reading pace. Ensure Beat 01 (Mirror Steam Wipe) grants immediate tactile agency within 20 seconds of boot, Beat 05 (Climbing Down Real Inked Stairs) delivers the signature visual trailer moment by minute 7, and Beat 10 (Berth 14 Walk-Off) transitions seamlessly into an in-world Case Dossier screen displaying choices, deductions, 35mm splices, and a diegetic oxblood-stamped Steam Wishlist button.",
+  "optimization_hack": "Ship the entire Next Fest Steam demo under 15 MB compressed download size so impulsive Next Fest browsers download and launch in under 4 seconds — maximizing demo start rate.",
+  "pass_fail_gate": "Cold playtesters reach their first physical interaction in <= 20s, finish Chapter 01 in 16-26 min without getting lost, and can click the Wishlist CTA via gamepad, mouse, or touch."
+}

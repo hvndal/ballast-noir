@@ -1,0 +1,17 @@
+{
+  "page": 47,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Interaction 3.5 — The Stray Black Dog & Living Winter Breath",
+  "subtitle": "A quiet street-corner witness whose low breath puffs and muffled cough ground the port in lived reality.",
+  "feel_mandate": "Tender without ever turning sentimental. Under the curb streetlamp sits a soaked, ragged black harbor stray watching Herman's boots with calm winter recognition. Small white breath puffs curl cleanly from its muzzle; pausing beside it gives Herman one quiet, deeply human moment before heading into the Berth 14 trap.",
+  "research_anchor": "Grounded concrete details (like a shivering stray dog in an Akira Kurosawa or Kaurismäki winter street) anchor existential noir prose in physical empathy so bleakness feels honest rather than edgy.",
+  "specs": [
+    "Placement (`X=34.5m, Y=-0.35m, Z=-0.2m`): Half-billboarded hand-inked cutout of a seated black stray dog tucked beside a rusted dock bollard under the streetlamp edge.",
+    "Living Micro-Animation: Subtle chest-breath bob + rising white ink breath puffs spawned precisely at the dog's snout coordinate (`+0.32m` local X, `+0.48m` local Y — never floating near Herman's hem!) every 2.8s + occasional quiet `'cough'` comic ring.",
+    "Optional Interaction (`[E / A] PAUSE BY DOG`): Herman squats slightly (or pauses collar-up), shares a single dry 15-word observation about neither of them owning a warm room tonight, and the dog thumps its tail once on wet slush.",
+    "Non-Blocking Continuity: Walking straight past triggers a quiet sideways ear-turn and low whine without interrupting Herman's stride."
+  ],
+  "ai_master_prompt": "STRAY DOG MICRO-BEAT DIRECTIVE: Place the hand-inked seated stray black dog cutout at `(34.5, -0.35, -0.2)` with snout-anchored winter breath puff emitter, subtle idle head-track toward Herman's X coordinate, and an optional 1-beat grounded interaction triggering soft slush tail-thump audio and one terse monologue line.",
+  "optimization_hack": "Shares the main character cutout atlas (`192x192` trimmed region, ~8 KB VRAM) and reuses the exact same breath-puff particle pool as Herman.",
+  "pass_fail_gate": "Inspect curb audit capture: breath puffs visibly originate cleanly from the stray dog's muzzle, and dog casts a crisp silhouette shadow away from the streetlamp at `X=35.8m`."
+}

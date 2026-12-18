@@ -1,0 +1,17 @@
+{
+  "page": 27,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "Diegetic Affordances, Comic Sound Rings & Zero-Neon UI",
+  "subtitle": "Communicating interactables, stealth acoustics, and off-screen threats cleanly without glowing video-game clutter.",
+  "feel_mandate": "Never break the 35mm print spell with bouncing yellow exclamation marks or glowing neon outlines. An interactive object should quietly invite touch via a crisp silver-ink rim catchlight and a restrained editorial pill; sounds in the building ripple visually like inked Max Payne / Mark of the Ninja rings.",
+  "research_anchor": "Mark of the Ninja demonstrated that diegetic comic sound rings make stealth and environmental storytelling 100% readable even when muted on handhelds (Steam Deck / iPhone) while doubling as signature graphic-novel style.",
+  "specs": [
+    "Proximity Interactable Signifier: When Herman enters `1.6m` radius of an interactive object, apply a crisp bone-white ink edge highlight + fade in a minimal dark-ink floating pill (`[E] WIPE MIRROR`, `[A] LIFT PHONE`) using `cubic-bezier(0.22, 1, 0.36, 1)` easing.",
+    "Diegetic Comic Sound Rings (World-Space MSDF + Ink Arc): Concentric crisp bone-white ink arcs radiating from exact 3D sound origin (`knock · knock` at Door 4A, `ping` at Radiator, `ring · ring` at 4F Phone, crimson `buzz` at surging Vestibule Exit Bulb, distant horizon `foghorn` off Berth 14).",
+    "Binary Stealth Readability (Vestibule Pillar Alcove): Stepping behind the 3D concrete vestibule pillar crushes Herman's cutout to pure solid India ink silhouette with a razor-thin 1.5px oxblood rim-line and switches the Context Pill to `CONCEALED` — zero ambiguous stealth meters.",
+    "Restrained Persistent HUD: Strictly 1 slender top editorial bar showing Current Location (`4F STAIRWELL`), active 1-line `LEAD` whisper, `[Y] LEDGER` (with subtle pulsing oxblood dot ONLY when 2 unlinked clues are ready to deduce!), and Mute/Settings icons."
+  ],
+  "ai_master_prompt": "DIEGETIC AFFORDANCE DIRECTIVE: Implement world-to-screen projected MSDF ink sound-rings (`emitSoundRing(vec3, label, isOxblood, radiusMeters)`) and proximity context pills with automatic collision avoidance so labels never overlap Herman's head or each other. Implement binary shadow-alcove shader override when Herman enters the Zone 3A pillar stealth volume.",
+  "optimization_hack": "Render all sound-ring arcs and proximity markers in one lightweight batched 2D/MSDF overlay canvas over WebGL using pooled ring objects (zero allocations, <0.2 ms frame time).",
+  "pass_fail_gate": "Play Chapter 01 completely muted from start to finish: player can effortlessly detect Kowal's knock, the 4F phone ring, the surging red bulb alert before the sedan arrives, and concealed pillar stealth state."
+}

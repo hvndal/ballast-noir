@@ -1,0 +1,17 @@
+{
+  "page": 23,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "The Graphic-Novel Dialogue Stage & [HOLD SILENCE] Mechanics",
+  "subtitle": "Portrait-framed cinema lower-third, rhythmic ink-cadence reveal, zero rushed timers, and silence as a weapon.",
+  "feel_mandate": "Conversations should feel like high-stakes scenes from Chinatown or a Melville thriller — taut, weighted, and unhurried. Choosing to say nothing while an uneasy landlord shifts his boots outside Door 4A must feel just as active and electric as interrupting him.",
+  "research_anchor": "Playtesting Iteration 9->10 proved auto-dismissing dialogue timers ruin literary noir immersion, whereas Katana ZERO / Oxenfree / Disco Elysium's explicit silence choices turn passive reading into tense psychological play.",
+  "specs": [
+    "Layout Geometry: Lower-third horizontal ink plate (`#070709` @ 94% alpha, crisp 1px `#E9E4D8` hairlines, 16px cinema matte letterbox bars top & bottom) anchoring a 112x112px live-animated monochrome speaker portrait on the left.",
+    "Typewriter Ink Cadence: 52 chars/sec base reveal with natural punctuation micro-pauses (`+110ms` comma, `+240ms` period/em-dash) + faint dry nib/paper tick audio; single Space / A / Tap instantly completes the line; second press advances.",
+    "Zero Rushed Auto-Dismiss: Narrative beats NEVER vanish before the player advances them. Only optional ambient environmental mutters (e.g. stepping into snow) use a soft non-blocking top whisper bar.",
+    "Explicit `[HOLD SILENCE]` Card: Styled with a dashed oxblood-tinted hairline border (`1px dashed rgba(184,50,50,0.65)`) and subtle countdown cadence bar only during timed interruption beats (e.g., Kowal knocking) — choosing silence triggers unique psychological reactions, never a 'miss' state."
+  ],
+  "ai_master_prompt": "DIALOGUE STAGE DIRECTIVE: Build a state-driven `DialogueStage` controller supporting multi-turn branching trees, live 60fps portrait animation hooks (`herman`, `kowal_door`, `wall_phone`, `nadia_radio`), instant skip-to-end on first confirm press, 1/2/3 keyboard & D-pad choice selection, explicit dashed `[HOLD SILENCE]` cards, and automatic chronological archival into the Pocket Ledger's `Story Log` tab.",
+  "optimization_hack": "Animate live speaker portraits procedurally on a tiny `128x128` offscreen canvas / WebGL quad (shifting boot shadow, radio waveform, trembling phone wire) — 0 MB video files and 60fps reactivity.",
+  "pass_fail_gate": "Verify every multi-turn scene in Chapter 01 (Room 4A intro, Kowal 3-turn, Phone 2-turn, Nadia 3-turn) can be played completely via Gamepad only, Keyboard only, Mouse only, or Touch only with zero soft-locks."
+}

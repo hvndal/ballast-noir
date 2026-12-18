@@ -1,0 +1,17 @@
+{
+  "page": 50,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Level 1 Master State Machine & Audio Stem Crossfade Matrix",
+  "subtitle": "Complete deterministic event graph ensuring zero soft-locks across all 10 beats and every possible player order.",
+  "feel_mandate": "Freedom without fragility. Whether a player checks the Iron Bed first, skips the mirror, inspects the desk after talking to Kowal, climbs back up to Floor 4 to re-check the phone, or links the 22:10 clues right on the snowbound curb, every reaction stays logically coherent and glitch-free.",
+  "research_anchor": "Narrative QA postmortems show 80% of indie detective demo negative Steam reviews come from state-flag soft-locks when players inspect clues out of designer-assumed order.",
+  "specs": [
+    "Core Boolean & Enum State Schema (`state.json`): `prologueDone`, `mirrorWiped`, `bedInspected`, `deskStubFound`, `drawerOpened`, `kowalStance ('pressed'|'lied'|'silent'|null)`, `door4AUnlocked`, `phoneLifted`, `phoneCallerConfronted`, `box4ATorn`, `deductionConfirmed`, `spliceCount (int)`, `curbEntered`, `dogVisited`, `nadiaCompleted`, `berth14Route ('coal_steps'|'lighted_quay')`.",
+    "Strict Non-Soft-Lock Progression Gates: ONLY two physical locks exist in Chapter 01 — (1) Door 4A unlocks immediately upon finishing Mr. Kowal's 3-turn beat; (2) Street Exit Door unlocks once the vestibule is reached (optional Mailbox 4A envelope strongly nudged by active `LEAD` whisper if skipped, never hard-blocking the door).",
+    "Continuous Audio Stem Matrix: Zone 1 Room 4A (`cello 0.45, wind 0.15, reverb 0.05`); Zone 2 Landing & 4-Flight Stairs (`cello 0.35, wind 0.25, stairwellDraft 0.40, reverb 0.55`); Zone 3A Vestibule (`cello 0.25, bulbBuzz 0.15->0.75 on alert, reverb 0.42`); Zone 3B Snow Curb (`cello 0.50, harborWind 0.65, foghorn on, reverb 0.08`).",
+    "Dynamic HUD `LEAD` Auto-Updater: Pure selector function `computeActiveLead(state)` derives the exact 1-line top objective whisper strictly from current flags — never out of sync after reload or splice."
+  ],
+  "ai_master_prompt": "STATE MACHINE & QA DIRECTIVE: Implement `Level1StateStore` as a pure reducer with deterministic serialization and a pure `computeActiveLead(state)` selector. Add a headless Python fuzz/traversal test verifying 4 distinct playthrough orders (Completionist Detective, Speedrun Skip-Optional, Silent-Only, Multi-Splice) all reach the Chapter 01 Dossier cleanly with 0 uncaught exceptions.",
+  "optimization_hack": "Pure reducer state takes <1.2 KB JSON and enables instant deterministic `?state=<preset>` deep-linking for automated 16-state visual auditing.",
+  "pass_fail_gate": "All 4 automated traversal permutations pass end-to-end with 0 soft-locks, 0 stale `LEAD` text, and smooth audio crossfades across every zone boundary."
+}

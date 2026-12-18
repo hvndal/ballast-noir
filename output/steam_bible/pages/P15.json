@@ -1,0 +1,17 @@
+{
+  "page": 15,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "Draw-Call Ruthlessness: Instanced Stairs & <28 Calls at 60fps",
+  "subtitle": "Rendering 54 climbable stair steps, 120 iron balusters, and 600 snow flakes in 4 total GPU draw calls.",
+  "feel_mandate": "Silky, locked 60fps on Steam Deck battery and 120fps on desktop monitors — zero hitches when Herman spins around a stair landing or when the unmarked Port Sedan sweeps volumetric light across the entire vestibule.",
+  "research_anchor": "On WebGL2, Steam Deck integrated RDNA2, and mobile GPUs, CPU draw-call overhead kills frame pacing long before raw triangle counts do. Khronos real-time guidelines mandate InstancedMesh batching and merged static atlases to keep indie scenes strictly under 30 draw calls.",
+  "specs": [
+    "Draw Call Budget Breakdown (24 Target / 28 Hard Gate): [1] All 54 concrete stair treads via 1 `InstancedMesh`; [1] All 120 iron balusters & handrails via 1 `InstancedMesh`; [1] Merged static plaster/floor/wall cutaway shell; [1] Frosted glass & window panes; [1] All upright 2D ink cutouts via 1 instanced atlas batch; [1] Volumetric light cones; [1] GPU instanced 3D snow particles (600 flakes = 1 call); [1] Full-screen Sobel+Crosshatch+CLUT composite; [16 max] Dynamic doors, swinging bulbs, sedan, crane beacon, and UI/MSDF.",
+    "Strict Frustum & Zone Culling: Disable shadow-map updates for Room 4A's desk lamp once Herman descends below Flight 2 (`Y < 6.0m`), and wake Curb streetlamp shadows only when `Y < 5.0m`.",
+    "Shadow Map Budget: Maximum 2 active realtime shadow-casting lights per frame (`1024x1024` PCF shadow map, updated every frame only when the swinging bulb or sedan moves).",
+    "Zero Per-Frame Allocations: Pre-allocate all `THREE.Vector3`, `Matrix4`, and typed arrays at boot so JavaScript garbage collection causes 0.0 ms frame spikes."
+  ],
+  "ai_master_prompt": "RENDER BATCHING DIRECTIVE: Audit the WebGL2 scene graph using `renderer.info.render.calls`. Merge all static tenement walls/floors into a single BufferGeometry with per-vertex MaterialID attributes, render all 54 stair treads and 120 iron balusters using `THREE.InstancedMesh`, and render all 600 snow flakes as one custom `InstancedBufferGeometry` quad pass with zero per-frame object allocations.",
+  "optimization_hack": "Encoding a mesh's MaterialID (Plaster, Concrete, Wet Slush, Oxblood Glass) in a single float vertex attribute lets the entire 4-story tenement share ONE shader material and ONE static draw call.",
+  "pass_fail_gate": "`renderer.info.render.calls <= 28` at every camera position from Room 4A to Berth 14 curb, with 0 GC pauses over a 60-second continuous stair-descent soak test."
+}

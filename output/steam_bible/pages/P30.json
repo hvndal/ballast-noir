@@ -1,0 +1,17 @@
+{
+  "page": 30,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "Accessibility, Instant Autosave & Steam Cloud Readiness",
+  "subtitle": "Thoughtful comfort toggles, defensive persistence, and frictionless resume from any room or stair landing.",
+  "feel_mandate": "An arthouse noir game should feel unforgiving in atmosphere, NEVER hostile in usability. Closing the Steam Deck mid-stairwell and reopening it a day later must drop Herman back on that exact landing with his exact clues, audio volume, and text scale intact.",
+  "research_anchor": "Top-reviewed Steam narrative games consistently earn 'Overwhelmingly Positive' reviews when they pair bold visual style with clean accessibility toggles (Reduced Motion, High-Contrast Ink, Text Scale, Instant Auto-Skip Typewriter) and bulletproof crash-safe autosaving.",
+  "specs": [
+    "Comfort & Accessibility Menu (Accessible via `Esc` / `Start`): (1) `Text Scale` (`100% / 115% / 130%`); (2) `Reduced Motion` (calms CLUT speeds 75%, removes camera recoil, replaces 35mm splice flash with fade, locks swinging bulb to gentle drift); (3) `Instant Text Reveal` (disables typewriter delay for fast readers); (4) `High-Contrast Ink UI` (forces 100% opaque `#070709` panels and bolder `#FFFFFF` outlines); (5) `Audio Mix` (Master, Music, Foley sliders persisted in `BALLAST_AUDIO_PREF`).",
+    "Milestone + Exit Autosave: Serialize compact JSON state (<2 KB: exact 3D `(X, Y, Z)` path distance, clues, ledger links, dialogue flags, splices) on every beat milestone, `visibilitychange`, and clean quit — compatible with both Steam Cloud file sync and browser `localStorage`.",
+    "One-Click Prologue Resume: Returning players see a prominent `RESUME NIGHT (4F STAIRWELL)` button beside `NEW NIGHT` directly on the opening monochrome frame.",
+    "Haptics Discipline: Dual-motor Steam Deck / DualSense rumble + iOS WKWebView CoreHaptics bridge tuned strictly to subtle low-amplitude mechanical taps (stair step, knock, watch crown tick, wax seal pop)."
+  ],
+  "ai_master_prompt": "PERSISTENCE & ACCESSIBILITY DIRECTIVE: Build `SaveManager` (versioned schema `ballast_ch1_v2`, try/catch safe with Steam Cloud JSON file export hook) and `AccessibilityConfig` driving live shader uniforms (`uReducedMotion`, `uHighContrast`), CSS `--type-scale`, and haptic/rumble intensity scaling.",
+  "optimization_hack": "Entire chapter save state fits in <1.8 KB UTF-8 JSON — instant synchronous write with zero frame hitch.",
+  "pass_fail_gate": "Quit mid-way down Flight 3 with 3 clues collected and Text Scale at 130% -> relaunch -> hit Resume -> verify Herman spawns cleanly on Flight 3 with exact clues, audio state, and 130% typography preserved."
+}

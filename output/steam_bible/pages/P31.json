@@ -1,0 +1,18 @@
+{
+  "page": 31,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Master 4-Story Cutaway Tenement Coordinate Map (X, Y, Z)",
+  "subtitle": "How Room 4A, the 4th-floor landing, 4 zigzag stair flights, vestibule, and snowy curb interlock in 3D space.",
+  "feel_mandate": "The building itself is a character — tall, narrow, cold, and claustrophobic upstairs, opening steadily into the vast frozen expanse of Berth 14's harbor cranes as Herman descends toward the street.",
+  "research_anchor": "Architectural cutaway staging (Kentucky Route Zero, Fritz Lang's M, Parasite's vertical class blocking) uses literal downward vertical travel to build mounting dread: leaving the locked safety of Floor 4 means stepping into the port syndicate's territory at street level.",
+  "specs": [
+    "Coordinate Origin `(0, 0, 0)`: Ground-floor southwest corner of tenement. `+X` = East toward Berth 14 harbor (`0m -> 42.0m`); `+Y` = Vertical elevation (`-0.35m` street curb up to `+15.2m` Room 4A ceiling); `+Z` = Depth toward camera (`-2.0m` rear plaster wall to `+2.2m` front cutaway plane).",
+    "Zone 1 — Room 4A (`X: 0.0 -> 9.0m`, `Y: 12.0m`): Bathroom Mirror Alcove (`X=1.1m`), Unmade Iron Bed (`X=3.2m`), Hissing Cast-Iron Radiator under 6-Pane Frosted Window (`X=5.0m`), Writing Desk + Top Drawer (`X=6.9m`), Locked Chain Door 4A (`X=8.8m`).",
+    "Zone 2A — 4th-Floor Landing (`X: 9.0 -> 14.5m`, `Y: 12.0m`): Swinging 40W ceiling bare bulb (`X=11.4m, Y=14.6m`), Wall-Mounted Rotary Telephone with hidden `|||` wax marks (`X=12.6m, Z=-1.6m`), Top Stair Gate (`X=14.5m`).",
+    "Zone 2B — 4-Flight Zigzag Concrete Stairwell (`X: 14.5 -> 22.5m`, `Y: 12.0m -> 0.0m`): 4 connected flights of 13-14 steps each (`0.22m` riser, `0.30m` tread) zigzagging between rear wall (`Z=-1.2m`, behind iron railing) and front cutaway (`Z=+0.7m`, in front of stairwell post), with a caged stairwell lamp casting sweeping bars.",
+    "Zone 3A & 3B — Ground Vestibule (`X: 22.5 -> 29.5m, Y: 0.0m`) & Snowbound Curb (`X: 29.5 -> 42.0m, Y: -0.35m`): Concrete Pillar Shadow Alcove (`X=24.2m, Z=+0.9m`), Mailbox Bank + Box 4A (`X=26.6m`), Frosted Street Door (`X=29.2m`) with surging Red Exit Bulb overhead, Stray Black Dog (`X=34.5m`), and distant Berth 14 Gantry Cranes (`X=55m, Z=-28m`)."
+  ],
+  "ai_master_prompt": "LEVEL 1 SPATIAL MANIFEST DIRECTIVE: Encode the exact XYZ coordinates above into `level1_layout.json` driving the procedural WebGL2 cutaway builder, nav-spline stair waypoints, practical 3D point/spot lights, and spatial audio reverb zones so code, camera framing, and narrative beats share one single source of truth.",
+  "optimization_hack": "Driving architecture, lighting, stairs, and audio zones from one 11 KB `level1_layout.json` prevents magic-number drift and makes building Chapters 02-05 pure data authoring.",
+  "pass_fail_gate": "Pull camera back in debug overview mode: Room 4A sits visibly 12 meters directly above the Ground Vestibule, connected by 4 continuous climbable stair flights with zero gaps or floating geometry."
+}

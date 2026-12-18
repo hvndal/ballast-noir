@@ -1,0 +1,19 @@
+{
+  "page": 11,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "The 8.97 MB Level 1 Footprint Budget (Python-Verified)",
+  "subtitle": "Achieving -98.6% disk reduction and -98.7% GPU VRAM reduction compared to naive indie asset pipelines.",
+  "feel_mandate": "Instant launch, zero loading spinners between Room 4A and the street curb, silent laptop/Steam Deck fans, and rock-solid 60-120fps frame pacing. Extreme optimization is felt by the player as effortless physical responsiveness.",
+  "research_anchor": "Computed directly by `pipeline/steam_overhaul_research.py` using verified Khronos glTF/Meshopt, Basis Universal KTX2, MSDF, and Opus compression ratios: naive 4K PNG + WAV Level 1 consumes 660.50 MB disk / 2,152.00 MB VRAM; BALLAST's engineered stack runs in 8.97 MB disk / 28.45 MB VRAM.",
+  "specs": [
+    "Environments: 148.0 MB naive PNGs -> 0.95 MB modular glTF+Meshopt + procedural GLSL ink shader (-99.4% disk, -99.6% VRAM).",
+    "Crosshatch & Material Masks: 54.0 MB naive -> 0.38 MB (2x 512px KTX2 UASTC channel-packed RGB Hatch + ORM).",
+    "2D Cutout Sprites & Props: 86.0 MB naive -> 1.15 MB (1x 2048px KTX2 ETC1S packed sprite atlas + UV JSON).",
+    "Close-Up Panels & Script Scribbles: 62.0 MB naive -> 1.85 MB (2x 2048px ETC1S + <6 KB vector SVGs for scribbles).",
+    "Animated Weather/Steam/Halation: 95.0 MB flipbooks -> 0.14 MB (Mark Ferrari 256-slot CLUT palette + index buffer).",
+    "Fonts & Audio & Engine: 215.5 MB naive -> 4.50 MB combined (3x MSDF atlases 0.32 MB + 64kbps Opus 3.40 MB + tree-shaken runtime 0.78 MB)."
+  ],
+  "ai_master_prompt": "PERFORMANCE BUDGET GUARDRAIL DIRECTIVE: Enforce hard CI build gates inside `pipeline/verify_budget.py`: fail the build if Level 1 total disk payload exceeds 12.0 MB, estimated GPU VRAM exceeds 40.0 MB, active WebGL draw calls exceed 28 in any zone, or Steam Deck 800p frame time exceeds 14.0 ms (leaving 2.6 ms headroom under the 16.6 ms 60fps ceiling).",
+  "optimization_hack": "Never ship raw PNG, OBJ, or WAV files in production builds — convert every asset through an automated Python asset-cooker (`cook_assets.py`) before bundling.",
+  "pass_fail_gate": "`python3 pipeline/steam_overhaul_research.py` and build manifest confirm <= 10 MB total Level 1 payload and <= 32 MB peak GPU VRAM in Chrome DevTools / RenderDoc."
+}

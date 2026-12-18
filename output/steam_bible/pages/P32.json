@@ -1,0 +1,17 @@
+{
+  "page": 32,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Beat 00 — Cold-Open 35mm Prologue (00:00–00:35)",
+  "subtitle": "Three stark Ken Burns ink frames, bowed solo cello, 3-beat progress pips, and zero exposition bloat.",
+  "feel_mandate": "Quiet, austere, instantly unforgettable — like the opening 30 seconds of a 1960s Janus Films restoration. Three still hand-inked plates drifting imperceptibly closer on 35mm grain establish winter, the harbor, and Herman's sense that this night has happened before — then dissolve cleanly right into live playable Room 4A.",
+  "research_anchor": "Steam demo analytics show players drop off if opening cutscenes exceed 45 seconds or feel unskippable. Keeping the cold open to 3 crisp, tap-advanceable plates (~25-35s total) with a clean `Skip` affordance delivers arthouse prestige without delaying gameplay.",
+  "specs": [
+    "Frame 1 (Harbor Crane Mist): Slow 1.0x -> 1.07x Ken Burns focal push across a distant Berth 14 gantry crane vanishing into sleet. Caption (<= 20 words): `'Eleven minutes past ten. The harbor freezes from the pilings inward, the same way it did last winter.'`",
+    "Frame 2 (The Cracked Watch & Coat): Tight close-up on damp wool cuff and a wristwatch glass cracked cleanly across 10:45. Caption: `'A man does not stay awake for three nights waiting for a miracle. He waits for an error.'`",
+    "Frame 3 (Room 4A Window): Six frosted panes vibrating softly against harbor wind; one tiny oxblood reflection blinks in the corner glass. Caption: `'Room 4A. Someone is already on the fourth-floor landing.'`",
+    "UI Polish: Three minimal bone-white progress pips (`• • •`) at bottom-center, `RESUME NIGHT` button if save exists, crisp `[SPACE / A] ADVANCE` whisper, and seamless cross-dissolve directly into Herman standing in live 3D Room 4A."
+  ],
+  "ai_master_prompt": "PROLOGUE SEQUENCE DIRECTIVE: Render the 3-plate cold open using GPU-composited slow focal drift (`scale 1.0 -> 1.07` over 12s, static under `prefers-reduced-motion`), radial 35mm lens vignette, bowed cello entry on Frame 1, soft radiator knock preview on Frame 3, and instant advance/skip on gamepad `A`, `Space`, or click.",
+  "optimization_hack": "Re-use live 3D camera macro snapshots or 3 compressed ETC1S plates (`~180 KB` total) instead of shipping a 25 MB MP4 intro video.",
+  "pass_fail_gate": "Prologue loads in <150ms, transitions to playable Room 4A with zero black flash or ghosting overlay, and supports instant skip via `?skip=1` or user input."
+}

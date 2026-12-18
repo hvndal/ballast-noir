@@ -1,0 +1,17 @@
+{
+  "page": 41,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Zone 3A: Ground-Floor Vestibule & Surging Oxblood Exit Bulb",
+  "subtitle": "Y = 0.0m — Brass mailboxes, frosted street glass, concrete pillar cover, and a filament that warns before headlights arrive.",
+  "feel_mandate": "The ground vestibule feels like an airlock between a forgotten apartment block and a hostile winter port. Tiled concrete walls bounce footsteps sharply, wind rattles the frosted street door glass, and the lone caged oxblood exit bulb overhead pulses faster (`3Hz -> 22Hz`) with an audible 120Hz electrical buzz whenever the unmarked Port Authority sedan approaches outside.",
+  "research_anchor": "Telegraphed environmental danger (Inside, Little Nightmares, Mark of the Ninja): warning the player 3.5 seconds before a lethal light sweep via synced visual flicker + audio buzz + crimson sound ring makes stealth feel razor-fair and thrilling.",
+  "specs": [
+    "Spatial Layout (`X: 22.5 -> 29.5m, Y: 0.0m`): Foot of Flight 1 (`X=22.5m`), Load-Bearing Concrete Pillar Shadow Alcove (`X=24.2m, Z=+0.95m` — Herman physically steps behind it!), Brass Mailbox Bank with Box 4A ajar (`X=26.6m, Z=-1.4m`), Frosted-Glass Street Exit Door (`X=29.2m`).",
+    "Surging Red Exit Bulb Rig (`X=28.4m, Y=3.0m`): Real 3D oxblood point light (`#8A2222`, radius `5.5m`) paired with CLUT Band E feathered radial dither halo (`3Hz` calm idle -> surges rapidly to `22Hz` during the 3.5-second sedan approach warning, emitting a crimson `'buzz'` comic sound ring + procedural 120Hz filament hum).",
+    "Frosted Street Glass Projection: Translucent etched glass panel at `X=29.2m` catches the approaching Port Sedan's twin headlights BEFORE the beam floods the vestibule interior, giving clear spatial anticipation.",
+    "Stealth Pacing: The sedan passes on a deliberate 14-second winter patrol cycle — giving plenty of natural rhythm to open Box 4A, duck behind the concrete pillar, and slip onto the curb after the tail-lights vanish."
+  ],
+  "ai_master_prompt": "GROUND VESTIBULE BUILD DIRECTIVE: Assemble Zone 3A (`X 22.5..29.5m, Y 0.0m`) with recessed concrete pillar cover at `(24.2, 0.0, 0.95)` providing true 3D occlusion, weathered brass mailbox grid with Box 4A's envelope corner protruding in oxblood wax, overhead caged red exit bulb linked to CLUT Band E (`3Hz -> 22Hz` alert modulation), and frosted glass street door transmitting volumetric 3D headlight shafts.",
+  "optimization_hack": "Render the sweeping dual headlight shafts as 2 additive soft-depth volumetric cone meshes (`24` tris each) modulated by a single 2D dust-noise scroll in GLSL — zero heavy raymarching cost.",
+  "pass_fail_gate": "Stand in Vestibule for one full 14s patrol cycle: red bulb visibly surges 3.5s before headlights sweep, crimson `'buzz'` ink ring pulses cleanly, and pillar casts hard real-time shadow behind `X=24.2m`."
+}

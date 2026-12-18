@@ -1,0 +1,17 @@
+{
+  "page": 43,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Interaction 3.2 — The Unmarked Port Sedan Stealth Beat",
+  "subtitle": "True 3D volumetric headlight sweep, binary pillar-alcove concealment, and tense zero-combat noir suspense.",
+  "feel_mandate": "No gunfights, no clunky crouch-meter bar — pure cinema suspense like hiding in an archway in The Third Man. Engine rumble vibrates low in the floorboards, twin blinding bone-white headlight beams slash through the frosted street glass and rake across the vestibule tiles, and Herman stands frozen like pure black ink behind the concrete pillar until the beams pass.",
+  "research_anchor": "Mark of the Ninja's binary stealth rule: players must NEVER guess whether they are hidden. Either you are exposed in the light, or you are crushed to pure silhouetted ink with a crisp oxblood rim inside the shadow alcove.",
+  "specs": [
+    "3D Headlight Sweep Volume: Dual articulated Three.js SpotLights + translucent volumetric dust cones sweeping smoothly across `X=29.2m -> 23.0m` over 4.2 seconds as the unmarked Port Authority sedan creeps slowly past the curb outside.",
+    "Real Shadow Alcove (`X: 23.8 -> 24.8m`, behind Concrete Pillar at `Z=+0.95m`): Entering this zone (or pressing `E`/`A`/`LB` `HIDE`) tucks Herman tightly behind the 3D concrete pillar, smoothly switching his cutout shader to pure solid India ink `#070709` with a 1.5px `#8A2222` rim outline and displaying `CONCEALED`.",
+    "Exposure Detection Math: Raycast/interval check strictly against the active sweeping cone between `t=0.15` and `t=0.85` of the sweep. If Herman is outside the pillar alcove and inside the beam for `> 180ms` (generous human-reaction grace window!), the sedan brakes screech (`screech` comic ring) and immediately trigger the 0.88s 35mm Film-Splice Rewind!",
+    "Reward for Passing Cleanly: Stepping out right after the headlights clear yields a quiet 1-line breath-exhale audio cue and unlocks the frosted street door (`X=29.2m`) onto the snowbound curb."
+  ],
+  "ai_master_prompt": "PORT SEDAN STEALTH DIRECTIVE: Implement the 14-second unmarked Port Authority sedan patrol loop outside Zone 3A's frosted street door: 3.5s red-bulb surge telegraph -> 4.2s volumetric 3D headlight sweep across vestibule -> 6.3s safe clearance window. Pair with binary pillar-alcove concealment shader override at `X=24.2m` and an exact 180ms exposure grace threshold before triggering `triggerFilmSpliceRewind()`.",
+  "optimization_hack": "Compute headlight exposure via 1D swept frustum math (`beamMinX <= hermanX <= beamMaxX && !isConcealed`) — zero physics raycast overhead and 100% predictable stealth fairness.",
+  "pass_fail_gate": "Hide behind pillar during full sweep -> stay 100% safe with crisp black+oxblood silhouette; step into beam deliberately -> brake screech + 0.88s film splice triggers cleanly every single time."
+}

@@ -1,0 +1,17 @@
+{
+  "page": 12,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "GPU Texture Pipeline: KTX2 + Basis Universal (ETC1S & UASTC)",
+  "subtitle": "Uploading textures directly into GPU VRAM without ever inflating to raw RGBA8 in system memory.",
+  "feel_mandate": "When Herman walks rapidly from Room 4A down four flights of stairs into the snowy street, there must be zero micro-stutter from texture uploads or garbage collection spikes.",
+  "research_anchor": "Standard PNG/WebP images save disk bandwidth but STILL decompress into massive uncompressed RGBA8 bitmaps inside GPU VRAM (one 2048x2048 PNG = 16 MB raw VRAM, 21.3 MB with mipmaps). Khronos KTX2 + Basis Universal transcodes natively to BC7 (Desktop/Steam Deck) or ASTC (iOS/Apple Silicon), staying 4x-8x compressed in VRAM.",
+  "specs": [
+    "ETC1S Mode (`--encode etc1s --qlevel 180`): Use for monochrome ink sprite atlases, portraits, and close-up illustrations. Delivers ~0.5-1.0 bits/pixel on disk and super-low VRAM.",
+    "UASTC Mode (`--encode uastc --zcmp 18`): Use strictly for non-color data textures (RGB Tri-Angle Crosshatch map, ORM material mask, MSDF font atlases) where crisp independent channel separation is mandatory.",
+    "Pre-Baked Mipmaps (`--genmipmap`): Generate Kaiser-filtered mipmaps offline at cook time so distant stairwell lines never shimmer or alias at 800p.",
+    "Fallback Safety: Keep WebP lossless/q85 fallback strictly for offline single-file HTML previews; ship KTX2 as primary Steam/WebGL2 runtime format."
+  ],
+  "ai_master_prompt": "TEXTURE COOKER DIRECTIVE: Write a Python wrapper around `toktx` / `gltf-transform ktx2` that scans `assets_src/`, inspects filename suffixes (`_atlas`, `_hatch`, `_orm`, `_msdf`), automatically applies ETC1S for ink sprites and UASTC+Zstandard for data/crosshatch/MSDF maps with precomputed mipmaps, and logs exact before/after disk MB and GPU VRAM MB per file.",
+  "optimization_hack": "Before ETC1S encoding black-and-white ink sprites, quantize luminance to clean 4-stop ink levels and zero out RGB values under transparent pixels (`alpha == 0 -> rgb(0,0,0)`) — prevents dark halo seams and boosts compression by +35%.",
+  "pass_fail_gate": "All Level 1 textures combined occupy <= 12.5 MB of GPU VRAM with mipmaps enabled and exhibit zero block artifacting on crisp black ink edges at 200% zoom."
+}

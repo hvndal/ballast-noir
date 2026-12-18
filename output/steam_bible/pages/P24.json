@@ -1,0 +1,17 @@
+{
+  "page": 24,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "Unified Input Craft: Gamepad, Mouse/Keyboard & Touch",
+  "subtitle": "Instant glyph hot-swapping, tactile left-stick stair steering, click-to-walk pathing, and thumb-friendly iOS pads.",
+  "feel_mandate": "Whether steering Herman down the 4th-floor stairs with a Steam Deck thumbstick, clicking a landing with a mouse, or dragging on a touchscreen, Herman must respond immediately on Frame 1 with zero input mushiness and zero confusing control prompts.",
+  "research_anchor": "Steam Deck Verified and top-rated PC narrative indies (Signalis, Disco Elysium, Pentiment) eliminate friction by auto-detecting the last input event and hot-swapping all on-screen prompts between Xbox/Deck glyphs, PlayStation glyphs, Keyboard keys, and Touch affordances in real time.",
+  "specs": [
+    "Gamepad / Steam Deck Mapping: Left Stick / D-Pad = smooth analog walk + automatic stair flight ascent/descent; `A` = Interact / Confirm / Advance; `B` = Back / Close Modal / Hold Silence; `LB` / `L2` = Quiet Creep (halves stride noise & footsteps); `Y` = Open Pocket Ledger; `Right Stick` = Tactile wipe/tear/spin cursor inside close-up inspection panels!",
+    "Mouse & Keyboard Mapping: `A/D` or `W/S` (up/down stairs) = Direct movement; `Shift` = Creep; `E` / `Space` = Interact; `N` / `Tab` = Pocket Ledger; `1/2/3` = Dialogue Quick-Pick; Direct Left-Click on any floor/stair landing = smart A* waypoint walk-to-point + interact.",
+    "Touch / iOS Companion Mapping: Direct floor/stair tap-to-walk + crisp bottom-left hold pads (`‹` / `›` + `CREEP`) + bottom-right dynamic oxblood Context Action pill (`EXAMINE / DESCEND / HIDE`). Direct finger drag on mirror steam, wax seal, rotary cradle, and `.38` cylinder.",
+    "Deadzone & Input Buffering: `0.16` radial analog deadzone, `120ms` interact input buffer so tapping `A`/`E` one step before reaching a doorway triggers smoothly upon arrival."
+  ],
+  "ai_master_prompt": "UNIFIED INPUT MANAGER DIRECTIVE: Build `InputManager` listening to `keydown`, `pointerdown`, and `navigator.getGamepads()` polling inside `requestAnimationFrame`. Emit normalized abstract actions (`moveX`, `moveStair`, `creep`, `interact`, `cancel`, `ledger`, `choiceIndex`, `tactileDragVec`) and hot-swap all HUD glyph badges cleanly between `STEAM_DECK`, `KBM`, and `TOUCH` without layout jitter.",
+  "optimization_hack": "Draw all gamepad button glyphs (`A`, `B`, `Y`, `LB`, `RS`) and keycaps as tiny inline SVG paths (<2 KB total) instead of PNG icon packs — razor-sharp at 4K and instant dark/light inversion.",
+  "pass_fail_gate": "Plug in a controller (or simulate Gamepad API), move mouse, then touch screen: all prompts switch glyphs within 1 frame, and every tactile close-up puzzle (mirror, wax seal, phone, `.38`) is completable on gamepad."
+}

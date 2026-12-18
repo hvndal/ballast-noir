@@ -1,0 +1,17 @@
+{
+  "page": 28,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "The Pocket Ledger & 2-Tap Red-Ink Deduction System",
+  "subtitle": "Separating exploration from noir deduction — hand-inked 'script scribbles', margin notes, and reactive payoffs.",
+  "feel_mandate": "Opening Herman's Pocket Ledger (`[Y]` / `[N]`) must feel like flipping open a damp, leather-bound pocket notebook under a streetlamp: textured bone stock, Herman's dry fountain-pen notes, small ink scribbles of objects he has seen, and the crisp physical scratch of drawing an oxblood red line between two lies.",
+  "research_anchor": "Return of the Obra Dinn and Case of the Golden Idol proved detective games thrive when clues sit in a tactile physical book that trusts the player to connect contradictions themselves — and immediately rewards valid links with real narrative consequences.",
+  "specs": [
+    "Three Clean Ledger Tabs: (1) `CASE NOTES` (Clue cards with tiny SVG hand-inked 'script scribbles' + 2-tap / 2-click red-ink linking); (2) `STORY LOG` (chronological noir transcript of all dialogue exchanges & silence choices); (3) `DOSSIER` (Chapter 01 progress, clues uncovered, 35mm splices).",
+    "The Chapter 01 Signature Deduction: Linking `[Razor-Scraped 22:10 Registry Stub]` (from Room 4A desk) + `[Nadia's Berth 14 Crane 04 Slip]` (torn from Box 4A wax envelope) draws an animated wet oxblood fountain-pen ink line across the page with procedural pen-scratch audio and stamps `CONTRADICTION LOGGED: FORGED 22:10 TIMELINE`.",
+    "Zero Punishing Fail-States: Linking two unrelated clues produces a dry one-line Herman margin thought ('No — those two don't touch.') with zero penalty or game-over noise.",
+    "Reactive Gameplay Payoff: Confirming the 22:10 contradiction unlocks an exclusive `[1] 22:10 DEDUCTION` branch during Nadia's Zone 3B Belt Radio conversation, revealing the unguarded coal steps behind Crane 04 and dynamically rewriting the Berth 14 walk-off prose!"
+  ],
+  "ai_master_prompt": "POCKET LEDGER UI DIRECTIVE: Build a physical paper-spread modal (`PocketLedger`) styled as an open two-page cream-and-ink notebook (`#EBE4D4` paper, `#141312` India ink rulings, `#8A2222` red-ink deduction strokes). Embed lightweight inline SVG 'script scribbles' beside each clue entry (a cracked watch face, 3 vertical tally scratches, a harbor crane silhouette, a torn wax seal). Support smooth gamepad focus navigation and animated SVG `stroke-dashoffset` red-ink connecting lines with Web Audio fountain-pen scratch synthesis.",
+  "optimization_hack": "All 12 Pocket Ledger 'script scribbles' are pure inline monochrome SVG paths totaling <48 KB uncompressed (<14 KB Brotli) — infinitely sharp at 4K with zero PNG memory cost.",
+  "pass_fail_gate": "Collect both 22:10 clues -> verify subtle pulsing oxblood dot appears on `[Y] LEDGER` -> open Ledger -> link the two clues -> verify red-ink stroke animates cleanly and unlocks Nadia's exclusive coal-steps dialogue."
+}

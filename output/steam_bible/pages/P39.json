@@ -1,0 +1,17 @@
+{
+  "page": 39,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Interaction 2.1 — The Rotary Wall Telephone & Hidden `|||` Tally",
+  "subtitle": "Drag-to-lift Bakelite cradle revealing 3 oxblood wax scratches and an anonymous dead-wire warning from Berth 14.",
+  "feel_mandate": "Uncanny and physical. Lifting the heavy black Bakelite receiver off its cradle physically uncovers something nobody noticed behind it: three short vertical marks (`|||`) scratched into the damp plaster in dried red wax. On the line, beneath 60Hz dead-wire hum and a faint harbor crane winch bell, a quiet voice asks why Herman is late.",
+  "research_anchor": "Environmental discovery through physical manipulation (lifting an object to see what was hidden underneath) delivers one of the highest 'aha!' dopamine moments in detective games.",
+  "specs": [
+    "Tactile Lift Mechanic: Close-up vertical Bakelite rotary phone panel. Player drags the curved handset upward (mouse, touch, or gamepad Right Stick up) against subtle cord weight -> at `>= 65%` lift, mechanical cradle switch snaps (`clack-ting!` Web Audio) revealing three jagged oxblood wax tally marks (`|||`) carved into the plaster directly behind the receiver!",
+    "2-Turn Dead-Wire Caller Scene: Live animated portrait shows a trembling 60Hz copper wire vibrating behind `|||`. Background audio subtly carries Berth 14 Crane 04's iron winch bell! Caller delivers a terse warning ('The harbor shift changed at 22:10, Herman. Don't take the lighted street.') -> Choices: `[1] 'Who gave you this floor number?'`, `[2] 'I hear Crane 04's winch behind you.'`, `[3] [HOLD SILENCE]`.",
+    "Clue Payoff: Logs `[Wall Phone ||| Wax Tally]` + `[Crane Winch on Dead Line]` into Pocket Ledger; choosing `[2]` forces the caller to hang up sharply (`click — flat dial tone`), confirming the call came directly from Berth 14.",
+    "Cradle Set-Down: Hanging up snaps the receiver cleanly back with heavy Bakelite clunk and returns smoothly to the 4F landing."
+  ],
+  "ai_master_prompt": "ROTARY WALL PHONE DIRECTIVE: Build the tactile drag-to-lift rotary telephone inspection panel (`380x420` scaled). As handset Y-offset rises, progressively unmask the three `#8A2222` wax tally scratches behind the cradle with crisp plaster crosshatching, fire the mechanical cradle switch snap at 65%, and launch the 2-turn dead-wire dialogue layered with subtle filtered 60Hz hum + distant iron winch bell audio.",
+  "optimization_hack": "Procedural Bakelite rotary dial + coiled cord catenary curve + wax tally strokes render in pure canvas/WebGL vectors (<12 KB code) with 60fps cord physics.",
+  "pass_fail_gate": "Lift handset via mouse drag, touch, and gamepad stick -> verify `|||` marks stay cleanly hidden until lifted, reveal sharply in oxblood `#8A2222`, and zero ghost badges linger after closing."
+}

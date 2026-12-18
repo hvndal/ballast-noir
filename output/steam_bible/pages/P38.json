@@ -1,0 +1,17 @@
+{
+  "page": 38,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Zone 2A: The 4th-Floor Landing & Swinging Bare Bulb",
+  "subtitle": "Y = 12.0m — Crossing the threshold into cold draft frost, real pendulum light cones, and cast banister shadows.",
+  "feel_mandate": "Stepping out of Room 4A should bring an immediate temperature drop. The warm tungsten glow of Herman's desk falls behind him; ahead sits a narrow, echoing plaster corridor lit by one naked 40W bulb swinging gently in the stairwell draft, raking long black iron-banister bars across the floor and Herman's wool coat.",
+  "research_anchor": "Dynamic real-time moving shadows (Inside, Inscryption, The Third Man) instantly tell the player's eye this is a living 3D space rather than a painted 2D backdrop.",
+  "specs": [
+    "Threshold Transition (`X=9.0m, Y=12.0m`): Acoustic crossfade smoothly introduces `0.28` concrete stairwell slapback reverb + cold low stairwell draft hum; CLUT Band D draft frost motes drift horizontally from the open stairwell shaft.",
+    "Swinging Bare Bulb Rig (`X=11.4m, Y=14.6m, Z=0.0m`): Real 3D pendulum point/spot light oscillating gently (`±5.5 deg`, 4.8s period, calmed under `prefers-reduced-motion`) with a feathered CLUT Band C halation aura and live shadow map projecting crisp moving banister shadows across Herman's cutout.",
+    "Environmental Storytelling: Damp wet bootprints left by Mr. Kowal's stranger lead right past the wall phone and vanish down the first flight of stairs.",
+    "Audio Hook: As Herman passes `X=10.8m`, the wall-mounted rotary telephone ahead gives two sharp metallic rings (`ring · ring` comic sound rings) — then cuts dead before the third ring."
+  ],
+  "ai_master_prompt": "4F LANDING LIGHTING DIRECTIVE: Place a real shadow-casting Three.js SpotLight mounted to a softly swinging cord mesh at `(11.4, 14.6, 0.0)` pointing down through the stairwell railing geometry. Enable real-time shadow projection onto Herman's upright paper cutout and landing floor, paired with CLUT Band C feathered radial halation and Band D drifting frost motes.",
+  "optimization_hack": "Share ONE single `1024x1024` shadow map across the 4F hanging bulb and stairwell cage lamp, smoothly handing ownership as Herman descends past `Y=7.5m`.",
+  "pass_fail_gate": "Stand Herman at `X=11.5m`: shadows cast by Herman and the stairwell banister visibly sway in opposite phase to the hanging bulb cord at locked 60fps."
+}

@@ -1,0 +1,17 @@
+{
+  "page": 16,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "Zero-Texture Architecture: The GLSL Ink-Edge & Crosshatch Shader",
+  "subtitle": "The single 140-line fragment shader that turns simple 3D geometry into a museum-grade noir lithograph.",
+  "feel_mandate": "No player should ever think 'this is 3D.' Every angle of the stairwell must look like thick dip-pen India ink and copperplate crosshatching reacting miraculously to real swaying candlelight, bare bulbs, and headlights.",
+  "research_anchor": "Derived from verified hierarchical screen-space outline research (Sobel on View-Space Normals + Laplacian on Linearized Depth) paired with tri-channel screen-space crosshatching — the exact class of shader magic behind Return of the Obra Dinn, Sable, and Moebius-style WebGL breakthroughs.",
+  "specs": [
+    "Pass 1 (MRT G-Buffer): Render scene to 2 render targets — `RT0` (Lit Silver-Halide Luminance + MaterialID in alpha) and `RT1` (View-Space Normal RGB + Linear Depth in alpha).",
+    "Pass 2 (Edge Ink Kernel): Run 3x3 Sobel filter on `RT1.rgb` (catches crisp interior stair risers, molding, and wall creases) + Laplacian filter on `RT1.a` (catches outer silhouettes of Herman, railings, and cranes). Modulate stroke thickness slightly by subtle paper-grain noise so lines feel hand-inked, never sterile CAD vectors.",
+    "Pass 3 (4-Band Crosshatch Quantization): If `lum > 0.72` -> Bone Paper (`#E9E4D8`); `0.44-0.72` -> R channel 45 deg hatch; `0.18-0.44` -> min(R, G) crosshatch; `< 0.18` -> solid Printer's Black (`#070709`).",
+    "Ink-Protection Clamp: Where Sobel+Laplacian edge factor > 0.65, force `#070709` pure ink so dynamic headlights and lamp cones NEVER wash out drawn contours."
+  ],
+  "ai_master_prompt": "GLSL SHADER IMPLEMENTATION DIRECTIVE: Write a WebGL2 GLSL 300 es post-process shader `NoirInkCompositeShader` sampling `tDiffuse`, `tNormalDepth`, `tHatchRGB`, and `tClutOverlay`. Compute normal-Sobel (`threshold=0.32`) and depth-Laplacian (`threshold=0.015`, scaled by linear depth to prevent distant black blobs). Quantize lit luminance across 4 silver-halide stops blended with `tHatchRGB` (R/G/B bands), preserve `#8A2222` strictly where `matID > 0.9`, and add subtle 18fps archival 35mm emulsion grain (`strength=0.035`, disabled under `prefers-reduced-motion`).",
+  "optimization_hack": "Pack View-Space Normal (octahedral 2-channel RG) + Linear Depth (B) + MaterialID (A) into ONE single RGBA16F buffer instead of three separate render targets — cuts memory bandwidth in half on Steam Deck.",
+  "pass_fail_gate": "Toggle shader off/on side-by-side: untextured gray tenement blocks must transform instantly into cohesive Sin City / Janus Films hand-inked plates matching Herman's 2D cutouts seamlessly."
+}

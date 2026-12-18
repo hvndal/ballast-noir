@@ -1,0 +1,17 @@
+{
+  "page": 42,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Interaction 3.1 — Mailbox 4A Brine Envelope (Wax-Seal Tear)",
+  "subtitle": "Dragging across cracked oxblood wax with live paper-fiber rip audio to slide out Nadia's salt-stained Crane 04 slip.",
+  "feel_mandate": "Brittle, cold, and tactile. The player feels the stiff resistance of salt-dampened parchment and cracked red sealing wax parting under their thumb or stick, revealing Nadia's hurried fountain-pen note smelling of harbor brine: `'Berth 14 — Crane 04. Check the cold locker before 22:10. — N.'`",
+  "research_anchor": "Procedural foley synchronized directly to continuous drag distance (tearing paper fiber-by-fiber as you move the cursor) creates physical presence impossible with static button-press sound effects.",
+  "specs": [
+    "Close-Up Envelope Stage (`380x420` proportional split layout): Heavy cream-gray brine-stained envelope pinned against dark ink matte, sealed with an embossed `#8A2222` oxblood wax emblem showing a stamped anchor mark.",
+    "Drag-Across-Seam Mechanic: Dragging pointer, finger, or gamepad Right Stick horizontally across the jagged tear line fractures the wax seal into two ink shards, slices realistic serrated paper-fiber vertices along the flap, and triggers real-time Web Audio paper-rip synthesis (1850Hz HPF + velocity-swept 3.4-4.5kHz resonant BPF white noise).",
+    "Slip Reveal (`>= 78%` tear completion): Flap hinges cleanly open; Nadia's salt-ringed berth note slides smoothly UPWARD (clear of the flap with zero text clipping!) showing handwritten oxblood ink (`--font-hand`) and timestamp `22:10`.",
+    "Ledger Trigger: Immediately logs Clue #2 `[Box 4A — Nadia's Crane 04 Slip]` and activates the subtle pulsing oxblood Ready-to-Link dot on `[Y] LEDGER` once Clue #1 (`22:10 Stub`) is also held."
+  ],
+  "ai_master_prompt": "WAX-SEAL ENVELOPE INTERACTION DIRECTIVE: Build the Mailbox 4A tactile envelope close-up panel with jagged procedural paper-fiber tear geometry, embossed `#8A2222` wax seal fracture physics, drag-velocity-coupled Web Audio paper-rip synthesis, and upward-sliding berth slip guaranteeing 100% unobstructed legibility of Nadia's oxblood handwritten note on both Steam Deck 800p and iPhone landscape.",
+  "optimization_hack": "All jagged paper vertices, salt-stain rings, wax cracks, and handwritten strokes render procedurally via canvas/SVG paths + shared 256px paper grain — <15 KB total.",
+  "pass_fail_gate": "Tear wax seal cleanly on mouse, touch, and gamepad; confirm Nadia's full handwritten line sits cleanly above the torn flap with zero overlap and triggers the Ledger Ready-to-Link indicator."
+}

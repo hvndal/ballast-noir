@@ -1,0 +1,17 @@
+{
+  "page": 55,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "AI Prompt Sheet #4 — Tactile Hero Evidence Close-Ups",
+  "subtitle": "Prompts for the 4 signature close-up graphic-novel panels (Steamed Mirror, Registry Desk, Rotary Phone, Wax Envelope).",
+  "feel_mandate": "When the 35mm camera pushes into a tactile close-up, the art fidelity jumps to museum printmaking quality — wet glass grain, frayed cotton paper, cold blued steel, and dried red wax.",
+  "research_anchor": "Following Signalis's exact allocation rule: reserve your highest-resolution bespoke 2D panels strictly for the 4 signature interactive close-up moments where the player lingers with their eyes inches from the screen.",
+  "specs": [
+    "Close-Up #1 (`mirror_base.ktx2`, 768x896): Herman's damp reflection inside a chipped tiled bathroom mirror frame, shadowed eyes calm and unreadable, ONE tiny `#8A2222` blinking LED dot on the sink shelf behind his right shoulder.",
+    "Close-Up #2 (`desk_drawer_kit.ktx2`, 1024x768): Overhead macro ink plate of a wooden drawer interior lined with a folded white cotton handkerchief, holding a cracked-crystal wristwatch (`10:45`) beside a cold snub-nose `.38` revolver (cylinder drawn separately for live spin!).",
+    "Close-Up #3 (`rotary_wall_phone.ktx2`, 768x896): Damp peeling-plaster hallway wall with a heavy black Bakelite wall telephone base plate and three sharp `#8A2222` red wax tallies `|||` hidden behind the cradle hook (handset layered separately for live lift!).",
+    "Close-Up #4 (`box4a_envelope.ktx2`, 768x896): Salt-warped heavy parchment envelope sealed with a cracked `#8A2222` oxblood wax anchor stamp (flap and inner Berth 14 Crane 04 note layered separately for live tearing!)."
+  ],
+  "ai_master_prompt": "READY-TO-PASTE IMAGE PROMPT (CLOSE-UP #1 — BATHROOM MIRROR PLATE): [STYLE_LOCK_PREFIX] Vertical 35mm noir graphic-novel close-up plate looking straight into an old cracked-edge apartment bathroom mirror: reflection of a lean 28-year-old man in a damp dark wool overcoat looking calmly back, eyes half-hidden in hard upper-eyelid ink shadow (quiet endurance, subtle melancholy, never exaggerated), tiled wall dark behind him, with ONE single tiny muted oxblood-red (#8A2222) glowing pager indicator LED resting on the porcelain shelf behind his right shoulder. Deep velvety printer's black shadows, crisp silver-gelatin highlights, copperplate crosshatching, zero other color. [NEGATIVE_BAN_LIST]",
+  "optimization_hack": "Pack all 4 hero close-ups into one single `2048x2048` ETC1S KTX2 atlas (`~580 KB` disk, `~2.8 MB` VRAM) — all 4 signature graphic-novel moments in half a megabyte!",
+  "pass_fail_gate": "Verify every interactive overlay (mirror frost mask, spinning `.38` cylinder, lifting rotary handset, tearing wax flap) aligns cleanly to its base close-up plate across Steam Deck, 4K, and iPhone viewports."
+}

@@ -1,0 +1,17 @@
+{
+  "page": 25,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "Foot-Locked Locomotion, Weight & Real Climbable Stair Physics",
+  "subtitle": "Zero foot-sliding, tactile 0.22m stair-riser stepping, heel-strike snow puffs, and authentic body weight.",
+  "feel_mandate": "Walking down four concrete flights of winter stairs shouldn't feel like gliding along a diagonal ramp. Every single stair tread must have a subtle rhythmic drop, a distinct concrete boot-tap, and a slight forward lean of Herman's wool coat — making descent feel physical, lonely, and weighty.",
+  "research_anchor": "Game-feel studies (Steve Swink, Inside, Signalis) show foot-locked stride animation (advancing walk frames strictly by real world distance traveled, not elapsed time) eliminates 'ice-skating' immediately and makes 2D sprites inside 3D environments feel physically bolted to the floor.",
+  "specs": [
+    "Continuous 3D Nav-Spline (`getElevationAndZ(pathDist)`): Maps Herman's linear progress through Room 4A (`Y=12.0m`), Landing (`Y=12.0m`), and 4 Zigzag Stair Flights (`54` discrete steps, riser `0.22m`, tread `0.30m`, alternating Z depth between back flight `Z=-1.1m` and front flight `Z=+0.7m`!) down to Vestibule (`Y=0.0m`) and Curb (`Y=-0.35m`).",
+    "Quantized Step Cadence on Stairs: Smoothly blends linear slope (`70%`) with crisp step-riser settle (`30%` eased step curve) so Herman visibly places his boot onto each concrete tread rather than floating on a smooth slide.",
+    "Foot-Locked Stride Math: Advance walk-cycle phase strictly by `deltaDistance / strideLength` (`0.68m` normal walk, `0.42m` creep, `0.30m` per stair tread). Trigger procedural footstep audio + tiny dust/snow kick particle on exact heel-strike phases (`0.25` and `0.75`).",
+    "Turn Weight & Inertial Settle: Exponential velocity smoothing (`accel 14 m/s²`, `decel 18 m/s²`), subtle 3 deg forward coat lean when accelerating, and a 90ms turn-pivot settle when reversing direction."
+  ],
+  "ai_master_prompt": "CLIMBABLE STAIR LOCOMOTION DIRECTIVE: Implement a 3D piecewise nav-path for Chapter 01 containing flat room segments, 3 mid-landing switchbacks (where Herman turns 180 deg around the central stairwell post and swaps from `Z=-1.1m` behind the banister to `Z=+0.7m` in front!), and 54 physical stair treads (`0.22m` rise / `0.30m` run). Switch Herman automatically to his bent-knee stair sprite poses while on flights, lock frame advancement to distance traveled, and fire surface-specific footstep audio + reverb per step.",
+  "optimization_hack": "Represent the entire 4-story cutaway walk-mesh as a 14-node piecewise mathematical spline (<400 bytes JS) instead of heavy runtime 3D physics colliders — zero physics engine bloat and 100% deterministic stair contact.",
+  "pass_fail_gate": "Slow-motion 15fps capture of Herman descending Flight 1 -> Switchback -> Flight 2: boots land squarely on treads, Herman visibly passes behind the foreground handrail on back flights, and zero sliding occurs."
+}

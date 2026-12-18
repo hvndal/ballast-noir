@@ -1,0 +1,15 @@
+{
+  "page": 59,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "Automated 16-State Visual, Steam Deck & Performance QA Gate",
+  "subtitle": "Catching shader seams, stair clipping, tiny text, and VRAM bloat automatically via headless Chromium + Python.",
+  "feel_mandate": "Never ship a visual defect and hope players won't notice. Every build proves itself visually across 16 deterministic states spanning 4K Desktop, Steam Deck 1280x800, and iPhone Landscape before committing.",
+  "research_anchor": "Our own prior iterations proved automated headless captures + visual inspection caught real rendering bugs (floating foreground bars, circular CLUT halo rims, portrait clipping, inverted shadow skew) on every single pass.",
+  "specs": [
+    "16 Mandatory Headless Audit Captures (`pipeline/audit_steam_level1.py`): (01) Prologue Frame 1 (1080p); (02) Room 4A Establishing + Window Cranes (1080p); (03) Steam Deck 1280x800 Room 4A + Font Size DOM Check; (04) Mirror Wipe Mid-Stroke; (05) Desk Registry Slip & Top Drawer `.38`; (06) Door 4A Kowal Interrogation + [HOLD SILENCE]; (07) 4F Landing Swinging Bulb & Cast Banister Shadows; (08) Rotary Wall Phone Lifted `|||`; (09) Stairwell Flight 2 Mid-Descent (Front Cutaway); (10) Stairwell Flight 3 Behind Iron Railing (Z-Occlusion Proof!); (11) Vestibule Surging Red Exit Bulb + Mailbox 4A Wax Tear; (12) Vestibule Pillar Stealth Concealed vs Sweeping 3D Headlights; (13) 0.88s 35mm Film-Splice Sprocket Frame; (14) Pocket Ledger Confirmed Red-Ink 22:10 Deduction; (15) Snowbound Curb Moonlight Split-Tone + Stray Dog Breath + Nadia Ch. 6; (16) Berth 14 Walk-Off & Chapter 01 Dossier Wishlist Screen.",
+    "Hard Automated Assertions: `0` console errors, `0` external URLs, `0` DOM text nodes `< 12.5px` at `1280x800`, `renderer.info.render.calls <= 28`, luminance histogram bimodal (`>= 42%` dark ink mass, `<= 1.8%` chromatic pixels), and cooked disk footprint `<= 10.0 MB`."
+  ],
+  "ai_master_prompt": "AUTOMATED QA HARNESS DIRECTIVE: Upgrade `pipeline/audit_level1.py` into `pipeline/audit_steam_level1.py` capturing all 16 deterministic states via `?audit=<state>&viewport=<mode>`, asserting WebGL draw calls, computed Steam Deck font sizes, luminance/oxblood pixel ratios, and generating a visual contact-sheet HTML report for rapid human sign-off.",
+  "optimization_hack": "Headless URL state presets run all 16 full-engine captures + histogram checks in ~28 seconds total.",
+  "pass_fail_gate": "16/16 visual captures inspected clean, 0 automated gate failures, and 100% consistent ink-shader cohesion between 3D architecture and 2D cutouts."
+}

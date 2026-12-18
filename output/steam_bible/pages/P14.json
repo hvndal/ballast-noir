@@ -1,0 +1,17 @@
+{
+  "page": 14,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "3D Geometry Compression: glTF 2.0 + Meshopt & Instancing",
+  "subtitle": "Shrinking the entire 4-story architectural kit under 950 KB with ultra-fast 25 KB decoding.",
+  "feel_mandate": "Sharp, architectural silhouettes — clean beveled concrete stair risers, slender wrought-iron banister bars, recessed window frames, and deep vestibule alcoves — with zero jagged low-poly awkwardness and sub-50ms load times.",
+  "research_anchor": "2026 Khronos glTF benchmarks show `EXT_meshopt_compression` achieves ~70% raw mesh reduction with a tiny ~25 KB WASM decoder (4x smaller and faster to decode on mobile/Steam Deck than Draco's ~100 KB decoder), and pairs cleanly with Brotli/Gzip to hit -85% total wire size.",
+  "specs": [
+    "Format Standard: Binary `.glb` (glTF 2.0) authored in Blender or generated procedurally via Python `trimesh`/Three.js BufferGeometry, then compressed with `gltf-transform optimize --compress meshopt`.",
+    "Vertex Quantization: 14-bit position quantization (`0.001m` precision over 16m bounds — visually lossless on architecture) + 8-bit octahedral normals + stripped unused tangents/UV2.",
+    "Polygon Budget for Entire Chapter 01 Cutaway: <= 22,000 rendered triangles total (Room 4A: 3,200 tris; Stairwell 4 Flights instanced: 6,800 tris; Vestibule: 4,200 tris; Snow Curb + Crane Horizon: 4,800 tris; Props/Cutouts: 3,000 tris).",
+    "Architectural Edge Creasing: Use crisp split normals (hard edges) on concrete stairs, door frames, and walls so the Sobel Normal Edge Shader automatically inks every crisp architectural corner cleanly."
+  ],
+  "ai_master_prompt": "MODULAR GEOMETRY BUILDER DIRECTIVE: Build a clean Three.js/Python procedural architecture generator for Chapter 01's 18 modular kit pieces (beveled stair tread with bullnose edge, iron baluster rod, handrail sweep, plaster wall with baseboard molding, 6-pane window recess, arched stairwell bulkhead, mailbox bank, streetlamp). Keep every mesh strictly hard-edged where ink outlines belong, export consolidated `level1_kit.glb`, and optimize via `gltf-transform meshopt` + vertex cache optimization.",
+  "optimization_hack": "Procedural architectural primitives (stairs, baseboards, window mullions, harbor crane trusses) can be generated in ~300 lines of JS/Python at boot in <4 ms — reducing disk mesh weight to literally ~18 KB!",
+  "pass_fail_gate": "Total Level 1 geometry <= 22,000 tris, compressed payload <= 950 KB (or <= 25 KB if procedurally generated), and Sobel edge shader draws unbroken crisp ink lines on every stair riser."
+}

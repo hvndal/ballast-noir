@@ -1,0 +1,17 @@
+{
+  "page": 8,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Herman's Visual Silhouette & Restrained Psychology",
+  "subtitle": "28 years old, quiet endurance, weathered wool coat — expressing existential weight through posture, never melodrama.",
+  "feel_mandate": "Herman never slouches like a cartoon sad-sack and never poses like an action hero. He moves with the dry, dogged economy of a man who refuses to quit an absurd winter night: collar turned up, hands pocketed until needed, brief half-second pauses at landings as if remembering he has walked down these exact stairs before.",
+  "research_anchor": "Max Payne (2001) and classic Japanese/European noir (Ikiru, Le Samourai) achieve iconic characterization through instantly readable coat silhouettes and micro-gestures (checking a cracked watch, turning a collar) rather than exaggerated facial grimaces.",
+  "specs": [
+    "Physical Archetype: Lean 28-year-old build, mature quiet gaze (restrained melancholy only visible in close-up mirror/portrait eyes, never overstated in wide gameplay sprites).",
+    "8-Pose Cutout Sheet (Single 1024x512 Atlas Region): Idle-Breath (2 frames), Foot-Locked Walk Stride (4 frames), Stair Step-Down / Step-Up (2 angled-knee frames!), Quiet Creep/Crouch-Shadow (1 frame), Reach/Inspect + Watch-Check (1 frame).",
+    "Boiling Ink Life: Subtle 8fps micro-jitter on outer pen contour during close-up portraits (inspired by Slay the Princess / Pentiment) while keeping gameplay silhouette rock-steady at 60fps.",
+    "Coat Physics Illusion: Tiny 3-degree tilt lean into acceleration and deceleration + crisp heel-strike snow/dust puff particles at exact foot-plant frames."
+  ],
+  "ai_master_prompt": "CHARACTER CUTOUT SPECIFICATION — HERMAN (28): Draw an 8-pose side/three-quarter sprite sheet of a 28-year-old harbor investigator in a heavy damp dark wool overcoat, narrow scarf tucked inside collar, worn leather boots, and neat wind-tousled dark hair. Pure black India ink silhouettes with sharp white negative-space folds on coat lapels and trouser creases (Eduardo Risso / Sin City chiaroscuro). Include dedicated bent-knee stair-descent and stair-ascent poses so climbing concrete steps reads anatomically grounded. Solid #FFFFFF background for zero-fringe alpha extraction, feet strictly aligned to a shared horizontal baseline.",
+  "optimization_hack": "Pack all 8 Herman poses into one trimmed 1024x512 ETC1S KTX2 region (~92 KB disk) and mirror cleanly on X for left/right facing, cutting character VRAM by 50%.",
+  "pass_fail_gate": "Herman's silhouette remains recognizable at 64px height on Steam Deck 800p, and his boots lock cleanly onto each 0.22m stair tread with zero skating or floating."
+}

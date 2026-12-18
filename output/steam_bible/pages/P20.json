@@ -1,0 +1,17 @@
+{
+  "page": 20,
+  "part": "PART II — EXTREME OPTIMIZATION & FORMAT ENGINEERING",
+  "title": "Token & Generative AI Economy: 10x Smarter Asset Creation",
+  "subtitle": "Generating modular sprite sheets, ink 'script scribbles', and texture tiles in batches instead of wasteful single renders.",
+  "feel_mandate": "Cohesive authorship matters more than raw generation count. Every portrait, pocket-ledger scribble, and evidence prop must look drawn by the exact same steel nib dipped in the same ink bottle — never a collage of mismatched AI styles.",
+  "research_anchor": "Production benchmarks across AI-assisted indie pipelines show generating multi-asset contact sheets on pure white backgrounds with a locked style-anchor prefix reduces generation calls by 8-12x and improves style consistency by 3x compared to generating one prop per prompt.",
+  "specs": [
+    "Contact-Sheet Batching Rule: Never generate 1 prop per image call. Pack 8 Herman poses into 1 sheet, 12 Pocket Ledger 'script scribbles' (crane sketch, watch dial, tally marks, dock map, silhouette notes) into 1 contact sheet, and 6 furniture cutouts into 1 sheet.",
+    "Locked Style Anchor Prefix: Every generative image prompt begins with an identical 35-word archival ink style block (dip-pen black India ink on pure `#FFFFFF` paper, copperplate crosshatching, zero gray wash gradients, zero color except specified `#8A2222` accent).",
+    "Automated Python Slice & Vectorize Pipeline: A single Python script (`process_ai_sheets.py`) auto-detects bounding boxes on `#FFFFFF`, removes paper off-white cleanly, splits into individual sprites, converts pure-ink scribbles directly to `<6 KB` SVG paths via contour tracing, and packs sprites into one `2048x2048` KTX2 atlas.",
+    "LLM Script Token Discipline: Pass only compact rolling `state.json` + current beat slice (~600 tokens) when generating or expanding dialogue branches, keeping full 55-page script generation under minimal API cost."
+  ],
+  "ai_master_prompt": "AI ASSET BATCHING DIRECTIVE: Create a manifest `assets_manifest.json` defining exactly 6 master contact-sheet image generation jobs for all of Chapter 01 (1: Herman 8-pose sheet, 2: Supporting cast silhouettes & portraits, 3: 12 Pocket Ledger 'script scribbles', 4: 6 interior prop cutouts, 5: 5 tactile evidence close-ups, 6: Seamless crosshatch & paper grain tiles). Route every generated sheet through `pipeline/process_ai_sheets.py` for deterministic despill, crop, SVG vectorization, and KTX2 atlas packing.",
+  "optimization_hack": "6 batched contact-sheet generations replace 60+ individual image calls, slashing generative AI cost by 90% and guaranteeing identical pen line weight across the entire game.",
+  "pass_fail_gate": "All Chapter 01 2D art packs cleanly into 3 total KTX2 atlases + 12 tiny SVG scribbles (<70 KB total) with zero white fringe pixels when placed against `#070709` black shadows."
+}

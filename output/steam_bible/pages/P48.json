@@ -1,0 +1,17 @@
+{
+  "page": 48,
+  "part": "PART V — ZONE 3 STEALTH, DEDUCTION & CURB CLIMAX",
+  "title": "Interaction 3.6 — Nadia on Belt Radio Channel 6 (3-Turn Climax)",
+  "subtitle": "Live animated radio waveform, pulsing CH. 6 LED, and the exclusive [22:10 DEDUCTION] coal-steps route unlock.",
+  "feel_mandate": "Crackling, urgent, intimate across the frozen docks. Herman's belt radio hisses to life just past the streetlamp. Nadia's voice cuts through harbor static with sharp realism — no theatrical speeches, just clipped dockside urgency. If Herman linked the 22:10 forgery in his Pocket Ledger, he catches the ambush before it happens and forces Nadia to admit the unguarded coal steps behind Crane 04.",
+  "research_anchor": "Reactive dialogue honoring player deduction (Disco Elysium, Return of the Obra Dinn) creates the single strongest 'the game actually noticed what I figured out!' word-of-mouth moment in Steam reviews.",
+  "specs": [
+    "Trigger (`X >= 36.2m` or pressing Belt Radio prompt): Static squelch + crisp `'ch. 6'` comic ring -> camera dollies gently into 58mm cinema matte framing -> Dialogue Stage opens with live 60fps `nadia_radio` portrait (animated voice-cadence oscilloscope waveform + pulsing oxblood `CH. 6` diode).",
+    "3-Turn Reactive Exchange: (Turn 1) Nadia warns that Port Authority patrol cars just doubled around Berth 14's front gate and asks if Herman got her envelope. (Turn 2 — REACTIVE PAYOFF): If `state.deductionConfirmed == true`, Choice `[1]` unlocks in highlighted oxblood-ink styling: `[1] 22:10 DEDUCTION — 'The registry stub was razor-scraped after you wrote that slip. Front gate is burned.'` -> Nadia exhales sharply and reveals the unguarded rusted coal steps behind Crane 04! Standard choices (`[2] Mention Mr. Kowal's harbor-coat visitor`, `[3] [HOLD SILENCE]`) remain active either way. (Turn 3) Nadia kills the Crane 04 floodlight for 4 minutes and signs off (`click — harbor wind`).",
+    "State Mutation: Sets `state.berth14Route = 'coal_steps'` (deduction path) or `'lighted_quay'` (standard path), directly altering Beat 10's walk-off prose and Chapter 02's opening entry point!",
+    "Audio Treatment: Subtle bandpass-filtered radio hiss bed (`650Hz–2.8kHz`) under Nadia's typing cadence that drops abruptly to clean lonely harbor wind the instant she clicks off."
+  ],
+  "ai_master_prompt": "NADIA BELT RADIO SCENE DIRECTIVE: Implement the 3-turn Channel 6 radio dialogue tree at `X=36.2m` with live 60fps animated radio waveform + pulsing `#8A2222` `CH. 6` LED portrait, dynamic injection of exclusive choice `[1] 22:10 DEDUCTION` when `state.deductionConfirmed === true`, and clean state handoff setting `state.berth14Route` for the Chapter 01 finale and Chapter 02 save export.",
+  "optimization_hack": "Animated radio oscilloscope + static squelch DSP require 0 audio/video files (<1.5 KB code) while feeling more alive than pre-rendered cutscenes.",
+  "pass_fail_gate": "Verify two playtest runs: without Ledger deduction (2 standard + silence choices); with Ledger deduction (exclusive `[1] 22:10 DEDUCTION` choice appears, reveals coal steps, and rewrites the Chapter 01 exit prose)."
+}

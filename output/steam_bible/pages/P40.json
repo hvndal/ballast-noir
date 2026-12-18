@@ -1,0 +1,17 @@
+{
+  "page": 40,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Zone 2B: Physically Climbing Down the 4-Flight Concrete Stairwell",
+  "subtitle": "Y = 12.0m -> 0.0m — The signature trailer set-piece: 54 real 3D stair steps, zigzag Z-depth, and echoing footsteps.",
+  "feel_mandate": "THIS is the moment that blows away flat 2D side-scrollers and convinces every Steam player they are playing a million-dollar indie gem. No teleport, no fade-to-black: Herman steps onto Flight 4, physically descends step-by-step past wrought-iron balusters, pivots smoothly at each switchback landing, passes BEHIND foreground railings on rear flights and IN FRONT on near flights, as echoing footsteps reverberate down four cold stories.",
+  "research_anchor": "Directly fulfills the core spatial overhaul demand ('You see stairs? It should be able to actually climb them — Don't Starve Together meets cutaway 3D'). Real multi-flight stair traversal creates unforgettable spatial memory and serves as Frame 0–3 of the Steam storefront trailer.",
+  "specs": [
+    "4 Connected Zigzag Flights (`54` Instanced Concrete Steps): Flight 4 (`Y 12.0->9.0m`, `Z=+0.7m` foreground right-going), Switchback 3F (`X=21.2m, Y=9.0m`, 180 deg pivot), Flight 3 (`Y 9.0->6.0m`, `Z=-1.2m` rear left-going BEHIND the iron banister!), Switchback 2F (`X=15.4m, Y=6.0m`, cracked hallway window showing falling snow outside), Flight 2 (`Y 6.0->3.0m`, `Z=+0.7m`), Switchback 1F (`X=21.2m, Y=3.0m`, first faint red glow rising from the vestibule below!), Flight 1 (`Y 3.0->0.0m`, `Z=-0.4m` descending straight into Ground Vestibule).",
+    "Bi-Directional Freedom: Player can walk DOWN or climb back UP any flight seamlessly using Left/Right or Up/Down input — zero invisible one-way doors locking them out.",
+    "Cinematic Elevation Framing: Camera glides smoothly downward along `Y`, slightly widening distance (`Z=13.4m`) so the player sees two full flights above and below simultaneously; Sobel outlines ink every single concrete tread edge and iron baluster bar.",
+    "Acoustic & Psychological Escalation: Concrete footsteps echo with dual slapback taps (`78ms` & `155ms`); passing the 2F cracked window lets harbor wind hiss louder; reaching 1F Switchback introduces the faint `120Hz` electrical hum of the red vestibule exit bulb below."
+  ],
+  "ai_master_prompt": "CLIMBABLE 4-FLIGHT STAIRWELL DIRECTIVE: Construct the continuous 4-flight zigzag concrete stairwell connecting `(14.5, 12.0, 0.7)` to `(22.5, 0.0, 0.0)` using 1 `InstancedMesh` for all 54 beveled treads (`0.22m` rise, `0.30m` run) and 1 `InstancedMesh` for all 120 wrought-iron balusters. Bind Herman's locomotion to the bidirectional stairwell spline with quantized tread-settle motion, bent-knee stair sprites, automatic Z-layer switching behind/in-front of railings on alternating flights, and concrete slapback echo per step.",
+  "optimization_hack": "54 concrete steps + 120 iron balusters = ONLY 2 GPU draw calls total via `THREE.InstancedMesh`, using <6 KB of instance transform matrices.",
+  "pass_fail_gate": "Walk Herman continuously from Room 4A (`Y=12.0m`) down all 4 flights to Vestibule (`Y=0.0m`) and climb back up 1 flight: zero teleport fades, smooth Z-occlusion behind railings on Flight 3, locked 60fps throughout."
+}

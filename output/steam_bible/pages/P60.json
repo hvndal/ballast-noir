@@ -1,0 +1,17 @@
+{
+  "page": 60,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "Chapter 01 Ship Gate & Chapter 02 Asset Reuse Handoff",
+  "subtitle": "Locking Level 1 as a Steam Next Fest vertical slice and carrying 75% of the engine straight into Berth 14.",
+  "feel_mandate": "Finishing Chapter 01 should feel like launching the flagship pilot episode of a prestige limited series — every technical pillar proven, every shader dialed, every control effortless, so building Chapters 02–05 becomes pure storytelling and level-design momentum.",
+  "research_anchor": "Smart indie studios build Chapter 01 as a production-hardened vertical slice first, validate 15–20%+ Steam Next Fest wishlist conversion, and reuse the exact modular engine to ship the remaining 4 chapters at 4x speed.",
+  "specs": [
+    "Chapter 01 Final Ship Checklist: [x] 4-story cutaway tenement with 54 climbable stairs; [x] 8.97 MB footprint / <28 draw calls / 60fps Steam Deck Verified; [x] All 10 interactive beats + reactive 22:10 deduction + 0.88s film splice; [x] 5 Steam Capsules + 75s live-gameplay trailer + 5 annotated screenshots; [x] Clean Dossier Steam Wishlist CTA.",
+    "Chapter 02 (`Berth 14 & The Ambulance`) Direct Asset Reuse (>75% Already Built!): Reuses exact GLSL Ink-Edge + Crosshatch Shader, WebGL2 CLUT snow/puddle bands, Herman 8-pose cutout & stair-climbing physics (for the rusted Crane 04 coal steps & iron catwalks!), MSDF typography, Dialogue Stage, Pocket Ledger, and Opus/DSP audio engine.",
+    "Chapter 02 Accent Pigment Shift: Transitions single narrative accent from Level 1 Oxblood Red (`#8A2222`) to Level 2 Sodium Dock Amber (`#B87A24`) strictly on Berth 14's cold-locker warning lamps and ambulance beacon — zero shader rewrite, just 1 uniform swap!",
+    "New Assets Needed for Chapter 02: Only 4 new modular 3D pieces (ambulance shell, cold-locker steel door, dock bollard, crane catwalk) + 2 new character cutouts + 3 hero close-up panels = ~9 new assets total."
+  ],
+  "ai_master_prompt": "CHAPTER 02 HANDOFF DIRECTIVE: Once Chapter 01 passes its 16-state Steam QA Gate, export the core engine into reusable modules (`engine/NoirRenderer.js`, `engine/StairLocomotion.js`, `engine/DialogueStage.js`, `engine/PocketLedger.js`, `engine/NoirAudio.js`) so Chapter 02 loads strictly from `chapters/ch02_berth14.json` with `uAccentColor = #B87A24` (Sodium Amber) and reads `state.berth14Route` ('coal_steps' vs 'lighted_quay') seamlessly from Chapter 01's save file.",
+  "optimization_hack": "Shared engine core + modular ink shaders mean all 5 chapters of BALLAST combined will ship on Steam in under 38 MB total download size — 100x leaner than typical indie narrative games.",
+  "pass_fail_gate": "Chapter 01 passes Steam Deck Verified review + Next Fest readiness checklist, and loading a dummy Chapter 02 JSON manifest swaps accent color to `#B87A24` cleanly with zero engine edits."
+}

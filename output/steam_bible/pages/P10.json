@@ -1,0 +1,18 @@
+{
+  "page": 10,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "Steam Store Screenshots (Slots 1-5) & Demo Wishlist Loop",
+  "subtitle": "Converting store visitors into wishlists with honest gameplay captures and concise editorial callouts.",
+  "feel_mandate": "Every store screenshot must look like a framed still from a lost monochrome masterpiece with just enough crisp editorial context that a Steam shopper understands the gameplay verb in 1 second without reading a wall of text.",
+  "research_anchor": "SteamPageAnalyzer & HTMAG conversion testing shows annotated gameplay screenshots (short 4-6 word editorial callouts in Slots 1-3) outperform uncaptioned screenshots, and players immediately distrust non-gameplay concept stills.",
+  "specs": [
+    "Slot 1 (Signature Hook): Full 4-story cutaway tenement shot mid-descent on Flight 2 with swinging bulb shadows — callout: 'DESCEND A LIVING 2.5D INK CUTAWAY'.",
+    "Slot 2 (Tactile Investigation): Close-up Desk / Box 4A wax-seal tear mid-drag with oxblood seal cracking — callout: 'HANDLE EVERY CLUE BY HAND'.",
+    "Slot 3 (Psychology & Silence): Door 4A interrogation with Mr. Kowal's boot shadows + [HOLD SILENCE] choice card — callout: 'SPEAK — OR LET SILENCE BREAK THEM'.",
+    "Slot 4 (Stealth & 35mm Splice): Ground vestibule with sweeping Port Sedan 3D headlight cone + Herman concealed in pillar shadow — callout: 'OUTWAIT THE HEADLIGHTS. REWIND ON 35MM FILM.'.",
+    "Slot 5 (Deduction & Scale): Pocket Ledger linking the forged 22:10 stub to Berth 14 Crane 04 in red ink — callout: 'CONNECT THE LIES IN YOUR POCKET LEDGER'."
+  ],
+  "ai_master_prompt": "STOREFRONT CAPTURE AUTOMATION DIRECTIVE: Extend the Python headless-Chrome audit harness with a `--steam-kit` flag that automatically drives the live WebGL engine to the 5 exact signature gameplay moments at 1920x1080 PNG, composites optional subtle bone-and-oxblood editorial callout bars onto Slots 1-3, and verifies zero UI overlap or clipping.",
+  "optimization_hack": "Automating storefront screenshots directly from the live build ensures marketing art stays 100% synced with every shader upgrade in 12 seconds of script runtime.",
+  "pass_fail_gate": "All 5 1920x1080 captures pass Steamworks upload validation and visually communicate 5 distinct verbs (Climb/Explore, Inspect, Interrogate, Hide/Rewind, Deduce) with zero repetition."
+}

@@ -1,0 +1,17 @@
+{
+  "page": 53,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "AI Prompt Sheet #2 — Supporting Cast, Portraits & Curb Dog",
+  "subtitle": "Ready-to-paste contact-sheet prompts for Herman's portrait, Mr. Kowal's doorway boots, Nadia's radio, and the stray dog.",
+  "feel_mandate": "Restrained, iconic, unforgettable faces and silhouettes — never cartoon caricatures and never glossy AI model faces. Every portrait feels carved out of winter shadow.",
+  "research_anchor": "Grouping all Chapter 01 supporting characters and dialogue portraits onto a single 2x2 ink contact sheet maintains identical ink density between gameplay cutouts and graphic-novel dialogue frames.",
+  "specs": [
+    "Quadrant 1 (Herman Close-Up Dialogue Portrait): Three-quarter head-and-collar portrait, 28 years old, calm weary eyes shadowed by heavy upper lids (quiet psychological melancholy, never theatrical crying or scowling).",
+    "Quadrant 2 (Mr. Kowal Door 4A Sill Cutout): Low-angle floor sliver showing two heavy wet leather landlord boots standing outside a wooden door crack beneath a harsh hallway beam.",
+    "Quadrant 3 (Stray Black Harbor Dog Cutout): Full-body seated scruffy black dock stray dog in profile, wet fur drawn with sharp dry-brush ink spikes, calm eyes.",
+    "Quadrant 4 (Unmarked Port Authority Sedan Silhouette): Crisp 1970s boxy European sedan side/three-quarter ink cutout with dark tinted windows and gleaming chrome bumper ridge (used outside frosted vestibule glass)."
+  ],
+  "ai_master_prompt": "READY-TO-PASTE IMAGE PROMPT (SHEET #2 — CAST & PROPS 2x2 GRID): [STYLE_LOCK_PREFIX] Clean 2x2 quadrant illustrated asset sheet separated by wide pure white #FFFFFF margins: TOP-LEFT: tight monochrome noir portrait of a quiet 28-year-old man with dark wind-tousled hair, upturned wool coat collar, restrained tired eyes half-shadowed under heavy brow, austere European cinema tone. TOP-RIGHT: tense low-angle graphic-novel panel of wet heavy leather boots standing behind the narrow lit gap beneath a dark wooden apartment door. BOTTOM-LEFT: full-body side-profile ink cutout of a wet ragged black stray dog sitting calmly on a winter curb. BOTTOM-RIGHT: sharp boxy 1970s unmarked black sedan silhouette in stark side profile with white rim reflections along hood and roof. Pure black India ink on flat #FFFFFF white, zero frames or labels. [NEGATIVE_BAN_LIST]",
+  "optimization_hack": "All 4 supporting Chapter 01 figures generate in 1 single API call and pack cleanly into the shared `2048px` character/portrait KTX2 atlas.",
+  "pass_fail_gate": "Each quadrant crops cleanly with zero overlapping edges and passes the monochrome ink silhouette test at `112x112px` dialogue portrait size."
+}

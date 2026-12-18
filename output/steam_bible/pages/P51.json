@@ -1,0 +1,17 @@
+{
+  "page": 51,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "Master Generative AI Style-Lock Architecture",
+  "subtitle": "The locked 35-word archival ink prefix, strict cliché ban list, and white-paper extraction rules for every AI call.",
+  "feel_mandate": "Every single sprite, portrait, 'script scribble', and evidence close-up must feel drawn by the exact same hand on the same winter night — razor-clean dip-pen India ink, dramatic chiaroscuro negative space, and pure white isolation backgrounds so Python extracts zero-fringe alpha automatically.",
+  "research_anchor": "Production AI art workflows (Nano Banana / Flux / Midjourney / SDXL) fail commercially when prompts drift across sessions. Locking a verbatim Style Prefix + Negative Ban List + solid `#FFFFFF` chroma-free ground cuts manual cleanup by 90%.",
+  "specs": [
+    "VERBATIM STYLE LOCK PREFIX (Prepend to ALL 2D Asset Prompts): `Archival 35mm noir graphic-novel ink illustration, bold dip-pen black India ink (#070709) and razor-sharp white negative space (#FFFFFF), sparse copperplate diagonal crosshatching, Eduardo Risso and Frank Miller Sin City chiaroscuro discipline, raw hand-inked imperfect line weight, isolated cleanly on solid flat pure white #FFFFFF background.`",
+    "VERBATIM NEGATIVE PROMPT (Append to ALL Prompts): `--no color, blue tint, cyan, neon, magenta, watercolor gradient, soft airbrush, 3D CGI render, plastic skin, anime eyes, blurry edges, drop shadow, gray background, paper border frame, text watermark, signature.`",
+    "Oxblood Exception Token (ONLY when explicitly requested on an asset): `with ONE single muted dried-oxblood red (#8A2222) physical detail on [EXACT OBJECT], zero other color anywhere.`",
+    "Resolution & Aspect Discipline: Generate contact sheets at `2048x1024` or `2048x2048` so downscaling to `512–1024px` sprite atlases produces ultra-crisp anti-aliased pen strokes after thresholding."
+  ],
+  "ai_master_prompt": "STYLE-LOCK VALIDATOR DIRECTIVE: Store `STYLE_LOCK_PREFIX` and `NEGATIVE_BAN_LIST` as immutable constants in `pipeline/asset_prompts.py`. Enforce that every image generation request injects both blocks verbatim and rejects any prompt containing banned AI clichés ('neon-drenched', 'concrete jungle', 'cyberpunk', 'shadows danced', 'glowing aura').",
+  "optimization_hack": "Generating crisp black-on-pure-white `#FFFFFF` art eliminates green-screen despill halos completely and allows clean 1-command luminance-to-alpha extraction (`alpha = 255 - lum`) in Python.",
+  "pass_fail_gate": "Place 4 generated assets from 4 separate batches side-by-side over `#070709` black: line thickness, ink blackness, and hatching rhythm appear authored by one single artist."
+}

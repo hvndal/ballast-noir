@@ -1,0 +1,17 @@
+{
+  "page": 35,
+  "part": "PART IV — SPATIAL MAP & WALKTHROUGH (ZONES 1 & 2)",
+  "title": "Interaction 1.2 — The Iron Bed & Wet Wool Coat (Optional Quiet Beat)",
+  "subtitle": "Grounded psychological detail for observant players — zero clue bloat, pure literary atmosphere.",
+  "feel_mandate": "Dry, unsentimental, human. Tapping the unmade iron bed shouldn't award 'XP' or a shiny key; it offers one terse, concrete sensory memory (a rust-stained spring creaking under a damp coat slept in since the Helga case closed) that makes Room 4A feel inhabited by a real 28-year-old man who never unpacks.",
+  "research_anchor": "Disco Elysium and Kentucky Route Zero earn deep literary cult followings through quiet optional inspectables that respect the player's curiosity without stuffing the inventory with junk.",
+  "specs": [
+    "Location: `X=3.2m, Z=-0.7m, Y=12.0m` inside Room 4A.",
+    "Interaction Feel: No full-screen modal needed — triggers a gentle 250ms slight camera lean-in, procedural rusty iron bed-spring creak Web Audio cue + faint `'creak'` comic sound ring, and one tight italic monologue card (<= 22 words).",
+    "Anti-Bloat Rule: Does NOT add unnecessary clutter to the Pocket Ledger Clue-Linking tab; records cleanly as an atmospheric line in the `Story Log`.",
+    "Re-Inspect Variation: Interacting a second time yields a shorter 7-word dry line ('Still damp. Sleep can wait until dawn.') so repetition feels authored, never robotic."
+  ],
+  "ai_master_prompt": "IRON BED ENVIRONMENTAL BEAT DIRECTIVE: Wire `obj_iron_bed` at `(3.2, 12.0, -0.7)` to fire a non-modal focused monologue beat with procedural metallic spring-creak DSP synthesis (pitch-swept FM sine + spring rattle noise burst) and distinct first-inspect vs. repeat-inspect prose lines.",
+  "optimization_hack": "Uses zero additional textures or modals — pure scene prop + 18 lines of DSP audio + 2 JSON text lines.",
+  "pass_fail_gate": "Player can skip the Iron Bed entirely without blocking progression, or inspect it for immediate tactile audio + literary payoff."
+}

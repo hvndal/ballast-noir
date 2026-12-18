@@ -1,0 +1,17 @@
+{
+  "page": 29,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "The 0.88s 35mm Celluloid Film-Splice Rewind",
+  "subtitle": "Zero-friction stealth retry loop reinforcing Herman's recurring-night déjà vu without modern glitch clichés.",
+  "feel_mandate": "Getting caught in the unmarked Port Authority sedan's sweeping headlights must NOT dump you onto a generic 'YOU DIED / RETRY' menu. Instead, reality mechanically snaps backward like a 35mm archival film reel jumping a splice — 880 milliseconds of rushing sprocket perforations, vertical emulsion scratches, and a hard projector shutter clack — dropping Herman smoothly back at the bottom stair landing, already ready to duck.",
+  "research_anchor": "Katana ZERO proved sub-second diegetic retries turn tense stealth beats into thrilling rhythm loops rather than frustration, while replacing digital VHS/RGB-split glitches with physical 35mm celluloid artifacts keeps the Janus Films monochrome illusion 100% intact.",
+  "specs": [
+    "Exact 880ms Timeline: `0–90ms` Bright 2-frame silver-halide negative exposure flash + sharp mechanical projector clack; `90–680ms` High-speed vertical scrolling white 35mm film sprocket perforations along left/right frame borders + vertical silver emulsion hairlines + reverse-pitched cello scrape + camera zipping Herman cleanly back to the stairwell foot (`X=22.8m`); `680–880ms` Crisp shutter-gate lock-in + subtle whisper (`'You've stood here before.'` on splice #1, silent on subsequent splices).",
+    "Psychological Lore Integration: The Chapter 01 Dossier tracks `35mm Splices` silently as part of Herman's existential déjà vu — never scolding the player with a 'deaths' counter.",
+    "Reduced-Motion Safety Guard: Under `prefers-reduced-motion`, replace the 2-frame negative flash and fast sprocket scroll with a clean 450ms crossfade to black + gentle mechanical shutter click.",
+    "Zero State Loss: Rewinding resets ONLY the sedan headlight sweep phase and Herman's vestibule position — clues, wax envelope, and ledger deductions stay permanently kept!"
+  ],
+  "ai_master_prompt": "35MM FILM-SPLICE VFX DIRECTIVE: Implement `triggerFilmSpliceRewind()` as a GPU post-process uniform block (`uSpliceProgress 0..1`, `uReducedMotion`) rendering authentic 35mm Academy-ratio sprocket perforations along left/right margins, vertical hairline emulsion scratches, subtle frame-gate vertical jitter, and brief negative inversion synced precisely to a procedural Web Audio projector-shutter + reverse-cello cue over 880ms.",
+  "optimization_hack": "Generate all sprocket holes, frame-gate bars, and scratches mathematically inside 25 lines of GLSL fragment math — 0 KB video or sprite-sheet memory.",
+  "pass_fail_gate": "Step intentionally into the Port Sedan's headlight cone -> verify splice completes in 0.88s, Herman regains control immediately behind the stairwell foot with all clues preserved, and reduced-motion swaps to safe fade."
+}

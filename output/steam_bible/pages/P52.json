@@ -1,0 +1,18 @@
+{
+  "page": 52,
+  "part": "PART VI — GENERATIVE AI ASSET PROMPT PACK & SHIP GATES",
+  "title": "AI Prompt Sheet #1 — Herman 8-Pose Cutout & Stair-Step Sheet",
+  "subtitle": "Exact ready-to-paste prompt for Herman's 8 aligned gameplay poses including real bent-knee stair climbing.",
+  "feel_mandate": "Herman's coat, scarf, hair, and leather boots must hold rock-solid proportions across every frame — especially the dedicated stair-descent and stair-ascent poses where his leading knee bends cleanly onto a concrete step.",
+  "research_anchor": "Generating all 8 poses inside a single horizontal contact sheet locks costume proportions, height, and ink weight far tighter than 8 separate image generations.",
+  "specs": [
+    "Sheet Layout: `2048x512` (8 evenly spaced vertical cells of `256x512`, crisp alignment guides omitted, feet strictly planted on an identical flat bottom baseline except stair poses where front heel drops/rises slightly).",
+    "Cell 1–2 (Idle Breath): Standing three-quarter profile in damp dark wool trenchcoat, hands pocketed, subtle collar/shoulder settle.",
+    "Cell 3–6 (4-Frame Foot-Locked Walk Cycle): Contact Right -> Down/Pass -> Contact Left -> Up/Pass; heavy coat hem swinging naturally with crisp white negative-space folds.",
+    "Cell 7 (Stair Descent & Ascent Bent-Knee Pose): Forward lean, leading boot lowered cleanly to plant on a stair tread, trailing knee bent, one hand lightly grazing an invisible handrail.",
+    "Cell 8 (Shadow Creep / Inspect): Slightly hunched quiet stealth silhouette + one arm angled slightly forward to check watch / open mailbox."
+  ],
+  "ai_master_prompt": "READY-TO-PASTE IMAGE PROMPT (SHEET #1 — HERMAN 8-POSE): [STYLE_LOCK_PREFIX] Clean horizontal game sprite contact sheet showing 8 distinct full-body poses of the SAME 28-year-old lean detective man wearing a heavy dark wool overcoat with upturned collar, dark trousers, and worn leather boots, arranged left-to-right in a single straight row with generous white margin between poses and all boots aligned on the same baseline: (1) calm standing idle hands in pockets, (2) subtle breathing idle shift, (3) walk stride left boot forward, (4) walk passing mid-stride, (5) walk stride right boot forward, (6) walk passing opposite stride, (7) walking down stairs with bent leading knee and slight forward coat lean, (8) quiet cautious stealth crouch looking ahead. Consistent exact height and coat silhouette across all 8 figures, high-contrast black ink with white highlight folds, zero ground floor drawn, isolated on pure flat #FFFFFF white. [NEGATIVE_BAN_LIST]",
+  "optimization_hack": "One single `2048x512` image generation yields Herman's entire Chapter 01-05 locomotion set (`~92 KB` after trim + ETC1S KTX2 encoding).",
+  "pass_fail_gate": "Python bbox slicer detects 8 cleanly separated silhouettes with <= 3% height variance across cells 1–6 and zero clipped coat hems or boots."
+}

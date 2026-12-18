@@ -1,0 +1,17 @@
+{
+  "page": 1,
+  "part": "PART I — STEAM VIRALITY & 2.5D VISUAL IDENTITY",
+  "title": "The Million-Dollar Mandate: Leaving Flat 2D Behind",
+  "subtitle": "Why flat side-scrolling wallpapers hit a commercial ceiling and how a 2.5D cutaway ink diorama breaks out on Steam.",
+  "feel_mandate": "Within 1.2 seconds of launching Chapter 01, the player must feel they have stepped into an authored 35mm European/Japanese print brought to physical life — not a browser side-scroller. Every floorboard, stair riser, swinging tungsten bulb, and drifting sleet flake must occupy undeniable three-dimensional depth while looking 100% hand-inked by a single obsessed draughtsman.",
+  "research_anchor": "Benchmark analysis of 10 small-team $1M-$80M+ hits (Don't Starve, Return of the Obra Dinn, Signalis, Kentucky Route Zero, Cult of the Lamb, Inscryption, Slay the Princess) proves tiny teams win Steam New & Trending by combining simple modular 3D spatial depth with one radical, unmistakable ink/dither shader and saving bespoke 2D illustration strictly for faces, documents, and dramatic story beats.",
+  "specs": [
+    "Core Architecture: Real WebGL2/Three.js 3D architectural stage (tilted 22 deg perspective camera, 34 deg vertical FOV) populated by upright half-billboarded 2D hand-inked character and furniture cutouts.",
+    "Non-Negotiable Spatial Law: If the player sees a staircase, doorway, pillar, or curb step, Herman physically traverses it step-by-step in real XYZ coordinates — zero fade-to-black stairwell teleports.",
+    "Two-Mode Rhythm: 60% tactile 2.5D cutaway exploration (walking, climbing stairs, shadow stealth) seamlessly dollying into 40% high-craft graphic-novel close-ups (dialogue, mirror wipe, wax-seal tear, pocket ledger deduction).",
+    "5-Chapter Reuse Discipline: 18 modular architectural pieces + 10 character cutout sheets + 16 hero close-up panels (~44 total assets) replace 340+ static visual-novel backgrounds."
+  ],
+  "ai_master_prompt": "SYSTEM ARCHITECT DIRECTIVE — BALLAST CH.01 OVERHAUL: Replace any flat 2D side-scrolling backdrop renderer with a 60fps WebGL2 2.5D Cutaway Ink-Diorama engine. Render the entire 4-story snowbound port tenement (Room 4A, 4th-Floor Landing, 4-Flight Zigzag Concrete Stairwell, Ground Vestibule, and Snowbound Curb) in one continuous right-handed 3D coordinate space (meters). Use low-poly architectural meshes driven by a unified Sobel+Laplacian ink-outline and screen-space woodcut crosshatch shader, paired with crisp flat 2D hand-inked paper cutouts for Herman and props. Enforce pure silver-halide monochrome (#070709 to #E9E4D8) with muted Oxblood Red (#8A2222) strictly reserved for physical wax, exit-bulb filament, and harbor beacons.",
+  "optimization_hack": "Zero baked 4K wallpaper strips: eliminating 12 stitched background PNGs saves 148 MB disk and 768 MB VRAM before a single line of gameplay code runs.",
+  "pass_fail_gate": "A muted 3-second screen recording of Herman walking out of Room 4A onto the first stair tread must be instantly identifiable as 3D depth with hand-inked aesthetic — zero flat-wallpaper sliding."
+}

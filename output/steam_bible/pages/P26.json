@@ -1,0 +1,17 @@
+{
+  "page": 26,
+  "part": "PART III — TYPOGRAPHY, UI, CONTROLS & GAME FEEL",
+  "title": "The 35mm Virtual Camera Director (Lenses, Elevation & Cuts)",
+  "subtitle": "Look-ahead spring damping, vertical stairwell tracking, slow 35mm->58mm dialogue push-in, and matte letterboxing.",
+  "feel_mandate": "The camera should behave like an invisible cinematographer on a dolly track (Gordon Willis / Kazuo Miyagawa) — quietly anticipating where Herman is looking, gliding vertically alongside the tenement stairwell as he descends, and tightening gently into a 58mm portrait lens the moment a conversation or memory begins.",
+  "research_anchor": "European/Japanese 35mm cinema avoids jittery handheld shakes in favor of weighted dolly pans, strict headroom composition, and subtle focal push-ins (1.0x -> 1.12x) that heighten intimacy during psychological dialogue.",
+  "specs": [
+    "Exploration Rig: Damped critically-balanced spring tracking `(hermanX + lookAheadX, hermanY + 1.15m)` with `±1.4m` look-ahead bias in movement direction and clamped cutaway bounds so the camera never exposes unmodeled black void outside the tenement edges.",
+    "Stairwell Vertical Choreography: As Herman descends `Y=12.0m -> 0.0m`, smoothly widen camera distance slightly (`Z=12.2m -> 13.4m`) so the player feels the dizzying multi-story vertical drop of the tenement cutaway.",
+    "Dialogue & Inspection Push-In: Smooth 650ms `cubic-bezier(0.22, 1, 0.36, 1)` focal dolly from `34 deg FOV` (`~35mm` equiv) to `24 deg FOV` (`~58mm` equiv) centered on Herman's eye-line, simultaneously sliding in 16px archival cinema matte letterbox bars.",
+    "Restrained Impact Micro-Recoil: Tiny damped camera kick (`<= 0.08m`, 140ms) strictly on heavy physical beats (Kowal's fist knock on Door 4A, rotary cradle slam, wax-seal snap, 35mm film splice) — disabled under `prefers-reduced-motion`."
+  ],
+  "ai_master_prompt": "CAMERA DIRECTOR DIRECTIVE: Build `CinemaCameraDirector` wrapping Three.js `PerspectiveCamera` with 4 named modes: `EXPLORE_ROOM`, `EXPLORE_STAIRWELL`, `DIALOGUE_PUSHIN`, and `HORIZON_WALKOFF` (slow pull-back on Zone 3B snow curb framing Herman tiny against Berth 14 gantry cranes). Use frame-rate-independent exponential damping (`1 - Math.exp(-lambda * dt)`) so camera glide feels identical at 60Hz, 120Hz, and 144Hz.",
+  "optimization_hack": "Frame-rate-independent analytic damping requires 6 floating-point operations per frame and eliminates all high-refresh-rate desktop monitor jitter.",
+  "pass_fail_gate": "Test at both 60fps and 120fps: identical camera pan duration, zero edge clipping past tenement bounds, and smooth 650ms lens push-in on entering Mr. Kowal's dialogue."
+}
