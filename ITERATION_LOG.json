@@ -1,7 +1,7 @@
 {
   "project": "BALLAST",
   "focus_level": "Chapter 01 — The Room & The Stairs",
-  "current_iteration": 11,
+  "current_iteration": 12,
   "iterations": [
     {
       "iteration": 1,
@@ -171,6 +171,19 @@
       ],
       "next_iteration_targets": [
         "Playtest Chapter 01 (?v=11) or proceed directly to Chapter 02: Berth 14 & The Ambulance."
+      ]
+    },
+    {
+      "iteration": 12,
+      "date": "2026-12-18",
+      "summary": "Complete architectural overhaul from flat 2D side-scroller to a 60fps React 19 + TypeScript + Vite + Three.js WebGL2 2.5D Cutaway Ink-Diorama engine (`web/` + root compiled deploy), driven by `output/BALLAST_LEVEL1_REACT_PROMPT.md` and the 61-page Steam Master Prompt Bible: (1) Continuous 4-story cutaway 3D tenement (`Room 4A Y=12m -> 4F Landing -> 4-Flight 54-Step Zigzag Concrete Stairwell -> Ground Vestibule Y=0m -> 2 Granite Stoop Steps -> Snowbound Curb Y=-0.35m`) where Herman physically climbs/descends every step in real XYZ coordinates and passes behind wrought-iron railings on Flight 3; (2) Unified GLSL NoirInkCompositeShader combining Sobel normal outlines + Laplacian depth edges + seamless hand-inked RGB tri-angle crosshatching + indoor-to-outdoor split-toning + strict muted Oxblood Red (#8A2222) MaterialID bypass + 6-band WebGL2 Mark Ferrari CLUT rotation + 0.88s 35mm sprocket-hole film splice; (3) Batched AI ink asset generation + `pipeline/cook_assets.py` slicing Herman's dedicated stair-down/stair-up/creep poses, portrait cutouts, seated curb stray dog, unmarked sedan, seamless crosshatch map, and 12 Pocket Ledger 'script scribbles' into 828 KB total cooked WebP; (4) Unified Steam Deck (>=13px typography, Gamepad API auto-glyphs), KBM, click-to-walk 3D raycasting, and iOS touch ergonomics + 16-state headless WebGL2 visual auditor (`audit_steam_level1.py`).",
+      "self_audit_caught_and_fixed": [
+        "Visual inspection of 02_room4a_steamdeck.png, 09_stairs_flight3_rear.png, and 11_vestibule_headlights.png caught warm tungsten spotlight falloff falsely triggering GLSL oxblood threshold (`r - maxGB > 0.055`), painting red halos on normal walls and stair treads; fixed with pure neutral silver-white spot tints plus strict `r > 1.62 * max(g,b)` pigment gating.",
+        "Caught volumetric headlight ConeGeometry protruding beneath the Ground Vestibule cutaway floor in 11_vestibule_headlights.png; replaced with a floor-clipped (`vWorldPos.y < 0.02 discard`) fresnel fog shader.",
+        "Caught 16x16 mirror fog grid borders in 03_mirror_wipe.png and partial ||| peek behind unlifted phone receiver in 07_rotary_phone_modal.png; fixed both in TactileModal.tsx and boosted Room 4A / Curb Streetlamp fill lighting for rich 4-stop crosshatching across every room."
+      ],
+      "next_iteration_targets": [
+        "Playtest live React WebGL2 Cutaway vertical slice (?v=12) on Desktop, Steam Deck & mobile, or build Chapter 02: Berth 14 & The Ambulance."
       ]
     }
   ]

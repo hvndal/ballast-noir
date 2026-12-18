@@ -1,0 +1,162 @@
+{
+  "total_cooked_assets": 31,
+  "total_cooked_kb": 828.0,
+  "total_cooked_mb": 0.809,
+  "assets": {
+    "herman_stair_down": {
+      "w": 187,
+      "h": 540,
+      "bytes": 29434
+    },
+    "herman_stair_up": {
+      "w": 235,
+      "h": 540,
+      "bytes": 32248
+    },
+    "herman_creep": {
+      "w": 292,
+      "h": 540,
+      "bytes": 40602
+    },
+    "herman_back": {
+      "w": 205,
+      "h": 540,
+      "bytes": 29684
+    },
+    "herman_f0": {
+      "w": 133,
+      "h": 540,
+      "bytes": 20582
+    },
+    "herman_f1": {
+      "w": 278,
+      "h": 540,
+      "bytes": 25444
+    },
+    "herman_f2": {
+      "w": 150,
+      "h": 540,
+      "bytes": 20474
+    },
+    "herman_f3": {
+      "w": 280,
+      "h": 540,
+      "bytes": 25942
+    },
+    "herman_f4": {
+      "w": 234,
+      "h": 540,
+      "bytes": 25546
+    },
+    "herman_f5": {
+      "w": 182,
+      "h": 540,
+      "bytes": 23578
+    },
+    "herman_reach": {
+      "w": 240,
+      "h": 540,
+      "bytes": 24120
+    },
+    "herman_watch": {
+      "w": 180,
+      "h": 540,
+      "bytes": 23038
+    },
+    "portrait_herman": {
+      "w": 357,
+      "h": 384,
+      "bytes": 40028
+    },
+    "portrait_kowal": {
+      "w": 384,
+      "h": 384,
+      "bytes": 46596
+    },
+    "curb_dog": {
+      "w": 407,
+      "h": 360,
+      "bytes": 46412
+    },
+    "port_sedan": {
+      "w": 474,
+      "h": 177,
+      "bytes": 21340
+    },
+    "mirror_ink": {
+      "w": 480,
+      "h": 640,
+      "bytes": 57752
+    },
+    "prologue_port": {
+      "w": 1138,
+      "h": 640,
+      "bytes": 183842
+    },
+    "scribble_01_watch": {
+      "w": 180,
+      "h": 169,
+      "bytes": 14402
+    },
+    "scribble_02_revolver": {
+      "w": 176,
+      "h": 180,
+      "bytes": 18932
+    },
+    "scribble_03_crane": {
+      "w": 151,
+      "h": 180,
+      "bytes": 9850
+    },
+    "scribble_04_tally": {
+      "w": 111,
+      "h": 156,
+      "bytes": 2438
+    },
+    "scribble_05_waxseal": {
+      "w": 180,
+      "h": 177,
+      "bytes": 8704
+    },
+    "scribble_06_stairs": {
+      "w": 180,
+      "h": 140,
+      "bytes": 5636
+    },
+    "scribble_07_phone": {
+      "w": 180,
+      "h": 178,
+      "bytes": 9504
+    },
+    "scribble_08_mirror": {
+      "w": 131,
+      "h": 180,
+      "bytes": 9250
+    },
+    "scribble_09_stub": {
+      "w": 148,
+      "h": 180,
+      "bytes": 9456
+    },
+    "scribble_10_dog": {
+      "w": 174,
+      "h": 180,
+      "bytes": 10792
+    },
+    "scribble_11_headlights": {
+      "w": 177,
+      "h": 180,
+      "bytes": 12104
+    },
+    "scribble_12_inkblot": {
+      "w": 177,
+      "h": 180,
+      "bytes": 7550
+    },
+    "noir_hatch_rgb": {
+      "w": 512,
+      "h": 512,
+      "bytes": 12546
+    }
+  }
+}

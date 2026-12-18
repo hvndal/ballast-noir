@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 pipeline/audit_snapshots/
+node_modules/
+web/node_modules/
+web/dist/
+web/public/assets/
