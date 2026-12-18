@@ -1,0 +1,277 @@
+{
+  "current_baseline_audit": {
+    "index_bytes": 194589,
+    "uses_webgl_3d": false,
+    "uses_flat_2d_canvas": true,
+    "has_real_climbable_stairs": false,
+    "baked_flat_backdrop_refs": 3,
+    "honest_diagnosis": "Current index.html is a flat 2D Canvas side-scroller over stitched static JPG backdrops. CLUT shimmer, specular masks, and portraits polish the surface, but cannot add real Z-depth, climbable 3D stairs, architectural occlusion, or dynamic 35mm camera choreography."
+  },
+  "scoring_weights": {
+    "trailer_wow_factor": 0.22,
+    "spatial_depth_and_stairs": 0.18,
+    "story_and_vn_power": 0.18,
+    "asset_feasibility_5ch": 0.2,
+    "noir_35mm_cohesion": 0.12,
+    "ios_60fps_ergonomics": 0.1
+  },
+  "benchmarks": [
+    {
+      "title": "Don't Starve / Don't Starve Together",
+      "studio_team_size": "Small core (Klei; started ~4-6)",
+      "commercial_scale": "30M+ players / $100M+ franchise",
+      "rendering_architecture": "Real 3D engine (tilted ~22-30 deg camera) + flat hand-inked 2D upright half-billboards + real 3D ground/shadows",
+      "how_they_avoided_1000_scenes": "Modular ground tiles + ~40 ink-cutout props arranged in 3D space; camera & lighting create infinite compositions",
+      "signature_trailer_hook": "Gothic pop-up theater feel \u2014 looks 100% hand-drawn yet has real depth, walking behind objects, and flickering cast shadows",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "Core spatial blueprint: real 3D cutaway stairs & floors + flat hand-inked Herman/NPC paper cutouts"
+    },
+    {
+      "title": "Return of the Obra Dinn",
+      "studio_team_size": "1 person (Lucas Pope)",
+      "commercial_scale": "1M+ copies (~$15M-$20M+ gross)",
+      "rendering_architecture": "Simple low-poly 3D ship + custom full-screen 1-bit ordered-dither shader",
+      "how_they_avoided_1000_scenes": "Zero painted backgrounds; a single radical shader turns boxy 3D stairs, decks, and frozen figures into museum-grade engravings",
+      "signature_trailer_hook": "0.5-second unmistakable visual identity \u2014 nobody has to ask what game a screenshot is from",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "Proves 1 custom WebGL Ink-Edge + Crosshatch Shader beats 1,000 flat illustrations"
+    },
+    {
+      "title": "Signalis",
+      "studio_team_size": "2 people (rose-engine)",
+      "commercial_scale": "500K+ copies (~$8M-$10M+ gross)",
+      "rendering_architecture": "Low-poly 3D rooms (real stairs/elevators/lighting) + quantized pixel shader + razor-sharp 2D VN close-up inspection screens",
+      "how_they_avoided_1000_scenes": "Low-poly modular architecture handles exploration & stairs; high-craft 2D art is saved strictly for faces, documents, and key story frames",
+      "signature_trailer_hook": "Arthouse anime/horror cinema framing + seamless snap from 3D room to tactile close-up panel",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "Exact two-mode loop BALLAST needs: 2.5D spatial stage for walking/stairs -> high-craft graphic-novel close-ups for story"
+    },
+    {
+      "title": "Disco Elysium",
+      "studio_team_size": "~20 core (ZA/UM)",
+      "commercial_scale": "3M+ copies (~$60M+ gross)",
+      "rendering_architecture": "Isometric 3D blockout painted over + exported depth & normal maps so real-time 3D lights & occlusion work on painted art",
+      "how_they_avoided_1000_scenes": "One dense, multi-story, lived-in harbor district revisited across shifting times of day & weather instead of throwaway backdrops",
+      "signature_trailer_hook": "Expressionist oil-paint literary detective portraits + vertical right-hand book column dialogue",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "Right-rail literary graphic-novel column + revisiting one snowbound harbor district as night deepens"
+    },
+    {
+      "title": "Kentucky Route Zero",
+      "studio_team_size": "3 people (Cardboard Computer)",
+      "commercial_scale": "Cult classic / V&A Museum exhibit / multi-million indie",
+      "rendering_architecture": "Low-poly architectural theatrical cutaway dioramas (see multiple floors & staircases at once) with flat dramatic spotlights",
+      "how_they_avoided_1000_scenes": "Minimal untextured architectural silhouettes lit like Fritz Lang / Edward Hopper theater sets",
+      "signature_trailer_hook": "Dollhouse architectural cutaways where the entire 4-story apartment & stairwell reads as one living stage print",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "BEST camera composition for Chapter 01: cutaway 4-story tenement where Room 4A, 4 flights of stairs, and the curb are physically connected!"
+    },
+    {
+      "title": "Slay the Princess",
+      "studio_team_size": "2 people (Black Tabby Games)",
+      "commercial_scale": "500K+ copies (~$7M-$9M+ gross)",
+      "rendering_architecture": "Pure Visual Novel built on raw pencil/charcoal multi-layered illustrations with boiling line-art & camera shakes",
+      "how_they_avoided_1000_scenes": "ONE single location (a path + cabin + basement) mutated psychologically across branches instead of drawing 50 new cities",
+      "signature_trailer_hook": "Tactile raw graphite/ink texture + unforgettable branching psychology + full voice/sound",
+      "climbable_verticality": false,
+      "reusable_for_ballast": "Shows how to make close-up VN frames feel alive: 3-frame boiling ink lines, dramatic framing, zero plastic UI"
+    },
+    {
+      "title": "Inscryption",
+      "studio_team_size": "1 core dev (Daniel Mullins)",
+      "commercial_scale": "1M+ copies / GDC & IGF Grand Prize ($15M-$20M+)",
+      "rendering_architecture": "Tiny dark low-poly 3D cabin table + tactile physical cards/objects you handle directly in 3D space",
+      "how_they_avoided_1000_scenes": "90% of Act 1 takes place inside ONE moody shadowed room with one swinging overhead bulb",
+      "signature_trailer_hook": "Intimate physical tactility (leaning back from table, touching objects, darkness swallowing the edges)",
+      "climbable_verticality": false,
+      "reusable_for_ballast": "Confirms darkness + one swinging practical bulb + tactile objects beats huge empty maps"
+    },
+    {
+      "title": "Citizen Sleeper",
+      "studio_team_size": "1 core dev + 1 illustrator (Jump Over the Age)",
+      "commercial_scale": "1M+ players / $5M+ gross",
+      "rendering_architecture": "ONE rotating stylized 3D wireframe space station + razor-sharp character portraits + tactile tabletop dice/clock UI",
+      "how_they_avoided_1000_scenes": "Zero walking sprites and zero painted room backgrounds \u2014 the stylized 3D station map IS the entire spatial world",
+      "signature_trailer_hook": "Ultra-clean graphic design, literary prose, and iconic portrait art",
+      "climbable_verticality": false,
+      "reusable_for_ballast": "Fallback proof: if you cut walking completely, your UI + portraits + world diorama must be museum-grade"
+    },
+    {
+      "title": "Cult of the Lamb",
+      "studio_team_size": "Small core (~6-10 Massive Monster)",
+      "commercial_scale": "4.5M+ copies (~$80M+ gross)",
+      "rendering_architecture": "Exact Don't Starve 2.5D DNA: 3D tilted camera + real shadows/fog/depth-of-field + crisp 2D flat character cutouts",
+      "how_they_avoided_1000_scenes": "Handful of modular 2D cutout props + dynamic 3D lighting, snow/ash particles, and tilt-shift camera",
+      "signature_trailer_hook": "Hyper-crisp 2D silhouettes popping off atmospheric 3D lit ground planes at silky 60fps",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "Direct technical proof that 2D ink cutouts in a lit 3D world look 10x richer than flat 2D side-scrollers"
+    },
+    {
+      "title": "Pentiment",
+      "studio_team_size": "~13 (Obsidian passion project)",
+      "commercial_scale": "Critical darling / Game Pass flagship / GOTY contender",
+      "rendering_architecture": "2.5D layered woodcut manuscript pages with living calligraphy fonts that reveal each speaker's class & psyche",
+      "how_they_avoided_1000_scenes": "Strict historical woodcut print discipline; typography itself becomes visual spectacle",
+      "signature_trailer_hook": "Dialogue text physically writes itself in distinct inks/typefaces like a living book",
+      "climbable_verticality": true,
+      "reusable_for_ballast": "Typography-as-art: ink bleed, typewriter ledger stamps, and speaker-distinct editorial layout"
+    }
+  ],
+  "architecture_options_ranked": [
+    {
+      "id": "D_HYBRID_CUTAWAY_DIORAMA",
+      "name": "2.5D Cutaway Ink Diorama + Kinetic Graphic-Novel Close-Ups (Don't Starve \u00d7 Kentucky Route Zero \u00d7 Signalis)",
+      "short_pitch": "Real 60fps WebGL 3D tilted cutaway stage (real climbable stairs, real floors, real volumetric bulb/headlight shadows, real Z-occlusion) rendered through a custom 35mm Ink-Edge + Crosshatch Shader, populated by crisp 2D hand-inked paper-cutout characters \u2014 seamlessly zooming into Max Payne / Signalis graphic-novel panels for dialogue & clues.",
+      "scores": {
+        "trailer_wow_factor": 9.7,
+        "spatial_depth_and_stairs": 9.6,
+        "story_and_vn_power": 9.5,
+        "asset_feasibility_5ch": 9.3,
+        "noir_35mm_cohesion": 9.6,
+        "ios_60fps_ergonomics": 9.0
+      },
+      "assets_for_5_chapters": {
+        "unique_painted_backgrounds": 0,
+        "modular_3d_pieces": 18,
+        "character_cutout_sheets": 10,
+        "hero_closeup_panels": 16,
+        "total_assets": 44
+      },
+      "pros": [
+        "SOLVES THE STAIRS PROBLEM: Herman literally climbs down real 3D concrete stair flights step-by-step inside a cutaway cross-section of the tenement!",
+        "SOLVES THE 1,000-SCENE TRAP: 18 modular procedural/inked architectural pieces + 1 custom Ink/Crosshatch WebGL shader generate ALL 5 chapters with infinite 35mm camera angles!",
+        "EXACT DON'T STARVE MAGIC: Flat 2D hand-inked character cutouts standing in a shadowed 3D world with real dynamic light cones, cast shadows, drifting 3D snow, and depth-of-field.",
+        "BEST OF VISUAL NOVELS: Every conversation/clue swings the 35mm camera in close and opens a razor-sharp graphic-novel dialogue & inspection frame.",
+        "0.5-SECOND MILLION-DOLLAR TRAILER HOOK: Looks immediately like an IGF / Apple Design Award finalist."
+      ],
+      "fatal_flaws_or_risks": [
+        "Requires replacing our flat 2D canvas renderer with a clean WebGL / Three.js 2.5D Ink-Diorama engine (totally doable cleanly right here in the browser & iOS WKWebView at locked 60fps!).",
+        "Shader discipline is critical: 3D geometry must look like hand-inked woodcut/silver-halide print, NEVER smooth plastic 3D."
+      ],
+      "verdict": "WINNER (#1 MILLION-DOLLAR ARCHITECTURE) \u2014 Solves every single constraint simultaneously with the lowest total asset count (44 assets for 5 full chapters).",
+      "weighted_score": 94.8
+    },
+    {
+      "id": "E_OBRA_DINN_LOWPOLY_3D",
+      "name": "Full Stylized Low-Poly 3D Noir (Obra Dinn \u00d7 Signalis)",
+      "short_pitch": "Full low-poly 3D environments AND 3D characters rendered through a 1-bit / silver-halide dither shader.",
+      "scores": {
+        "trailer_wow_factor": 9.0,
+        "spatial_depth_and_stairs": 9.8,
+        "story_and_vn_power": 8.6,
+        "asset_feasibility_5ch": 6.8,
+        "noir_35mm_cohesion": 8.8,
+        "ios_60fps_ergonomics": 8.4
+      },
+      "assets_for_5_chapters": {
+        "unique_painted_backgrounds": 0,
+        "modular_3d_pieces": 25,
+        "character_cutout_sheets": 12,
+        "hero_closeup_panels": 18,
+        "total_assets": 55
+      },
+      "pros": [
+        "Complete 3D camera freedom and real stairs.",
+        "Iconic shader-driven aesthetic."
+      ],
+      "fatal_flaws_or_risks": [
+        "3D character modeling + skeletal walk/coat rigging is 5x harder to make expressive than Don't Starve 2D paper-cutout characters.",
+        "Loses the tactile hand-inked comic-book charm you specifically wanted."
+      ],
+      "verdict": "STRONG ALTERNATIVE \u2014 Harder character rigging than Option D with less hand-drawn graphic-novel soul.",
+      "weighted_score": 85.5
+    },
+    {
+      "id": "C_KINETIC_COMIC_VN",
+      "name": "Kinetic Graphic-Novel Cinema (Slay the Princess \u00d7 Max Payne \u00d7 Gorogoa)",
+      "short_pitch": "Zero free walking. The screen IS a living 35mm comic page: dynamic multi-panel reveals, parallax ink layers, boiling line art, tactile clue handling, and sharp branching psychology.",
+      "scores": {
+        "trailer_wow_factor": 8.4,
+        "spatial_depth_and_stairs": 3.5,
+        "story_and_vn_power": 9.8,
+        "asset_feasibility_5ch": 8.0,
+        "noir_35mm_cohesion": 9.5,
+        "ios_60fps_ergonomics": 9.6
+      },
+      "assets_for_5_chapters": {
+        "unique_painted_backgrounds": 15,
+        "modular_3d_pieces": 0,
+        "character_cutout_sheets": 10,
+        "hero_closeup_panels": 45,
+        "total_assets": 70
+      },
+      "pros": [
+        "Fastest path to 100% pure MUBI / Janus Films graphic-novel prestige.",
+        "Zero clunky walk animations; 100% of effort goes into jaw-dropping composition, typography, sound, and choices.",
+        "Proven $5M-$10M+ indie blueprint (Slay the Princess, Citizen Sleeper, Florence)."
+      ],
+      "fatal_flaws_or_risks": [
+        "No physical walking or climbing stairs \u2014 pure interactive graphic novel.",
+        "Relies heavily on breathtaking bespoke panel composition & voice/sound design."
+      ],
+      "verdict": "STRONG RUNNER-UP \u2014 Choose this ONLY if you want to drop walking completely and go 100% interactive graphic novel.",
+      "weighted_score": 79.4
+    },
+    {
+      "id": "B_PURE_CLASSIC_VN",
+      "name": "Pure Traditional Visual Novel (Static Painted CGs)",
+      "short_pitch": "No walking at all; click through hundreds of bespoke drawn scenes and character sprites.",
+      "scores": {
+        "trailer_wow_factor": 4.8,
+        "spatial_depth_and_stairs": 1.0,
+        "story_and_vn_power": 8.2,
+        "asset_feasibility_5ch": 2.0,
+        "noir_35mm_cohesion": 6.5,
+        "ios_60fps_ergonomics": 9.0
+      },
+      "assets_for_5_chapters": {
+        "unique_painted_backgrounds": 180,
+        "modular_3d_pieces": 0,
+        "character_cutout_sheets": 40,
+        "hero_closeup_panels": 120,
+        "total_assets": 340
+      },
+      "pros": [
+        "Simple UI and reading flow.",
+        "Zero movement bugs."
+      ],
+      "fatal_flaws_or_risks": [
+        "THE 1,000-SCENE TRAP you spotted: maintaining visual variety across 55 pages requires hundreds of bespoke drawings.",
+        "Static slideshow feel struggles to break out into the $1M+ market unless every single frame is museum-level hand art."
+      ],
+      "verdict": "REJECT \u2014 Worst effort-to-impact ratio; traps you in endless background drawing.",
+      "weighted_score": 47.9
+    },
+    {
+      "id": "A_CURRENT_FLAT_2D",
+      "name": "Current Baseline: Flat 2D Wallpaper Side-Scroller + Post-FX",
+      "short_pitch": "Keep flat stitched 2D JPG backgrounds and slide a 6-frame cutout sprite horizontally across them.",
+      "scores": {
+        "trailer_wow_factor": 4.2,
+        "spatial_depth_and_stairs": 1.5,
+        "story_and_vn_power": 6.5,
+        "asset_feasibility_5ch": 4.0,
+        "noir_35mm_cohesion": 6.0,
+        "ios_60fps_ergonomics": 7.5
+      },
+      "assets_for_5_chapters": {
+        "unique_painted_backgrounds": 25,
+        "modular_3d_pieces": 0,
+        "character_cutout_sheets": 12,
+        "hero_closeup_panels": 25,
+        "total_assets": 62
+      },
+      "pros": [
+        "Already built for Chapter 01.",
+        "Lightweight Canvas 2D."
+      ],
+      "fatal_flaws_or_risks": [
+        "CEILING HIT: You CANNOT climb drawn stairs \u2014 you can only fade-to-black and teleport.",
+        "Always reads as 'flash/web game' when a 2D sprite slides horizontally over a flat image.",
+        "No real Z-depth, no walking around corners or behind pillars, no real 3D camera cuts."
+      ],
+      "verdict": "ABANDON AS FINAL ENGINE \u2014 This is why Iteration 11 felt like minor polish instead of a generational leap.",
+      "weighted_score": 46.3
+    }
+  ]
+}
