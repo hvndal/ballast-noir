@@ -135,6 +135,18 @@ def run_verification(repo: Path, entry: dict) -> int:
     return result.returncode
 
 
+def ensure_clean_index(repo: Path) -> None:
+    result = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=repo)
+    if result.returncode == 0:
+        return
+    if result.returncode == 1:
+        raise SystemExit(
+            "[commit] Refusing to run with already-staged changes. "
+            "Commit or unstage them first so `done` cannot include unrelated files."
+        )
+    raise SystemExit("[commit] Could not inspect the git index.")
+
+
 def stage_step_files(repo: Path, entry: dict, include_all: bool) -> list:
     if include_all:
         subprocess.run(["git", "add", "-A"], cwd=repo, check=True)
@@ -255,6 +267,9 @@ def cmd_done(
         print(f"Step {step:02d} is already marked complete. Review it with `next --step {step}`.")
         return 1
     entry = get_step(manifest, step)
+
+    if not args.no_commit and not args.all:
+        ensure_clean_index(repo)
 
     if args.no_verify:
         print("[done] Skipping verification (--no-verify).")

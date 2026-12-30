@@ -73,6 +73,7 @@ python3 pipeline/run_prompt_chain.py done     # Verify -> local commit -> auto-l
 - Progress is tracked in `prompt_chain/.chain_state.json` (gitignored) — stop anytime and re-run `next` / `done` to resume from the first incomplete step.
 - `done` only advances when the step's Mandatory Verification Command exits `0`; on failure nothing is committed and the state is unchanged.
 - Commits are **local only** on your current branch — nothing is pushed automatically. Use `done --no-commit` to skip committing, `done --all` to stage everything, and `reset --force` to restart the chain.
+- To prevent unrelated work from entering a step commit, `done` refuses to run when changes are already staged. Commit or unstage them first; explicit `done --all` remains available when you intentionally want everything committed.
 
 ---
 
