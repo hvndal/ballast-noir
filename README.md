@@ -18,16 +18,20 @@ To finish the entire night of **BALLAST** (`10:45 PM – 5:35 AM`, all 6 playabl
 - **All 20 Prompts in One Combined File:** [`prompt_chain/ALL_20_PROMPTS_COMBINED.md`](prompt_chain/ALL_20_PROMPTS_COMBINED.md)
 - **Machine-Readable Dependency & Verification Graph:** [`prompt_chain/chain_manifest.json`](prompt_chain/chain_manifest.json)
 
-### Step 0 — Ask Your External LLM First: *"Can You Generate More Sprites or Nah?"*
-Paste this pre-flight question into your target LLM before (or alongside) **Prompt 01** — every sprite step (`01`, `03`, `06`, `09`, `12`, `15`) includes deterministic closed-ended branches for **both** answers so text-only LLMs never stall or leave broken image paths:
+### Step 0 — Build Right Now Without Waiting for Sprites (`DEFERRED_ART` | `YES` | `NAH`)
+**Yes — you can start coding the full game immediately while Nano Banana 3 sprites generate in the background!** Because the scheduled 6-hour sprite job ONLY commits under `assets/art_pack/` and `assets/cooked/` (never touching `web/src/`), you can code Chapters 02–06 right now using temporary ink silhouettes (`spriteResolver.ts` + `--no-overwrite`), and every time you run `git pull --rebase origin main`, newly generated Nano Banana 3 sprites **hot-swap into the game automatically with zero code edits**.
+
+Paste this pre-flight question into your target LLM before (or alongside) **Prompt 01**:
 
 ```text
 Before we start the 20-step BALLAST prompt chain, quick capability check:
-Can you natively generate more raster images / sprite sheets (PNG/JPG/WebP) in this environment, or nah (text/code-only)?
+Nano Banana 3 sprites are generating asynchronously in the background into `assets/cooked/`.
+Can you natively generate more raster images right now, or should we build in DEFERRED_ART / NAH mode so sprites drop in later?
 
-Reply in one line with either:
-- SPRITE_CAPABILITY: YES -> Execute the embedded pure-white #FFFFFF India-ink contact-sheet prompts and slice them via `python3 pipeline/cook_assets.py`.
-- SPRITE_CAPABILITY: NAH -> Run `python3 pipeline/generate_fallback_sprites.py` (built in Step 01) to deterministically synthesize crisp high-contrast procedural noir ink cutouts & ledger scribbles AND save the raw AI image prompts to `assets/pending_ai_prompts/` so every chapter compiles, renders at 60fps, and passes visual QA immediately.
+Reply in one line with one of:
+- SPRITE_CAPABILITY: DEFERRED_ART -> (Recommended right now) Build all gameplay, shaders, cutaways, and UI immediately using `web/src/engine/spriteResolver.ts` + non-clobbering ink silhouettes mapped to canonical paths in `assets/art_pack/prompts_001_105.json` so real Nano Banana 3 sprites hot-swap automatically on `git pull`.
+- SPRITE_CAPABILITY: YES -> Skip already-completed sprites in `assets/art_pack/manifest.json`, run the embedded pure-white #FFFFFF India-ink contact-sheet prompts for missing items, and slice via `python3 pipeline/cook_assets.py`.
+- SPRITE_CAPABILITY: NAH -> Text/code-only LLM: run `python3 pipeline/generate_fallback_sprites.py --no-overwrite` + `spriteResolver.ts` and save raw prompts to `assets/pending_ai_prompts/`.
 ```
 
 ### The 20 Closed-Ended Prompts (Run `01` → `20` in Order)

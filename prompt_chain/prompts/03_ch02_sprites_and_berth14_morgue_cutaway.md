@@ -15,15 +15,20 @@ You are executing **Closed-Ended Task 03/20** to finish the 2.5D Cutaway Noir in
 
 Stay strictly within the scope of this single step. Do NOT rewrite unrelated working systems, do NOT add Tailwind or external CDN links, and do NOT invent open-ended scope.
 
-### Pre-Flight Check — Can You Generate Sprites or Nah?
-Before writing or editing any files, check your available tools and answer this exact question in **one line** at the top of your response:
-> **`SPRITE_CAPABILITY: YES`** *(I have a native image-generation tool and can render PNG/JPG sprite sheets directly)*  
+### Pre-Flight Check — Build Now / Drop Sprites Later (`DEFERRED_ART` | `YES` | `NAH`)
+**IMPORTANT:** You do **NOT** need finished sprites to build, compile, or test the game! Sprites may be generating asynchronously in the background (pushed every 6 hours into `assets/cooked/` and `assets/art_pack/`).
+
+Before writing or editing any files, declare your mode in **one line** at the top of your response:
+> **`SPRITE_CAPABILITY: DEFERRED_ART`** *(Recommended while Nano Banana 3 sprites generate in background — build full gameplay/cutaways/UI immediately using lightweight non-clobbering ink-silhouette placeholders + `spriteResolver.ts` so real sprites hot-swap automatically on `git pull` with zero code edits!)*  
 > **— OR —**  
-> **`SPRITE_CAPABILITY: NAH`** *(I am a text/code-only LLM without direct raster image generation)*
+> **`SPRITE_CAPABILITY: YES`** *(I have a native image-generation tool and want to render missing sheets right now)*  
+> **— OR —**  
+> **`SPRITE_CAPABILITY: NAH`** *(I am a text/code-only LLM without image tools — synthesize procedural noir ink cutouts for any missing files)*
 
 Follow the exact closed-ended branch matching your answer:
-- **If `YES`:** Run the verbatim pure-white `#FFFFFF` contact-sheet prompt(s) in this task, save the raw sheet(s), and run `python3 pipeline/cook_assets.py` to slice zero-fringe WebP cutouts into `assets/cooked/`.
-- **If `NAH`:** Do **NOT** stop, apologize, or reference missing files! Run `python3 pipeline/generate_fallback_sprites.py` to deterministically synthesize crisp high-contrast black-and-white India-ink procedural cutouts & SVG/WebP ledger scribbles into the exact target paths under `assets/cooked/`, **AND** save the verbatim raw image prompts into `assets/pending_ai_prompts/` so human/AI art can hot-swap later with zero code edits.
+- **NEVER overwrite existing real `.webp` sprites!** Always check whether each target file already exists under `assets/cooked/` (e.g., `assets/cooked/ch02/soren_cutout.webp`, `assets/cooked/sprites/*`, `assets/cooked/scribbles/*`, `assets/cooked/portraits/*`, `assets/cooked/modals/*`, `assets/cooked/scenes/*`). Use the real file whenever present!
+- **If `DEFERRED_ART` or `NAH`:** Do **NOT** wait, stall, or break imports on missing sprites! Run `python3 pipeline/generate_fallback_sprites.py --no-overwrite` (which ONLY creates crisp black-and-white procedural India-ink silhouette placeholders for paths that do not exist yet, OR let `web/src/engine/spriteResolver.ts` render an instant canvas silhouette fallback at runtime) AND reference the exact canonical `assets/cooked/...` paths from `assets/art_pack/prompts_001_105.json` so when Nano Banana 3 sprites arrive later via `git pull`, they drop straight into the game with **ZERO code edits**.
+- **If `YES`:** Skip any sprite already marked `completed` in `assets/art_pack/manifest.json`, run the verbatim pure-white `#FFFFFF` contact-sheet prompt(s) for missing items, and cook them via `python3 pipeline/cook_assets.py`.
 
 ### 1. Closed-Ended Objective
 Generate or procedurally synthesize Chapter 02's character/prop cutouts & ledger scribbles, and build the continuous 2.5D cutaway stage connecting Berth 14 Quay (Crane 04 coal steps vs. weigh gate), the moored reefer MV Orla's deck (Container 40-B), and a 26-step concrete stair descent into Dr. Emil Soren's municipal basement morgue.

@@ -15,8 +15,8 @@ You are executing **Closed-Ended Task 16/20** to finish the 2.5D Cutaway Noir in
 
 Stay strictly within the scope of this single step. Do NOT rewrite unrelated working systems, do NOT add Tailwind or external CDN links, and do NOT invent open-ended scope.
 
-### Sprite Capability Mode Reminder
-Check `assets/pending_ai_prompts/README.md` (recorded in Step 01) or declare in one line at the top whether you can generate new sprites (`SPRITE_CAPABILITY: YES`) or are text/code-only (`SPRITE_CAPABILITY: NAH`). This specific step requires zero new raster image generation.
+### Sprite-Later / Parallel Coding Rule (`DEFERRED_ART` Friendly)
+You can build, wire, and verify this entire step right now even if later-chapter sprites are still generating in the background. Always route sprite/portrait/modal URLs through `web/src/engine/spriteResolver.ts` (`loadSpriteTextureWithFallback` / `useSafeImageSrc`) pointing at the canonical `assets/cooked/...` path in `assets/art_pack/prompts_001_105.json` so real Nano Banana 3 `.webp` files hot-swap automatically on `git pull` with zero code edits.
 
 ### 1. Closed-Ended Objective
 Implement the physical handwheel bulkhead rescue freeing Nadia from the rising black estuary water below decks and the bridge-house VHF Channel 16 emergency transmitter tuning modal.

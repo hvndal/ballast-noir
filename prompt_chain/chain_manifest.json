@@ -2,30 +2,34 @@
   "project": "BALLAST",
   "total_prompts": 20,
   "execution_style": "closed_ended_sequential",
-  "pre_flight_question": "Can you natively generate raster images / sprite sheets in this environment (SPRITE_CAPABILITY: YES), or are you text/code-only (SPRITE_CAPABILITY: NAH)?",
+  "supports_build_without_sprites": true,
+  "pre_flight_question": "Sprites may be generating asynchronously in the background. Declare SPRITE_CAPABILITY: DEFERRED_ART (build full game now and hot-swap Nano Banana 3 sprites via git pull later), YES (generate missing sheets now), or NAH (text/code-only procedural silhouettes).",
   "prompts": [
     {
       "step": 1,
       "file": "prompt_chain/prompts/01_capability_handshake_and_campaign_store.md",
       "phase": "Phase 1 \u2014 Multi-Chapter Core & Sprite Capability Pipeline",
-      "title": "LLM Sprite Capability Handshake (`Yes or Nah?`) & Multi-Chapter Campaign Store",
+      "title": "Sprite-Later Architecture (`DEFERRED_ART` / `Yes` / `Nah`) & Multi-Chapter Campaign Store",
       "chapter_focus": "Core Engine + Chapter 01 Preservation",
       "accent": "Oxblood Red (#8A2222)",
       "asks_sprite_capability": true,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
+        "assets/art_pack/manifest.json",
+        "assets/art_pack/prompts_001_105.json",
         "web/src/state/gameReducer.ts",
-        "web/src/App.tsx",
-        "pipeline/cook_assets.py"
+        "web/src/App.tsx"
       ],
       "files_to_touch": [
         "pipeline/generate_fallback_sprites.py (CREATE)",
+        "web/src/engine/spriteResolver.ts (CREATE)",
         "assets/pending_ai_prompts/README.md (CREATE)",
         "web/src/state/campaignTypes.ts (CREATE)",
         "web/src/state/gameReducer.ts (MODIFY)"
       ],
-      "verification_command": "python3 pipeline/generate_fallback_sprites.py --chapter ch02 && npm --prefix web run build",
-      "done_gate": "`generate_fallback_sprites.py` exits 0 and emits valid WebP cutouts; `npm --prefix web run build` succeeds with 0 TypeScript errors; loading `?skip=1` still boots Chapter 01 Room 4A identically."
+      "verification_command": "python3 pipeline/generate_fallback_sprites.py --chapter ch02 --no-overwrite && npm --prefix web run build",
+      "done_gate": "`generate_fallback_sprites.py --no-overwrite` exits 0 without touching existing Nano Banana 3 `.webp` files; `spriteResolver.ts` prevents broken images/textures for any not-yet-generated asset; `npm --prefix web run build` succeeds with 0 TypeScript errors; loading `?skip=1` still boots Chapter 01 Room 4A identically."
     },
     {
       "step": 2,
@@ -35,6 +39,7 @@
       "chapter_focus": "WebGL2 Shader & Modular Chapter Registry",
       "accent": "All 5 Bible Pigments (#8A2222, #C87D20, #7CC6D6, #B58D3D, #D94E1F)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "web/src/engine/NoirInkPass.ts",
         "web/src/engine/CutawayBuilder.ts",
@@ -58,6 +63,7 @@
       "chapter_focus": "Chapter 02 \u2014 11:05 PM \u2013 12:00 AM",
       "accent": "Deep Oxblood (#7A1C1C)",
       "asks_sprite_capability": true,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "output/BALLAST_NOVEL.md",
@@ -81,6 +87,7 @@
       "chapter_focus": "Chapter 02 \u2014 Tactile Modals & Ledger Link",
       "accent": "Deep Oxblood (#7A1C1C)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "web/src/components/TactileModal.tsx",
         "web/src/components/PocketLedger.tsx",
@@ -102,6 +109,7 @@
       "chapter_focus": "Chapter 02 \u2014 Narrative Script & Chapter Handoff",
       "accent": "Deep Oxblood (#7A1C1C)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "output/BALLAST_NOVEL.md",
@@ -124,6 +132,7 @@
       "chapter_focus": "Chapter 03 \u2014 12:05 AM \u2013 1:25 AM",
       "accent": "Sodium Amber (#C87D20)",
       "asks_sprite_capability": true,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/engine/NoirInkPass.ts",
@@ -146,6 +155,7 @@
       "chapter_focus": "Chapter 03 \u2014 Stealth & Tactile Story Mechanics",
       "accent": "Sodium Amber (#C87D20)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/engine/ThreeDioramaEngine.ts",
@@ -167,6 +177,7 @@
       "chapter_focus": "Chapter 03 \u2014 Climax & Persistent Injury Handoff",
       "accent": "Sodium Amber (#C87D20)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "output/BALLAST_NOVEL.md",
@@ -188,6 +199,7 @@
       "chapter_focus": "Chapter 04 \u2014 1:30 AM \u2013 2:50 AM",
       "accent": "Fluorescent Ice Cyan (#7CC6D6)",
       "asks_sprite_capability": true,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/engine/NoirInkPass.ts",
@@ -210,6 +222,7 @@
       "chapter_focus": "Chapter 04 \u2014 Personal Betrayal & Forensic Discovery",
       "accent": "Fluorescent Ice Cyan (#7CC6D6)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "output/BALLAST_NOVEL.md",
@@ -231,6 +244,7 @@
       "chapter_focus": "Chapter 04 \u2014 Climax & Escape",
       "accent": "Fluorescent Ice Cyan (#7CC6D6)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/chapters/ch04_quay4/index.ts"
@@ -251,6 +265,7 @@
       "chapter_focus": "Chapter 05 \u2014 2:55 AM \u2013 4:10 AM",
       "accent": "Tungsten Brass (#B58D3D)",
       "asks_sprite_capability": true,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/engine/NoirInkPass.ts",
@@ -273,6 +288,7 @@
       "chapter_focus": "Chapter 05 \u2014 Tactile Audio-Scrub Investigation",
       "accent": "Tungsten Brass (#B58D3D)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/components/TactileModal.tsx",
@@ -294,6 +310,7 @@
       "chapter_focus": "Chapter 05 \u2014 Psychological Climax & Act V Setup",
       "accent": "Tungsten Brass (#B58D3D)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "output/BALLAST_NOVEL.md",
@@ -315,6 +332,7 @@
       "chapter_focus": "Chapter 06 \u2014 4:15 AM \u2013 5:35 AM (Finale)",
       "accent": "Distress Flare Orange (#D94E1F)",
       "asks_sprite_capability": true,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/engine/ThreeDioramaEngine.ts",
@@ -337,6 +355,7 @@
       "chapter_focus": "Chapter 06 \u2014 Tactile Rescue & Broadcast Prep",
       "accent": "Distress Flare Orange (#D94E1F)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "web/src/components/TactileModal.tsx",
@@ -358,6 +377,7 @@
       "chapter_focus": "Chapter 06 \u2014 Final Philosophical Choice & Epilogue",
       "accent": "Distress Flare Orange (#D94E1F) -> Pure Grey Dawn (#D8DCE2)",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "output/bible.json",
         "output/BALLAST_NOVEL.md",
@@ -380,6 +400,7 @@
       "chapter_focus": "All Chapters (01\u201306) \u2014 Web Audio DSP",
       "accent": "Acoustic Signatures Across 10:45 PM \u2013 5:35 AM",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "web/src/audio/NoirAudioEngine.ts",
         "web/src/state/campaignTypes.ts"
@@ -399,6 +420,7 @@
       "chapter_focus": "Frontend UX, Chapter Select & Full Gamepad Navigation",
       "accent": "Archival Monochrome + Per-Chapter Pigment Pip",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "web/src/components/PrologueCurtain.tsx",
         "web/src/components/HudBar.tsx",
@@ -422,6 +444,7 @@
       "chapter_focus": "Final Verification, Bundle Budget & Release Readiness",
       "accent": "Ship Gate \u2014 All 6 Chapters Verified",
       "asks_sprite_capability": false,
+      "supports_deferred_art": true,
       "read_first": [
         "pipeline/audit_steam_level1.py",
         "web/package.json",

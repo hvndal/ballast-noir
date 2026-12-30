@@ -37,15 +37,20 @@ NEGATIVE_BAN_LIST = (
     "text watermark, signature."
 )
 
-SPRITE_CAPABILITY_BLOCK = """### Pre-Flight Check — Can You Generate Sprites or Nah?
-Before writing or editing any files, check your available tools and answer this exact question in **one line** at the top of your response:
-> **`SPRITE_CAPABILITY: YES`** *(I have a native image-generation tool and can render PNG/JPG sprite sheets directly)*  
+SPRITE_CAPABILITY_BLOCK = """### Pre-Flight Check — Build Now / Drop Sprites Later (`DEFERRED_ART` | `YES` | `NAH`)
+**IMPORTANT:** You do **NOT** need finished sprites to build, compile, or test the game! Sprites may be generating asynchronously in the background (pushed every 6 hours into `assets/cooked/` and `assets/art_pack/`).
+
+Before writing or editing any files, declare your mode in **one line** at the top of your response:
+> **`SPRITE_CAPABILITY: DEFERRED_ART`** *(Recommended while Nano Banana 3 sprites generate in background — build full gameplay/cutaways/UI immediately using lightweight non-clobbering ink-silhouette placeholders + `spriteResolver.ts` so real sprites hot-swap automatically on `git pull` with zero code edits!)*  
 > **— OR —**  
-> **`SPRITE_CAPABILITY: NAH`** *(I am a text/code-only LLM without direct raster image generation)*
+> **`SPRITE_CAPABILITY: YES`** *(I have a native image-generation tool and want to render missing sheets right now)*  
+> **— OR —**  
+> **`SPRITE_CAPABILITY: NAH`** *(I am a text/code-only LLM without image tools — synthesize procedural noir ink cutouts for any missing files)*
 
 Follow the exact closed-ended branch matching your answer:
-- **If `YES`:** Run the verbatim pure-white `#FFFFFF` contact-sheet prompt(s) in this task, save the raw sheet(s), and run `python3 pipeline/cook_assets.py` to slice zero-fringe WebP cutouts into `assets/cooked/`.
-- **If `NAH`:** Do **NOT** stop, apologize, or reference missing files! Run `python3 pipeline/generate_fallback_sprites.py` to deterministically synthesize crisp high-contrast black-and-white India-ink procedural cutouts & SVG/WebP ledger scribbles into the exact target paths under `assets/cooked/`, **AND** save the verbatim raw image prompts into `assets/pending_ai_prompts/` so human/AI art can hot-swap later with zero code edits."""
+- **NEVER overwrite existing real `.webp` sprites!** Always check whether each target file already exists under `assets/cooked/` (e.g., `assets/cooked/ch02/soren_cutout.webp`, `assets/cooked/sprites/*`, `assets/cooked/scribbles/*`, `assets/cooked/portraits/*`, `assets/cooked/modals/*`, `assets/cooked/scenes/*`). Use the real file whenever present!
+- **If `DEFERRED_ART` or `NAH`:** Do **NOT** wait, stall, or break imports on missing sprites! Run `python3 pipeline/generate_fallback_sprites.py --no-overwrite` (which ONLY creates crisp black-and-white procedural India-ink silhouette placeholders for paths that do not exist yet, OR let `web/src/engine/spriteResolver.ts` render an instant canvas silhouette fallback at runtime) AND reference the exact canonical `assets/cooked/...` paths from `assets/art_pack/prompts_001_105.json` so when Nano Banana 3 sprites arrive later via `git pull`, they drop straight into the game with **ZERO code edits**.
+- **If `YES`:** Skip any sprite already marked `completed` in `assets/art_pack/manifest.json`, run the verbatim pure-white `#FFFFFF` contact-sheet prompt(s) for missing items, and cook them via `python3 pipeline/cook_assets.py`."""
 
 
 PROMPTS: List[Dict[str, object]] = [
@@ -53,37 +58,43 @@ PROMPTS: List[Dict[str, object]] = [
         "step": 1,
         "slug": "01_capability_handshake_and_campaign_store",
         "phase": "Phase 1 — Multi-Chapter Core & Sprite Capability Pipeline",
-        "title": "LLM Sprite Capability Handshake (`Yes or Nah?`) & Multi-Chapter Campaign Store",
+        "title": "Sprite-Later Architecture (`DEFERRED_ART` / `Yes` / `Nah`) & Multi-Chapter Campaign Store",
         "chapter_focus": "Core Engine + Chapter 01 Preservation",
         "accent": "Oxblood Red (#8A2222)",
         "asks_sprite_question": True,
         "objective": (
-            "Establish the external LLM's sprite-generation capability (`YES` vs `NAH`), build the deterministic "
-            "Python Pillow fallback cutout/scribble synthesizer (`pipeline/generate_fallback_sprites.py`) so text-only "
-            "LLMs never stall on missing sprites, and refactor `web/src/state/` to support a 6-Chapter full-night "
-            "campaign (`10:45 PM -> 05:35 AM`) while keeping Chapter 01 100% playable and backward-compatible."
+            "Make BALLAST 100% buildable and playable RIGHT NOW without waiting for remaining sprites: add a "
+            "runtime sprite/texture fallback resolver (`web/src/engine/spriteResolver.ts`) plus a non-clobbering "
+            "Python Pillow placeholder generator (`pipeline/generate_fallback_sprites.py --no-overwrite`) mapped to "
+            "the exact canonical `assets/cooked/` paths in `assets/art_pack/prompts_001_105.json`, and refactor "
+            "`web/src/state/` to support the full 6-Chapter night (`10:45 PM -> 05:35 AM`) while keeping Chapter 01 "
+            "100% playable and backward-compatible."
         ),
         "read_first": [
             "output/bible.json",
+            "assets/art_pack/manifest.json",
+            "assets/art_pack/prompts_001_105.json",
             "web/src/state/gameReducer.ts",
             "web/src/App.tsx",
-            "pipeline/cook_assets.py",
         ],
         "files_to_touch": [
             "pipeline/generate_fallback_sprites.py (CREATE)",
+            "web/src/engine/spriteResolver.ts (CREATE)",
             "assets/pending_ai_prompts/README.md (CREATE)",
             "web/src/state/campaignTypes.ts (CREATE)",
             "web/src/state/gameReducer.ts (MODIFY)",
         ],
         "spec": [
-            "Answer the Pre-Flight Check (`SPRITE_CAPABILITY: YES` or `NAH`) and record the mode in `assets/pending_ai_prompts/README.md`.",
-            "Create `pipeline/generate_fallback_sprites.py` using Python `PIL` (`Image`, `ImageDraw`) that accepts `--chapter ch02|ch03|ch04|ch05|ch06|all` and synthesizes crisp, zero-fringe `#070709` + `#ECE6D8` transparent `.webp` character silhouette cutouts (with stark white coat-lapel/collar rim highlights) and `180x180` dip-pen `.webp` notebook scribbles whenever real AI sheets are not yet present.",
+            "Declare your Pre-Flight Mode (`SPRITE_CAPABILITY: DEFERRED_ART`, `YES`, or `NAH`) and record it in `assets/pending_ai_prompts/README.md`.",
+            "Create `web/src/engine/spriteResolver.ts` exporting `loadSpriteTextureWithFallback(url: string, label: string, accentHex?: string): THREE.Texture` and `useSafeImageSrc(url: string, label: string)` so ANY sprite, portrait, scribble, or modal plate referenced by Chapters 02–06 loads the real Nano Banana 3 `.webp` immediately if present in `assets/cooked/`, OR gracefully synthesizes a crisp, stylized in-memory black-and-white India-ink silhouette/card placeholder on an offscreen `<canvas>` if that `.webp` hasn't been generated yet (zero console errors, zero broken `<img>` icons, zero white boxes, automatic live upgrade on `git pull`!).",
+            "Create `pipeline/generate_fallback_sprites.py` using Python `PIL` (`Image`, `ImageDraw`) that accepts `--chapter ch02|ch03|ch04|ch05|ch06|all` and `--no-overwrite` (default ON!) so it NEVER overwrites real Nano Banana 3 `.webp` files already in `assets/cooked/`, only generating lightweight procedural `#070709` + `#ECE6D8` transparent silhouettes for still-missing canonical paths listed in `assets/art_pack/prompts_001_105.json`.",
             "Create `web/src/state/campaignTypes.ts` defining `ChapterId = 'ch01' | 'ch02' | 'ch03' | 'ch04' | 'ch05' | 'ch06'`, chapter metadata (title, time window `10:45 PM`..`05:35 AM`, single accent hex), and `CampaignCarryOverState` (`berth14Route`, `kowalStance`, `injuries: string[]`, `allClues: ClueItem[]`, `confirmedDeductions: string[]`, `totalSplices: number`, `moralLedgerScore: number`).",
             "Extend `GameState` in `web/src/state/gameReducer.ts` with `currentChapter: ChapterId` (default `'ch01'`, overridable via URL `?chapter=ch02`), `unlockedChapters: ChapterId[]`, and `ADVANCE_TO_CHAPTER` action that carries over persistent flags cleanly in `localStorage` (`ballast_campaign_v3`).",
         ],
-        "verification": "python3 pipeline/generate_fallback_sprites.py --chapter ch02 && npm --prefix web run build",
+        "verification": "python3 pipeline/generate_fallback_sprites.py --chapter ch02 --no-overwrite && npm --prefix web run build",
         "done_gate": (
-            "`generate_fallback_sprites.py` exits 0 and emits valid WebP cutouts; `npm --prefix web run build` "
+            "`generate_fallback_sprites.py --no-overwrite` exits 0 without touching existing Nano Banana 3 `.webp` files; "
+            "`spriteResolver.ts` prevents broken images/textures for any not-yet-generated asset; `npm --prefix web run build` "
             "succeeds with 0 TypeScript errors; loading `?skip=1` still boots Chapter 01 Room 4A identically."
         ),
     },
@@ -788,8 +799,8 @@ def render_single_prompt(p: Dict[str, object]) -> str:
         lines.extend([SPRITE_CAPABILITY_BLOCK, ""])
     else:
         lines.extend([
-            "### Sprite Capability Mode Reminder",
-            "Check `assets/pending_ai_prompts/README.md` (recorded in Step 01) or declare in one line at the top whether you can generate new sprites (`SPRITE_CAPABILITY: YES`) or are text/code-only (`SPRITE_CAPABILITY: NAH`). This specific step requires zero new raster image generation.",
+            "### Sprite-Later / Parallel Coding Rule (`DEFERRED_ART` Friendly)",
+            "You can build, wire, and verify this entire step right now even if later-chapter sprites are still generating in the background. Always route sprite/portrait/modal URLs through `web/src/engine/spriteResolver.ts` (`loadSpriteTextureWithFallback` / `useSafeImageSrc`) pointing at the canonical `assets/cooked/...` path in `assets/art_pack/prompts_001_105.json` so real Nano Banana 3 `.webp` files hot-swap automatically on `git pull` with zero code edits.",
             "",
         ])
 
@@ -836,7 +847,7 @@ def render_single_prompt(p: Dict[str, object]) -> str:
 def build_architecture_guide() -> str:
     toc_rows = []
     for p in PROMPTS:
-        sp_flag = "Asks `YES / NAH` + Cooks/Synthesizes" if p["asks_sprite_question"] else "Code / Script / Shader Only"
+        sp_flag = "Sprite-Later (`DEFERRED_ART` / `YES` / `NAH`)" if p["asks_sprite_question"] else "Code / Script / Shader Only"
         toc_rows.append(
             f"| **{p['step']:02d}** | [`{p['slug']}.md`](prompts/{p['slug']}.md) | {p['chapter_focus']} | `{p['accent']}` | {sp_flag} |"
         )
@@ -844,21 +855,29 @@ def build_architecture_guide() -> str:
     return "\n".join([
         "# BALLAST — 20-Step Closed-Ended Prompt Chain Architecture",
         "",
-        "> **Goal:** Take **BALLAST** from its live Chapter 01 React 19 + WebGL2 2.5D Cutaway vertical slice (`Room 4A & The Stairs`) to the **100% finished, 6-Chapter, full-night interactive noir game (`10:45 PM – 5:35 AM`)** using **20 sequential, closed-ended tasks** you can run one-by-one in *any* external LLM or coding agent.",
+        "> **Goal:** Take **BALLAST** from its live Chapter 01 React 19 + WebGL2 2.5D Cutaway vertical slice (`Room 4A & The Stairs`) to the **100% finished, 6-Chapter, full-night interactive noir game (`10:45 PM – 5:35 AM`)** using **20 sequential, closed-ended tasks** you can run one-by-one in *any* external LLM or coding agent — **starting RIGHT NOW without waiting for remaining sprites to finish generating!**",
         "",
         "---",
         "",
-        "## 0. First Question to Ask Your External LLM (`Sprites: Yes or Nah?`)",
+        "## 0. First Question to Ask Your External LLM (`DEFERRED_ART` | `YES` | `NAH`)",
         "",
-        "Before starting (or right inside **Prompt 01**), paste this exact capability check into your external LLM so it self-configures for either native AI sprite generation or zero-dependency procedural noir cutouts:",
+        "**YES — you can start coding the full game immediately while Nano Banana 3 sprites generate every 6 hours in the background!** Because the background sprite job ONLY commits files under `assets/art_pack/` and `assets/cooked/`, while your coding work happens in `web/src/`, both tracks run in parallel with **zero merge conflicts**:",
+        "",
+        "- Every chapter references the exact canonical `assets/cooked/...` paths already mapped in [`assets/art_pack/prompts_001_105.json`](../assets/art_pack/prompts_001_105.json).",
+        "- Prompt 01 builds `web/src/engine/spriteResolver.ts` (instant in-memory ink-silhouette fallback when a `.webp` isn't on disk yet) + `pipeline/generate_fallback_sprites.py --no-overwrite` (never clobbers real Nano Banana 3 sprites).",
+        "- Whenever a new 6-hour sprite batch lands on `main`, just run `git pull` and the game **automatically hot-swaps** from placeholder silhouettes to real Nano Banana 3 sprites with **zero code edits**!",
+        "",
+        "Paste this exact capability check into your external LLM before (or alongside) **Prompt 01**:",
         "",
         "```text",
         "Quick pre-flight check before we run the 20-step BALLAST prompt chain:",
-        "Can you natively generate raster images / sprite sheets (PNG/JPG/WebP) with a built-in image tool in this session, or nah (text/code-only)?",
+        "Sprites are generating in the background via Nano Banana 3 and landing in `assets/cooked/` on `main`.",
+        "Can you natively generate raster images right now, or should we build in DEFERRED_ART / NAH mode so sprites drop in later?",
         "",
-        "Reply in one line with either:",
-        "  SPRITE_CAPABILITY: YES  -> You will execute the embedded pure-white #FFFFFF India-ink contact-sheet prompts and slice them via `python3 pipeline/cook_assets.py`.",
-        "  SPRITE_CAPABILITY: NAH  -> You will run `python3 pipeline/generate_fallback_sprites.py` to synthesize crisp high-contrast procedural noir ink cutouts & scribbles AND log the raw prompts to `assets/pending_ai_prompts/` so the game builds and runs at 60fps with zero missing assets.",
+        "Reply in one line with one of:",
+        "  SPRITE_CAPABILITY: DEFERRED_ART  -> (Recommended right now) Code all gameplay, shaders, cutaways, and UI immediately using `spriteResolver.ts` + non-clobbering placeholders so Nano Banana 3 sprites hot-swap automatically on `git pull`.",
+        "  SPRITE_CAPABILITY: YES           -> Execute embedded pure-white #FFFFFF contact-sheet prompts only for sprites not yet in `assets/cooked/`, and cook via `python3 pipeline/cook_assets.py`.",
+        "  SPRITE_CAPABILITY: NAH           -> Text/code-only LLM: use `spriteResolver.ts` + `python3 pipeline/generate_fallback_sprites.py --no-overwrite` and log raw prompts to `assets/pending_ai_prompts/`.",
         "```",
         "",
         "---",
@@ -883,15 +902,18 @@ def build_architecture_guide() -> str:
         "ballast-noir/",
         "  index.html + bundle/                   # Live compiled static deploy (GitHub Pages / Steam / iOS)",
         "  assets/",
+        "    art_pack/                            # 105-asset Nano Banana 3 pack + prompts_001_105.json + manifest.json",
         "    cooked/                              # Chapter 01 cutouts, crosshatch RGB map & 12 scribbles",
-        "    cooked/ch02..ch06/                   # Per-chapter WebP cutouts & scribbles (< 4.5 MB total all 6 chapters!)",
-        "    pending_ai_prompts/                  # Populated automatically if external LLM answered SPRITE_CAPABILITY: NAH",
+        "    cooked/ch02..ch06/                   # Per-chapter WebP cutouts & scribbles (hot-swapped automatically on git pull!)",
+        "    pending_ai_prompts/                  # Populated automatically if external LLM runs in NAH / DEFERRED_ART mode",
         "  pipeline/",
         "    cook_assets.py                       # White-paper floodfill cutout extractor + WebP cooker",
-        "    generate_fallback_sprites.py         # (Prompt 01) Procedural India-ink silhouette & scribble generator",
+        "    cook_batch.py                        # 105-asset Nano Banana 3 cooker targeting exact runtime cooked paths",
+        "    generate_fallback_sprites.py         # (Prompt 01) Non-clobbering procedural India-ink silhouette generator",
         "    audit_full_game.py                   # (Prompt 20) 30-state headless WebGL2 visual & draw-call QA gate",
         "  web/src/",
         "    engine/",
+        "      spriteResolver.ts                  # (Prompt 01) Runtime zero-error loader: real WebP if present, instant ink silhouette if pending",
         "      chapterContract.ts                 # (Prompt 02) Unified ChapterModule interface + CHAPTER_REGISTRY",
         "      NoirInkPass.ts                     # Dynamic uAccentColor + uHullTiltRad + Sobel + Crosshatch + 6-band CLUT",
         "      ThreeDioramaEngine.ts              # Shared 60fps 2.5D Cutaway renderer (<= 28 draw calls per chapter)",
@@ -923,11 +945,11 @@ def build_architecture_guide() -> str:
         "",
         "---",
         "",
-        "## 3. How to Run This Chain Cleanly in Another LLM",
+        "## 3. How to Code the Game Right Now While Sprites Generate Every 6 Hours",
         "",
-        "1. **One Prompt Per Turn (Closed-Ended Execution):** Open `prompt_chain/prompts/01_capability_handshake_and_campaign_store.md`, copy the fenced prompt block, and paste it into your coding LLM (Claude Code, Cursor, Codex/o3, Gemini, OpenRouter, or local Ollama agent).",
-        "2. **Require the Verification Command to Exit `0`:** Do not feed Step `N+1` until the LLM runs the step's `Mandatory Verification Command` (`npm --prefix web run build`) and confirms `0` errors.",
-        "3. **Fresh Context Friendly:** Because every prompt explicitly lists the **3–4 exact files to read first** and writes all cross-chapter state to disk, you can clear/compact your LLM's chat window between any two steps to save tokens with zero lost context!",
+        "1. **Start Coding Immediately (`DEFERRED_ART` Mode):** You do **NOT** have to wait for all 105 sprites. Open `prompt_chain/prompts/01_capability_handshake_and_campaign_store.md` and run Steps `01` → `20` in your coding LLM (or code directly in `web/src/`). Because `spriteResolver.ts` renders crisp temporary ink silhouettes whenever a `.webp` isn't on disk yet, every chapter compiles and plays smoothly from day one.",
+        "2. **Zero Git Conflicts Between Code & Scheduled Sprites:** The 6-hour Nano Banana 3 automation ONLY commits to `assets/art_pack/` and `assets/cooked/` and never modifies `web/src/`. Whenever you want the newest batch of Nano Banana 3 sprites, simply run `git pull --rebase origin main` — your code stays clean and the new sprites appear in-game immediately with **zero code changes**.",
+        "3. **One Prompt Per Turn & Fresh Context Friendly:** Require each step's `Mandatory Verification Command` (`npm --prefix web run build`) to exit `0` before feeding Step `N+1`. Clear your LLM chat between steps freely — every prompt lists the exact 3–5 files to read first.",
         "",
     ])
 
@@ -964,6 +986,7 @@ def main() -> None:
             "chapter_focus": p["chapter_focus"],
             "accent": p["accent"],
             "asks_sprite_capability": p["asks_sprite_question"],
+            "supports_deferred_art": True,
             "read_first": p["read_first"],
             "files_to_touch": p["files_to_touch"],
             "verification_command": p["verification"],
@@ -975,7 +998,8 @@ def main() -> None:
         "project": "BALLAST",
         "total_prompts": 20,
         "execution_style": "closed_ended_sequential",
-        "pre_flight_question": "Can you natively generate raster images / sprite sheets in this environment (SPRITE_CAPABILITY: YES), or are you text/code-only (SPRITE_CAPABILITY: NAH)?",
+        "supports_build_without_sprites": True,
+        "pre_flight_question": "Sprites may be generating asynchronously in the background. Declare SPRITE_CAPABILITY: DEFERRED_ART (build full game now and hot-swap Nano Banana 3 sprites via git pull later), YES (generate missing sheets now), or NAH (text/code-only procedural silhouettes).",
         "prompts": manifest_entries,
     }
     (CHAIN_DIR / "chain_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
