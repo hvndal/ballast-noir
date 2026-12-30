@@ -60,7 +60,8 @@ Reply in one line with either:
 ## Included Architecture & Deliverables
 - `web/` — Production **React 19 + TypeScript + Vite + Three.js WebGL2** 2.5D Cutaway Diorama (`InstancedMesh` 54-step climbable stairwell, Sobel+Laplacian ink-outline + RGB tri-angle crosshatch + 6-band Mark Ferrari CLUT post-shader, procedural bowed cello & stairwell slapback DSP audio).
 - `prompt_chain/` — Complete **20-Step Closed-Ended LLM Prompt Chain** (`00_ARCHITECTURE_AND_CHAIN_GUIDE.md`, `ALL_20_PROMPTS_COMBINED.md`, `chain_manifest.json`, and `prompts/01_*.md`–`20_*.md`).
-- `creative_gallery/` — Organized gallery of all **49 bespoke noir artworks**, master sheets, cutouts, and Pocket Ledger script scribbles.
+- [`assets/art_pack/`](assets/art_pack/README.md) — **105-Sprite & Noir Art Nano Banana 3 Pack** (`001–012` cooked & live in `assets/art_pack/` + `assets/cooked/`, full `001–105` prompt queue in [`prompts_001_105.json`](assets/art_pack/prompts_001_105.json), and resumable one-at-a-time auto-pushing runner [`pipeline/generate_nano_banana_pack.py`](pipeline/generate_nano_banana_pack.py) that commits & pushes to `main` every 10 sprites).
+- `creative_gallery/` — Organized gallery of all **49 foundational noir artworks**, master sheets, cutouts, and Pocket Ledger script scribbles.
 - `assets/cooked/` — Lean WebP sprite cutouts (incl. Herman stair poses, curb stray dog, unmarked sedan), packed 512px RGB crosshatch map, and 12 AI-generated Pocket Ledger *'script scribbles'*.
 - [`output/BALLAST_LEVEL1_REACT_PROMPT.md`](output/BALLAST_LEVEL1_REACT_PROMPT.md) — React 19 + WebGL2 engineering build prompt.
 - [`output/BALLAST_LEVEL1_STEAM_MASTER_PROMPT.pdf`](output/BALLAST_LEVEL1_STEAM_MASTER_PROMPT.pdf) — 61-page Steam-Trending Level 1 Visual Direction, Optimization & AI Asset Prompt Bible.

@@ -1,0 +1,1602 @@
+[
+  {
+    "num": 1,
+    "batch": 1,
+    "id": "herman_idle_coat",
+    "title": "Herman Voss \u2014 Standing Idle in Damp Wool Overcoat",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_idle_coat.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white shirt collar under heavy knee-length black wool winter overcoat with upturned collar and stark white rim highlight, hands near coat pockets, dark trousers, scuffed winter boots, three-quarter side view). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 2,
+    "batch": 1,
+    "id": "herman_injured_walk",
+    "title": "Herman Voss \u2014 Striding Forward Clutching Cut Forearm",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch06",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/002_herman_injured_walk.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_injured_walk.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, damp tousled dark hair, no glasses, heavy black wool winter overcoat with stark white rim highlights) striding forward in profile-three-quarter view while holding his injured bandaged left forearm close against his coat ribs. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 3,
+    "batch": 1,
+    "id": "herman_boxcar_crouch",
+    "title": "Herman Voss \u2014 Low Stealth Crouch Between Freight Couplings",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/003_herman_boxcar_crouch.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_boxcar_crouch.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, heavy black wool winter overcoat with upturned collar) in a low stealth crouch pose, one hand steadying his coat hem, alert three-quarter view. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 4,
+    "batch": 1,
+    "id": "herman_revolver_hip",
+    "title": "Herman Voss \u2014 Reluctant Low Hip Grip on .38 Snub-Nose",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/004_herman_revolver_hip.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_revolver_hip.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat) standing tense in three-quarter profile holding a compact snub-nose .38 revolver low beside his right hip. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 5,
+    "batch": 1,
+    "id": "herman_flashlight_stairs",
+    "title": "Herman Voss \u2014 Aiming Brass Harbor Flashlight Down Stairs",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch02-ch06",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/005_herman_flashlight_stairs.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_flashlight_stairs.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, heavy black wool winter overcoat) stepping cautiously forward aiming a vintage cylindrical harbor flashlight slightly downward ahead of him, no painted light cone. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 6,
+    "batch": 1,
+    "id": "herman_wheel_brace",
+    "title": "Herman Voss \u2014 Wrenching Jammed Steel Bulkhead Dog-Wheel",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/006_herman_wheel_brace.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_wheel_brace.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, heavy black wool winter overcoat) bracing boots wide and straining forward with both hands in a circular wrenching grip. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 7,
+    "batch": 1,
+    "id": "herman_ledger_notes",
+    "title": "Herman Voss \u2014 Writing Clue Entry in Open Pocket Ledger",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/007_herman_ledger_notes.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_ledger_notes.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, heavy black wool winter overcoat) standing in three-quarter view writing in a small open pocket ledger with a short pencil. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 8,
+    "batch": 1,
+    "id": "herman_ladder_climb",
+    "title": "Herman Voss \u2014 Ascending Vertical Steel Hull & Viaduct Rungs",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch06",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/008_herman_ladder_climb.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_ladder_climb.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, heavy black wool winter overcoat) seen from rear-three-quarter angle mid-climb on vertical steel ladder rungs. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 9,
+    "batch": 1,
+    "id": "herman_gale_brace",
+    "title": "Herman Voss \u2014 Leaning Into Horizontal Blizzard on Listing Deck",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/009_herman_gale_brace.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_gale_brace.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, windswept dark hair, no glasses, heavy black wool winter overcoat billowing back) leaning into a fierce freezing shipboard gale while holding his upturned collar shut. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 10,
+    "batch": 1,
+    "id": "herman_bakelite_receiver",
+    "title": "Herman Voss \u2014 Listening Silently on Black Bakelite Receiver",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch01-ch05",
+    "status": "completed",
+    "master_path": "assets/art_pack/01_herman_sprites/010_herman_bakelite_receiver.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_bakelite_receiver.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean man, tousled dark hair, no glasses, heavy black wool winter overcoat) holding a black vintage Bakelite telephone receiver to his right ear with coiled cord, head bowed. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 11,
+    "batch": 2,
+    "id": "soren_autopsy_apron",
+    "title": "Dr. Emil Soren \u2014 Stooped Coroner in Rubberized Autopsy Apron",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch02",
+    "status": "completed",
+    "master_path": "assets/art_pack/02_cast_sprites/011_soren_autopsy_apron.webp",
+    "cooked_paths": [
+      "assets/cooked/ch02/soren_cutout.webp",
+      "assets/cooked/sprites/soren_autopsy_apron.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Dr. Emil Soren (64-year-old stooped municipal harbor coroner, thinning combed hair, wire-rim spectacles, weary hollow eyes, dark rubberized autopsy apron over rolled shirt sleeves and tie, holding surgical forceps). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 12,
+    "batch": 2,
+    "id": "soren_ledger_clipboard",
+    "title": "Dr. Emil Soren \u2014 Signing Pre-Dated Certificate on Clipboard",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch02",
+    "status": "completed",
+    "master_path": "assets/art_pack/02_cast_sprites/012_soren_ledger_clipboard.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/soren_ledger_clipboard.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Dr. Emil Soren (64-year-old stooped harbor coroner with wire-rim spectacles and dark autopsy apron over rolled dress shirt) writing reluctantly on a metal clipboard with a fountain pen. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 13,
+    "batch": 2,
+    "id": "berth_turnstile_watchman",
+    "title": "Berth 14 Turnstile Watchman in Heavy Oilskin Slicker",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/013_berth_turnstile_watchman.webp",
+    "cooked_paths": [
+      "assets/cooked/ch02/guard_cutout.webp",
+      "assets/cooked/sprites/berth_turnstile_watchman.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of a burly middle-aged northern port gate watchman in a heavy wet black oilskin slicker coat, dark peaked maritime guard cap, wool scarf, gloved hands near belt key ring. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 14,
+    "batch": 2,
+    "id": "nadia_parka_standing",
+    "title": "Nadia Kowalski \u2014 Heavy Knit Sweater, Winter Parka & Ear Pencil",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+    "cooked_paths": [
+      "assets/cooked/ch03/nadia_cutout.webp",
+      "assets/cooked/sprites/nadia_parka_standing.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, sharp tired eyes, dark hair tied back with a wooden pencil behind her ear, thick cable-knit sweater under an unzipped dark winter utility parka, sturdy boots, holding a folded shipping photostat). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 15,
+    "batch": 2,
+    "id": "nadia_soaked_packet",
+    "title": "Nadia Kowalski \u2014 Shivering From Engine Shaft With Oiled-Silk Packet",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/015_nadia_soaked_packet.webp",
+    "cooked_paths": [
+      "assets/cooked/ch06/nadia_rescued_cutout.webp",
+      "assets/cooked/sprites/nadia_soaked_packet.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor dispatcher, wet dark hair clinging to cheek, drenched winter parka) shivering slightly while clutching a wrapped oiled-silk ledger packet tightly to her chest. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 16,
+    "batch": 2,
+    "id": "novak_freezer_vest",
+    "title": "Foreman Radek Novak \u2014 Quilted Sub-Zero Vest & Belt Key Ring",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/016_novak_freezer_vest.webp",
+    "cooked_paths": [
+      "assets/cooked/ch04/novak_cutout.webp",
+      "assets/cooked/sprites/novak_freezer_vest.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of cold-storage foreman Radek Novak (48-year-old stocky dock foreman, thick quilted sub-zero canvas freezer vest over heavy turtleneck, insulated gloves, heavy iron key ring on belt, holding a short steel cargo hook). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 17,
+    "batch": 2,
+    "id": "claire_vance_standing",
+    "title": "Claire Vance \u2014 Tailored Turtleneck & Crystal Glass in Suite 1104",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/017_claire_vance_standing.webp",
+    "cooked_paths": [
+      "assets/cooked/ch05/claire_cutout.webp",
+      "assets/cooked/sprites/claire_vance_standing.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of senior maritime lawyer Claire Vance (41, sharp composed posture, sleek pinned-back hair, tailored dark cashmere turtleneck and pressed wool trousers, holding a cut-crystal whisky tumbler). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 18,
+    "batch": 2,
+    "id": "maren_lind_overcoat",
+    "title": "Maren Lind \u2014 Snow-Dusted Black Overcoat & Leather Portfolio",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch05-ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/018_maren_lind_overcoat.webp",
+    "cooked_paths": [
+      "assets/cooked/ch05/maren_cutout.webp",
+      "assets/cooked/sprites/maren_lind_overcoat.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Compliance Director Maren Lind (36, calm clinical gaze, tailored knee-length black wool coat with snow flecks on shoulders, leather gloved hands holding a slim archival portfolio). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 19,
+    "batch": 2,
+    "id": "dalgaard_bridge_cashmere",
+    "title": "Chairman Henrik Dalgaard \u2014 Cropped Silver Hair & Heavy Cashmere Coat",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/019_dalgaard_bridge_cashmere.webp",
+    "cooked_paths": [
+      "assets/cooked/ch06/dalgaard_cutout.webp",
+      "assets/cooked/sprites/dalgaard_bridge_cashmere.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Port Authority Chairman Henrik Dalgaard (62, granite patrician features, cropped silver hair, double-breasted dark cashmere maritime overcoat, hands clasped calmly in leather gloves). Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 20,
+    "batch": 2,
+    "id": "railyard_lantern_guard",
+    "title": "Quay 4 Night Patrolman Sweeping Storm Lantern",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
+    "cooked_paths": [
+      "assets/cooked/ch03/patrol_guard_cutout.webp",
+      "assets/cooked/sprites/railyard_lantern_guard.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of a syndicate freight-yard night patrolman in a heavy dark trenchcoat and fur-lined winter cap walking in profile while holding an industrial caged storm lantern forward. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 21,
+    "batch": 3,
+    "id": "portrait_herman_bruised",
+    "title": "35mm Dialogue Portrait \u2014 Herman Voss (Wet Hair, Bruised Jaw, Quiet Gaze)",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch03-ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/021_portrait_herman_bruised.webp",
+    "cooked_paths": [
+      "assets/cooked/portraits/portrait_herman_injured.webp"
+    ],
+    "prompt": "Close-up portrait of 28-year-old Herman Voss with snow-wet dark hair, a subtle cheekbone scrape, upturned wet wool coat collar, and quiet relentless melancholic eyes, no glasses. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 22,
+    "batch": 3,
+    "id": "portrait_emil_soren",
+    "title": "35mm Dialogue Portrait \u2014 Dr. Emil Soren Under Morgue Tubes",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/022_portrait_emil_soren.webp",
+    "cooked_paths": [
+      "assets/cooked/ch02/portrait_soren.webp",
+      "assets/cooked/portraits/portrait_emil_soren.webp"
+    ],
+    "prompt": "Close-up portrait of 64-year-old coroner Dr. Emil Soren under harsh overhead morgue tube shadow, wire-rim spectacles reflecting clinical light, deep lines of compromised conscience. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 23,
+    "batch": 3,
+    "id": "portrait_gate_watchman",
+    "title": "35mm Dialogue Portrait \u2014 Berth 14 Watchman Behind Sleet Glass",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/023_portrait_gate_watchman.webp",
+    "cooked_paths": [
+      "assets/cooked/ch02/portrait_guard.webp",
+      "assets/cooked/portraits/portrait_gate_watchman.webp"
+    ],
+    "prompt": "Close-up portrait of a weathered port turnstile watchman in peaked maritime cap and oilskin collar viewed behind sleet-beaded booth glass. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 24,
+    "batch": 3,
+    "id": "portrait_nadia_kowalski",
+    "title": "35mm Dialogue Portrait \u2014 Nadia Kowalski in Rain-Beaded Diner Light",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch03-ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/024_portrait_nadia_kowalski.webp",
+    "cooked_paths": [
+      "assets/cooked/ch03/portrait_nadia.webp",
+      "assets/cooked/portraits/portrait_nadia_kowalski.webp"
+    ],
+    "prompt": "Close-up portrait of 31-year-old Nadia Kowalski, fierce sleepless eyes, dark hair tied back with a wooden dispatcher pencil behind her ear, rain streaks cast across her cable-knit collar. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 25,
+    "batch": 3,
+    "id": "portrait_katja_memory",
+    "title": "35mm Memory Portrait \u2014 Katja in Dark Wool Scarf by Frozen Canal",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch03-ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/025_portrait_katja_memory.webp",
+    "cooked_paths": [
+      "assets/cooked/portraits/portrait_katja_memory.webp"
+    ],
+    "prompt": "Poignant 35mm European art-house close-up portrait of Katja (26, dark wool winter scarf wrapped high, half of her face in soft silver shadow, unsentimental tender half-glance over shoulder in falling snow). Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 26,
+    "batch": 3,
+    "id": "portrait_radek_novak",
+    "title": "35mm Dialogue Portrait \u2014 Foreman Radek Novak With Sub-Zero Breath",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/026_portrait_radek_novak.webp",
+    "cooked_paths": [
+      "assets/cooked/ch04/portrait_novak.webp",
+      "assets/cooked/portraits/portrait_radek_novak.webp"
+    ],
+    "prompt": "Close-up portrait of 48-year-old freezer foreman Radek Novak, frost-chapped heavy jaw, quilted collar, plume of freezing white breath vapor curling across stark black shadow. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 27,
+    "batch": 3,
+    "id": "portrait_claire_vance",
+    "title": "35mm Dialogue Portrait \u2014 Claire Vance in Blind-Slatted Shadow",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/027_portrait_claire_vance.webp",
+    "cooked_paths": [
+      "assets/cooked/ch05/portrait_claire.webp",
+      "assets/cooked/portraits/portrait_claire_vance.webp"
+    ],
+    "prompt": "Close-up portrait of 41-year-old maritime attorney Claire Vance, razor-composed expression, dark turtleneck, horizontal hotel window blind shadow bars slicing across her cheekbones. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 28,
+    "batch": 3,
+    "id": "portrait_maren_lind",
+    "title": "35mm Dialogue Portrait \u2014 Maren Lind With Snow on Black Collar",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch05-ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/028_portrait_maren_lind.webp",
+    "cooked_paths": [
+      "assets/cooked/ch05/portrait_maren.webp",
+      "assets/cooked/portraits/portrait_maren_lind.webp"
+    ],
+    "prompt": "Close-up portrait of 36-year-old Maren Lind, unblinking calm analytical eyes, crisp cheekbones, melting snowflakes dotted on her black wool coat lapel. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 29,
+    "batch": 3,
+    "id": "portrait_henrik_dalgaard",
+    "title": "35mm Dialogue Portrait \u2014 Chairman Henrik Dalgaard on Bridge Wing",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/029_portrait_henrik_dalgaard.webp",
+    "cooked_paths": [
+      "assets/cooked/ch06/portrait_dalgaard.webp",
+      "assets/cooked/portraits/portrait_henrik_dalgaard.webp"
+    ],
+    "prompt": "Close-up portrait of 62-year-old Chairman Henrik Dalgaard, severe cabinet-minister composure, cropped silver hair, deep-set shadowed eyes amid blowing shipboard snow. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 30,
+    "batch": 3,
+    "id": "portrait_harbor_dispatcher",
+    "title": "35mm Dialogue Portrait \u2014 Night Harbor Radio Operator Behind Mic",
+    "kind": "portrait",
+    "aspect": "1:1",
+    "chapter": "ch01-ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/03_noir_portraits/030_portrait_harbor_dispatcher.webp",
+    "cooked_paths": [
+      "assets/cooked/portraits/portrait_harbor_dispatcher.webp"
+    ],
+    "prompt": "Close-up portrait of an older night harbor radio operator wearing vintage Bakelite single-ear headphones behind a perforated chrome broadcast microphone. Tight shoulder-up 35mm silver-halide noir graphic-novel character portrait, stark black India ink (#070709) chiaroscuro and crisp silver-white highlights, Janus Films and Eduardo Risso dramatic lighting, pure monochrome black-and-white, no color, no border frame, no text."
+  },
+  {
+    "num": 31,
+    "batch": 4,
+    "id": "prop_iron_radiator",
+    "title": "Cast-Iron Tenement Steam Radiator With Bleed Valve",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch01",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/031_prop_iron_radiator.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_iron_radiator.webp"
+    ],
+    "prompt": "2D game prop cutout of a ribbed vintage cast-iron tenement steam radiator with flaking paint texture and brass side bleed valve. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 32,
+    "batch": 4,
+    "id": "prop_bakelite_phone",
+    "title": "Vintage Black Bakelite Rotary Telephone & Coiled Cord",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch01",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/032_prop_bakelite_phone.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_bakelite_phone.webp"
+    ],
+    "prompt": "2D game prop cutout of a heavy 1950s black Bakelite rotary desk telephone with metallic finger wheel and thick coiled handset cord. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 33,
+    "batch": 4,
+    "id": "prop_vestibule_mailboxes",
+    "title": "Dented Brass Tenement Mailboxes With Box 4A Forced Open",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch01",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/033_prop_vestibule_mailboxes.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_vestibule_mailboxes.webp"
+    ],
+    "prompt": "2D game prop cutout of a wall-mounted bank of six weathered tenement brass mailboxes with one middle door pried ajar holding a corner of an envelope. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 34,
+    "batch": 4,
+    "id": "prop_harbor_streetlamp",
+    "title": "Snow-Crusted Cast-Iron Calder Harbor Streetlamp",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch01-ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/034_prop_harbor_streetlamp.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_harbor_streetlamp.webp"
+    ],
+    "prompt": "2D game prop cutout of a tall fluted northern European cast-iron harbor streetlamp post with glass lantern head encrusted in wet winter snow. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 35,
+    "batch": 4,
+    "id": "prop_reefer_container",
+    "title": "Open Corrugated Reefer Container 40-B With Seated Frozen Silhouettes",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/035_prop_reefer_container.webp",
+    "cooked_paths": [
+      "assets/cooked/ch02/container_40b.webp",
+      "assets/cooked/props/prop_reefer_container.webp"
+    ],
+    "prompt": "2D game prop cutout of an industrial corrugated steel refrigerated shipping container end-frame with heavy locking bars swung open, revealing stark shadowed silhouettes seated motionless inside frost. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 36,
+    "batch": 4,
+    "id": "prop_harbor_ambulance",
+    "title": "Municipal Harbor Ambulance & Wheeled Morgue Gurney",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/036_prop_harbor_ambulance.webp",
+    "cooked_paths": [
+      "assets/cooked/ch02/harbor_ambulance.webp",
+      "assets/cooked/props/prop_harbor_ambulance.webp"
+    ],
+    "prompt": "2D game prop cutout of a boxy vintage European municipal harbor ambulance van in three-quarter side profile with rear doors open beside a wheeled steel gurney. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 37,
+    "batch": 4,
+    "id": "prop_mooring_bollard",
+    "title": "Cast-Iron Quay Mooring Bollard Wrapped With Frozen Hawser",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/037_prop_mooring_bollard.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_mooring_bollard.webp"
+    ],
+    "prompt": "2D game prop cutout of a massive twin-horn cast-iron quay mooring bollard wrapped tightly in thick braided ship hawser rope dusted with ice. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 38,
+    "batch": 4,
+    "id": "prop_ship_gangway",
+    "title": "Serrated Aluminum Ship Boarding Gangway & Rope Stanchions",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/038_prop_ship_gangway.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_ship_gangway.webp"
+    ],
+    "prompt": "2D game prop cutout of an angled serrated-step maritime boarding gangway ramp with iron stanchions and taut safety ropes in side-view. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 39,
+    "batch": 4,
+    "id": "prop_autopsy_table",
+    "title": "Porcelain & Stainless Municipal Morgue Drain Table",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/039_prop_autopsy_table.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_autopsy_table.webp"
+    ],
+    "prompt": "2D game prop cutout of a vintage porcelain-pedestal and grooved stainless-steel municipal morgue autopsy drain table with side instrument tray. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 40,
+    "batch": 4,
+    "id": "prop_mortuary_drawers",
+    "title": "Numbered Steel Cold-Drawer Wall Bank in Basement Morgue",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/04_ch01_ch02_props/040_prop_mortuary_drawers.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_mortuary_drawers.webp"
+    ],
+    "prompt": "2D game prop cutout of a 3x3 bank of heavy stainless-steel basement morgue cold drawers with latch handles, one drawer slightly unlatched. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 41,
+    "batch": 5,
+    "id": "prop_freight_boxcar",
+    "title": "Riveted Steel Harbor Rail Freight Boxcar With Sliding Door",
+    "kind": "cutout",
+    "aspect": "16:9",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/041_prop_freight_boxcar.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_freight_boxcar.webp"
+    ],
+    "prompt": "2D side-view game prop cutout of a weathered riveted steel port railway freight boxcar on iron bogie wheels with heavy corrugated sliding door. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 42,
+    "batch": 5,
+    "id": "prop_diner_booth",
+    "title": "Seated Booth Silhouettes Behind Rain-Streaked Diner 19 Glass",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/042_prop_diner_booth.webp",
+    "cooked_paths": [
+      "assets/cooked/ch03/diner_booth_silhouette.webp",
+      "assets/cooked/props/prop_diner_booth.webp"
+    ],
+    "prompt": "2D game prop cutout of a vinyl diner window booth frame with two silhouetted coat-wearing figures seated opposite each other behind rain-beaded plate glass. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 43,
+    "batch": 5,
+    "id": "prop_security_flatbed",
+    "title": "Quay 4 Security Pickup Truck With Tire Snow Chains",
+    "kind": "cutout",
+    "aspect": "16:9",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/043_prop_security_flatbed.webp",
+    "cooked_paths": [
+      "assets/cooked/ch03/quay4_truck.webp",
+      "assets/cooked/props/prop_security_flatbed.webp"
+    ],
+    "prompt": "2D side-three-quarter game prop cutout of a rugged 1970s industrial harbor security flatbed pickup truck fitted with tire snow chains and roof spotlight. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 44,
+    "batch": 5,
+    "id": "prop_diner_urn",
+    "title": "Commercial Diner Chrome Coffee Urn & Chipped Ceramic Mug",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/044_prop_diner_urn.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_diner_urn.webp"
+    ],
+    "prompt": "2D game prop cutout of a tall vintage commercial diner chrome coffee brewer urn beside a thick diner ceramic mug and napkin dispenser. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 45,
+    "batch": 5,
+    "id": "prop_viaduct_lamp",
+    "title": "Iron Viaduct Semaphore Signal & Caged Highway Lamp Mast",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/045_prop_viaduct_lamp.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_viaduct_lamp.webp"
+    ],
+    "prompt": "2D game prop cutout of a riveted lattice-iron rail viaduct mast holding a semaphore blade and an overhanging caged highway sodium lamp fixture. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 46,
+    "batch": 5,
+    "id": "prop_helga_crate",
+    "title": "Salvaged Timber Crate Holding Torch-Cut Riveted Helga Hull Plate",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/046_prop_helga_crate.webp",
+    "cooked_paths": [
+      "assets/cooked/ch04/helga_hull_crate.webp",
+      "assets/cooked/props/prop_helga_crate.webp"
+    ],
+    "prompt": "2D game prop cutout of an open heavy timber-and-angle-iron evidence crate holding a curved salvaged ship steel hull plate encrusted in frost and rivets. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 47,
+    "batch": 5,
+    "id": "prop_freezer_hooks",
+    "title": "Hanging Cold-Storage Chain Hooks & Industrial Bait Cooler",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/047_prop_freezer_hooks.webp",
+    "cooked_paths": [
+      "assets/cooked/ch04/freezer_hooks_cooler.webp",
+      "assets/cooked/props/prop_freezer_hooks.webp"
+    ],
+    "prompt": "2D game prop cutout of overhead steel cold-storage rail chains with heavy iron cargo hooks hanging above a dented galvanized fish-bait cooler chest. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 48,
+    "batch": 5,
+    "id": "prop_ammonia_manifold",
+    "title": "Rime-Frosted Anhydrous Ammonia Pipe Manifold & Purge Wheel",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/048_prop_ammonia_manifold.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_ammonia_manifold.webp"
+    ],
+    "prompt": "2D game prop cutout of an industrial sub-zero refrigeration ammonia pipe manifold thickly coated in rime ice crystals with round pressure gauge and iron purge handwheel. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 49,
+    "batch": 5,
+    "id": "prop_freezer_curtains",
+    "title": "Hanging Frost-Scratched PVC Freezer Strip Curtain Frame",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/049_prop_freezer_curtains.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_freezer_curtains.webp"
+    ],
+    "prompt": "2D game prop cutout of a heavy steel cold-vault doorway header hung with overlapping vertical industrial freezer strip curtains streaked with frost scratches. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 50,
+    "batch": 5,
+    "id": "prop_brine_grate",
+    "title": "Heavy Iron Cold-Storage Floor Brine Drain Grate",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/05_ch03_ch04_props/050_prop_brine_grate.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_brine_grate.webp"
+    ],
+    "prompt": "2D game prop cutout of a heavy rectangular slotted cast-iron industrial floor brine drain grate pried halfway open with an iron crowbar. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 51,
+    "batch": 6,
+    "id": "prop_reel_recorder",
+    "title": "Mid-Century Portable Reel-to-Reel Magnetic Tape Recorder",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/051_prop_reel_recorder.webp",
+    "cooked_paths": [
+      "assets/cooked/ch05/brass_reel_deck.webp",
+      "assets/cooked/props/prop_reel_recorder.webp"
+    ],
+    "prompt": "2D game prop cutout of a precision 1960s Nagra-style portable reel-to-reel magnetic tape deck with twin spoked metal reels, toggle switches, and analog VU meter. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 52,
+    "batch": 6,
+    "id": "prop_elevator_dial",
+    "title": "Harborview Grand Half-Moon Mechanical Elevator Floor Dial",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/052_prop_elevator_dial.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_elevator_dial.webp"
+    ],
+    "prompt": "2D game prop cutout of an ornate mid-century hotel brass semi-circular mechanical elevator floor indicator dial with pointer arrow aimed at floor 11. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 53,
+    "batch": 6,
+    "id": "prop_hotel_trolley",
+    "title": "11th-Floor Hotel Service Linen Cart With Folded Towels",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/053_prop_hotel_trolley.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_hotel_trolley.webp"
+    ],
+    "prompt": "2D game prop cutout of a hushed luxury hotel housekeeping brass-and-canvas service trolley stacked with crisp folded linens and ice bucket. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 54,
+    "batch": 6,
+    "id": "prop_suite_decanter",
+    "title": "Mid-Century Suite 1104 Bar Cart With Cut-Crystal Decanter",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/054_prop_suite_decanter.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_suite_decanter.webp"
+    ],
+    "prompt": "2D game prop cutout of a sleek mid-century walnut-and-brass hotel lounge bar cart holding a faceted crystal whisky decanter and two lowball tumblers. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 55,
+    "batch": 6,
+    "id": "prop_diplomatic_pouch",
+    "title": "Leather Actuarial Diplomatic Briefcase With Brass Clasps",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/055_prop_diplomatic_pouch.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_diplomatic_pouch.webp"
+    ],
+    "prompt": "2D game prop cutout of a structured dark leather maritime lawyer's attach\u00e9 briefcase unlatched on a table with legal folders and teleprinter slips peeking out. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 56,
+    "batch": 6,
+    "id": "prop_pilot_skiff",
+    "title": "Harbor Pilot Boarding Skiff Bow Against Steel Hull Rungs",
+    "kind": "cutout",
+    "aspect": "16:9",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/056_prop_pilot_skiff.webp",
+    "cooked_paths": [
+      "assets/cooked/ch06/pilot_skiff.webp",
+      "assets/cooked/props/prop_pilot_skiff.webp"
+    ],
+    "prompt": "2D game prop cutout of a battered harbor pilot motor skiff bow with heavy rubber gunwale fenders and coiled mooring line dusted in snow. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 57,
+    "batch": 6,
+    "id": "prop_vhf_transceiver",
+    "title": "Marine Bridge VHF Channel 16 Radio & Magnesium Distress Flare",
+    "kind": "cutout",
+    "aspect": "4:3",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/057_prop_vhf_transceiver.webp",
+    "cooked_paths": [
+      "assets/cooked/ch06/vhf_and_flare.webp",
+      "assets/cooked/props/prop_vhf_transceiver.webp"
+    ],
+    "prompt": "2D game prop cutout of a rugged ship-bridge marine VHF radio transceiver unit with coiled fist-microphone beside a cylindrical maritime hand distress flare. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 58,
+    "batch": 6,
+    "id": "prop_bulkhead_door",
+    "title": "Heavy Naval Steel Watertight Door With Central Dog-Wheel",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/058_prop_bulkhead_door.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_bulkhead_door.webp"
+    ],
+    "prompt": "2D game prop cutout of a heavy round-cornered naval steel ship watertight bulkhead door with thick round porthole glass and central six-spoke locking wheel. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 59,
+    "batch": 6,
+    "id": "prop_bridge_telegraph",
+    "title": "Ship Bridge Engine-Order Telegraph & Binnacle Compass",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/059_prop_bridge_telegraph.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_bridge_telegraph.webp"
+    ],
+    "prompt": "2D game prop cutout of a classic ship bridge pedestal engine-order telegraph lever stand paired with a hooded maritime binnacle compass. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 60,
+    "batch": 6,
+    "id": "prop_orla_lifering",
+    "title": "Ice-Crusted Ship Deck Lifebuoy Ring Mounted on Railing",
+    "kind": "cutout",
+    "aspect": "1:1",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/06_ch05_ch06_props/060_prop_orla_lifering.webp",
+    "cooked_paths": [
+      "assets/cooked/props/prop_orla_lifering.webp"
+    ],
+    "prompt": "2D game prop cutout of a weathered maritime cork lifebuoy ring strapped to a section of listing steel ship deck railing with icicles hanging below. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 61,
+    "batch": 7,
+    "id": "scribble_zero_dial",
+    "title": "Pocket Ledger Scribble \u2014 Spider-Cracked Zeroed Thermostat",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/061_scribble_zero_dial.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch2_thermostat.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a round refrigeration temperature gauge with spider-cracked glass and indicator needle resting flat at zero. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 62,
+    "batch": 7,
+    "id": "scribble_helga_seal",
+    "title": "Pocket Ledger Scribble \u2014 Crushed Brass Customs Seal (Tug Helga)",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/062_scribble_helga_seal.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch2_helga_seal.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a crimped circular maritime customs lead-and-brass wire seal stamped with a small tugboat anchor mark. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 63,
+    "batch": 7,
+    "id": "scribble_maren_badge",
+    "title": "Pocket Ledger Scribble \u2014 Stained Magnetic Port Compliance Badge",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/063_scribble_maren_badge.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch2_maren_badge.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a clip-on port authority magnetic ID card with a dark ink smudge across its lower corner. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 64,
+    "batch": 7,
+    "id": "scribble_ammonia_slide",
+    "title": "Pocket Ledger Scribble \u2014 Chemical Lung-Frost Autopsy Slide",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/064_scribble_ammonia_slide.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch2_ammonia.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a glass pathology microscope slide showing crystalline chemical frost patterns alongside a small glass vial. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 65,
+    "batch": 7,
+    "id": "scribble_coal_steps",
+    "title": "Pocket Ledger Scribble \u2014 Crane 04 Seawall Coal Steps",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/065_scribble_coal_steps.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch2_coal_steps.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of narrow stone seawall steps descending beneath an iron harbor crane hook toward dark water. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 66,
+    "batch": 7,
+    "id": "scribble_brother_photo",
+    "title": "Pocket Ledger Scribble \u2014 Salt-Curled Seaman Snapshot",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/066_scribble_brother_photo.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch3_brother_photo.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a curled vintage instant photograph showing a young deckhand in a knit watch cap standing by a tugboat rail. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 67,
+    "batch": 7,
+    "id": "scribble_helga_sheet",
+    "title": "Pocket Ledger Scribble \u2014 Signed Helga Casualty Photostat",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/067_scribble_helga_sheet.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch3_helga_ledger.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a folded maritime casualty ledger form with tabular ruled lines and an underlined cursive signature at the bottom. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 68,
+    "batch": 7,
+    "id": "scribble_freezer_card",
+    "title": "Pocket Ledger Scribble \u2014 Punched Quay 4 Freezer Access Card",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/068_scribble_freezer_card.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch3_keycard.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a heavy industrial punched-hole plastic cold-storage gate keycard on a steel lanyard clip. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 69,
+    "batch": 7,
+    "id": "scribble_shattered_lamp",
+    "title": "Pocket Ledger Scribble \u2014 Shattered Sodium Lamp & Iron Wrench",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/069_scribble_shattered_lamp.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch3_sodium_lamp.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a broken overhead caged streetlamp bulb bursting into glass shards beside a heavy iron pipe wrench. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 70,
+    "batch": 7,
+    "id": "scribble_canal_matchbook",
+    "title": "Pocket Ledger Scribble \u2014 Damp Canal-Street Matchbook",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/07_ledger_scribbles_a/070_scribble_canal_matchbook.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch3_matchbook.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a bent paper matchbook flipped open to show three remaining paper matches. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 71,
+    "batch": 8,
+    "id": "scribble_room_tag",
+    "title": "Pocket Ledger Scribble \u2014 Katja's Diamond Brass Key Tag #14",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/071_scribble_room_tag.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch4_katja_tag14.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a vintage diamond-shaped hotel room brass key fob attached to an iron skeleton key on a split ring. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 72,
+    "batch": 8,
+    "id": "scribble_torch_weld",
+    "title": "Pocket Ledger Scribble \u2014 Oxy-Acetylene Torch Cut Across Keel",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/072_scribble_torch_weld.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch4_hull_weld.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a riveted ship steel plate sliced cleanly through by a jagged slag-beaded oxy-acetylene torch cut. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 73,
+    "batch": 8,
+    "id": "scribble_carbon_manifest",
+    "title": "Pocket Ledger Scribble \u2014 Wax-Interleaved Carbon Shipping Manifest",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/073_scribble_carbon_manifest.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch4_carbon_manifest.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a multi-ply carbon-copy cargo manifest pad with top wax tissue sheet peeled diagonally back. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 74,
+    "batch": 8,
+    "id": "scribble_purge_valve",
+    "title": "Pocket Ledger Scribble \u2014 Emergency Ammonia Purge Wheel",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/074_scribble_purge_valve.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch4_purge_valve.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a spoked industrial shutoff valve wheel and pressurized pipe joint venting vapor. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 75,
+    "batch": 8,
+    "id": "scribble_tape_spools",
+    "title": "Pocket Ledger Scribble \u2014 Twin Magnetic Tape Spools & Waveform",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/075_scribble_tape_spools.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch5_tape_reel.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of two interlocking reel-to-reel magnetic tape spools threading past a playback head. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 76,
+    "batch": 8,
+    "id": "scribble_suite_fob",
+    "title": "Pocket Ledger Scribble \u2014 Harborview Grand Suite 1104 Key Fob",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/076_scribble_suite_fob.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch5_suite_key.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of an ornate luxury hotel heavy tasseled brass suite key. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 77,
+    "batch": 8,
+    "id": "scribble_auditor_wire",
+    "title": "Pocket Ledger Scribble \u2014 Bought Federal Auditor Wire Slip",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/077_scribble_auditor_wire.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch5_auditor_wire.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a perforated bank wire transfer tape strip pinned to an official maritime seal stamp. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 78,
+    "batch": 8,
+    "id": "scribble_bullet_glass",
+    "title": "Pocket Ledger Scribble \u2014 Spider-Cracked 11th-Floor Window Pane",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/078_scribble_bullet_glass.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch5_cracked_pane.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a single round bullet puncture radiating concentric spiderweb fractures through thick plate glass. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 79,
+    "batch": 8,
+    "id": "scribble_marine_flare",
+    "title": "Pocket Ledger Scribble \u2014 Burning Magnesium Hand Distress Flare",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/079_scribble_marine_flare.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch6_flare.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a maritime handheld distress flare cylinder spitting fierce hatched sparks and smoke. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 80,
+    "batch": 8,
+    "id": "scribble_vhf_microphone",
+    "title": "Pocket Ledger Scribble \u2014 Coiled VHF Ch. 16 Fist Microphone",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/08_ledger_scribbles_b/080_scribble_vhf_microphone.webp",
+    "cooked_paths": [
+      "assets/cooked/scribbles/scribble_ch6_ch16_mic.webp"
+    ],
+    "prompt": "Quick notebook ink sketch of a ribbed marine radio push-to-talk fist microphone with heavy coiled cord. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 81,
+    "batch": 9,
+    "id": "modal_wax_envelope",
+    "title": "Tactile Modal Plate \u2014 Box 4A Damp Envelope With Oxblood Wax Seal",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch01",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/081_modal_wax_envelope.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch1_wax_envelope.webp"
+    ],
+    "prompt": "First-person overhead forensic macro close-up of a damp heavy Manila envelope resting on dark wood, strictly monochrome black-and-white ink EXCEPT for one deep oxblood red (#8A2222) cracked wax seal. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 82,
+    "batch": 9,
+    "id": "modal_revolver_cylinder",
+    "title": "Tactile Modal Plate \u2014 Open .38 Cylinder Showing Two Brass Rounds",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch01",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/082_modal_revolver_cylinder.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch1_revolver_cylinder.webp"
+    ],
+    "prompt": "Macro noir graphic-novel close-up of gloved hands swinging open the 6-chamber cylinder of a worn snub-nose .38 revolver: four empty black chambers and two dull cartridges, pure high-contrast monochrome silver-halide ink. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 83,
+    "batch": 9,
+    "id": "modal_zero_thermostat",
+    "title": "Tactile Modal Plate \u2014 Frost-Cracked Reefer Dial With Red Needle at Zero",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/083_modal_zero_thermostat.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch2_zero_thermostat.webp"
+    ],
+    "prompt": "Macro noir close-up of a frost-crusted corrugated shipping container refrigeration dial with spider-cracked glass; strictly monochrome black-and-white ink EXCEPT for the single deep oxblood (#7A1C1C) indicator needle resting dead flat on zero. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 84,
+    "batch": 9,
+    "id": "modal_clerk_effects",
+    "title": "Tactile Modal Plate \u2014 Oxblood-Streaked Port Badge & Tug Helga Seal",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/084_modal_clerk_effects.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch2_clerk_effects.webp"
+    ],
+    "prompt": "Macro noir close-up on wet dark wool cloth showing a magnetic port compliance ID card with a single oxblood (#7A1C1C) corner smear beside a tarnished round customs wire seal. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 85,
+    "batch": 9,
+    "id": "modal_autopsy_certificate",
+    "title": "Tactile Modal Plate \u2014 Pre-Signed Hypothermia Sheet & Ammonia Slide",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/085_modal_autopsy_certificate.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch2_autopsy_certificate.webp"
+    ],
+    "prompt": "Macro noir close-up on a stainless morgue tray: a pre-signed paper death certificate under a magnifying loupe beside a frosted chemical lung slide, single oxblood (#7A1C1C) official stamp. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 86,
+    "batch": 9,
+    "id": "modal_diner_formica",
+    "title": "Tactile Modal Plate \u2014 Diner 19 Booth Table Under Sodium Amber Light",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/086_modal_diner_formica.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch3_diner_formica.webp"
+    ],
+    "prompt": "Overhead noir close-up of a wet Formica diner tabletop beside rain-streaked glass: a curled seaman snapshot next to a casualty ledger sheet and black coffee mug, strictly monochrome ink with ONE warm sodium-amber (#C87D20) window reflection pool. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 87,
+    "batch": 9,
+    "id": "modal_sabotaged_keel",
+    "title": "Tactile Modal Plate \u2014 Rime-Scraped Torch Cut on Helga Keel Plate",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/087_modal_sabotaged_keel.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch4_sabotaged_keel.webp"
+    ],
+    "prompt": "Macro noir close-up of white rime ice scraped off a salvaged ship steel keel plate to reveal an intentional melted oxy-acetylene torch cut across iron rivets, strictly monochrome ink with subtle pale ice-cyan (#7CC6D6) freezer tube reflection. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 88,
+    "batch": 9,
+    "id": "modal_confiscation_tin",
+    "title": "Tactile Modal Plate \u2014 Seamen's Stopped Watches & Katja's Brass Tag #14",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/088_modal_confiscation_tin.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch4_confiscation_tin.webp"
+    ],
+    "prompt": "Macro noir close-up inside an open rusted tin box holding dead seamen's stopped pocket watches, coins, and a diamond-shaped hotel key tag with a tiny dried crimson lacquer speck, cold #7CC6D6 freezer rim light on pure black-and-white ink. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 89,
+    "batch": 9,
+    "id": "modal_brass_reels",
+    "title": "Tactile Modal Plate \u2014 Spinning Tungsten-Brass Magnetic Tape Reels",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/089_modal_brass_reels.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch5_brass_reels.webp"
+    ],
+    "prompt": "Macro noir close-up of a mid-century reel-to-reel magnetic tape recorder in a dark luxury hotel suite, strictly monochrome black-and-white ink EXCEPT for the twin warm tungsten-brass (#B58D3D) metal tape spools and VU meter. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 90,
+    "batch": 9,
+    "id": "modal_marine_vhf",
+    "title": "Tactile Modal Plate \u2014 Ice-Crusted VHF Dial Tuned to 156.80 MHz Ch. 16",
+    "kind": "plate",
+    "aspect": "4:3",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/09_tactile_modals/090_modal_marine_vhf.webp",
+    "cooked_paths": [
+      "assets/cooked/modals/modal_ch6_marine_vhf.webp"
+    ],
+    "prompt": "Macro noir close-up of an ice-dusted ship bridge marine VHF transceiver rotary tuner and toggle breaker in darkness, strictly monochrome ink illuminated along one edge by fierce distress-flare orange (#D94E1F). 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 91,
+    "batch": 10,
+    "id": "scene_tenement_stairwell",
+    "title": "35mm Chapter Plate \u2014 Four-Flight Tenement Cutaway & Curb Sedan",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch01",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/091_scene_tenement_stairwell.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch1_tenement_stairwell.webp"
+    ],
+    "prompt": "Wide architectural side-cutaway 2.5D diorama frame of a bleak 4-story port tenement building in winter snow: Herman in dark wool coat descending zigzag stairwell flights toward a snowy curb where an unmarked sedan idles with a single oxblood (#8A2222) tail-lamp. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 92,
+    "batch": 10,
+    "id": "scene_berth_fourteen",
+    "title": "35mm Chapter Plate \u2014 Moored MV Orla & Crane 04 Oxblood Beacon",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/092_scene_berth_fourteen.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch2_berth14_orla.webp"
+    ],
+    "prompt": "Wide 35mm noir harbor shot of the ice-caked reefer vessel MV Orla moored beneath towering lattice gantry Crane 04 in driving snow, pure black-and-white ink chiaroscuro with ONE small deep oxblood (#7A1C1C) crane warning beacon. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 93,
+    "batch": 10,
+    "id": "scene_basement_morgue",
+    "title": "35mm Chapter Plate \u2014 Dr. Soren & Herman Across the Autopsy Table",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch02",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/093_scene_basement_morgue.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch2_basement_morgue.webp"
+    ],
+    "prompt": "Wide 35mm European noir frame inside a tiled municipal basement morgue: stooped coroner Dr. Soren and coat-clad Herman standing opposite each other across a gleaming porcelain drain table under stark overhead light. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 94,
+    "batch": 10,
+    "id": "scene_iron_viaduct",
+    "title": "35mm Chapter Plate \u2014 Elevated Iron Viaduct & Boxcar Searchlights",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/094_scene_iron_viaduct.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch3_iron_viaduct.webp"
+    ],
+    "prompt": "Wide 35mm Jean-Pierre Melville noir composition of an elevated riveted iron viaduct staircase descending into a snowbound harbor rail yard of steel boxcars raked by two sweeping sodium-amber (#C87D20) lantern beams. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 95,
+    "batch": 10,
+    "id": "scene_diner_nineteen",
+    "title": "35mm Chapter Plate \u2014 All-Night Diner 19 Glowing Sodium Amber in Snow",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/095_scene_diner_nineteen.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch3_diner19_amber.webp"
+    ],
+    "prompt": "Wide 35mm noir night exterior of a solitary harbor-road diner in black winter slush; pure silver-halide black-and-white ink everywhere EXCEPT warm sodium-amber (#C87D20) light spilling through rain-beaded plate-glass windows onto two silhouetted booth figures. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 96,
+    "batch": 10,
+    "id": "scene_katja_canal",
+    "title": "35mm Memory Plate \u2014 Katja by the Frozen Calder Canal Rail",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch03",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/096_scene_katja_canal.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch3_katja_canal_memory.webp"
+    ],
+    "prompt": "Pure silver-halide monochrome 35mm Janus Films flashback wide frame: a quiet winter canal lined with shuttered brick warehouses, Katja in dark wool scarf leaning on an iron bridge rail looking back through gentle snow, zero color. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 97,
+    "batch": 10,
+    "id": "scene_freezer_catwalks",
+    "title": "35mm Chapter Plate \u2014 Three-Tier -18C Cold-Storage Catwalks",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch04",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/097_scene_freezer_catwalks.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch4_quay4_freezer.webp"
+    ],
+    "prompt": "Architectural 2.5D cutaway wide shot of a cavernous three-tier industrial cold-storage vault with climbable steel-grate catwalk stairs, hanging hooks, white breath vapor, and subtle pale ice-cyan (#7CC6D6) vapor-tight ceiling tubes. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 98,
+    "batch": 10,
+    "id": "scene_suite_lounge",
+    "title": "35mm Chapter Plate \u2014 Hushed Suite 1104 Above the Harbor Blizzard",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch05",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/098_scene_suite_lounge.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch5_suite1104_brass.webp"
+    ],
+    "prompt": "Wide 35mm noir interior cutaway of mid-century luxury Hotel Suite 1104 eleven stories above a snow-swept harbor: sunken lounge, wet slush footprints on carpet, panoramic blizzard window, and warm tungsten-brass (#B58D3D) wall sconces. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 99,
+    "batch": 10,
+    "id": "scene_listing_orla",
+    "title": "35mm Chapter Plate \u2014 15-Degree Listing MV Orla & Magnesium Flare",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/099_scene_listing_orla.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch6_listing_orla_flare.webp"
+    ],
+    "prompt": "Monumental 16:9 2.5D cutaway wide shot of the reefer ship MV Orla listing at a dramatic 15-degree tilt in black breakwater swells and horizontal snow; one burning magnesium distress flare (#D94E1F) on the foredeck casts long ink-black railing shadows. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 100,
+    "batch": 10,
+    "id": "scene_breakwater_dawn",
+    "title": "35mm Finale Plate \u2014 05:35 AM Grey Dawn Over Calder Breakwater",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/10_chapter_scenes/100_scene_breakwater_dawn.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_ch6_535am_grey_dawn.webp"
+    ],
+    "prompt": "Completely still, austere 35mm Bela Tarr and Janus Films wide horizon shot at 05:35 AM grey winter dawn: calm slate-silver estuary water, snow-dusted stone breakwater, distant Coast Guard cutter silhouette, pure monochrome silver-grey and black ink. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 101,
+    "batch": 11,
+    "id": "ui_criterion_title",
+    "title": "Criterion Key Art \u2014 Lone Figure on Snowy Quay Facing Listing Ship",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ui",
+    "status": "queued",
+    "master_path": "assets/art_pack/11_title_and_emblems/101_ui_criterion_title.webp",
+    "cooked_paths": [
+      "assets/cooked/ui/ui_criterion_title_bg.webp"
+    ],
+    "prompt": "Criterion Collection style 35mm noir title-screen key art with generous dark negative space on the left for typography: on the right, a lone figure in a black wool coat stands at a snowy stone quay edge facing a distant listing cargo vessel with one tiny #8A2222 oxblood mast light. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 102,
+    "batch": 11,
+    "id": "ui_harbor_compass",
+    "title": "Hand-Inked Harbor Pilot Compass Rose & Tide Dial Emblem",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ui",
+    "status": "queued",
+    "master_path": "assets/art_pack/11_title_and_emblems/102_ui_harbor_compass.webp",
+    "cooked_paths": [
+      "assets/cooked/ui/ui_harbor_compass_emblem.webp"
+    ],
+    "prompt": "Precision copperplate dip-pen maritime compass rose and 12-hour night tide ring emblem. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 103,
+    "batch": 11,
+    "id": "ui_film_splice",
+    "title": "Archival 35mm Acetate Film-Splice Leader With Sprocket Holes",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ui",
+    "status": "queued",
+    "master_path": "assets/art_pack/11_title_and_emblems/103_ui_film_splice.webp",
+    "cooked_paths": [
+      "assets/cooked/ui/ui_35mm_splice_strip.webp"
+    ],
+    "prompt": "High-contrast macro darkroom contact print of a physical 35mm black-and-white cinema film splice seam with rectangular sprocket perforations,diagonal splice tape line, and silver-halide grain. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 104,
+    "batch": 11,
+    "id": "ui_deduction_stamp",
+    "title": "Hand-Carved Maritime Anchor & Balance Rubber-Stamp Emblem",
+    "kind": "scribble",
+    "aspect": "1:1",
+    "chapter": "ui",
+    "status": "queued",
+    "master_path": "assets/art_pack/11_title_and_emblems/104_ui_deduction_stamp.webp",
+    "cooked_paths": [
+      "assets/cooked/ui/ui_deduction_anchor_stamp.webp"
+    ],
+    "prompt": "Weathered circular rubber-stamp ink impression showing a fouled harbor anchor crossed with actuarial balance scales, no words. Hand-drawn detective pocket-notebook dip-pen sketch in stark black fountain ink (#0E0E10) on solid flat pure white #FFFFFF paper, raw expressive crosshatched nib strokes, isolated single icon, no color, no drop shadow, no frame border, no printed typography."
+  },
+  {
+    "num": 105,
+    "batch": 11,
+    "id": "scene_seawall_epilogue",
+    "title": "35mm Epilogue Still-Life \u2014 Wet Pocket Ledger, Tag #14 & .38 on Seawall",
+    "kind": "plate",
+    "aspect": "16:9",
+    "chapter": "ch06",
+    "status": "queued",
+    "master_path": "assets/art_pack/11_title_and_emblems/105_scene_seawall_epilogue.webp",
+    "cooked_paths": [
+      "assets/cooked/scenes/scene_epilogue_seawall_ledger.webp"
+    ],
+    "prompt": "Quiet 35mm monochrome morning still-life on snow-dusted granite seawall stone: an open damp pocket notebook fluttering in dawn wind beside a diamond brass key tag and an unloaded snub-nose revolver, zero color. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  }
+]
