@@ -1,6 +1,6 @@
 # BALLAST
 
-A **2.5D Cutaway Ink-Diorama & Interactive Graphic-Novel Game** unfolding across one freezing February night in the port city of Calder (10:45 PM – 5:35 AM).
+A **2.5D Cutaway Ink-Diorama & Interactive Graphic-Novel Game** unfolding across one freezing February night in the port city of Calder (`10:45 PM – 5:35 AM`).
 
 ## Play Chapter 01 (Live on GitHub Pages)
 **[Play BALLAST — Chapter 01: The Room & The Stairs](https://hvndal.github.io/ballast-noir/)**
@@ -8,13 +8,64 @@ A **2.5D Cutaway Ink-Diorama & Interactive Graphic-Novel Game** unfolding across
 - **Desktop / Steam Deck:** `A` / `D` / `Left Stick` (or click directly on any floor, stair flight, or curb) to walk and physically climb/descend all **54 concrete steps across 4 zigzag stair flights**, `Shift` / `LB` to creep, `E` / `A` to interact, `N` / `Y` to open the Pocket Ledger, `Esc` for Accessibility & Engine Telemetry Settings.
 - **Mobile / Touch:** Hold `‹` / `›` or tap floors/stairs directly, hold `CREEP`, tap the oxblood Context Action pill, and drag directly inside tactile inspection panels (steam mirror wipe, Bakelite phone lift, Box 4A wax-seal tear, `.38` cylinder spin).
 
+---
+
+## 20-Step Closed-Ended LLM Prompt Chain (`prompt_chain/`) — Finish the Full Game
+
+To finish the entire night of **BALLAST** (`10:45 PM – 5:35 AM`, all 6 playable chapters from Room 4A to the sinking *MV Orla* at grey dawn) using **any external LLM or coding agent** (Claude Code, Cursor, Codex/o3, Gemini, OpenRouter, or local Ollama), run the **20 sequential closed-ended prompts** in [`prompt_chain/`](prompt_chain/00_ARCHITECTURE_AND_CHAIN_GUIDE.md):
+
+- **Master Multi-Chapter Architecture & Runner Guide:** [`prompt_chain/00_ARCHITECTURE_AND_CHAIN_GUIDE.md`](prompt_chain/00_ARCHITECTURE_AND_CHAIN_GUIDE.md)
+- **All 20 Prompts in One Combined File:** [`prompt_chain/ALL_20_PROMPTS_COMBINED.md`](prompt_chain/ALL_20_PROMPTS_COMBINED.md)
+- **Machine-Readable Dependency & Verification Graph:** [`prompt_chain/chain_manifest.json`](prompt_chain/chain_manifest.json)
+
+### Step 0 — Ask Your External LLM First: *"Can You Generate More Sprites or Nah?"*
+Paste this pre-flight question into your target LLM before (or alongside) **Prompt 01** — every sprite step (`01`, `03`, `06`, `09`, `12`, `15`) includes deterministic closed-ended branches for **both** answers so text-only LLMs never stall or leave broken image paths:
+
+```text
+Before we start the 20-step BALLAST prompt chain, quick capability check:
+Can you natively generate more raster images / sprite sheets (PNG/JPG/WebP) in this environment, or nah (text/code-only)?
+
+Reply in one line with either:
+- SPRITE_CAPABILITY: YES -> Execute the embedded pure-white #FFFFFF India-ink contact-sheet prompts and slice them via `python3 pipeline/cook_assets.py`.
+- SPRITE_CAPABILITY: NAH -> Run `python3 pipeline/generate_fallback_sprites.py` (built in Step 01) to deterministically synthesize crisp high-contrast procedural noir ink cutouts & ledger scribbles AND save the raw AI image prompts to `assets/pending_ai_prompts/` so every chapter compiles, renders at 60fps, and passes visual QA immediately.
+```
+
+### The 20 Closed-Ended Prompts (Run `01` → `20` in Order)
+
+| # | Closed-Ended Prompt File | Chapter / Engineering Scope | Narrative Pigment | Sprite Check? |
+|---:|---|---|---|---|
+| **01** | [`01_capability_handshake_and_campaign_store.md`](prompt_chain/prompts/01_capability_handshake_and_campaign_store.md) | Sprite Handshake (`Yes/Nah` + Fallback Generator) & 6-Chapter Campaign Store | `#8A2222` Oxblood | **Asks `YES / NAH`** |
+| **02** | [`02_dynamic_pigment_shader_and_chapter_loader.md`](prompt_chain/prompts/02_dynamic_pigment_shader_and_chapter_loader.md) | Dynamic Single-Pigment GLSL Uniforms, `15°` Hull Tilt & `CHAPTER_REGISTRY` | All 5 Pigments | Code / Shader |
+| **03** | [`03_ch02_sprites_and_berth14_morgue_cutaway.md`](prompt_chain/prompts/03_ch02_sprites_and_berth14_morgue_cutaway.md) | **Ch.02:** Sprites & 2.5D Cutaway (Crane 04, *MV Orla* Deck & 26-Step Morgue) | `#7A1C1C` Deep Oxblood | **Asks `YES / NAH`** |
+| **04** | [`04_ch02_tactile_forensics_and_ammonia_deduction.md`](prompt_chain/prompts/04_ch02_tactile_forensics_and_ammonia_deduction.md) | **Ch.02:** Zeroed Ship Thermostat, *Helga* Brass Seal & Onshore Ammonia Link | `#7A1C1C` Deep Oxblood | Code / UI |
+| **05** | [`05_ch02_soren_dialogue_and_lockin_cliffhanger.md`](prompt_chain/prompts/05_ch02_soren_dialogue_and_lockin_cliffhanger.md) | **Ch.02:** Gate Guard, Dr. Emil Soren Grave-Age Duel & Morgue Lock-In | `#7A1C1C` Deep Oxblood | Script / State |
+| **06** | [`06_ch03_sprites_and_sodium_amber_viaduct_diner.md`](prompt_chain/prompts/06_ch03_sprites_and_sodium_amber_viaduct_diner.md) | **Ch.03:** Sprites & Cutaway (Morgue Chute, 32-Step Iron Viaduct & Diner 19) | `#C87D20` Sodium Amber | **Asks `YES / NAH`** |
+| **07** | [`07_ch03_boxcar_stealth_katja_memory_and_diner_table.md`](prompt_chain/prompts/07_ch03_boxcar_stealth_katja_memory_and_diner_table.md) | **Ch.03:** Boxcar Lantern Stealth, Katja Canal Memory & Diner Tabletop Proof | `#C87D20` Sodium Amber | Code / UI |
+| **08** | [`08_ch03_nadia_confrontation_and_sodium_shatter_escape.md`](prompt_chain/prompts/08_ch03_nadia_confrontation_and_sodium_shatter_escape.md) | **Ch.03:** Nadia Booth Confrontation, Sodium-Lamp Shatter & Quay 4 Keycard | `#C87D20` Sodium Amber | Script / Action |
+| **09** | [`09_ch04_sprites_and_quay4_ice_cyan_freezer_cutaway.md`](prompt_chain/prompts/09_ch04_sprites_and_quay4_ice_cyan_freezer_cutaway.md) | **Ch.04:** Sprites & `-18°C` 3-Tier Freezer Cutaway (42 Catwalk Steps) | `#7CC6D6` Ice Cyan | **Asks `YES / NAH`** |
+| **10** | [`10_ch04_helga_hull_katja_tag_and_manifest_modals.md`](prompt_chain/prompts/10_ch04_helga_hull_katja_tag_and_manifest_modals.md) | **Ch.04:** Torch-Cut *Helga* Keel, Katja's Brass Tag `#14` & Carbon Manifest | `#7CC6D6` Ice Cyan | Code / UI |
+| **11** | [`11_ch04_novak_showdown_and_ammonia_purge_escape.md`](prompt_chain/prompts/11_ch04_novak_showdown_and_ammonia_purge_escape.md) | **Ch.04:** Foreman Radek Novak Duel, Remote Ammonia Purge & Brine Drain | `#7CC6D6` Ice Cyan | Script / Stealth |
+| **12** | [`12_ch05_sprites_and_harborview_grand_brass_cutaway.md`](prompt_chain/prompts/12_ch05_sprites_and_harborview_grand_brass_cutaway.md) | **Ch.05:** Sprites & Mid-Century 11th-Floor Suite 1104 Cutaway | `#B58D3D` Tungsten Brass | **Asks `YES / NAH`** |
+| **13** | [`13_ch05_tactile_magnetic_tape_scrub_and_immunity_file.md`](prompt_chain/prompts/13_ch05_tactile_magnetic_tape_scrub_and_immunity_file.md) | **Ch.05:** Tactile Reel-to-Reel Tape Scrubbing & Bought-Auditor Wire Proof | `#B58D3D` Tungsten Brass | Code / DSP |
+| **14** | [`14_ch05_claire_maren_duel_blackout_and_orla_tow_twist.md`](prompt_chain/prompts/14_ch05_claire_maren_duel_blackout_and_orla_tow_twist.md) | **Ch.05:** Claire Vance & Maren Lind Duel, 11F Blackout Shot & Towed Ship | `#B58D3D` Tungsten Brass | Script / Climax |
+| **15** | [`15_ch06_sprites_and_15deg_listing_mv_orla_cutaway.md`](prompt_chain/prompts/15_ch06_sprites_and_15deg_listing_mv_orla_cutaway.md) | **Ch.06:** Sprites & `15°` Listing 3-Deck Sinking *MV Orla* Cutaway | `#D94E1F` Flare Orange | **Asks `YES / NAH`** |
+| **16** | [`16_ch06_flooded_shaft_nadia_rescue_and_vhf_ch16_rig.md`](prompt_chain/prompts/16_ch06_flooded_shaft_nadia_rescue_and_vhf_ch16_rig.md) | **Ch.06:** Flooded Bulkhead Handwheel Nadia Rescue & VHF Ch. 16 Console | `#D94E1F` Flare Orange | Code / UI |
+| **17** | [`17_ch06_dalgaard_bridge_duel_and_535am_dawn_endings.md`](prompt_chain/prompts/17_ch06_dalgaard_bridge_duel_and_535am_dawn_endings.md) | **Ch.06:** Bridge-Wing Showdown with Henrik Dalgaard & `5:35 AM` Dawn Endings | `#D94E1F` → Grey Dawn | Finale / Epilogue |
+| **18** | [`18_full_campaign_generative_score_and_acoustics.md`](prompt_chain/prompts/18_full_campaign_generative_score_and_acoustics.md) | 6-Chapter Procedural Noir Score & Acoustic Space Matrix (`0 KB` WAV Bloat) | All Chapters | Web Audio DSP |
+| **19** | [`19_title_screen_night_timeline_and_save_slots.md`](prompt_chain/prompts/19_title_screen_night_timeline_and_save_slots.md) | Criterion Title Screen, `10:45 PM – 5:35 AM` Chapter Timeline & Save Export | All Chapters | Frontend / Deck |
+| **20** | [`20_full_30_state_qa_audit_and_steam_ios_release_pack.md`](prompt_chain/prompts/20_full_30_state_qa_audit_and_steam_ios_release_pack.md) | 30-State WebGL2 Visual QA Gate (`<= 28` Draw Calls) & Steam / iOS Packaging | Ship Gate | Full QA & Deploy |
+
+---
+
 ## Included Architecture & Deliverables
 - `web/` — Production **React 19 + TypeScript + Vite + Three.js WebGL2** 2.5D Cutaway Diorama (`InstancedMesh` 54-step climbable stairwell, Sobel+Laplacian ink-outline + RGB tri-angle crosshatch + 6-band Mark Ferrari CLUT post-shader, procedural bowed cello & stairwell slapback DSP audio).
+- `prompt_chain/` — Complete **20-Step Closed-Ended LLM Prompt Chain** (`00_ARCHITECTURE_AND_CHAIN_GUIDE.md`, `ALL_20_PROMPTS_COMBINED.md`, `chain_manifest.json`, and `prompts/01_*.md`–`20_*.md`).
+- `creative_gallery/` — Organized gallery of all **49 bespoke noir artworks**, master sheets, cutouts, and Pocket Ledger script scribbles.
 - `assets/cooked/` — Lean WebP sprite cutouts (incl. Herman stair poses, curb stray dog, unmarked sedan), packed 512px RGB crosshatch map, and 12 AI-generated Pocket Ledger *'script scribbles'*.
 - [`output/BALLAST_LEVEL1_REACT_PROMPT.md`](output/BALLAST_LEVEL1_REACT_PROMPT.md) — React 19 + WebGL2 engineering build prompt.
 - [`output/BALLAST_LEVEL1_STEAM_MASTER_PROMPT.pdf`](output/BALLAST_LEVEL1_STEAM_MASTER_PROMPT.pdf) — 61-page Steam-Trending Level 1 Visual Direction, Optimization & AI Asset Prompt Bible.
-- [`output/BALLAST_NOVEL.pdf`](output/BALLAST_NOVEL.pdf) & [`output/BALLAST_MASTER_SCRIPT.pdf`](output/BALLAST_MASTER_SCRIPT.pdf) — Complete 5-chapter literary novella and 55-page comic script.
-- `pipeline/` — Resumable Python asset cooker (`cook_assets.py`), research engines, prompt bible generators, and 16-state headless WebGL2 visual auditor (`audit_steam_level1.py`).
+- [`output/BALLAST_NOVEL.pdf`](output/BALLAST_NOVEL.pdf) & [`output/BALLAST_MASTER_SCRIPT.pdf`](output/BALLAST_MASTER_SCRIPT.pdf) — Complete 5-chapter literary novella (`58 pages`) and 55-page comic script (`64 pages`).
+- `pipeline/` — Resumable Python asset cooker (`cook_assets.py`), 20-step prompt-chain builder (`build_prompt_chain.py`), research engines, prompt bible generators, and 16-state headless WebGL2 visual auditor (`audit_steam_level1.py`).
 
 ### Local Development
 ```bash
