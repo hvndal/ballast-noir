@@ -1,5 +1,16 @@
-export type KowalStance = 'pressed' | 'lied' | 'silent' | null;
-export type BerthRoute = 'coal_steps' | 'lighted_quay';
+import {
+  CHAPTER_METADATA,
+  CHAPTER_ORDER,
+  isChapterId,
+  type Berth14Route,
+  type ChapterId,
+  type ClueItem,
+  type DawnEnding,
+  type KowalStance,
+} from './campaignTypes';
+
+export type { ClueItem, KowalStance };
+export type BerthRoute = Berth14Route;
 export type InputMode = 'kbm' | 'gamepad' | 'touch';
 export type ModalKind =
   | null
@@ -11,15 +22,6 @@ export type ModalKind =
   | 'settings';
 
 export type DialogueSceneId = 'intro' | 'kowal' | 'phone' | 'nadia' | null;
-
-export interface ClueItem {
-  id: string;
-  title: string;
-  tag: string;
-  summary: string;
-  scribble: string;
-  timestamp: string;
-}
 
 export interface StoryLogEntry {
   id: string;
@@ -38,6 +40,15 @@ export interface AccessibilitySettings {
 }
 
 export interface GameState {
+  currentChapter: ChapterId;
+  unlockedChapters: ChapterId[];
+  completedChapters: ChapterId[];
+  campaignFlags: Record<string, string | number | boolean>;
+  injuries: string[];
+  confirmedDeductions: string[];
+  moralLedgerScore: number;
+  finalEnding: DawnEnding;
+  devUnlockAll: boolean;
   prologueDone: boolean;
   prologueBeat: number;
   pathDist: number;
@@ -106,7 +117,8 @@ export const CLUE_CATALOG: Record<string, ClueItem> = {
   },
 };
 
-const STORAGE_KEY = 'ballast_ch1_react_v2';
+const STORAGE_KEY = 'ballast_campaign_v3';
+const LEGACY_STORAGE_KEY = 'ballast_ch1_react_v2';
 const AUDIO_PREF_KEY = 'BALLAST_AUDIO_PREF';
 
 export const DEFAULT_SETTINGS: AccessibilitySettings = {
@@ -129,6 +141,15 @@ export function createInitialState(): GameState {
   }
 
   return {
+    currentChapter: 'ch01',
+    unlockedChapters: ['ch01'],
+    completedChapters: [],
+    campaignFlags: {},
+    injuries: [],
+    confirmedDeductions: [],
+    moralLedgerScore: 0,
+    finalEnding: null,
+    devUnlockAll: false,
     prologueDone: false,
     prologueBeat: 0,
     pathDist: 3.6,
@@ -165,13 +186,23 @@ export function createInitialState(): GameState {
 
 export function loadSavedState(): GameState | null {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as Partial<GameState>;
     const base = createInitialState();
+    const currentChapter = parsed.currentChapter && CHAPTER_ORDER.includes(parsed.currentChapter)
+      ? parsed.currentChapter
+      : 'ch01';
     return {
       ...base,
       ...parsed,
+      currentChapter,
+      unlockedChapters: parsed.unlockedChapters?.length ? parsed.unlockedChapters : [currentChapter],
+      completedChapters: parsed.completedChapters || [],
+      campaignFlags: { ...base.campaignFlags, ...(parsed.campaignFlags || {}) },
+      injuries: parsed.injuries || [],
+      confirmedDeductions: parsed.confirmedDeductions || [],
+      clues: parsed.clues || [],
       activeModal: null,
       activeDialogue: null,
       chapterFinished: false,
@@ -186,38 +217,23 @@ export function loadSavedState(): GameState | null {
 export function persistGameState(state: GameState): void {
   try {
     localStorage.setItem(AUDIO_PREF_KEY, state.settings.audioEnabled ? '1' : '0');
-    const minimal = {
-      prologueDone: state.prologueDone,
-      pathDist: Number(state.pathDist.toFixed(2)),
-      mirrorWiped: state.mirrorWiped,
-      bedInspected: state.bedInspected,
-      deskStubFound: state.deskStubFound,
-      drawerOpened: state.drawerOpened,
-      watchTapped: state.watchTapped,
-      cylinderSpun: state.cylinderSpun,
-      kowalStance: state.kowalStance,
-      door4AUnlocked: state.door4AUnlocked,
-      phoneLifted: state.phoneLifted,
-      phoneCallerConfronted: state.phoneCallerConfronted,
-      box4ATorn: state.box4ATorn,
-      clues: state.clues,
-      deductionConfirmed: state.deductionConfirmed,
-      spliceCount: state.spliceCount,
-      dogVisited: state.dogVisited,
-      nadiaCompleted: state.nadiaCompleted,
-      berth14Route: state.berth14Route,
-      storyLog: state.storyLog.slice(-40),
-      settings: state.settings,
-    };
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(minimal));
+    const persistent: Partial<GameState> = { ...state };
+    delete persistent.activeModal;
+    delete persistent.activeDialogue;
+    delete persistent.whisper;
+    delete persistent.hasSavedSession;
+    if (persistent.pathDist !== undefined) persistent.pathDist = Number(persistent.pathDist.toFixed(2));
+    if (persistent.storyLog) persistent.storyLog = persistent.storyLog.slice(-80);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(persistent));
   } catch {
-    // Graceful no-op in iOS Private Mode
+    return;
   }
 }
 
 export function clearSavedState(): void {
   try {
     localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(LEGACY_STORAGE_KEY);
   } catch {
     // ignore
   }
@@ -227,6 +243,21 @@ export function applyAuditQueryOverrides(base: GameState): GameState {
   if (typeof window === 'undefined') return base;
   const qp = new URLSearchParams(window.location.search);
   const st = { ...base };
+  const requestedChapter = qp.get('chapter');
+  if (isChapterId(requestedChapter)) {
+    st.currentChapter = requestedChapter;
+    st.unlockedChapters = Array.from(new Set([...st.unlockedChapters, requestedChapter]));
+    st.pathDist = requestedChapter === 'ch02' && st.berth14Route === 'coal_steps'
+      ? 3.5
+      : CHAPTER_METADATA[requestedChapter].startDist;
+    st.chapterFinished = false;
+    st.activeModal = null;
+    st.activeDialogue = null;
+  }
+  if (qp.get('devUnlock') === '1') {
+    st.devUnlockAll = true;
+    st.unlockedChapters = [...CHAPTER_ORDER];
+  }
 
   const addClue = (id: string) => {
     const c = CLUE_CATALOG[id];
@@ -282,6 +313,9 @@ export function applyAuditQueryOverrides(base: GameState): GameState {
 
 export function computeActiveLead(state: GameState): string {
   if (!state.prologueDone) return 'COLD OPEN — FEBRUARY RAIN AT BERTH 14';
+  if (state.currentChapter !== 'ch01') {
+    return `CHAPTER ${CHAPTER_METADATA[state.currentChapter].number} · Inspect marked evidence and reach the exit.`;
+  }
   if (!state.door4AUnlocked) {
     if (!state.deskStubFound && !state.mirrorWiped) {
       return 'Inspect Room 4A (Mirror, Bed, or Desk) — or answer Door 4A.';
@@ -345,6 +379,7 @@ export type GameAction =
   | { type: 'SET_WHISPER'; text: string | null }
   | { type: 'SET_INPUT_MODE'; mode: InputMode }
   | { type: 'UPDATE_SETTINGS'; patch: Partial<AccessibilitySettings> }
+  | { type: 'ADVANCE_TO_CHAPTER'; chapter: ChapterId }
   | { type: 'RESET_CHAPTER' };
 
 export function gameReducer(state: GameState, action: GameAction): GameState {
@@ -501,6 +536,27 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
 
     case 'UPDATE_SETTINGS':
       return { ...state, settings: { ...state.settings, ...action.patch } };
+
+    case 'ADVANCE_TO_CHAPTER': {
+      const completedChapters = Array.from(new Set([...state.completedChapters, state.currentChapter]));
+      const unlockedChapters = Array.from(new Set([...state.unlockedChapters, action.chapter]));
+      const startDist = action.chapter === 'ch02' && state.berth14Route === 'coal_steps'
+        ? 3.5
+        : CHAPTER_METADATA[action.chapter].startDist;
+      return {
+        ...state,
+        currentChapter: action.chapter,
+        unlockedChapters,
+        completedChapters,
+        pathDist: startDist,
+        chapterFinished: false,
+        activeModal: null,
+        activeDialogue: null,
+        dialogueTurn: 0,
+        prologueDone: true,
+        finalEnding: action.chapter === 'ch06' ? null : state.finalEnding,
+      };
+    }
 
     case 'RESET_CHAPTER': {
       clearSavedState();
