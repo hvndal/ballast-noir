@@ -20,6 +20,7 @@ import { TactileModal } from './components/TactileModal';
 import { PocketLedger } from './components/PocketLedger';
 import { CaseDossier } from './components/CaseDossier';
 import { SettingsModal } from './components/SettingsModal';
+import { CHAPTER_REGISTRY } from './chapters/registry';
 
 function initAppState() {
   const saved = loadSavedState();
@@ -132,7 +133,8 @@ export const App: React.FC = () => {
         onCaughtByHeadlights: () => dispatch({ type: 'INCREMENT_SPLICE' }),
         onReachedCurbExit: () => dispatch({ type: 'FINISH_CHAPTER' }),
         onAutoTriggerNadia: () => dispatch({ type: 'OPEN_DIALOGUE', scene: 'nadia', turn: 0 }),
-      }
+      },
+      CHAPTER_REGISTRY[st.currentChapter] ?? CHAPTER_REGISTRY.ch01
     );
     engineRef.current = eng;
 

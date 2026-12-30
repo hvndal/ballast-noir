@@ -1,5 +1,17 @@
 import * as THREE from 'three';
 
+export interface NoirChapterVisuals {
+  accentHex: string;
+  paperIndoorHex: string;
+  paperOutdoorHex: string;
+  hullTiltRad?: number;
+}
+
+function hexVector(hex: string): THREE.Vector3 {
+  const value = Number.parseInt(hex.replace('#', ''), 16);
+  return new THREE.Vector3(((value >> 16) & 255) / 255, ((value >> 8) & 255) / 255, (value & 255) / 255);
+}
+
 /**
  * 6-Band Mark Ferrari 8-Bit Noir CLUT Palette Rotation (256 x 1 RGBA DataTexture).
  * Slots 160..255 drive cycling sleet, steam, halation, stairwell draft, surging red bulb, and curb slush.
@@ -89,7 +101,12 @@ export function createNoirCompositeMaterial(
   tLit: THREE.Texture,
   tNormalDepth: THREE.Texture,
   tHatch: THREE.Texture,
-  tClut: THREE.Texture
+  tClut: THREE.Texture,
+  visuals: NoirChapterVisuals = {
+    accentHex: '#8A2222',
+    paperIndoorHex: '#EDE6D6',
+    paperOutdoorHex: '#E2E7EC',
+  }
 ): THREE.ShaderMaterial {
   return new THREE.ShaderMaterial({
     uniforms: {
@@ -106,6 +123,10 @@ export function createNoirCompositeMaterial(
       uHighContrast: { value: 0 },
       uBulbSwing: { value: 0 },
       uSedanAlert: { value: 0 },
+      uAccentColor: { value: hexVector(visuals.accentHex) },
+      uPaperIndoor: { value: hexVector(visuals.paperIndoorHex) },
+      uPaperOutdoor: { value: hexVector(visuals.paperOutdoorHex) },
+      uHullTiltRad: { value: visuals.hullTiltRad ?? 0 },
     },
     vertexShader: /* glsl */ `
       varying vec2 vUv;
@@ -129,6 +150,10 @@ export function createNoirCompositeMaterial(
       uniform float uHighContrast;
       uniform float uBulbSwing;
       uniform float uSedanAlert;
+      uniform vec3 uAccentColor;
+      uniform vec3 uPaperIndoor;
+      uniform vec3 uPaperOutdoor;
+      uniform float uHullTiltRad;
       varying vec2 vUv;
 
       float hash2(vec2 p) {
@@ -155,9 +180,11 @@ export function createNoirCompositeMaterial(
         vec4 litSample = texture2D(tLit, uv);
         vec3 rawRgb = litSample.rgb;
 
-        // Detect ONLY true physical Oxblood Red materials (#8A2222 / #C22B2B) — warm white falls cleanly to monochrome!
-        float maxGB = max(rawRgb.g, rawRgb.b);
-        float isOxblood = step(0.11, rawRgb.r) * smoothstep(1.62, 2.25, rawRgb.r / max(0.025, maxGB));
+        vec3 rawDirection = normalize(rawRgb + vec3(0.0001));
+        vec3 accentDirection = normalize(uAccentColor + vec3(0.0001));
+        float accentCosine = dot(rawDirection, accentDirection);
+        float accentChroma = max(rawRgb.r, max(rawRgb.g, rawRgb.b)) - min(rawRgb.r, min(rawRgb.g, rawRgb.b));
+        float isAccent = smoothstep(0.91, 0.985, accentCosine) * smoothstep(0.025, 0.085, accentChroma) * step(0.075, max(rawRgb.r, max(rawRgb.g, rawRgb.b)));
 
         // Sobel Normal + Laplacian Depth Edge Ink Pass from G-Buffer
         vec4 ndC = texture2D(tNormalDepth, uv);
@@ -206,9 +233,7 @@ export function createNoirCompositeMaterial(
         inkVal = mix(inkVal, shapedLum, smoothstep(0.82, 0.99, lum) * 0.65);
 
         // Split-tone paper base: warm tungsten indoors (#EDE6D6) -> cold silver-halide outdoors (#E2E7EC)
-        vec3 paperIndoor = vec3(0.925, 0.900, 0.842);
-        vec3 paperOutdoor = vec3(0.882, 0.906, 0.928);
-        vec3 paperTint = mix(paperIndoor, paperOutdoor, clamp(uOutdoorMix, 0.0, 1.0));
+        vec3 paperTint = mix(uPaperIndoor, uPaperOutdoor, clamp(uOutdoorMix, 0.0, 1.0));
         vec3 inkVoid = vec3(0.027, 0.027, 0.035);
 
         vec3 monoColor = mix(inkVoid, paperTint, clamp(inkVal, 0.0, 1.0));
@@ -217,9 +242,8 @@ export function createNoirCompositeMaterial(
         float outlineStrength = mix(0.82, 0.98, uHighContrast);
         monoColor = mix(monoColor, inkVoid, inkEdge * outlineStrength);
 
-        // Preserve muted physical Oxblood Red strictly where MatID glow dominates
-        vec3 oxbloodColor = mix(vec3(0.36, 0.08, 0.08), vec3(0.76, 0.21, 0.21), clamp(lum * 1.4, 0.0, 1.0));
-        vec3 finalRgb = mix(monoColor, oxbloodColor, isOxblood * (1.0 - inkEdge * 0.65));
+        vec3 accentColor = mix(uAccentColor * 0.66, min(uAccentColor * 1.42 + vec3(0.055), vec3(1.0)), clamp(lum * 1.4, 0.0, 1.0));
+        vec3 finalRgb = mix(monoColor, accentColor, isAccent * (1.0 - inkEdge * 0.65));
 
         // Mark Ferrari 6-band CLUT micro-cycling accents in world/screen light pockets
         float dNoise = hash2(floor(gl_FragCoord.xy * 0.5));

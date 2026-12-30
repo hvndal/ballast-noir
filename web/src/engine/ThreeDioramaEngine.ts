@@ -5,17 +5,11 @@ import {
   createNoirCompositeMaterial,
   createNormalDepthOverrideMaterial,
 } from './NoirInkPass';
-import {
-  HOTSPOTS,
-  NAV_MAX_DIST,
-  NAV_MIN_DIST,
-  findNearestSplineDist,
-  sampleNavSpline,
-  type HotspotDef,
-  type SplineSample,
-} from './tenementLayout';
+import type { HotspotDef, SplineSample } from './tenementLayout';
 import type { AccessibilitySettings } from '../state/gameReducer';
 import type { NoirAudioEngine } from '../audio/NoirAudioEngine';
+import { ch01TenementModule } from '../chapters/ch01_tenement';
+import { findNearestOnSpline, type ChapterModule } from './chapterContract';
 
 export interface SoundRingEvent {
   id: number;
@@ -51,6 +45,7 @@ export interface EngineInputState {
 export class ThreeDioramaEngine {
   private readonly container: HTMLElement;
   private readonly audio: NoirAudioEngine;
+  private readonly module: ChapterModule;
   private readonly renderer: THREE.WebGLRenderer;
   private readonly scene = new THREE.Scene();
   private readonly camera: THREE.PerspectiveCamera;
@@ -122,10 +117,12 @@ export class ThreeDioramaEngine {
       onCaughtByHeadlights: () => void;
       onReachedCurbExit: () => void;
       onAutoTriggerNadia: () => void;
-    }
+    },
+    chapterModule: ChapterModule = ch01TenementModule
   ) {
     this.container = container;
     this.audio = audio;
+    this.module = chapterModule;
     this.pathDist = initialDist;
     this.inputState = initialInput;
     this.onHudSync = callbacks.onHudSync;
@@ -174,7 +171,8 @@ export class ThreeDioramaEngine {
       this.rtLit.texture,
       this.rtNormalDepth.texture,
       hatchTex,
-      this.clut.texture
+      this.clut.texture,
+      this.module
     );
     this.compositeMat.uniforms.uResolution.value.set(rtW, rtH);
     const fsQuad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), this.compositeMat);
@@ -277,7 +275,7 @@ export class ThreeDioramaEngine {
     }
 
     // Snap initial camera cleanly
-    const initSample = sampleNavSpline(this.pathDist);
+    const initSample = this.module.sampleSpline(this.pathDist);
     this.camX = initSample.x;
     this.camY = initSample.y + 1.15;
 
@@ -297,10 +295,10 @@ export class ThreeDioramaEngine {
   }
 
   public teleportDist(dist: number): void {
-    this.pathDist = Math.max(NAV_MIN_DIST, Math.min(NAV_MAX_DIST, dist));
+    this.pathDist = Math.max(this.module.navMin, Math.min(this.module.navMax, dist));
     this.clickTargetDist = null;
     this.velocity = 0;
-    const s = sampleNavSpline(this.pathDist);
+    const s = this.module.sampleSpline(this.pathDist);
     this.camX = s.x;
     this.camY = s.y + 1.15;
   }
@@ -317,7 +315,7 @@ export class ThreeDioramaEngine {
     const plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0);
     const hit = new THREE.Vector3();
     if (raycaster.ray.intersectPlane(plane, hit)) {
-      this.clickTargetDist = findNearestSplineDist(hit.x, hit.y);
+      this.clickTargetDist = findNearestOnSpline(this.module, hit.x, hit.y);
       this.audio.unlock();
     }
   }
@@ -399,7 +397,7 @@ export class ThreeDioramaEngine {
 
     if (locked) desiredDir = 0;
 
-    const curSample = sampleNavSpline(this.pathDist);
+    const curSample = this.module.sampleSpline(this.pathDist);
     const maxSpeed = creepHeld ? 1.55 : curSample.onStairs ? 2.45 : 3.25;
     const targetVel = desiredDir * maxSpeed;
     const accel = desiredDir !== 0 ? 14.0 : 18.0;
@@ -414,11 +412,11 @@ export class ThreeDioramaEngine {
       this.velocity = 0;
       this.clickTargetDist = null;
     }
-    nextDist = Math.max(NAV_MIN_DIST, Math.min(NAV_MAX_DIST, nextDist));
+    nextDist = Math.max(this.module.navMin, Math.min(this.module.navMax, nextDist));
     const movedDist = Math.abs(nextDist - this.pathDist);
     this.pathDist = nextDist;
 
-    const sample = sampleNavSpline(this.pathDist);
+    const sample = this.module.sampleSpline(this.pathDist);
 
     // Visual facing switches naturally on Flight 3 rear stairs (which run right->left!)
     if (Math.abs(this.velocity) > 0.15) {
@@ -643,6 +641,10 @@ export class ThreeDioramaEngine {
     // 22-degree downward tilt cutaway diorama vantage point
     this.camera.position.set(this.camX, this.camY + 4.35 + recY, this.camZ);
     this.camera.lookAt(this.camX, this.camY - 0.15, 0.0);
+    const hullTilt = this.module.hullTiltRad ?? 0;
+    const hullSwell = hullTilt > 0 && !reduced ? Math.sin(sec * Math.PI * 2 * 0.18) * 0.025 : 0;
+    this.camera.rotateZ(hullTilt + hullSwell);
+    this.compositeMat.uniforms.uHullTiltRad.value = hullTilt + hullSwell;
 
     // Acoustic & Shader Uniform Sync
     const reverbMix =
@@ -700,7 +702,7 @@ export class ThreeDioramaEngine {
 
       let nearest: HotspotDef | null = null;
       let bestDist = Infinity;
-      const projected = HOTSPOTS.filter((h) => {
+      const projected = this.module.hotspots.filter((h) => {
         if (h.id === 'door4a' && door4AUnlocked) return false;
         if (h.id === 'nadia' && nadiaCompleted) return false;
         return Math.abs(h.x - this.camX) < 12 && Math.abs(h.y - (this.camY - 1.2)) < 5.5;

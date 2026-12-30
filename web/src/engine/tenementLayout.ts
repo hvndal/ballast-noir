@@ -13,35 +13,8 @@ export type ZoneId =
   | 'Z3A_VESTIBULE'
   | 'Z3B_SNOW_CURB';
 
-export type SurfaceKind = 'wood' | 'tile' | 'concrete' | 'slush';
-
-export interface SplineSample {
-  pathDist: number;
-  x: number;
-  y: number;
-  z: number;
-  zone: ZoneId;
-  zoneLabel: string;
-  surface: SurfaceKind;
-  onStairs: boolean;
-  stairSlopeDir: -1 | 0 | 1; // visual X direction when descending/ascending
-  defaultFacing: 1 | -1;
-  behindRailing: boolean;
-  inPillarShadow: boolean;
-  isOutdoor: boolean;
-}
-
-export interface HotspotDef {
-  id: string;
-  label: string;
-  verb: string;
-  pathDist: number;
-  radius: number;
-  x: number;
-  y: number;
-  z: number;
-  isHighlightRed?: boolean;
-}
+import type { HotspotDef, SplineSample } from './chapterContract';
+export type { HotspotDef, SplineSample, SurfaceKind } from './chapterContract';
 
 export const NAV_MIN_DIST = 0.7;
 export const NAV_MAX_DIST = 55.2;
