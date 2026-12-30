@@ -1,0 +1,188 @@
+{
+  "project": "BALLAST",
+  "generator": "Nano Banana 3 (35mm India-Ink Noir Pipeline)",
+  "total_planned": 105,
+  "total_completed": 10,
+  "assets": [
+    {
+      "num": 1,
+      "batch": 1,
+      "id": "herman_idle_coat",
+      "title": "Herman Voss \u2014 Standing Idle in Damp Wool Overcoat",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+      "master_bytes": 40330,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_idle_coat.webp",
+          "w": 176,
+          "h": 560,
+          "bytes": 26182
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "batch": 1,
+      "id": "herman_injured_walk",
+      "title": "Herman Voss \u2014 Striding Forward Clutching Cut Forearm",
+      "kind": "cutout",
+      "chapter": "ch03-ch06",
+      "master_path": "assets/art_pack/01_herman_sprites/002_herman_injured_walk.webp",
+      "master_bytes": 60880,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_injured_walk.webp",
+          "w": 274,
+          "h": 560,
+          "bytes": 37832
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "batch": 1,
+      "id": "herman_boxcar_crouch",
+      "title": "Herman Voss \u2014 Low Stealth Crouch Between Freight Couplings",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/01_herman_sprites/003_herman_boxcar_crouch.webp",
+      "master_bytes": 88530,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_boxcar_crouch.webp",
+          "w": 456,
+          "h": 560,
+          "bytes": 56174
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "batch": 1,
+      "id": "herman_revolver_hip",
+      "title": "Herman Voss \u2014 Reluctant Low Hip Grip on .38 Snub-Nose",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01_herman_sprites/004_herman_revolver_hip.webp",
+      "master_bytes": 42268,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_revolver_hip.webp",
+          "w": 176,
+          "h": 560,
+          "bytes": 26914
+        }
+      ]
+    },
+    {
+      "num": 5,
+      "batch": 1,
+      "id": "herman_flashlight_stairs",
+      "title": "Herman Voss \u2014 Aiming Brass Harbor Flashlight Down Stairs",
+      "kind": "cutout",
+      "chapter": "ch02-ch06",
+      "master_path": "assets/art_pack/01_herman_sprites/005_herman_flashlight_stairs.webp",
+      "master_bytes": 61254,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_flashlight_stairs.webp",
+          "w": 314,
+          "h": 560,
+          "bytes": 38598
+        }
+      ]
+    },
+    {
+      "num": 6,
+      "batch": 1,
+      "id": "herman_wheel_brace",
+      "title": "Herman Voss \u2014 Wrenching Jammed Steel Bulkhead Dog-Wheel",
+      "kind": "cutout",
+      "chapter": "ch06",
+      "master_path": "assets/art_pack/01_herman_sprites/006_herman_wheel_brace.webp",
+      "master_bytes": 63688,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_wheel_brace.webp",
+          "w": 342,
+          "h": 560,
+          "bytes": 39200
+        }
+      ]
+    },
+    {
+      "num": 7,
+      "batch": 1,
+      "id": "herman_ledger_notes",
+      "title": "Herman Voss \u2014 Writing Clue Entry in Open Pocket Ledger",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01_herman_sprites/007_herman_ledger_notes.webp",
+      "master_bytes": 44316,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_ledger_notes.webp",
+          "w": 184,
+          "h": 560,
+          "bytes": 27870
+        }
+      ]
+    },
+    {
+      "num": 8,
+      "batch": 1,
+      "id": "herman_ladder_climb",
+      "title": "Herman Voss \u2014 Ascending Vertical Steel Hull & Viaduct Rungs",
+      "kind": "cutout",
+      "chapter": "ch03-ch06",
+      "master_path": "assets/art_pack/01_herman_sprites/008_herman_ladder_climb.webp",
+      "master_bytes": 59742,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_ladder_climb.webp",
+          "w": 208,
+          "h": 560,
+          "bytes": 29400
+        }
+      ]
+    },
+    {
+      "num": 9,
+      "batch": 1,
+      "id": "herman_gale_brace",
+      "title": "Herman Voss \u2014 Leaning Into Horizontal Blizzard on Listing Deck",
+      "kind": "cutout",
+      "chapter": "ch06",
+      "master_path": "assets/art_pack/01_herman_sprites/009_herman_gale_brace.webp",
+      "master_bytes": 69788,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_gale_brace.webp",
+          "w": 297,
+          "h": 560,
+          "bytes": 41138
+        }
+      ]
+    },
+    {
+      "num": 10,
+      "batch": 1,
+      "id": "herman_bakelite_receiver",
+      "title": "Herman Voss \u2014 Listening Silently on Black Bakelite Receiver",
+      "kind": "cutout",
+      "chapter": "ch01-ch05",
+      "master_path": "assets/art_pack/01_herman_sprites/010_herman_bakelite_receiver.webp",
+      "master_bytes": 43706,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_bakelite_receiver.webp",
+          "w": 171,
+          "h": 560,
+          "bytes": 27718
+        }
+      ]
+    }
+  ]
+}
