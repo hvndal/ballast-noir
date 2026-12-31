@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 120,
-  "total_completed": 50,
-  "total_queued": 70,
+  "total_completed": 60,
+  "total_queued": 60,
   "assets": [
     {
       "num": 1,
@@ -817,6 +817,170 @@
       ]
     },
     {
+      "num": 38,
+      "batch": 4,
+      "priority": 2,
+      "id": "prop_ship_gangway",
+      "title": "Serrated Aluminum Ship Boarding Gangway & Rope Stanchions",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/038_prop_ship_gangway.webp",
+      "master_bytes": 83310,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_ship_gangway.webp",
+          "w": 777,
+          "h": 560,
+          "bytes": 68178
+        }
+      ]
+    },
+    {
+      "num": 39,
+      "batch": 4,
+      "priority": 2,
+      "id": "prop_autopsy_table",
+      "title": "Porcelain & Stainless Municipal Morgue Drain Table",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/039_prop_autopsy_table.webp",
+      "master_bytes": 91032,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_autopsy_table.webp",
+          "w": 839,
+          "h": 560,
+          "bytes": 94446
+        }
+      ]
+    },
+    {
+      "num": 40,
+      "batch": 4,
+      "priority": 2,
+      "id": "prop_mortuary_drawers",
+      "title": "Numbered Steel Cold-Drawer Wall Bank in Basement Morgue",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/040_prop_mortuary_drawers.webp",
+      "master_bytes": 83336,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_mortuary_drawers.webp",
+          "w": 584,
+          "h": 560,
+          "bytes": 64618
+        }
+      ]
+    },
+    {
+      "num": 41,
+      "batch": 5,
+      "priority": 2,
+      "id": "prop_freight_boxcar",
+      "title": "Riveted Steel Harbor Rail Freight Boxcar With Sliding Door",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/05_ch03_ch04_props/041_prop_freight_boxcar.webp",
+      "master_bytes": 107486,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_freight_boxcar.webp",
+          "w": 1165,
+          "h": 448,
+          "bytes": 126632
+        }
+      ]
+    },
+    {
+      "num": 42,
+      "batch": 5,
+      "priority": 2,
+      "id": "prop_diner_booth",
+      "title": "Seated Booth Silhouettes Behind Rain-Streaked Diner 19 Glass",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/05_ch03_ch04_props/042_prop_diner_booth.webp",
+      "master_bytes": 84836,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch03/diner_booth_silhouette.webp",
+          "w": 678,
+          "h": 560,
+          "bytes": 91684
+        },
+        {
+          "path": "assets/cooked/props/prop_diner_booth.webp",
+          "w": 678,
+          "h": 560,
+          "bytes": 91684
+        }
+      ]
+    },
+    {
+      "num": 43,
+      "batch": 5,
+      "priority": 2,
+      "id": "prop_security_flatbed",
+      "title": "Quay 4 Security Pickup Truck With Tire Snow Chains",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/05_ch03_ch04_props/043_prop_security_flatbed.webp",
+      "master_bytes": 90906,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch03/quay4_truck.webp",
+          "w": 1123,
+          "h": 555,
+          "bytes": 106506
+        },
+        {
+          "path": "assets/cooked/props/prop_security_flatbed.webp",
+          "w": 1123,
+          "h": 555,
+          "bytes": 106506
+        }
+      ]
+    },
+    {
+      "num": 44,
+      "batch": 5,
+      "priority": 2,
+      "id": "prop_diner_urn",
+      "title": "Commercial Diner Chrome Coffee Urn & Chipped Ceramic Mug",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/05_ch03_ch04_props/044_prop_diner_urn.webp",
+      "master_bytes": 75754,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_diner_urn.webp",
+          "w": 434,
+          "h": 560,
+          "bytes": 66042
+        }
+      ]
+    },
+    {
+      "num": 45,
+      "batch": 5,
+      "priority": 2,
+      "id": "prop_viaduct_lamp",
+      "title": "Iron Viaduct Semaphore Signal & Caged Highway Lamp Mast",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/05_ch03_ch04_props/045_prop_viaduct_lamp.webp",
+      "master_bytes": 71976,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_viaduct_lamp.webp",
+          "w": 232,
+          "h": 560,
+          "bytes": 34398
+        }
+      ]
+    },
+    {
       "num": 106,
       "batch": 12,
       "priority": 1,
@@ -1060,6 +1224,44 @@
           "w": 251,
           "h": 560,
           "bytes": 29696
+        }
+      ]
+    },
+    {
+      "num": 119,
+      "batch": 13,
+      "priority": 1,
+      "id": "herman_wall_lean",
+      "title": "Herman Voss \u2014 Quiet Reflective Wall-Lean Idle",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01c_herman_actions/119_herman_wall_lean.webp",
+      "master_bytes": 43106,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_wall_lean.webp",
+          "w": 182,
+          "h": 560,
+          "bytes": 25982
+        }
+      ]
+    },
+    {
+      "num": 120,
+      "batch": 13,
+      "priority": 1,
+      "id": "herman_collar_snow",
+      "title": "Herman Voss \u2014 Bracing Collar Tightly Against Winter Snow",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01c_herman_actions/120_herman_collar_snow.webp",
+      "master_bytes": 52124,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_collar_snow.webp",
+          "w": 217,
+          "h": 560,
+          "bytes": 32258
         }
       ]
     }

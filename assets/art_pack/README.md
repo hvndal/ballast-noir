@@ -1,6 +1,6 @@
 # BALLAST — 120-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **50 / 120** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **99 total AI artworks** currently in repo).
+- **Completed & Cooked in Repo:** **60 / 120** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **109 total AI artworks** currently in repo).
 - **Priority 1 Queue (`#106`–`#120`):** 15 dedicated **Herman Voss Locomotion & Action Sprites** (4-frame walk cycle, brisk hurry stride, turn pivot, 2-frame stair descend/ascend, stealth crouch walk, kneel inspect, door knock, wall lean, snow collar brace) — queued to generate **FIRST** on the autonomous 6-hour Nano Banana 3 schedule, followed by `#038`–`#105`.
 - **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
 - **Full Machine-Readable Prompt Queue (`001–120`):** [`prompts_all.json`](prompts_all.json) (mirrored in [`prompts_001_105.json`](prompts_001_105.json) for link compatibility)
@@ -53,14 +53,14 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 | `035` | Batch `04` | `prop_reefer_container` | cutout (4:3) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/container_40b.webp`, `assets/cooked/props/prop_reefer_container.webp` |
 | `036` | Batch `04` | `prop_harbor_ambulance` | cutout (4:3) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/harbor_ambulance.webp`, `assets/cooked/props/prop_harbor_ambulance.webp` |
 | `037` | Batch `04` | `prop_mooring_bollard` | cutout (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_mooring_bollard.webp` |
-| `038` | Batch `04` | `prop_ship_gangway` | cutout (4:3) | `ch02` | **QUEUED** | `assets/cooked/props/prop_ship_gangway.webp` |
-| `039` | Batch `04` | `prop_autopsy_table` | cutout (4:3) | `ch02` | **QUEUED** | `assets/cooked/props/prop_autopsy_table.webp` |
-| `040` | Batch `04` | `prop_mortuary_drawers` | cutout (1:1) | `ch02` | **QUEUED** | `assets/cooked/props/prop_mortuary_drawers.webp` |
-| `041` | Batch `05` | `prop_freight_boxcar` | cutout (16:9) | `ch03` | **QUEUED** | `assets/cooked/props/prop_freight_boxcar.webp` |
-| `042` | Batch `05` | `prop_diner_booth` | cutout (4:3) | `ch03` | **QUEUED** | `assets/cooked/ch03/diner_booth_silhouette.webp`, `assets/cooked/props/prop_diner_booth.webp` |
-| `043` | Batch `05` | `prop_security_flatbed` | cutout (16:9) | `ch03` | **QUEUED** | `assets/cooked/ch03/quay4_truck.webp`, `assets/cooked/props/prop_security_flatbed.webp` |
-| `044` | Batch `05` | `prop_diner_urn` | cutout (1:1) | `ch03` | **QUEUED** | `assets/cooked/props/prop_diner_urn.webp` |
-| `045` | Batch `05` | `prop_viaduct_lamp` | cutout (3:4) | `ch03` | **QUEUED** | `assets/cooked/props/prop_viaduct_lamp.webp` |
+| `038` | Batch `04` | `prop_ship_gangway` | cutout (4:3) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_ship_gangway.webp` |
+| `039` | Batch `04` | `prop_autopsy_table` | cutout (4:3) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_autopsy_table.webp` |
+| `040` | Batch `04` | `prop_mortuary_drawers` | cutout (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_mortuary_drawers.webp` |
+| `041` | Batch `05` | `prop_freight_boxcar` | cutout (16:9) | `ch03` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_freight_boxcar.webp` |
+| `042` | Batch `05` | `prop_diner_booth` | cutout (4:3) | `ch03` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/diner_booth_silhouette.webp`, `assets/cooked/props/prop_diner_booth.webp` |
+| `043` | Batch `05` | `prop_security_flatbed` | cutout (16:9) | `ch03` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/quay4_truck.webp`, `assets/cooked/props/prop_security_flatbed.webp` |
+| `044` | Batch `05` | `prop_diner_urn` | cutout (1:1) | `ch03` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_diner_urn.webp` |
+| `045` | Batch `05` | `prop_viaduct_lamp` | cutout (3:4) | `ch03` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_viaduct_lamp.webp` |
 | `046` | Batch `05` | `prop_helga_crate` | cutout (4:3) | `ch04` | **QUEUED** | `assets/cooked/ch04/helga_hull_crate.webp`, `assets/cooked/props/prop_helga_crate.webp` |
 | `047` | Batch `05` | `prop_freezer_hooks` | cutout (3:4) | `ch04` | **QUEUED** | `assets/cooked/ch04/freezer_hooks_cooler.webp`, `assets/cooked/props/prop_freezer_hooks.webp` |
 | `048` | Batch `05` | `prop_ammonia_manifold` | cutout (3:4) | `ch04` | **QUEUED** | `assets/cooked/props/prop_ammonia_manifold.webp` |
@@ -134,5 +134,5 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 | `116` | Batch `13` | `herman_crouch_walk` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_crouch_walk.webp` |
 | `117` | Batch `13` | `herman_kneel_inspect` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_kneel_inspect.webp` |
 | `118` | Batch `13` | `herman_door_knock` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_door_knock.webp` |
-| `119` | Batch `13` | `herman_wall_lean` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_wall_lean.webp` |
-| `120` | Batch `13` | `herman_collar_snow` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_collar_snow.webp` |
+| `119` | Batch `13` | `herman_wall_lean` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_wall_lean.webp` |
+| `120` | Batch `13` | `herman_collar_snow` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_collar_snow.webp` |

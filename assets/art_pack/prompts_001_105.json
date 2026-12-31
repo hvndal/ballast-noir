@@ -618,7 +618,7 @@
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/038_prop_ship_gangway.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_ship_gangway.webp"
@@ -634,7 +634,7 @@
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/039_prop_autopsy_table.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_autopsy_table.webp"
@@ -650,7 +650,7 @@
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/040_prop_mortuary_drawers.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_mortuary_drawers.webp"
@@ -666,7 +666,7 @@
     "kind": "cutout",
     "aspect": "16:9",
     "chapter": "ch03",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/05_ch03_ch04_props/041_prop_freight_boxcar.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_freight_boxcar.webp"
@@ -682,7 +682,7 @@
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch03",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/05_ch03_ch04_props/042_prop_diner_booth.webp",
     "cooked_paths": [
       "assets/cooked/ch03/diner_booth_silhouette.webp",
@@ -699,7 +699,7 @@
     "kind": "cutout",
     "aspect": "16:9",
     "chapter": "ch03",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/05_ch03_ch04_props/043_prop_security_flatbed.webp",
     "cooked_paths": [
       "assets/cooked/ch03/quay4_truck.webp",
@@ -716,7 +716,7 @@
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch03",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/05_ch03_ch04_props/044_prop_diner_urn.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_diner_urn.webp"
@@ -732,7 +732,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/05_ch03_ch04_props/045_prop_viaduct_lamp.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_viaduct_lamp.webp"
@@ -1921,7 +1921,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01c_herman_actions/119_herman_wall_lean.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_wall_lean.webp"
@@ -1937,7 +1937,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01c_herman_actions/120_herman_collar_snow.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_collar_snow.webp"
