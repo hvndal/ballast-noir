@@ -247,24 +247,27 @@ body,
 
 .walk-pads {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   pointer-events: auto;
+  max-width: 74vw;
 }
 
 .touch-pad {
-  min-width: 48px;
-  height: 44px;
-  padding: 0 14px;
+  min-width: 44px;
+  height: 40px;
+  padding: 0 11px;
   background: var(--ink-plate);
   border: 1px solid var(--border-ink);
   color: var(--paper-bone);
   font-family: var(--font-mono);
-  font-size: calc(14px * var(--type-scale));
+  font-size: calc(13px * var(--type-scale));
   font-weight: 700;
   letter-spacing: 0.08em;
   cursor: pointer;
   touch-action: none;
+  transition: border-color 160ms ease, background 160ms ease;
 }
 .touch-pad.active {
   border-color: var(--paper-bone);
@@ -714,10 +717,14 @@ body,
     font-size: calc(15px * var(--type-scale));
     margin-top: 8px;
   }
+  .input-hint-strip {
+    display: none;
+  }
 }
 
 @media (max-width: 640px) {
-  .lead-bar {
+  .lead-bar,
+  .input-hint-strip {
     display: none;
   }
   .dialogue-box {

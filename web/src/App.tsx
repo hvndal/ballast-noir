@@ -1,6 +1,10 @@
 import React, { useCallback, useEffect, useMemo, useReducer, useRef, useState } from 'react';
 import { NoirAudioEngine } from './audio/NoirAudioEngine';
-import { ThreeDioramaEngine, type EngineHudSnapshot } from './engine/ThreeDioramaEngine';
+import {
+  ThreeDioramaEngine,
+  type EngineHudSnapshot,
+  type HermanContextPose,
+} from './engine/ThreeDioramaEngine';
 import { sampleNavSpline } from './engine/tenementLayout';
 import {
   applyAuditQueryOverrides,
@@ -27,6 +31,15 @@ function initAppState() {
   return applyAuditQueryOverrides(base);
 }
 
+function deriveContextPose(state: ReturnType<typeof initAppState>): HermanContextPose {
+  if (state.activeModal === 'ledger') return 'ledger';
+  if (state.activeModal === 'phone' || state.activeDialogue === 'phone' || state.activeDialogue === 'nadia') {
+    return 'phone';
+  }
+  if (state.activeModal === 'desk') return 'revolver';
+  return 'none';
+}
+
 export const App: React.FC = () => {
   const [state, dispatch] = useReducer(gameReducer, undefined, initAppState);
   const stateRef = useRef(state);
@@ -43,11 +56,24 @@ export const App: React.FC = () => {
     soundRings: [],
     exposedInHeadlights: false,
     sedanAlertActive: false,
+    gait: 'idle',
+    flashlightOn: false,
     drawCalls: 0,
   }));
 
-  const keysHeldRef = useRef({ left: false, right: false, creep: false });
-  const touchHeldRef = useRef({ left: false, right: false, creep: false });
+  const [crouchOn, setCrouchOn] = useState(false);
+  const [flashlightOn, setFlashlightOn] = useState(false);
+  const [creepUi, setCreepUi] = useState(false);
+  const [hurryUi, setHurryUi] = useState(false);
+
+  const crouchRef = useRef(false);
+  const flashlightRef = useRef(false);
+  crouchRef.current = crouchOn;
+  flashlightRef.current = flashlightOn;
+
+  const keysHeldRef = useRef({ left: false, right: false, creep: false, hurry: false, dblTapHurry: false });
+  const touchHeldRef = useRef({ left: false, right: false, creep: false, hurry: false });
+  const lastTapRef = useRef<{ key: 'left' | 'right' | null; ts: number }>({ key: null, ts: 0 });
   const phoneCallQueuedRef = useRef(false);
 
   const qp = useMemo(
@@ -105,6 +131,10 @@ export const App: React.FC = () => {
       {
         moveAxis: 0,
         creepHeld: false,
+        hurryHeld: false,
+        crouchHeld: false,
+        flashlightOn: false,
+        contextPose: deriveContextPose(st),
         locked: Boolean(st.activeModal || st.activeDialogue || !st.prologueDone || st.chapterFinished),
         door4AUnlocked: st.door4AUnlocked,
         nadiaCompleted: st.nadiaCompleted,
@@ -125,6 +155,8 @@ export const App: React.FC = () => {
             onStairs: snap.sample.onStairs,
             behindRailing: snap.sample.behindRailing,
             inPillarShadow: snap.sample.inPillarShadow,
+            gait: snap.gait,
+            flashlightOn: snap.flashlightOn,
             drawCalls: snap.drawCalls,
           };
         },
@@ -155,10 +187,17 @@ export const App: React.FC = () => {
     const right = k.right || t.right;
     const axis = (right ? 1 : 0) - (left ? 1 : 0);
     const creep = k.creep || t.creep;
+    const hurry = k.hurry || k.dblTapHurry || t.hurry;
     const st = stateRef.current;
+    setCreepUi(creep);
+    setHurryUi(hurry);
     engineRef.current?.syncInputState({
       moveAxis: axis,
       creepHeld: creep,
+      hurryHeld: hurry,
+      crouchHeld: crouchRef.current,
+      flashlightOn: flashlightRef.current,
+      contextPose: deriveContextPose(st),
       locked: Boolean(st.activeModal || st.activeDialogue || !st.prologueDone || st.chapterFinished),
       door4AUnlocked: st.door4AUnlocked,
       nadiaCompleted: st.nadiaCompleted,
@@ -168,6 +207,21 @@ export const App: React.FC = () => {
       settings: st.settings,
     });
   }, [qp]);
+
+  const toggleCrouch = useCallback(() => {
+    audio.unlock();
+    crouchRef.current = !crouchRef.current;
+    setCrouchOn(crouchRef.current);
+    syncMovementVector();
+  }, [audio, syncMovementVector]);
+
+  const toggleFlashlight = useCallback(() => {
+    audio.unlock();
+    audio.playFlashlightClick();
+    flashlightRef.current = !flashlightRef.current;
+    setFlashlightOn(flashlightRef.current);
+    syncMovementVector();
+  }, [audio, syncMovementVector]);
 
   // Keep engine synced whenever React overlay/door/settings flags change
   useEffect(() => {
@@ -181,12 +235,15 @@ export const App: React.FC = () => {
     state.nadiaCompleted,
     state.berth14Route,
     state.settings,
+    crouchOn,
+    flashlightOn,
     syncMovementVector,
   ]);
 
   const triggerHotspot = useCallback(
     (id: string) => {
       audio.unlock();
+      engineRef.current?.triggerInteractPose(0.65);
       if (id === 'mirror') {
         dispatch({ type: 'OPEN_MODAL', modal: 'mirror' });
       } else if (id === 'bed') {
@@ -269,7 +326,7 @@ export const App: React.FC = () => {
     [activeTurnData, audio]
   );
 
-  // Keyboard bindings (WASD / Arrows / Shift / E / N / Tab / 1-3 / Esc)
+  // Keyboard bindings (WASD / Arrows / Dbl-Tap & Alt Hurry / Shift Creep / C Crouch / F Lamp / E / N / Tab / 1-3 / Esc)
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       dispatch({ type: 'SET_INPUT_MODE', mode: 'kbm' });
@@ -302,14 +359,47 @@ export const App: React.FC = () => {
         return;
       }
       if (e.code === 'KeyA' || e.code === 'ArrowLeft' || e.code === 'KeyW' || e.code === 'ArrowUp') {
+        if (!e.repeat && !keysHeldRef.current.left) {
+          const now = performance.now();
+          if (lastTapRef.current.key === 'left' && now - lastTapRef.current.ts <= 260) {
+            keysHeldRef.current.dblTapHurry = true;
+            if (crouchRef.current) {
+              crouchRef.current = false;
+              setCrouchOn(false);
+            }
+          }
+          lastTapRef.current = { key: 'left', ts: now };
+        }
         keysHeldRef.current.left = true;
         syncMovementVector();
       } else if (e.code === 'KeyD' || e.code === 'ArrowRight' || e.code === 'KeyS' || e.code === 'ArrowDown') {
+        if (!e.repeat && !keysHeldRef.current.right) {
+          const now = performance.now();
+          if (lastTapRef.current.key === 'right' && now - lastTapRef.current.ts <= 260) {
+            keysHeldRef.current.dblTapHurry = true;
+            if (crouchRef.current) {
+              crouchRef.current = false;
+              setCrouchOn(false);
+            }
+          }
+          lastTapRef.current = { key: 'right', ts: now };
+        }
         keysHeldRef.current.right = true;
         syncMovementVector();
       } else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight') {
         keysHeldRef.current.creep = true;
         syncMovementVector();
+      } else if (e.code === 'AltLeft' || e.code === 'AltRight') {
+        keysHeldRef.current.hurry = true;
+        if (crouchRef.current) {
+          crouchRef.current = false;
+          setCrouchOn(false);
+        }
+        syncMovementVector();
+      } else if (e.code === 'KeyC' && !e.repeat && !st.activeModal) {
+        toggleCrouch();
+      } else if (e.code === 'KeyF' && !e.repeat && !st.activeModal) {
+        toggleFlashlight();
       } else if ((e.code === 'KeyE' || e.code === 'Space') && !st.activeModal) {
         e.preventDefault();
         if (hudSnap.nearestHotspot) triggerHotspot(hudSnap.nearestHotspot.id);
@@ -319,12 +409,17 @@ export const App: React.FC = () => {
     const onKeyUp = (e: KeyboardEvent) => {
       if (e.code === 'KeyA' || e.code === 'ArrowLeft' || e.code === 'KeyW' || e.code === 'ArrowUp') {
         keysHeldRef.current.left = false;
+        if (!keysHeldRef.current.right) keysHeldRef.current.dblTapHurry = false;
         syncMovementVector();
       } else if (e.code === 'KeyD' || e.code === 'ArrowRight' || e.code === 'KeyS' || e.code === 'ArrowDown') {
         keysHeldRef.current.right = false;
+        if (!keysHeldRef.current.left) keysHeldRef.current.dblTapHurry = false;
         syncMovementVector();
       } else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight') {
         keysHeldRef.current.creep = false;
+        syncMovementVector();
+      } else if (e.code === 'AltLeft' || e.code === 'AltRight') {
+        keysHeldRef.current.hurry = false;
         syncMovementVector();
       }
     };
@@ -335,7 +430,16 @@ export const App: React.FC = () => {
       window.removeEventListener('keydown', onKeyDown);
       window.removeEventListener('keyup', onKeyUp);
     };
-  }, [activeTurnData, audio, handleDialogueChoice, hudSnap.nearestHotspot, syncMovementVector, triggerHotspot]);
+  }, [
+    activeTurnData,
+    audio,
+    handleDialogueChoice,
+    hudSnap.nearestHotspot,
+    syncMovementVector,
+    toggleCrouch,
+    toggleFlashlight,
+    triggerHotspot,
+  ]);
 
   // Lightweight Steam Deck / Controller Gamepad polling loop
   useEffect(() => {
@@ -343,6 +447,7 @@ export const App: React.FC = () => {
     let prevA = false;
     let prevB = false;
     let prevY = false;
+    let prevRB = false;
 
     const poll = () => {
       raf = requestAnimationFrame(poll);
@@ -355,11 +460,13 @@ export const App: React.FC = () => {
       const dRight = pad.buttons[15]?.pressed ? 1 : 0;
       const move = ax !== 0 ? ax : dLeft + dRight;
       const lb = Boolean(pad.buttons[4]?.pressed);
+      const rb = Boolean(pad.buttons[5]?.pressed);
+      const rt = Boolean(pad.buttons[7]?.pressed || (pad.buttons[7]?.value ?? 0) > 0.35);
       const btnA = Boolean(pad.buttons[0]?.pressed);
       const btnB = Boolean(pad.buttons[1]?.pressed);
       const btnY = Boolean(pad.buttons[3]?.pressed);
 
-      if (Math.abs(move) > 0.15 || btnA || btnB || btnY || lb) {
+      if (Math.abs(move) > 0.15 || btnA || btnB || btnY || lb || rb || rt) {
         dispatch({ type: 'SET_INPUT_MODE', mode: 'gamepad' });
       }
 
@@ -375,15 +482,27 @@ export const App: React.FC = () => {
       if (btnY && !prevY && st.prologueDone && !st.activeDialogue) {
         dispatch({ type: st.activeModal === 'ledger' ? 'CLOSE_OVERLAYS' : 'OPEN_MODAL', modal: 'ledger' });
       }
+      if (rb && !prevRB && st.prologueDone && !st.activeModal && !st.activeDialogue) {
+        toggleFlashlight();
+      }
+      if (rt && crouchRef.current) {
+        crouchRef.current = false;
+        setCrouchOn(false);
+      }
 
       prevA = btnA;
       prevB = btnB;
       prevY = btnY;
+      prevRB = rb;
 
       if (st.inputMode === 'gamepad') {
         engineRef.current?.syncInputState({
           moveAxis: move,
           creepHeld: lb,
+          hurryHeld: rt,
+          crouchHeld: crouchRef.current,
+          flashlightOn: flashlightRef.current,
+          contextPose: deriveContextPose(st),
           locked: Boolean(st.activeModal || st.activeDialogue || !st.prologueDone || st.chapterFinished),
           door4AUnlocked: st.door4AUnlocked,
           nadiaCompleted: st.nadiaCompleted,
@@ -396,7 +515,7 @@ export const App: React.FC = () => {
     };
     raf = requestAnimationFrame(poll);
     return () => cancelAnimationFrame(raf);
-  }, [activeTurnData, handleDialogueChoice, hudSnap.nearestHotspot, qp, triggerHotspot]);
+  }, [activeTurnData, handleDialogueChoice, hudSnap.nearestHotspot, qp, toggleFlashlight, triggerHotspot]);
 
   const activeLead = computeActiveLead(state);
   const ledgerReady = isLedgerReadyToLink(state);
@@ -418,7 +537,15 @@ export const App: React.FC = () => {
         className="webgl-host"
         onClick={(e) => {
           if (!state.prologueDone || state.activeModal || state.activeDialogue) return;
-          engineRef.current?.setWalkTargetAtClientPoint(e.clientX, e.clientY);
+          engineRef.current?.setWalkTargetAtClientPoint(e.clientX, e.clientY, false);
+        }}
+        onDoubleClick={(e) => {
+          if (!state.prologueDone || state.activeModal || state.activeDialogue) return;
+          if (crouchRef.current) {
+            crouchRef.current = false;
+            setCrouchOn(false);
+          }
+          engineRef.current?.setWalkTargetAtClientPoint(e.clientX, e.clientY, true);
         }}
       />
 
@@ -485,6 +612,11 @@ export const App: React.FC = () => {
           inputMode={state.inputMode}
           nearestHotspot={hudSnap.nearestHotspot}
           concealed={hudSnap.sample.inPillarShadow}
+          gait={hudSnap.gait}
+          crouchOn={crouchOn}
+          creepOn={creepUi}
+          hurryOn={hurryUi}
+          flashlightOn={flashlightOn}
           onWalkLeft={(down) => {
             dispatch({ type: 'SET_INPUT_MODE', mode: 'touch' });
             audio.unlock();
@@ -501,6 +633,16 @@ export const App: React.FC = () => {
             touchHeldRef.current.creep = down;
             syncMovementVector();
           }}
+          onHurryToggle={(down) => {
+            touchHeldRef.current.hurry = down;
+            if (down && crouchRef.current) {
+              crouchRef.current = false;
+              setCrouchOn(false);
+            }
+            syncMovementVector();
+          }}
+          onCrouchToggle={toggleCrouch}
+          onFlashlightToggle={toggleFlashlight}
           onInteract={() => {
             if (hudSnap.nearestHotspot) triggerHotspot(hudSnap.nearestHotspot.id);
           }}

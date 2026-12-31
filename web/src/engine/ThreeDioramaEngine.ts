@@ -26,6 +26,55 @@ export interface SoundRingEvent {
   progress: number; // 0..1
 }
 
+export type HermanGait = 'idle' | 'creep' | 'crouch' | 'walk' | 'hurry' | 'stairs';
+export type HermanContextPose = 'none' | 'ledger' | 'phone' | 'revolver' | 'reach';
+
+interface HermanPoseMeta {
+  url: string;
+  aspect: number;
+  worldH: number;
+  baseFacing: 1 | -1;
+}
+
+const HERMAN_POSE_META: Record<string, HermanPoseMeta> = {
+  f0: { url: './assets/cooked/herman_f0.webp', aspect: 0.246, worldH: 1.82, baseFacing: 1 },
+  f1: { url: './assets/cooked/herman_f1.webp', aspect: 0.515, worldH: 1.82, baseFacing: 1 },
+  f2: { url: './assets/cooked/herman_f2.webp', aspect: 0.278, worldH: 1.82, baseFacing: 1 },
+  f3: { url: './assets/cooked/herman_f3.webp', aspect: 0.519, worldH: 1.82, baseFacing: 1 },
+  f4: { url: './assets/cooked/herman_f4.webp', aspect: 0.433, worldH: 1.82, baseFacing: 1 },
+  f5: { url: './assets/cooked/herman_f5.webp', aspect: 0.337, worldH: 1.82, baseFacing: 1 },
+  stair_down: { url: './assets/cooked/herman_stair_down.webp', aspect: 0.346, worldH: 1.82, baseFacing: 1 },
+  stair_up: { url: './assets/cooked/herman_stair_up.webp', aspect: 0.435, worldH: 1.82, baseFacing: 1 },
+  creep: { url: './assets/cooked/herman_creep.webp', aspect: 0.541, worldH: 1.82, baseFacing: 1 },
+  watch: { url: './assets/cooked/herman_watch.webp', aspect: 0.333, worldH: 1.82, baseFacing: 1 },
+  reach: { url: './assets/cooked/herman_reach.webp', aspect: 0.444, worldH: 1.82, baseFacing: 1 },
+  back: { url: './assets/cooked/herman_back.webp', aspect: 0.380, worldH: 1.82, baseFacing: 1 },
+  // Batch 01 Nano Banana 3 Herman sprites
+  idle_coat: { url: './assets/cooked/sprites/herman_idle_coat.webp', aspect: 0.314, worldH: 1.84, baseFacing: 1 },
+  crouch: { url: './assets/cooked/sprites/herman_boxcar_crouch.webp', aspect: 0.814, worldH: 1.30, baseFacing: 1 },
+  flashlight: { url: './assets/cooked/sprites/herman_flashlight_stairs.webp', aspect: 0.561, worldH: 1.82, baseFacing: -1 },
+  ledger: { url: './assets/cooked/sprites/herman_ledger_notes.webp', aspect: 0.329, worldH: 1.84, baseFacing: 1 },
+  phone: { url: './assets/cooked/sprites/herman_bakelite_receiver.webp', aspect: 0.305, worldH: 1.84, baseFacing: 1 },
+  revolver: { url: './assets/cooked/sprites/herman_revolver_hip.webp', aspect: 0.314, worldH: 1.84, baseFacing: 1 },
+  gale: { url: './assets/cooked/sprites/herman_gale_brace.webp', aspect: 0.530, worldH: 1.80, baseFacing: 1 },
+};
+
+const HOTSWAP_HERMAN_IDS = [
+  'herman_walk_contact_a',
+  'herman_walk_pass_a',
+  'herman_walk_contact_b',
+  'herman_walk_pass_b',
+  'herman_hurry_stride',
+  'herman_turn_pivot',
+  'herman_stair_descend_a',
+  'herman_stair_descend_b',
+  'herman_stair_ascend_a',
+  'herman_stair_ascend_b',
+  'herman_crouch_walk',
+  'herman_wall_lean',
+  'herman_collar_snow',
+] as const;
+
 export interface EngineHudSnapshot {
   sample: SplineSample;
   nearestHotspot: HotspotDef | null;
@@ -33,12 +82,18 @@ export interface EngineHudSnapshot {
   soundRings: SoundRingEvent[];
   exposedInHeadlights: boolean;
   sedanAlertActive: boolean;
+  gait: HermanGait;
+  flashlightOn: boolean;
   drawCalls: number;
 }
 
 export interface EngineInputState {
   moveAxis: number; // -1..+1
   creepHeld: boolean;
+  hurryHeld: boolean;
+  crouchHeld: boolean;
+  flashlightOn: boolean;
+  contextPose: HermanContextPose;
   locked: boolean;
   door4AUnlocked: boolean;
   nadiaCompleted: boolean;
@@ -65,8 +120,9 @@ export class ThreeDioramaEngine {
   private compositeCam = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
   private compositeMat: THREE.ShaderMaterial;
 
-  // Half-billboarded 2D ink cutout sprites
+  // Half-billboarded 2D ink cutout sprites & per-pose metadata
   private readonly hermanTextures: Record<string, THREE.Texture> = {};
+  private readonly hermanPoseMeta: Record<string, HermanPoseMeta> = { ...HERMAN_POSE_META };
   private readonly hermanSprite: THREE.Mesh;
   private readonly hermanMat: THREE.MeshStandardMaterial;
   private readonly hermanSilhouetteMat: THREE.MeshBasicMaterial;
@@ -74,16 +130,30 @@ export class ThreeDioramaEngine {
   private readonly dogCutout: THREE.Mesh;
   private readonly sedanCutout: THREE.Mesh;
 
+  // Brass Harbor Flashlight (castShadow = false, 0 extra draw calls) & Floor Target Reticle
+  private readonly flashlightSpot: THREE.SpotLight;
+  private readonly flashlightTarget: THREE.Object3D;
+  private flashlightIntensity = 0;
+  private readonly walkReticle: THREE.Mesh;
+
   // Winter bootprints & breath puffs
   private readonly bootprints: Array<{ x: number; y: number; z: number; alpha: number; mesh: THREE.Mesh }> = [];
   private readonly breathPuffs: Array<{ x: number; y: number; z: number; vx: number; vy: number; age: number; mesh: THREE.Mesh }> = [];
   private dogBreathTimer = 0;
   private hermanBreathTimer = 0;
 
+  // Reusable projection scratch vector (zero per-frame allocations)
+  private readonly tempV = new THREE.Vector3();
+
   // Locomotion & Camera state
   public pathDist = 3.6;
   private clickTargetDist: number | null = null;
+  private clickTargetHurry = false;
   private facing: 1 | -1 = 1;
+  private turnVisualScaleX = 1;
+  private stepSquash = 0;
+  private idleSeconds = 0;
+  private interactPoseTimer = 0;
   private velocity = 0;
   private strideAccum = 0;
   private lastStepIndex = -1;
@@ -181,44 +251,61 @@ export class ThreeDioramaEngine {
     this.compositeScene.add(fsQuad);
 
     // Load all 2D Hand-Inked Herman Cutout Textures (anchored strictly at boot soles!)
-    const texKeys: Array<[string, string]> = [
-      ['f0', './assets/cooked/herman_f0.webp'],
-      ['f1', './assets/cooked/herman_f1.webp'],
-      ['f2', './assets/cooked/herman_f2.webp'],
-      ['f3', './assets/cooked/herman_f3.webp'],
-      ['f4', './assets/cooked/herman_f4.webp'],
-      ['f5', './assets/cooked/herman_f5.webp'],
-      ['stair_down', './assets/cooked/herman_stair_down.webp'],
-      ['stair_up', './assets/cooked/herman_stair_up.webp'],
-      ['creep', './assets/cooked/herman_creep.webp'],
-      ['watch', './assets/cooked/herman_watch.webp'],
-    ];
-    for (const [k, url] of texKeys) {
-      const t = texLoader.load(url);
+    for (const [k, meta] of Object.entries(this.hermanPoseMeta)) {
+      const t = texLoader.load(meta.url);
       t.colorSpace = THREE.SRGBColorSpace;
       this.hermanTextures[k] = t;
     }
 
-    const quadGeom = new THREE.PlaneGeometry(0.95, 1.82);
-    quadGeom.translate(0, 0.91, 0); // Bottom-center pivot at boot soles!
+    // Zero-404 progressive hot-swap loader for Priority-1 Herman sprites (#106-#120)
+    void this.loadHotSwapHermanSprites(texLoader);
+
+    // Bottom-anchored unit quad so each pose scales to its exact natural aspect ratio!
+    const quadGeom = new THREE.PlaneGeometry(1.0, 1.0);
+    quadGeom.translate(0, 0.5, 0);
     this.hermanMat = new THREE.MeshStandardMaterial({
-      map: this.hermanTextures.f0,
+      map: this.hermanTextures.idle_coat ?? this.hermanTextures.f0,
       transparent: true,
       alphaTest: 0.42,
       roughness: 0.85,
       side: THREE.DoubleSide,
     });
     this.hermanSilhouetteMat = new THREE.MeshBasicMaterial({
-      map: this.hermanTextures.creep,
+      map: this.hermanTextures.crouch ?? this.hermanTextures.creep,
       color: 0x070709,
       transparent: true,
       alphaTest: 0.42,
       side: THREE.DoubleSide,
     });
     this.hermanSprite = new THREE.Mesh(quadGeom, this.hermanMat);
+    const initMeta = this.hermanPoseMeta.idle_coat;
+    this.hermanSprite.scale.set(initMeta.worldH * initMeta.aspect, initMeta.worldH, 1);
     this.hermanSprite.rotation.x = -0.19; // Half-billboard toward 22-deg camera!
     this.hermanSprite.castShadow = true;
     this.handles.cutoutGroup.add(this.hermanSprite);
+
+    // Brass Harbor Flashlight (neutral silver-white, castShadow = false -> 0 extra draw calls)
+    this.flashlightSpot = new THREE.SpotLight(0xe8eef6, 0, 14, Math.PI * 0.24, 0.58, 1.3);
+    this.flashlightSpot.castShadow = false;
+    this.flashlightTarget = new THREE.Object3D();
+    this.scene.add(this.flashlightSpot);
+    this.scene.add(this.flashlightTarget);
+    this.flashlightSpot.target = this.flashlightTarget;
+
+    // Diegetic Click-to-Walk Floor Reticle (1 thin monochrome ring, visible only while walking to click)
+    const reticleGeom = new THREE.RingGeometry(0.15, 0.21, 20);
+    reticleGeom.rotateX(-Math.PI * 0.5);
+    this.walkReticle = new THREE.Mesh(
+      reticleGeom,
+      new THREE.MeshBasicMaterial({
+        color: 0xece6d8,
+        transparent: true,
+        opacity: 0.72,
+        side: THREE.DoubleSide,
+      })
+    );
+    this.walkReticle.visible = false;
+    this.handles.fxGroup.add(this.walkReticle);
 
     // Mr. Kowal Door 4A Boots Cutout (subtly behind Door 4A crack)
     const kowalTex = texLoader.load('./assets/cooked/portrait_kowal.webp');
@@ -292,6 +379,32 @@ export class ThreeDioramaEngine {
     this.rafId = requestAnimationFrame(this.tick);
   }
 
+  private async loadHotSwapHermanSprites(texLoader: THREE.TextureLoader): Promise<void> {
+    try {
+      const resp = await fetch('./assets/art_pack/manifest.json');
+      if (!resp.ok) return;
+      const data = (await resp.json()) as {
+        assets?: Array<{ id?: string; cooked?: Array<{ path?: string; w?: number; h?: number }> }>;
+      };
+      if (!Array.isArray(data.assets)) return;
+      const hotSet = new Set<string>(HOTSWAP_HERMAN_IDS);
+      for (const asset of data.assets) {
+        if (!asset.id || !hotSet.has(asset.id)) continue;
+        const cookedEntry = asset.cooked?.[0];
+        if (!cookedEntry?.path) continue;
+        const relUrl = cookedEntry.path.startsWith('./') ? cookedEntry.path : `./${cookedEntry.path}`;
+        const aspect = cookedEntry.w && cookedEntry.h ? cookedEntry.w / cookedEntry.h : 0.42;
+        const worldH = asset.id === 'herman_crouch_walk' ? 1.45 : asset.id === 'herman_kneel_inspect' ? 1.38 : 1.84;
+        const t = texLoader.load(relUrl);
+        t.colorSpace = THREE.SRGBColorSpace;
+        this.hermanPoseMeta[asset.id] = { url: relUrl, aspect, worldH, baseFacing: 1 };
+        this.hermanTextures[asset.id] = t;
+      }
+    } catch {
+      // Silently ignore manifest absence so offline/dev modes never log console errors
+    }
+  }
+
   public syncInputState(next: EngineInputState): void {
     this.inputState = next;
   }
@@ -299,13 +412,19 @@ export class ThreeDioramaEngine {
   public teleportDist(dist: number): void {
     this.pathDist = Math.max(NAV_MIN_DIST, Math.min(NAV_MAX_DIST, dist));
     this.clickTargetDist = null;
+    this.clickTargetHurry = false;
+    this.walkReticle.visible = false;
     this.velocity = 0;
     const s = sampleNavSpline(this.pathDist);
     this.camX = s.x;
     this.camY = s.y + 1.15;
   }
 
-  public setWalkTargetAtClientPoint(clientX: number, clientY: number): void {
+  public triggerInteractPose(duration = 0.65): void {
+    this.interactPoseTimer = Math.max(this.interactPoseTimer, duration);
+  }
+
+  public setWalkTargetAtClientPoint(clientX: number, clientY: number, hurry = false): void {
     const rect = this.renderer.domElement.getBoundingClientRect();
     const ndc = new THREE.Vector2(
       ((clientX - rect.left) / rect.width) * 2 - 1,
@@ -317,7 +436,12 @@ export class ThreeDioramaEngine {
     const plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0);
     const hit = new THREE.Vector3();
     if (raycaster.ray.intersectPlane(plane, hit)) {
-      this.clickTargetDist = findNearestSplineDist(hit.x, hit.y);
+      const target = findNearestSplineDist(hit.x, hit.y);
+      this.clickTargetDist = target;
+      this.clickTargetHurry = hurry;
+      const targetSample = sampleNavSpline(target);
+      this.walkReticle.position.set(targetSample.x, targetSample.y + 0.03, targetSample.z);
+      this.walkReticle.visible = true;
       this.audio.unlock();
     }
   }
@@ -380,18 +504,37 @@ export class ThreeDioramaEngine {
     this.lastTime = now;
     const sec = now * 0.001;
 
-    const { moveAxis, creepHeld, locked, door4AUnlocked, nadiaCompleted, forceSweepAudit, settings } =
-      this.inputState;
+    const {
+      moveAxis,
+      creepHeld,
+      hurryHeld,
+      crouchHeld,
+      flashlightOn,
+      contextPose,
+      locked,
+      door4AUnlocked,
+      nadiaCompleted,
+      forceSweepAudit,
+      settings,
+    } = this.inputState;
     const reduced = settings.reducedMotion;
+
+    if (this.interactPoseTimer > 0) {
+      this.interactPoseTimer = Math.max(0, this.interactPoseTimer - dt);
+    }
 
     // 1. Movement along Continuous 54-Step 3D Nav-Spline
     let desiredDir = moveAxis;
     if (desiredDir !== 0) {
       this.clickTargetDist = null;
+      this.clickTargetHurry = false;
+      this.walkReticle.visible = false;
     } else if (this.clickTargetDist !== null && !locked) {
       const diff = this.clickTargetDist - this.pathDist;
       if (Math.abs(diff) < 0.14) {
         this.clickTargetDist = null;
+        this.clickTargetHurry = false;
+        this.walkReticle.visible = false;
       } else {
         desiredDir = Math.sign(diff);
       }
@@ -400,9 +543,21 @@ export class ThreeDioramaEngine {
     if (locked) desiredDir = 0;
 
     const curSample = sampleNavSpline(this.pathDist);
-    const maxSpeed = creepHeld ? 1.55 : curSample.onStairs ? 2.45 : 3.25;
+    const crouchingNow = curSample.inPillarShadow || (crouchHeld && !hurryHeld && !this.clickTargetHurry);
+    const hurryingNow = !crouchingNow && !creepHeld && (hurryHeld || (this.clickTargetDist !== null && this.clickTargetHurry));
+    const maxSpeed = crouchingNow
+      ? 1.25
+      : creepHeld
+        ? 1.65
+        : hurryingNow
+          ? curSample.onStairs
+            ? 3.25
+            : 4.45
+          : curSample.onStairs
+            ? 2.45
+            : 3.25;
     const targetVel = desiredDir * maxSpeed;
-    const accel = desiredDir !== 0 ? 14.0 : 18.0;
+    const accel = desiredDir !== 0 ? (hurryingNow ? 17.0 : 14.0) : 18.0;
     this.velocity += (targetVel - this.velocity) * (1 - Math.exp(-accel * dt));
     if (Math.abs(this.velocity) < 0.02 && desiredDir === 0) this.velocity = 0;
 
@@ -413,35 +568,51 @@ export class ThreeDioramaEngine {
       nextDist = 8.7;
       this.velocity = 0;
       this.clickTargetDist = null;
+      this.clickTargetHurry = false;
+      this.walkReticle.visible = false;
     }
     nextDist = Math.max(NAV_MIN_DIST, Math.min(NAV_MAX_DIST, nextDist));
     const movedDist = Math.abs(nextDist - this.pathDist);
     this.pathDist = nextDist;
 
     const sample = sampleNavSpline(this.pathDist);
+    const isMoving = Math.abs(this.velocity) > 0.08;
+
+    if (this.walkReticle.visible && !reduced) {
+      const rPulse = 1.0 + 0.16 * Math.sin(sec * 5.2);
+      this.walkReticle.scale.set(rPulse, rPulse, 1);
+    }
+
+    if (Math.abs(this.velocity) < 0.04 && !locked) {
+      this.idleSeconds += dt;
+    } else {
+      this.idleSeconds = 0;
+    }
 
     // Visual facing switches naturally on Flight 3 rear stairs (which run right->left!)
     if (Math.abs(this.velocity) > 0.15) {
       if (sample.stairSlopeDir !== 0) {
-        this.facing = this.velocity >= 0 ? sample.stairSlopeDir : (sample.stairSlopeDir * -1 as 1 | -1);
+        this.facing = this.velocity >= 0 ? sample.stairSlopeDir : ((sample.stairSlopeDir * -1) as 1 | -1);
       } else {
         this.facing = this.velocity >= 0 ? 1 : -1;
       }
-    } else {
+    } else if (this.idleSeconds < 0.35) {
       this.facing = sample.defaultFacing;
     }
 
     // Foot-locked stride cadence synced to real meters moved (ZERO skating!)
     this.strideAccum += movedDist;
-    const strideUnit = sample.onStairs ? 0.34 : creepHeld ? 0.44 : 0.62;
+    const strideUnit = sample.onStairs ? 0.34 : crouchingNow ? 0.42 : creepHeld ? 0.44 : hurryingNow ? 0.72 : 0.62;
     const stepIndex = Math.floor(this.strideAccum / strideUnit);
     if (stepIndex !== this.lastStepIndex && movedDist > 0.002) {
       this.lastStepIndex = stepIndex;
-      this.audio.playStep(sample.surface, creepHeld);
+      this.stepSquash = reduced ? 0.0 : 0.032;
+      this.audio.playStep(sample.surface, creepHeld || crouchingNow, hurryingNow);
       if (sample.surface === 'slush') {
         this.spawnBootprint(sample.x, sample.y, sample.z);
       }
     }
+    this.stepSquash = Math.max(0, this.stepSquash - dt * 0.24);
 
     // Auto-check Berth 14 events on Curb
     if (this.pathDist >= 50.2 && !nadiaCompleted && !this.nadiaAutoTriggered && !locked) {
@@ -453,37 +624,140 @@ export class ThreeDioramaEngine {
       this.onReachedCurbExit();
     }
 
-    // Select crisp Herman ink frame
-    let texKey = 'f0';
-    if (sample.inPillarShadow || (creepHeld && Math.abs(this.velocity) > 0.05)) {
-      texKey = 'creep';
-    } else if (sample.onStairs && Math.abs(this.velocity) > 0.08) {
-      texKey = this.velocity >= 0 ? 'stair_down' : 'stair_up';
+    const activeGait: HermanGait = sample.inPillarShadow || (crouchHeld && !hurryingNow)
+      ? 'crouch'
+      : sample.onStairs && isMoving
+        ? 'stairs'
+        : !isMoving
+          ? 'idle'
+          : creepHeld
+            ? 'creep'
+            : hurryingNow
+              ? 'hurry'
+              : 'walk';
+
+    // Contextual 11-tier Herman Pose State Machine (Batch 01 + progressive #106-#120 hot-swap!)
+    const hasWalkHotSwap =
+      Boolean(this.hermanTextures.herman_walk_contact_a) &&
+      Boolean(this.hermanTextures.herman_walk_pass_a) &&
+      Boolean(this.hermanTextures.herman_walk_contact_b) &&
+      Boolean(this.hermanTextures.herman_walk_pass_b);
+
+    let texKey = 'idle_coat';
+    if (contextPose === 'ledger') {
+      texKey = 'ledger';
+    } else if (contextPose === 'phone') {
+      texKey = 'phone';
+    } else if (contextPose === 'revolver') {
+      texKey = 'revolver';
+    } else if (this.interactPoseTimer > 0) {
+      texKey = 'reach';
+    } else if (sample.inPillarShadow || (crouchHeld && !hurryingNow)) {
+      if (isMoving) {
+        texKey = this.hermanTextures.herman_crouch_walk ? 'herman_crouch_walk' : 'creep';
+      } else {
+        texKey = 'crouch';
+      }
+    } else if ((sample.zoneLabel.includes('TURN') || sample.zoneLabel.includes('2F LANDING')) && Math.abs(this.velocity) > 0.12) {
+      texKey = 'back';
+    } else if (flashlightOn && (sample.onStairs || !isMoving)) {
+      texKey = 'flashlight';
     } else if (sample.onStairs) {
-      texKey = 'stair_down';
-    } else if (Math.abs(this.velocity) > 0.08) {
-      const walkFrames = ['f1', 'f2', 'f3', 'f4', 'f5', 'f0'];
-      texKey = walkFrames[stepIndex % walkFrames.length];
+      if (isMoving && this.velocity < 0) {
+        if (this.hermanTextures.herman_stair_ascend_a && this.hermanTextures.herman_stair_ascend_b) {
+          texKey = stepIndex % 2 === 0 ? 'herman_stair_ascend_a' : 'herman_stair_ascend_b';
+        } else {
+          texKey = 'stair_up';
+        }
+      } else if (this.hermanTextures.herman_stair_descend_a && this.hermanTextures.herman_stair_descend_b) {
+        texKey = stepIndex % 2 === 0 ? 'herman_stair_descend_a' : 'herman_stair_descend_b';
+      } else {
+        texKey = 'stair_down';
+      }
+    } else if (creepHeld && Math.abs(this.velocity) > 0.05) {
+      texKey = 'creep';
+    } else if (isMoving) {
+      if (hurryingNow && this.hermanTextures.herman_hurry_stride && stepIndex % 2 === 0) {
+        texKey = 'herman_hurry_stride';
+      } else if (hasWalkHotSwap) {
+        const hotWalk = [
+          'herman_walk_contact_a',
+          'herman_walk_pass_a',
+          'herman_walk_contact_b',
+          'herman_walk_pass_b',
+        ];
+        texKey = hotWalk[Math.abs(stepIndex) % hotWalk.length];
+      } else {
+        const walkFrames = ['f1', 'f2', 'f3', 'f4', 'f5', 'idle_coat'];
+        texKey = walkFrames[Math.abs(stepIndex) % walkFrames.length];
+      }
+    } else if (sample.isOutdoor && this.idleSeconds > 1.8) {
+      texKey = this.hermanTextures.herman_collar_snow ? 'herman_collar_snow' : 'gale';
+    } else {
+      const cycle = this.idleSeconds % 16.5;
+      if (cycle < 4.5) {
+        texKey = 'idle_coat';
+      } else if (cycle < 8.5) {
+        texKey = 'watch';
+      } else if (cycle < 12.5) {
+        texKey = 'ledger';
+      } else {
+        texKey = this.hermanTextures.herman_wall_lean ? 'herman_wall_lean' : 'idle_coat';
+      }
     }
-    const targetTex = this.hermanTextures[texKey] || this.hermanTextures.f0;
+
+    const poseMeta = this.hermanPoseMeta[texKey] || this.hermanPoseMeta.idle_coat || this.hermanPoseMeta.f0;
+    const targetTex = this.hermanTextures[texKey] || this.hermanTextures.idle_coat || this.hermanTextures.f0;
     if (this.hermanMat.map !== targetTex) {
       this.hermanMat.map = targetTex;
       this.hermanMat.needsUpdate = true;
     }
 
-    // Concealment shader switch: crisp solid black ink silhouette + subtle oxblood rim behind pillar!
+    // Concealment shader switch: crisp solid black ink silhouette synced to exact current pose!
     const useSil = sample.inPillarShadow;
+    if (this.hermanSilhouetteMat.map !== targetTex) {
+      this.hermanSilhouetteMat.map = targetTex;
+      this.hermanSilhouetteMat.needsUpdate = true;
+    }
     if (useSil && this.hermanSprite.material !== this.hermanSilhouetteMat) {
       this.hermanSprite.material = this.hermanSilhouetteMat;
     } else if (!useSil && this.hermanSprite.material !== this.hermanMat) {
       this.hermanSprite.material = this.hermanMat;
     }
 
-    // Position Herman cutout cleanly at 3D nav coordinates
-    const bob = Math.abs(this.velocity) > 0.05 ? Math.abs(Math.sin((this.strideAccum / strideUnit) * Math.PI)) * 0.032 : Math.sin(sec * 1.8) * 0.008;
+    // Dynamic true aspect-ratio sizing + smooth turn-pivot squash + crisp step-plant compression
+    const imgObj = targetTex.image as { naturalWidth?: number; naturalHeight?: number } | undefined;
+    const liveAspect =
+      imgObj && imgObj.naturalWidth && imgObj.naturalHeight
+        ? imgObj.naturalWidth / imgObj.naturalHeight
+        : poseMeta.aspect;
+    const targetSign = this.facing * poseMeta.baseFacing;
+    if (reduced) {
+      this.turnVisualScaleX = targetSign;
+    } else {
+      this.turnVisualScaleX += (targetSign - this.turnVisualScaleX) * (1 - Math.exp(-24 * dt));
+      if (Math.abs(this.turnVisualScaleX) < 0.24) {
+        this.turnVisualScaleX = Math.sign(targetSign || 1) * 0.24;
+      }
+    }
+    const worldH = poseMeta.worldH;
+    const bobAmp = hurryingNow ? 0.044 : 0.032;
+    const bob = isMoving ? Math.abs(Math.sin((this.strideAccum / strideUnit) * Math.PI)) * bobAmp : Math.sin(sec * 1.8) * 0.008;
     this.hermanSprite.position.set(sample.x, sample.y + bob, sample.z);
-    this.hermanSprite.scale.x = this.facing;
-    this.hermanSprite.rotation.z = Math.max(-0.06, Math.min(0.06, -this.velocity * 0.015));
+    this.hermanSprite.scale.set(this.turnVisualScaleX * worldH * liveAspect, worldH * (1 - this.stepSquash), 1);
+    const leanFactor = hurryingNow ? 0.022 : 0.015;
+    this.hermanSprite.rotation.z = Math.max(-0.095, Math.min(0.095, -this.velocity * leanFactor));
+
+    // Brass Harbor Flashlight (castShadow = false, neutral silver-white 0xe8eef6, 0 extra draw calls)
+    const targetFlash = flashlightOn && !useSil ? (sample.isOutdoor ? 28 : 46) : 0;
+    this.flashlightIntensity += (targetFlash - this.flashlightIntensity) * (1 - Math.exp(-14 * dt));
+    this.flashlightSpot.intensity = this.flashlightIntensity;
+    this.flashlightSpot.position.set(sample.x + this.facing * 0.35, sample.y + 1.25, sample.z + 0.15);
+    this.flashlightTarget.position.set(
+      sample.x + this.facing * 4.5,
+      sample.y + (sample.onStairs ? -1.4 : 0.4),
+      sample.z - 0.35
+    );
 
     // Hinged Door 4A swing + Mr. Kowal boots shift
     const targetDoorAngle = door4AUnlocked ? -1.32 : 0.0;
@@ -617,11 +891,17 @@ export class ThreeDioramaEngine {
     // 35MM CINEMA CAMERA DIRECTOR (Tilted Cutaway + Stair Glide + Dialogue Push-In)
     // =========================================================================
     this.cameraRecoil = Math.max(0, this.cameraRecoil - dt * 0.45);
-    const lookAhead = this.velocity * 0.42;
+    const lookAhead = this.velocity * (hurryingNow ? 0.50 : 0.42);
     let targetCamX = Math.max(2.6, Math.min(43.5, sample.x + lookAhead));
     let targetCamY = sample.y + 1.25;
     let targetCamZ = sample.zone === 'Z2B_STAIRWELL' ? 13.4 : nadiaCompleted && this.pathDist > 51.5 ? 15.8 : 11.4;
-    let targetFov = locked ? 26.5 : nadiaCompleted && this.pathDist > 51.5 ? 39.0 : 34.0;
+    let targetFov = locked
+      ? 26.5
+      : nadiaCompleted && this.pathDist > 51.5
+        ? 39.0
+        : hurryingNow && isMoving
+          ? 35.6
+          : 34.0;
 
     if (nadiaCompleted && this.pathDist > 51.5) {
       targetCamX += 2.4;
@@ -696,7 +976,7 @@ export class ThreeDioramaEngine {
       this.onSplineMoved(this.pathDist);
       const cw = this.container.clientWidth;
       const ch = this.container.clientHeight;
-      const tempV = new THREE.Vector3();
+      const tempV = this.tempV;
 
       let nearest: HotspotDef | null = null;
       let bestDist = Infinity;
@@ -741,6 +1021,8 @@ export class ThreeDioramaEngine {
         soundRings: ringsProj,
         exposedInHeadlights: exposed,
         sedanAlertActive: sample.zone === 'Z3A_VESTIBULE' && sedanAlertActive,
+        gait: activeGait,
+        flashlightOn,
         drawCalls: this.renderer.info.render.calls,
       });
     }

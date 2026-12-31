@@ -167,10 +167,11 @@ export class NoirAudioEngine {
     osc.stop(t + 2.3);
   }
 
-  public playStep(surface: SurfaceKind, creeping: boolean): void {
+  public playStep(surface: SurfaceKind, creeping: boolean, hurrying = false): void {
     if (!this.enabled || !this.ctx || !this.masterGain || !this.noiseBuffer) return;
     const t = this.ctx.currentTime;
-    const vol = (creeping ? 0.38 : 0.85) * (0.85 + Math.random() * 0.25);
+    const vol = (hurrying ? 1.18 : creeping ? 0.36 : 0.85) * (0.85 + Math.random() * 0.25);
+    const decayScale = hurrying ? 0.85 : 1.0;
 
     const src = this.ctx.createBufferSource();
     src.buffer = this.noiseBuffer;
@@ -181,23 +182,23 @@ export class NoirAudioEngine {
       flt.type = 'lowpass';
       flt.frequency.value = 340 + Math.random() * 90;
       g.gain.setValueAtTime(0.11 * vol, t);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.095);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.095 * decayScale);
     } else if (surface === 'concrete') {
       flt.type = 'bandpass';
       flt.frequency.value = 780 + Math.random() * 140;
       flt.Q.value = 1.6;
       g.gain.setValueAtTime(0.14 * vol, t);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.065);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.065 * decayScale);
     } else if (surface === 'slush') {
       flt.type = 'highpass';
       flt.frequency.value = 1350 + Math.random() * 450;
       g.gain.setValueAtTime(0.12 * vol, t);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.14);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.14 * decayScale);
     } else {
       flt.type = 'bandpass';
       flt.frequency.value = 620 + Math.random() * 110;
       g.gain.setValueAtTime(0.11 * vol, t);
-      g.gain.exponentialRampToValueAtTime(0.001, t + 0.07);
+      g.gain.exponentialRampToValueAtTime(0.001, t + 0.07 * decayScale);
     }
 
     src.connect(flt);
@@ -223,6 +224,27 @@ export class NoirAudioEngine {
         echoSrc.start(t + delayS);
         echoSrc.stop(t + delayS + 0.12);
       }
+    }
+  }
+
+  public playFlashlightClick(): void {
+    if (!this.enabled || !this.ctx || !this.masterGain) return;
+    const t = this.ctx.currentTime;
+    for (const [freq, delay, gainPeak] of [[2200, 0, 0.09], [950, 0.011, 0.07]] as const) {
+      const osc = this.ctx.createOscillator();
+      osc.type = 'triangle';
+      osc.frequency.setValueAtTime(freq, t + delay);
+      const hpf = this.ctx.createBiquadFilter();
+      hpf.type = 'highpass';
+      hpf.frequency.value = 700;
+      const g = this.ctx.createGain();
+      g.gain.setValueAtTime(gainPeak, t + delay);
+      g.gain.exponentialRampToValueAtTime(0.001, t + delay + 0.014);
+      osc.connect(hpf);
+      hpf.connect(g);
+      g.connect(this.masterGain);
+      osc.start(t + delay);
+      osc.stop(t + delay + 0.018);
     }
   }
 

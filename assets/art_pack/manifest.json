@@ -1,13 +1,14 @@
 {
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
-  "total_planned": 105,
+  "total_planned": 120,
   "total_completed": 37,
-  "total_queued": 68,
+  "total_queued": 83,
   "assets": [
     {
       "num": 1,
       "batch": 1,
+      "priority": 2,
       "id": "herman_idle_coat",
       "title": "Herman Voss \u2014 Standing Idle in Damp Wool Overcoat",
       "kind": "cutout",
@@ -26,6 +27,7 @@
     {
       "num": 2,
       "batch": 1,
+      "priority": 2,
       "id": "herman_injured_walk",
       "title": "Herman Voss \u2014 Striding Forward Clutching Cut Forearm",
       "kind": "cutout",
@@ -44,6 +46,7 @@
     {
       "num": 3,
       "batch": 1,
+      "priority": 2,
       "id": "herman_boxcar_crouch",
       "title": "Herman Voss \u2014 Low Stealth Crouch Between Freight Couplings",
       "kind": "cutout",
@@ -62,6 +65,7 @@
     {
       "num": 4,
       "batch": 1,
+      "priority": 2,
       "id": "herman_revolver_hip",
       "title": "Herman Voss \u2014 Reluctant Low Hip Grip on .38 Snub-Nose",
       "kind": "cutout",
@@ -80,6 +84,7 @@
     {
       "num": 5,
       "batch": 1,
+      "priority": 2,
       "id": "herman_flashlight_stairs",
       "title": "Herman Voss \u2014 Aiming Brass Harbor Flashlight Down Stairs",
       "kind": "cutout",
@@ -98,6 +103,7 @@
     {
       "num": 6,
       "batch": 1,
+      "priority": 2,
       "id": "herman_wheel_brace",
       "title": "Herman Voss \u2014 Wrenching Jammed Steel Bulkhead Dog-Wheel",
       "kind": "cutout",
@@ -116,6 +122,7 @@
     {
       "num": 7,
       "batch": 1,
+      "priority": 2,
       "id": "herman_ledger_notes",
       "title": "Herman Voss \u2014 Writing Clue Entry in Open Pocket Ledger",
       "kind": "cutout",
@@ -134,6 +141,7 @@
     {
       "num": 8,
       "batch": 1,
+      "priority": 2,
       "id": "herman_ladder_climb",
       "title": "Herman Voss \u2014 Ascending Vertical Steel Hull & Viaduct Rungs",
       "kind": "cutout",
@@ -152,6 +160,7 @@
     {
       "num": 9,
       "batch": 1,
+      "priority": 2,
       "id": "herman_gale_brace",
       "title": "Herman Voss \u2014 Leaning Into Horizontal Blizzard on Listing Deck",
       "kind": "cutout",
@@ -170,6 +179,7 @@
     {
       "num": 10,
       "batch": 1,
+      "priority": 2,
       "id": "herman_bakelite_receiver",
       "title": "Herman Voss \u2014 Listening Silently on Black Bakelite Receiver",
       "kind": "cutout",
@@ -188,6 +198,7 @@
     {
       "num": 11,
       "batch": 2,
+      "priority": 2,
       "id": "soren_autopsy_apron",
       "title": "Dr. Emil Soren \u2014 Stooped Coroner in Rubberized Autopsy Apron",
       "kind": "cutout",
@@ -212,6 +223,7 @@
     {
       "num": 12,
       "batch": 2,
+      "priority": 2,
       "id": "soren_ledger_clipboard",
       "title": "Dr. Emil Soren \u2014 Signing Pre-Dated Certificate on Clipboard",
       "kind": "cutout",
@@ -230,6 +242,7 @@
     {
       "num": 13,
       "batch": 2,
+      "priority": 2,
       "id": "berth_turnstile_watchman",
       "title": "Berth 14 Turnstile Watchman in Heavy Oilskin Slicker",
       "kind": "cutout",
@@ -254,6 +267,7 @@
     {
       "num": 14,
       "batch": 2,
+      "priority": 2,
       "id": "nadia_parka_standing",
       "title": "Nadia Kowalski \u2014 Heavy Knit Sweater, Winter Parka & Ear Pencil",
       "kind": "cutout",
@@ -278,6 +292,7 @@
     {
       "num": 15,
       "batch": 2,
+      "priority": 2,
       "id": "nadia_soaked_packet",
       "title": "Nadia Kowalski \u2014 Shivering From Engine Shaft With Oiled-Silk Packet",
       "kind": "cutout",
@@ -302,6 +317,7 @@
     {
       "num": 16,
       "batch": 2,
+      "priority": 2,
       "id": "novak_freezer_vest",
       "title": "Foreman Radek Novak \u2014 Quilted Sub-Zero Vest & Belt Key Ring",
       "kind": "cutout",
@@ -326,6 +342,7 @@
     {
       "num": 17,
       "batch": 2,
+      "priority": 2,
       "id": "claire_vance_standing",
       "title": "Claire Vance \u2014 Tailored Turtleneck & Crystal Glass in Suite 1104",
       "kind": "cutout",
@@ -350,6 +367,7 @@
     {
       "num": 18,
       "batch": 2,
+      "priority": 2,
       "id": "maren_lind_overcoat",
       "title": "Maren Lind \u2014 Snow-Dusted Black Overcoat & Leather Portfolio",
       "kind": "cutout",
@@ -374,6 +392,7 @@
     {
       "num": 19,
       "batch": 2,
+      "priority": 2,
       "id": "dalgaard_bridge_cashmere",
       "title": "Chairman Henrik Dalgaard \u2014 Cropped Silver Hair & Heavy Cashmere Coat",
       "kind": "cutout",
@@ -398,6 +417,7 @@
     {
       "num": 20,
       "batch": 2,
+      "priority": 2,
       "id": "railyard_lantern_guard",
       "title": "Quay 4 Night Patrolman Sweeping Storm Lantern",
       "kind": "cutout",
@@ -422,6 +442,7 @@
     {
       "num": 21,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_herman_bruised",
       "title": "35mm Dialogue Portrait \u2014 Herman Voss (Wet Hair, Bruised Jaw, Quiet Gaze)",
       "kind": "portrait",
@@ -440,6 +461,7 @@
     {
       "num": 22,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_emil_soren",
       "title": "35mm Dialogue Portrait \u2014 Dr. Emil Soren Under Morgue Tubes",
       "kind": "portrait",
@@ -464,6 +486,7 @@
     {
       "num": 23,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_gate_watchman",
       "title": "35mm Dialogue Portrait \u2014 Berth 14 Watchman Behind Sleet Glass",
       "kind": "portrait",
@@ -488,6 +511,7 @@
     {
       "num": 24,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_nadia_kowalski",
       "title": "35mm Dialogue Portrait \u2014 Nadia Kowalski in Rain-Beaded Diner Light",
       "kind": "portrait",
@@ -512,6 +536,7 @@
     {
       "num": 25,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_katja_memory",
       "title": "35mm Memory Portrait \u2014 Katja in Dark Wool Scarf by Frozen Canal",
       "kind": "portrait",
@@ -530,6 +555,7 @@
     {
       "num": 26,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_radek_novak",
       "title": "35mm Dialogue Portrait \u2014 Foreman Radek Novak With Sub-Zero Breath",
       "kind": "portrait",
@@ -554,6 +580,7 @@
     {
       "num": 27,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_claire_vance",
       "title": "35mm Dialogue Portrait \u2014 Claire Vance in Blind-Slatted Shadow",
       "kind": "portrait",
@@ -578,6 +605,7 @@
     {
       "num": 28,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_maren_lind",
       "title": "35mm Dialogue Portrait \u2014 Maren Lind With Snow on Black Collar",
       "kind": "portrait",
@@ -602,6 +630,7 @@
     {
       "num": 29,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_henrik_dalgaard",
       "title": "35mm Dialogue Portrait \u2014 Chairman Henrik Dalgaard on Bridge Wing",
       "kind": "portrait",
@@ -626,6 +655,7 @@
     {
       "num": 30,
       "batch": 3,
+      "priority": 2,
       "id": "portrait_harbor_dispatcher",
       "title": "35mm Dialogue Portrait \u2014 Night Harbor Radio Operator Behind Mic",
       "kind": "portrait",
@@ -644,6 +674,7 @@
     {
       "num": 31,
       "batch": 4,
+      "priority": 2,
       "id": "prop_iron_radiator",
       "title": "Cast-Iron Tenement Steam Radiator With Bleed Valve",
       "kind": "cutout",
@@ -662,6 +693,7 @@
     {
       "num": 32,
       "batch": 4,
+      "priority": 2,
       "id": "prop_bakelite_phone",
       "title": "Vintage Black Bakelite Rotary Telephone & Coiled Cord",
       "kind": "cutout",
@@ -680,6 +712,7 @@
     {
       "num": 33,
       "batch": 4,
+      "priority": 2,
       "id": "prop_vestibule_mailboxes",
       "title": "Dented Brass Tenement Mailboxes With Box 4A Forced Open",
       "kind": "cutout",
@@ -698,6 +731,7 @@
     {
       "num": 34,
       "batch": 4,
+      "priority": 2,
       "id": "prop_harbor_streetlamp",
       "title": "Snow-Crusted Cast-Iron Calder Harbor Streetlamp",
       "kind": "cutout",
@@ -716,6 +750,7 @@
     {
       "num": 35,
       "batch": 4,
+      "priority": 2,
       "id": "prop_reefer_container",
       "title": "Open Corrugated Reefer Container 40-B With Seated Frozen Silhouettes",
       "kind": "cutout",
@@ -740,6 +775,7 @@
     {
       "num": 36,
       "batch": 4,
+      "priority": 2,
       "id": "prop_harbor_ambulance",
       "title": "Municipal Harbor Ambulance & Wheeled Morgue Gurney",
       "kind": "cutout",
@@ -764,6 +800,7 @@
     {
       "num": 37,
       "batch": 4,
+      "priority": 2,
       "id": "prop_mooring_bollard",
       "title": "Cast-Iron Quay Mooring Bollard Wrapped With Frozen Hawser",
       "kind": "cutout",

@@ -503,6 +503,70 @@ CATALOG: List[Dict[str, object]] = [
      "pack_dir": "11_title_and_emblems", "cooked": ["scenes/scene_epilogue_seawall_ledger.webp"],
      "title": "35mm Epilogue Still-Life — Wet Pocket Ledger, Tag #14 & .38 on Seawall",
      "subject": "Quiet 35mm monochrome morning still-life on snow-dusted granite seawall stone: an open damp pocket notebook fluttering in dawn wind beside a diamond brass key tag and an unloaded snub-nose revolver, zero color."},
+
+    # ==================== BATCH 12 (106-115): PRIORITY 1 HERMAN VOSS LOCOMOTION ====================
+    {"num": 106, "batch": 12, "priority": 1, "image_name": "herman_walk_contact_a", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_walk_contact_a.webp"],
+     "title": "Herman Voss Walk Frame 1 — Right Boot Contact Strike",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 1: right boot heel strike forward, left coat tail swinging back, quiet resolute posture."},
+    {"num": 107, "batch": 12, "priority": 1, "image_name": "herman_walk_pass_a", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_walk_pass_a.webp"],
+     "title": "Herman Voss Walk Frame 2 — Passing Stride Over Right Boot",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 2: passing stride over planted right boot, hands near coat pockets, quiet downward gaze."},
+    {"num": 108, "batch": 12, "priority": 1, "image_name": "herman_walk_contact_b", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_walk_contact_b.webp"],
+     "title": "Herman Voss Walk Frame 3 — Left Boot Contact Strike",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 3: left boot heel strike forward, right shoulder swinging naturally, wool coat parting slightly."},
+    {"num": 109, "batch": 12, "priority": 1, "image_name": "herman_walk_pass_b", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_walk_pass_b.webp"],
+     "title": "Herman Voss Walk Frame 4 — Passing Stride Over Left Boot",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 4: passing stride over planted left boot, shoulders hunched slightly against winter draft."},
+    {"num": 110, "batch": 12, "priority": 1, "image_name": "herman_hurry_stride", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_hurry_stride.webp"],
+     "title": "Herman Voss — Urgent Brisk Forward Hurry Stride",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, urgent brisk forward-leaning stride with overcoat hem billowing sharply behind him."},
+    {"num": 111, "batch": 12, "priority": 1, "image_name": "herman_turn_pivot", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_turn_pivot.webp"],
+     "title": "Herman Voss — Mid-Turn Pivot Over Shoulder",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, mid-turn pivot glancing sharply back over his shoulder as his heavy wool coat flares around his calves."},
+    {"num": 112, "batch": 12, "priority": 1, "image_name": "herman_stair_descend_a", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_stair_descend_a.webp"],
+     "title": "Herman Voss Descending Stairs Frame A — Lower Step Plant",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, descending stairs frame A: right boot reaching downward onto a lower step, left hand grazing an unseen handrail, no stairs drawn."},
+    {"num": 113, "batch": 12, "priority": 1, "image_name": "herman_stair_descend_b", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_stair_descend_b.webp"],
+     "title": "Herman Voss Descending Stairs Frame B — Passing Downward",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, descending stairs frame B: left foot stepping down past bent right knee, wool coat draping along downward diagonal slope, no stairs drawn."},
+    {"num": 114, "batch": 12, "priority": 1, "image_name": "herman_stair_ascend_a", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_stair_ascend_a.webp"],
+     "title": "Herman Voss Ascending Stairs Frame A — Knee Raised Climb",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, ascending stairs frame A: leaning forward climbing a step, right knee raised onto higher tread, no stairs drawn."},
+    {"num": 115, "batch": 12, "priority": 1, "image_name": "herman_stair_ascend_b", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01b_herman_locomotion", "cooked": ["sprites/herman_stair_ascend_b.webp"],
+     "title": "Herman Voss Ascending Stairs Frame B — Upward Push-Off",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, ascending stairs frame B: pushing upward onto planted left boot, right hand raised slightly forward for balance, no stairs drawn."},
+
+    # ==================== BATCH 13 (116-120): PRIORITY 1 HERMAN VOSS ACTIONS ====================
+    {"num": 116, "batch": 13, "priority": 1, "image_name": "herman_crouch_walk", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_crouch_walk.webp"],
+     "title": "Herman Voss — Low Stealth Creeping Stride",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, low stealth creeping stride with knees bent and head tucked deep into upturned coat collar."},
+    {"num": 117, "batch": 13, "priority": 1, "image_name": "herman_kneel_inspect", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_kneel_inspect.webp"],
+     "title": "Herman Voss — Kneeling Clue Inspection Pose",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, kneeling on one knee examining a low floor or mailbox clue closely with bare right hand extended."},
+    {"num": 118, "batch": 13, "priority": 1, "image_name": "herman_door_knock", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_door_knock.webp"],
+     "title": "Herman Voss — Door Knock & Latch Reach Pose",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, standing tall raising his right knuckles to knock on a door or grip a latch."},
+    {"num": 119, "batch": 13, "priority": 1, "image_name": "herman_wall_lean", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_wall_lean.webp"],
+     "title": "Herman Voss — Quiet Reflective Wall-Lean Idle",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, quiet reflective idle leaning one shoulder back as if against a tenement wall, hands deep in coat pockets, weary eyes."},
+    {"num": 120, "batch": 13, "priority": 1, "image_name": "herman_collar_snow", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_collar_snow.webp"],
+     "title": "Herman Voss — Bracing Collar Tightly Against Winter Snow",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, pulling his heavy wool coat collar tightly up around his jaw while bracing against blowing winter snow."},
 ]
 
 
@@ -610,9 +674,11 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
         is_done = master_dest.exists()
 
         prompt_text = full_prompt_for(entry)
+        priority = int(entry.get("priority", 2))
         full_queue.append({
             "num": num,
             "batch": entry["batch"],
+            "priority": priority,
             "id": image_name,
             "title": entry["title"],
             "kind": entry["kind"],
@@ -635,6 +701,7 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
             completed.append({
                 "num": num,
                 "batch": entry["batch"],
+                "priority": priority,
                 "id": image_name,
                 "title": entry["title"],
                 "kind": entry["kind"],
@@ -653,31 +720,37 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
         "assets": completed,
     }
     (ART_PACK_DIR / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    (ART_PACK_DIR / "prompts_001_105.json").write_text(json.dumps(full_queue, indent=2) + "\n", encoding="utf-8")
+    queue_json = json.dumps(full_queue, indent=2) + "\n"
+    (ART_PACK_DIR / "prompts_001_105.json").write_text(queue_json, encoding="utf-8")
+    (ART_PACK_DIR / "prompts_all.json").write_text(queue_json, encoding="utf-8")
 
     # Build human-readable assets/art_pack/README.md
     rows = []
     for item in full_queue:
-        badge = "DONE (Nano Banana 3)" if item["status"] == "completed" else "QUEUED"
+        badge = "DONE (Nano Banana 3)" if item["status"] == "completed" else (
+            "QUEUED · P1 HERMAN" if item["priority"] == 1 else "QUEUED"
+        )
         cooked_str = ", ".join(f"`{p}`" for p in item["cooked_paths"])
         rows.append(
             f"| `{item['num']:03d}` | Batch `{item['batch']:02d}` | `{item['id']}` | {item['kind']} ({item['aspect']}) | `{item['chapter']}` | **{badge}** | {cooked_str} |"
         )
     table_md = "\n".join(rows)
-    readme_md = f"""# BALLAST — 105-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
+    total_n = len(CATALOG)
+    readme_md = f"""# BALLAST — {total_n}-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **{len(completed)} / {len(CATALOG)}** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **{49 + len(completed)} total AI artworks** currently in repo).
+- **Completed & Cooked in Repo:** **{len(completed)} / {total_n}** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **{49 + len(completed)} total AI artworks** currently in repo).
+- **Priority 1 Queue (`#106`–`#120`):** 15 dedicated **Herman Voss Locomotion & Action Sprites** (4-frame walk cycle, brisk hurry stride, turn pivot, 2-frame stair descend/ascend, stealth crouch walk, kneel inspect, door knock, wall lean, snow collar brace) — queued to generate **FIRST** on the autonomous 6-hour Nano Banana 3 schedule, followed by `#038`–`#105`.
 - **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
-- **Full Machine-Readable Prompt Queue (`001–105`):** [`prompts_001_105.json`](prompts_001_105.json)
+- **Full Machine-Readable Prompt Queue (`001–{total_n}`):** [`prompts_all.json`](prompts_all.json) (mirrored in [`prompts_001_105.json`](prompts_001_105.json) for link compatibility)
 
-## Resuming `013–105` One-at-a-Time With Auto Git Push Every 10 Sprites
+## Resuming One-at-a-Time With Auto Git Push Every 10 Sprites
 ```bash
-# Resumes automatically from the first ungenerated asset, generates 1 sprite at a time,
+# Resumes automatically from the highest-priority ungenerated asset, generates 1 sprite at a time,
 # cooks transparent WebP cutouts into assets/cooked/, and runs git commit + git push every 10 assets:
 GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 10
 ```
 
-## Full 105-Asset Inventory (`001` – `105`)
+## Full {total_n}-Asset Inventory (`001` – `{total_n}`)
 
 | # | Batch | Asset ID | Type | Chapter | Status | Runtime `assets/cooked/` Target(s) |
 |---:|---|---|---|---|---|---|
@@ -689,8 +762,8 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--batch", type=int, default=None, help="Specific batch number (1..11) to cook")
-    parser.add_argument("--num", type=int, default=None, help="Single asset number (1..105) to cook")
+    parser.add_argument("--batch", type=int, default=None, help="Specific batch number (1..13) to cook")
+    parser.add_argument("--num", type=int, default=None, help="Single asset number (1..120) to cook")
     parser.add_argument("--available", action="store_true", help="Cook all newly available Nano Banana artifacts on disk")
     args = parser.parse_args()
 
@@ -718,7 +791,7 @@ def main() -> None:
                 cooked_now.append(res)
                 print(f"  [#{res['num']:03d}] {res['id']} -> {res['master_path']}")
     else:
-        raise SystemExit("Pass --batch <1..11>, --num <1..105>, or --available")
+        raise SystemExit("Pass --batch <1..13>, --num <1..120>, or --available")
 
     manifest = rebuild_manifest_and_catalog()
     print(

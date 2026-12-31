@@ -1,17 +1,18 @@
-# BALLAST — 105-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
+# BALLAST — 120-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **37 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **86 total AI artworks** currently in repo).
+- **Completed & Cooked in Repo:** **37 / 120** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **86 total AI artworks** currently in repo).
+- **Priority 1 Queue (`#106`–`#120`):** 15 dedicated **Herman Voss Locomotion & Action Sprites** (4-frame walk cycle, brisk hurry stride, turn pivot, 2-frame stair descend/ascend, stealth crouch walk, kneel inspect, door knock, wall lean, snow collar brace) — queued to generate **FIRST** on the autonomous 6-hour Nano Banana 3 schedule, followed by `#038`–`#105`.
 - **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
-- **Full Machine-Readable Prompt Queue (`001–105`):** [`prompts_001_105.json`](prompts_001_105.json)
+- **Full Machine-Readable Prompt Queue (`001–120`):** [`prompts_all.json`](prompts_all.json) (mirrored in [`prompts_001_105.json`](prompts_001_105.json) for link compatibility)
 
-## Resuming `013–105` One-at-a-Time With Auto Git Push Every 10 Sprites
+## Resuming One-at-a-Time With Auto Git Push Every 10 Sprites
 ```bash
-# Resumes automatically from the first ungenerated asset, generates 1 sprite at a time,
+# Resumes automatically from the highest-priority ungenerated asset, generates 1 sprite at a time,
 # cooks transparent WebP cutouts into assets/cooked/, and runs git commit + git push every 10 assets:
 GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 10
 ```
 
-## Full 105-Asset Inventory (`001` – `105`)
+## Full 120-Asset Inventory (`001` – `120`)
 
 | # | Batch | Asset ID | Type | Chapter | Status | Runtime `assets/cooked/` Target(s) |
 |---:|---|---|---|---|---|---|
@@ -120,3 +121,18 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 | `103` | Batch `11` | `ui_film_splice` | plate (16:9) | `ui` | **QUEUED** | `assets/cooked/ui/ui_35mm_splice_strip.webp` |
 | `104` | Batch `11` | `ui_deduction_stamp` | scribble (1:1) | `ui` | **QUEUED** | `assets/cooked/ui/ui_deduction_anchor_stamp.webp` |
 | `105` | Batch `11` | `scene_seawall_epilogue` | plate (16:9) | `ch06` | **QUEUED** | `assets/cooked/scenes/scene_epilogue_seawall_ledger.webp` |
+| `106` | Batch `12` | `herman_walk_contact_a` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_walk_contact_a.webp` |
+| `107` | Batch `12` | `herman_walk_pass_a` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_walk_pass_a.webp` |
+| `108` | Batch `12` | `herman_walk_contact_b` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_walk_contact_b.webp` |
+| `109` | Batch `12` | `herman_walk_pass_b` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_walk_pass_b.webp` |
+| `110` | Batch `12` | `herman_hurry_stride` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_hurry_stride.webp` |
+| `111` | Batch `12` | `herman_turn_pivot` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_turn_pivot.webp` |
+| `112` | Batch `12` | `herman_stair_descend_a` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_stair_descend_a.webp` |
+| `113` | Batch `12` | `herman_stair_descend_b` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_stair_descend_b.webp` |
+| `114` | Batch `12` | `herman_stair_ascend_a` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_stair_ascend_a.webp` |
+| `115` | Batch `12` | `herman_stair_ascend_b` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_stair_ascend_b.webp` |
+| `116` | Batch `13` | `herman_crouch_walk` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_crouch_walk.webp` |
+| `117` | Batch `13` | `herman_kneel_inspect` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_kneel_inspect.webp` |
+| `118` | Batch `13` | `herman_door_knock` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_door_knock.webp` |
+| `119` | Batch `13` | `herman_wall_lean` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_wall_lean.webp` |
+| `120` | Batch `13` | `herman_collar_snow` | cutout (3:4) | `all` | **QUEUED · P1 HERMAN** | `assets/cooked/sprites/herman_collar_snow.webp` |

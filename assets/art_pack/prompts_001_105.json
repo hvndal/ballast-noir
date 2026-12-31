@@ -2,6 +2,7 @@
   {
     "num": 1,
     "batch": 1,
+    "priority": 2,
     "id": "herman_idle_coat",
     "title": "Herman Voss \u2014 Standing Idle in Damp Wool Overcoat",
     "kind": "cutout",
@@ -17,6 +18,7 @@
   {
     "num": 2,
     "batch": 1,
+    "priority": 2,
     "id": "herman_injured_walk",
     "title": "Herman Voss \u2014 Striding Forward Clutching Cut Forearm",
     "kind": "cutout",
@@ -32,6 +34,7 @@
   {
     "num": 3,
     "batch": 1,
+    "priority": 2,
     "id": "herman_boxcar_crouch",
     "title": "Herman Voss \u2014 Low Stealth Crouch Between Freight Couplings",
     "kind": "cutout",
@@ -47,6 +50,7 @@
   {
     "num": 4,
     "batch": 1,
+    "priority": 2,
     "id": "herman_revolver_hip",
     "title": "Herman Voss \u2014 Reluctant Low Hip Grip on .38 Snub-Nose",
     "kind": "cutout",
@@ -62,6 +66,7 @@
   {
     "num": 5,
     "batch": 1,
+    "priority": 2,
     "id": "herman_flashlight_stairs",
     "title": "Herman Voss \u2014 Aiming Brass Harbor Flashlight Down Stairs",
     "kind": "cutout",
@@ -77,6 +82,7 @@
   {
     "num": 6,
     "batch": 1,
+    "priority": 2,
     "id": "herman_wheel_brace",
     "title": "Herman Voss \u2014 Wrenching Jammed Steel Bulkhead Dog-Wheel",
     "kind": "cutout",
@@ -92,6 +98,7 @@
   {
     "num": 7,
     "batch": 1,
+    "priority": 2,
     "id": "herman_ledger_notes",
     "title": "Herman Voss \u2014 Writing Clue Entry in Open Pocket Ledger",
     "kind": "cutout",
@@ -107,6 +114,7 @@
   {
     "num": 8,
     "batch": 1,
+    "priority": 2,
     "id": "herman_ladder_climb",
     "title": "Herman Voss \u2014 Ascending Vertical Steel Hull & Viaduct Rungs",
     "kind": "cutout",
@@ -122,6 +130,7 @@
   {
     "num": 9,
     "batch": 1,
+    "priority": 2,
     "id": "herman_gale_brace",
     "title": "Herman Voss \u2014 Leaning Into Horizontal Blizzard on Listing Deck",
     "kind": "cutout",
@@ -137,6 +146,7 @@
   {
     "num": 10,
     "batch": 1,
+    "priority": 2,
     "id": "herman_bakelite_receiver",
     "title": "Herman Voss \u2014 Listening Silently on Black Bakelite Receiver",
     "kind": "cutout",
@@ -152,6 +162,7 @@
   {
     "num": 11,
     "batch": 2,
+    "priority": 2,
     "id": "soren_autopsy_apron",
     "title": "Dr. Emil Soren \u2014 Stooped Coroner in Rubberized Autopsy Apron",
     "kind": "cutout",
@@ -168,6 +179,7 @@
   {
     "num": 12,
     "batch": 2,
+    "priority": 2,
     "id": "soren_ledger_clipboard",
     "title": "Dr. Emil Soren \u2014 Signing Pre-Dated Certificate on Clipboard",
     "kind": "cutout",
@@ -183,6 +195,7 @@
   {
     "num": 13,
     "batch": 2,
+    "priority": 2,
     "id": "berth_turnstile_watchman",
     "title": "Berth 14 Turnstile Watchman in Heavy Oilskin Slicker",
     "kind": "cutout",
@@ -199,6 +212,7 @@
   {
     "num": 14,
     "batch": 2,
+    "priority": 2,
     "id": "nadia_parka_standing",
     "title": "Nadia Kowalski \u2014 Heavy Knit Sweater, Winter Parka & Ear Pencil",
     "kind": "cutout",
@@ -215,6 +229,7 @@
   {
     "num": 15,
     "batch": 2,
+    "priority": 2,
     "id": "nadia_soaked_packet",
     "title": "Nadia Kowalski \u2014 Shivering From Engine Shaft With Oiled-Silk Packet",
     "kind": "cutout",
@@ -231,6 +246,7 @@
   {
     "num": 16,
     "batch": 2,
+    "priority": 2,
     "id": "novak_freezer_vest",
     "title": "Foreman Radek Novak \u2014 Quilted Sub-Zero Vest & Belt Key Ring",
     "kind": "cutout",
@@ -247,6 +263,7 @@
   {
     "num": 17,
     "batch": 2,
+    "priority": 2,
     "id": "claire_vance_standing",
     "title": "Claire Vance \u2014 Tailored Turtleneck & Crystal Glass in Suite 1104",
     "kind": "cutout",
@@ -263,6 +280,7 @@
   {
     "num": 18,
     "batch": 2,
+    "priority": 2,
     "id": "maren_lind_overcoat",
     "title": "Maren Lind \u2014 Snow-Dusted Black Overcoat & Leather Portfolio",
     "kind": "cutout",
@@ -279,6 +297,7 @@
   {
     "num": 19,
     "batch": 2,
+    "priority": 2,
     "id": "dalgaard_bridge_cashmere",
     "title": "Chairman Henrik Dalgaard \u2014 Cropped Silver Hair & Heavy Cashmere Coat",
     "kind": "cutout",
@@ -295,6 +314,7 @@
   {
     "num": 20,
     "batch": 2,
+    "priority": 2,
     "id": "railyard_lantern_guard",
     "title": "Quay 4 Night Patrolman Sweeping Storm Lantern",
     "kind": "cutout",
@@ -311,6 +331,7 @@
   {
     "num": 21,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_herman_bruised",
     "title": "35mm Dialogue Portrait \u2014 Herman Voss (Wet Hair, Bruised Jaw, Quiet Gaze)",
     "kind": "portrait",
@@ -326,6 +347,7 @@
   {
     "num": 22,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_emil_soren",
     "title": "35mm Dialogue Portrait \u2014 Dr. Emil Soren Under Morgue Tubes",
     "kind": "portrait",
@@ -342,6 +364,7 @@
   {
     "num": 23,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_gate_watchman",
     "title": "35mm Dialogue Portrait \u2014 Berth 14 Watchman Behind Sleet Glass",
     "kind": "portrait",
@@ -358,6 +381,7 @@
   {
     "num": 24,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_nadia_kowalski",
     "title": "35mm Dialogue Portrait \u2014 Nadia Kowalski in Rain-Beaded Diner Light",
     "kind": "portrait",
@@ -374,6 +398,7 @@
   {
     "num": 25,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_katja_memory",
     "title": "35mm Memory Portrait \u2014 Katja in Dark Wool Scarf by Frozen Canal",
     "kind": "portrait",
@@ -389,6 +414,7 @@
   {
     "num": 26,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_radek_novak",
     "title": "35mm Dialogue Portrait \u2014 Foreman Radek Novak With Sub-Zero Breath",
     "kind": "portrait",
@@ -405,6 +431,7 @@
   {
     "num": 27,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_claire_vance",
     "title": "35mm Dialogue Portrait \u2014 Claire Vance in Blind-Slatted Shadow",
     "kind": "portrait",
@@ -421,6 +448,7 @@
   {
     "num": 28,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_maren_lind",
     "title": "35mm Dialogue Portrait \u2014 Maren Lind With Snow on Black Collar",
     "kind": "portrait",
@@ -437,6 +465,7 @@
   {
     "num": 29,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_henrik_dalgaard",
     "title": "35mm Dialogue Portrait \u2014 Chairman Henrik Dalgaard on Bridge Wing",
     "kind": "portrait",
@@ -453,6 +482,7 @@
   {
     "num": 30,
     "batch": 3,
+    "priority": 2,
     "id": "portrait_harbor_dispatcher",
     "title": "35mm Dialogue Portrait \u2014 Night Harbor Radio Operator Behind Mic",
     "kind": "portrait",
@@ -468,6 +498,7 @@
   {
     "num": 31,
     "batch": 4,
+    "priority": 2,
     "id": "prop_iron_radiator",
     "title": "Cast-Iron Tenement Steam Radiator With Bleed Valve",
     "kind": "cutout",
@@ -483,6 +514,7 @@
   {
     "num": 32,
     "batch": 4,
+    "priority": 2,
     "id": "prop_bakelite_phone",
     "title": "Vintage Black Bakelite Rotary Telephone & Coiled Cord",
     "kind": "cutout",
@@ -498,6 +530,7 @@
   {
     "num": 33,
     "batch": 4,
+    "priority": 2,
     "id": "prop_vestibule_mailboxes",
     "title": "Dented Brass Tenement Mailboxes With Box 4A Forced Open",
     "kind": "cutout",
@@ -513,6 +546,7 @@
   {
     "num": 34,
     "batch": 4,
+    "priority": 2,
     "id": "prop_harbor_streetlamp",
     "title": "Snow-Crusted Cast-Iron Calder Harbor Streetlamp",
     "kind": "cutout",
@@ -528,6 +562,7 @@
   {
     "num": 35,
     "batch": 4,
+    "priority": 2,
     "id": "prop_reefer_container",
     "title": "Open Corrugated Reefer Container 40-B With Seated Frozen Silhouettes",
     "kind": "cutout",
@@ -544,6 +579,7 @@
   {
     "num": 36,
     "batch": 4,
+    "priority": 2,
     "id": "prop_harbor_ambulance",
     "title": "Municipal Harbor Ambulance & Wheeled Morgue Gurney",
     "kind": "cutout",
@@ -560,6 +596,7 @@
   {
     "num": 37,
     "batch": 4,
+    "priority": 2,
     "id": "prop_mooring_bollard",
     "title": "Cast-Iron Quay Mooring Bollard Wrapped With Frozen Hawser",
     "kind": "cutout",
@@ -575,6 +612,7 @@
   {
     "num": 38,
     "batch": 4,
+    "priority": 2,
     "id": "prop_ship_gangway",
     "title": "Serrated Aluminum Ship Boarding Gangway & Rope Stanchions",
     "kind": "cutout",
@@ -590,6 +628,7 @@
   {
     "num": 39,
     "batch": 4,
+    "priority": 2,
     "id": "prop_autopsy_table",
     "title": "Porcelain & Stainless Municipal Morgue Drain Table",
     "kind": "cutout",
@@ -605,6 +644,7 @@
   {
     "num": 40,
     "batch": 4,
+    "priority": 2,
     "id": "prop_mortuary_drawers",
     "title": "Numbered Steel Cold-Drawer Wall Bank in Basement Morgue",
     "kind": "cutout",
@@ -620,6 +660,7 @@
   {
     "num": 41,
     "batch": 5,
+    "priority": 2,
     "id": "prop_freight_boxcar",
     "title": "Riveted Steel Harbor Rail Freight Boxcar With Sliding Door",
     "kind": "cutout",
@@ -635,6 +676,7 @@
   {
     "num": 42,
     "batch": 5,
+    "priority": 2,
     "id": "prop_diner_booth",
     "title": "Seated Booth Silhouettes Behind Rain-Streaked Diner 19 Glass",
     "kind": "cutout",
@@ -651,6 +693,7 @@
   {
     "num": 43,
     "batch": 5,
+    "priority": 2,
     "id": "prop_security_flatbed",
     "title": "Quay 4 Security Pickup Truck With Tire Snow Chains",
     "kind": "cutout",
@@ -667,6 +710,7 @@
   {
     "num": 44,
     "batch": 5,
+    "priority": 2,
     "id": "prop_diner_urn",
     "title": "Commercial Diner Chrome Coffee Urn & Chipped Ceramic Mug",
     "kind": "cutout",
@@ -682,6 +726,7 @@
   {
     "num": 45,
     "batch": 5,
+    "priority": 2,
     "id": "prop_viaduct_lamp",
     "title": "Iron Viaduct Semaphore Signal & Caged Highway Lamp Mast",
     "kind": "cutout",
@@ -697,6 +742,7 @@
   {
     "num": 46,
     "batch": 5,
+    "priority": 2,
     "id": "prop_helga_crate",
     "title": "Salvaged Timber Crate Holding Torch-Cut Riveted Helga Hull Plate",
     "kind": "cutout",
@@ -713,6 +759,7 @@
   {
     "num": 47,
     "batch": 5,
+    "priority": 2,
     "id": "prop_freezer_hooks",
     "title": "Hanging Cold-Storage Chain Hooks & Industrial Bait Cooler",
     "kind": "cutout",
@@ -729,6 +776,7 @@
   {
     "num": 48,
     "batch": 5,
+    "priority": 2,
     "id": "prop_ammonia_manifold",
     "title": "Rime-Frosted Anhydrous Ammonia Pipe Manifold & Purge Wheel",
     "kind": "cutout",
@@ -744,6 +792,7 @@
   {
     "num": 49,
     "batch": 5,
+    "priority": 2,
     "id": "prop_freezer_curtains",
     "title": "Hanging Frost-Scratched PVC Freezer Strip Curtain Frame",
     "kind": "cutout",
@@ -759,6 +808,7 @@
   {
     "num": 50,
     "batch": 5,
+    "priority": 2,
     "id": "prop_brine_grate",
     "title": "Heavy Iron Cold-Storage Floor Brine Drain Grate",
     "kind": "cutout",
@@ -774,6 +824,7 @@
   {
     "num": 51,
     "batch": 6,
+    "priority": 2,
     "id": "prop_reel_recorder",
     "title": "Mid-Century Portable Reel-to-Reel Magnetic Tape Recorder",
     "kind": "cutout",
@@ -790,6 +841,7 @@
   {
     "num": 52,
     "batch": 6,
+    "priority": 2,
     "id": "prop_elevator_dial",
     "title": "Harborview Grand Half-Moon Mechanical Elevator Floor Dial",
     "kind": "cutout",
@@ -805,6 +857,7 @@
   {
     "num": 53,
     "batch": 6,
+    "priority": 2,
     "id": "prop_hotel_trolley",
     "title": "11th-Floor Hotel Service Linen Cart With Folded Towels",
     "kind": "cutout",
@@ -820,6 +873,7 @@
   {
     "num": 54,
     "batch": 6,
+    "priority": 2,
     "id": "prop_suite_decanter",
     "title": "Mid-Century Suite 1104 Bar Cart With Cut-Crystal Decanter",
     "kind": "cutout",
@@ -835,6 +889,7 @@
   {
     "num": 55,
     "batch": 6,
+    "priority": 2,
     "id": "prop_diplomatic_pouch",
     "title": "Leather Actuarial Diplomatic Briefcase With Brass Clasps",
     "kind": "cutout",
@@ -850,6 +905,7 @@
   {
     "num": 56,
     "batch": 6,
+    "priority": 2,
     "id": "prop_pilot_skiff",
     "title": "Harbor Pilot Boarding Skiff Bow Against Steel Hull Rungs",
     "kind": "cutout",
@@ -866,6 +922,7 @@
   {
     "num": 57,
     "batch": 6,
+    "priority": 2,
     "id": "prop_vhf_transceiver",
     "title": "Marine Bridge VHF Channel 16 Radio & Magnesium Distress Flare",
     "kind": "cutout",
@@ -882,6 +939,7 @@
   {
     "num": 58,
     "batch": 6,
+    "priority": 2,
     "id": "prop_bulkhead_door",
     "title": "Heavy Naval Steel Watertight Door With Central Dog-Wheel",
     "kind": "cutout",
@@ -897,6 +955,7 @@
   {
     "num": 59,
     "batch": 6,
+    "priority": 2,
     "id": "prop_bridge_telegraph",
     "title": "Ship Bridge Engine-Order Telegraph & Binnacle Compass",
     "kind": "cutout",
@@ -912,6 +971,7 @@
   {
     "num": 60,
     "batch": 6,
+    "priority": 2,
     "id": "prop_orla_lifering",
     "title": "Ice-Crusted Ship Deck Lifebuoy Ring Mounted on Railing",
     "kind": "cutout",
@@ -927,6 +987,7 @@
   {
     "num": 61,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_zero_dial",
     "title": "Pocket Ledger Scribble \u2014 Spider-Cracked Zeroed Thermostat",
     "kind": "scribble",
@@ -942,6 +1003,7 @@
   {
     "num": 62,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_helga_seal",
     "title": "Pocket Ledger Scribble \u2014 Crushed Brass Customs Seal (Tug Helga)",
     "kind": "scribble",
@@ -957,6 +1019,7 @@
   {
     "num": 63,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_maren_badge",
     "title": "Pocket Ledger Scribble \u2014 Stained Magnetic Port Compliance Badge",
     "kind": "scribble",
@@ -972,6 +1035,7 @@
   {
     "num": 64,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_ammonia_slide",
     "title": "Pocket Ledger Scribble \u2014 Chemical Lung-Frost Autopsy Slide",
     "kind": "scribble",
@@ -987,6 +1051,7 @@
   {
     "num": 65,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_coal_steps",
     "title": "Pocket Ledger Scribble \u2014 Crane 04 Seawall Coal Steps",
     "kind": "scribble",
@@ -1002,6 +1067,7 @@
   {
     "num": 66,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_brother_photo",
     "title": "Pocket Ledger Scribble \u2014 Salt-Curled Seaman Snapshot",
     "kind": "scribble",
@@ -1017,6 +1083,7 @@
   {
     "num": 67,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_helga_sheet",
     "title": "Pocket Ledger Scribble \u2014 Signed Helga Casualty Photostat",
     "kind": "scribble",
@@ -1032,6 +1099,7 @@
   {
     "num": 68,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_freezer_card",
     "title": "Pocket Ledger Scribble \u2014 Punched Quay 4 Freezer Access Card",
     "kind": "scribble",
@@ -1047,6 +1115,7 @@
   {
     "num": 69,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_shattered_lamp",
     "title": "Pocket Ledger Scribble \u2014 Shattered Sodium Lamp & Iron Wrench",
     "kind": "scribble",
@@ -1062,6 +1131,7 @@
   {
     "num": 70,
     "batch": 7,
+    "priority": 2,
     "id": "scribble_canal_matchbook",
     "title": "Pocket Ledger Scribble \u2014 Damp Canal-Street Matchbook",
     "kind": "scribble",
@@ -1077,6 +1147,7 @@
   {
     "num": 71,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_room_tag",
     "title": "Pocket Ledger Scribble \u2014 Katja's Diamond Brass Key Tag #14",
     "kind": "scribble",
@@ -1092,6 +1163,7 @@
   {
     "num": 72,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_torch_weld",
     "title": "Pocket Ledger Scribble \u2014 Oxy-Acetylene Torch Cut Across Keel",
     "kind": "scribble",
@@ -1107,6 +1179,7 @@
   {
     "num": 73,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_carbon_manifest",
     "title": "Pocket Ledger Scribble \u2014 Wax-Interleaved Carbon Shipping Manifest",
     "kind": "scribble",
@@ -1122,6 +1195,7 @@
   {
     "num": 74,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_purge_valve",
     "title": "Pocket Ledger Scribble \u2014 Emergency Ammonia Purge Wheel",
     "kind": "scribble",
@@ -1137,6 +1211,7 @@
   {
     "num": 75,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_tape_spools",
     "title": "Pocket Ledger Scribble \u2014 Twin Magnetic Tape Spools & Waveform",
     "kind": "scribble",
@@ -1152,6 +1227,7 @@
   {
     "num": 76,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_suite_fob",
     "title": "Pocket Ledger Scribble \u2014 Harborview Grand Suite 1104 Key Fob",
     "kind": "scribble",
@@ -1167,6 +1243,7 @@
   {
     "num": 77,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_auditor_wire",
     "title": "Pocket Ledger Scribble \u2014 Bought Federal Auditor Wire Slip",
     "kind": "scribble",
@@ -1182,6 +1259,7 @@
   {
     "num": 78,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_bullet_glass",
     "title": "Pocket Ledger Scribble \u2014 Spider-Cracked 11th-Floor Window Pane",
     "kind": "scribble",
@@ -1197,6 +1275,7 @@
   {
     "num": 79,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_marine_flare",
     "title": "Pocket Ledger Scribble \u2014 Burning Magnesium Hand Distress Flare",
     "kind": "scribble",
@@ -1212,6 +1291,7 @@
   {
     "num": 80,
     "batch": 8,
+    "priority": 2,
     "id": "scribble_vhf_microphone",
     "title": "Pocket Ledger Scribble \u2014 Coiled VHF Ch. 16 Fist Microphone",
     "kind": "scribble",
@@ -1227,6 +1307,7 @@
   {
     "num": 81,
     "batch": 9,
+    "priority": 2,
     "id": "modal_wax_envelope",
     "title": "Tactile Modal Plate \u2014 Box 4A Damp Envelope With Oxblood Wax Seal",
     "kind": "plate",
@@ -1242,6 +1323,7 @@
   {
     "num": 82,
     "batch": 9,
+    "priority": 2,
     "id": "modal_revolver_cylinder",
     "title": "Tactile Modal Plate \u2014 Open .38 Cylinder Showing Two Brass Rounds",
     "kind": "plate",
@@ -1257,6 +1339,7 @@
   {
     "num": 83,
     "batch": 9,
+    "priority": 2,
     "id": "modal_zero_thermostat",
     "title": "Tactile Modal Plate \u2014 Frost-Cracked Reefer Dial With Red Needle at Zero",
     "kind": "plate",
@@ -1272,6 +1355,7 @@
   {
     "num": 84,
     "batch": 9,
+    "priority": 2,
     "id": "modal_clerk_effects",
     "title": "Tactile Modal Plate \u2014 Oxblood-Streaked Port Badge & Tug Helga Seal",
     "kind": "plate",
@@ -1287,6 +1371,7 @@
   {
     "num": 85,
     "batch": 9,
+    "priority": 2,
     "id": "modal_autopsy_certificate",
     "title": "Tactile Modal Plate \u2014 Pre-Signed Hypothermia Sheet & Ammonia Slide",
     "kind": "plate",
@@ -1302,6 +1387,7 @@
   {
     "num": 86,
     "batch": 9,
+    "priority": 2,
     "id": "modal_diner_formica",
     "title": "Tactile Modal Plate \u2014 Diner 19 Booth Table Under Sodium Amber Light",
     "kind": "plate",
@@ -1317,6 +1403,7 @@
   {
     "num": 87,
     "batch": 9,
+    "priority": 2,
     "id": "modal_sabotaged_keel",
     "title": "Tactile Modal Plate \u2014 Rime-Scraped Torch Cut on Helga Keel Plate",
     "kind": "plate",
@@ -1332,6 +1419,7 @@
   {
     "num": 88,
     "batch": 9,
+    "priority": 2,
     "id": "modal_confiscation_tin",
     "title": "Tactile Modal Plate \u2014 Seamen's Stopped Watches & Katja's Brass Tag #14",
     "kind": "plate",
@@ -1347,6 +1435,7 @@
   {
     "num": 89,
     "batch": 9,
+    "priority": 2,
     "id": "modal_brass_reels",
     "title": "Tactile Modal Plate \u2014 Spinning Tungsten-Brass Magnetic Tape Reels",
     "kind": "plate",
@@ -1362,6 +1451,7 @@
   {
     "num": 90,
     "batch": 9,
+    "priority": 2,
     "id": "modal_marine_vhf",
     "title": "Tactile Modal Plate \u2014 Ice-Crusted VHF Dial Tuned to 156.80 MHz Ch. 16",
     "kind": "plate",
@@ -1377,6 +1467,7 @@
   {
     "num": 91,
     "batch": 10,
+    "priority": 2,
     "id": "scene_tenement_stairwell",
     "title": "35mm Chapter Plate \u2014 Four-Flight Tenement Cutaway & Curb Sedan",
     "kind": "plate",
@@ -1392,6 +1483,7 @@
   {
     "num": 92,
     "batch": 10,
+    "priority": 2,
     "id": "scene_berth_fourteen",
     "title": "35mm Chapter Plate \u2014 Moored MV Orla & Crane 04 Oxblood Beacon",
     "kind": "plate",
@@ -1407,6 +1499,7 @@
   {
     "num": 93,
     "batch": 10,
+    "priority": 2,
     "id": "scene_basement_morgue",
     "title": "35mm Chapter Plate \u2014 Dr. Soren & Herman Across the Autopsy Table",
     "kind": "plate",
@@ -1422,6 +1515,7 @@
   {
     "num": 94,
     "batch": 10,
+    "priority": 2,
     "id": "scene_iron_viaduct",
     "title": "35mm Chapter Plate \u2014 Elevated Iron Viaduct & Boxcar Searchlights",
     "kind": "plate",
@@ -1437,6 +1531,7 @@
   {
     "num": 95,
     "batch": 10,
+    "priority": 2,
     "id": "scene_diner_nineteen",
     "title": "35mm Chapter Plate \u2014 All-Night Diner 19 Glowing Sodium Amber in Snow",
     "kind": "plate",
@@ -1452,6 +1547,7 @@
   {
     "num": 96,
     "batch": 10,
+    "priority": 2,
     "id": "scene_katja_canal",
     "title": "35mm Memory Plate \u2014 Katja by the Frozen Calder Canal Rail",
     "kind": "plate",
@@ -1467,6 +1563,7 @@
   {
     "num": 97,
     "batch": 10,
+    "priority": 2,
     "id": "scene_freezer_catwalks",
     "title": "35mm Chapter Plate \u2014 Three-Tier -18C Cold-Storage Catwalks",
     "kind": "plate",
@@ -1482,6 +1579,7 @@
   {
     "num": 98,
     "batch": 10,
+    "priority": 2,
     "id": "scene_suite_lounge",
     "title": "35mm Chapter Plate \u2014 Hushed Suite 1104 Above the Harbor Blizzard",
     "kind": "plate",
@@ -1497,6 +1595,7 @@
   {
     "num": 99,
     "batch": 10,
+    "priority": 2,
     "id": "scene_listing_orla",
     "title": "35mm Chapter Plate \u2014 15-Degree Listing MV Orla & Magnesium Flare",
     "kind": "plate",
@@ -1512,6 +1611,7 @@
   {
     "num": 100,
     "batch": 10,
+    "priority": 2,
     "id": "scene_breakwater_dawn",
     "title": "35mm Finale Plate \u2014 05:35 AM Grey Dawn Over Calder Breakwater",
     "kind": "plate",
@@ -1527,6 +1627,7 @@
   {
     "num": 101,
     "batch": 11,
+    "priority": 2,
     "id": "ui_criterion_title",
     "title": "Criterion Key Art \u2014 Lone Figure on Snowy Quay Facing Listing Ship",
     "kind": "plate",
@@ -1542,6 +1643,7 @@
   {
     "num": 102,
     "batch": 11,
+    "priority": 2,
     "id": "ui_harbor_compass",
     "title": "Hand-Inked Harbor Pilot Compass Rose & Tide Dial Emblem",
     "kind": "scribble",
@@ -1557,6 +1659,7 @@
   {
     "num": 103,
     "batch": 11,
+    "priority": 2,
     "id": "ui_film_splice",
     "title": "Archival 35mm Acetate Film-Splice Leader With Sprocket Holes",
     "kind": "plate",
@@ -1572,6 +1675,7 @@
   {
     "num": 104,
     "batch": 11,
+    "priority": 2,
     "id": "ui_deduction_stamp",
     "title": "Hand-Carved Maritime Anchor & Balance Rubber-Stamp Emblem",
     "kind": "scribble",
@@ -1587,6 +1691,7 @@
   {
     "num": 105,
     "batch": 11,
+    "priority": 2,
     "id": "scene_seawall_epilogue",
     "title": "35mm Epilogue Still-Life \u2014 Wet Pocket Ledger, Tag #14 & .38 on Seawall",
     "kind": "plate",
@@ -1598,5 +1703,245 @@
       "assets/cooked/scenes/scene_epilogue_seawall_ledger.webp"
     ],
     "prompt": "Quiet 35mm monochrome morning still-life on snow-dusted granite seawall stone: an open damp pocket notebook fluttering in dawn wind beside a diamond brass key tag and an unloaded snub-nose revolver, zero color. 35mm anamorphic Janus Films and Sin City hand-inked noir graphic-novel frame, deep velvet India-ink blacks (#070709), crisp bone-white highlights (#ECE6D8), tactile 35mm film grain and copperplate crosshatching, strictly zero neon or sci-fi glow, no speech bubbles, no text watermark."
+  },
+  {
+    "num": 106,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_walk_contact_a",
+    "title": "Herman Voss Walk Frame 1 \u2014 Right Boot Contact Strike",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/106_herman_walk_contact_a.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_walk_contact_a.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 1: right boot heel strike forward, left coat tail swinging back, quiet resolute posture. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 107,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_walk_pass_a",
+    "title": "Herman Voss Walk Frame 2 \u2014 Passing Stride Over Right Boot",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/107_herman_walk_pass_a.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_walk_pass_a.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 2: passing stride over planted right boot, hands near coat pockets, quiet downward gaze. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 108,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_walk_contact_b",
+    "title": "Herman Voss Walk Frame 3 \u2014 Left Boot Contact Strike",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/108_herman_walk_contact_b.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_walk_contact_b.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 3: left boot heel strike forward, right shoulder swinging naturally, wool coat parting slightly. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 109,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_walk_pass_b",
+    "title": "Herman Voss Walk Frame 4 \u2014 Passing Stride Over Left Boot",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/109_herman_walk_pass_b.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_walk_pass_b.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, walk cycle frame 4: passing stride over planted left boot, shoulders hunched slightly against winter draft. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 110,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_hurry_stride",
+    "title": "Herman Voss \u2014 Urgent Brisk Forward Hurry Stride",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/110_herman_hurry_stride.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_hurry_stride.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, urgent brisk forward-leaning stride with overcoat hem billowing sharply behind him. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 111,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_turn_pivot",
+    "title": "Herman Voss \u2014 Mid-Turn Pivot Over Shoulder",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/111_herman_turn_pivot.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_turn_pivot.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, mid-turn pivot glancing sharply back over his shoulder as his heavy wool coat flares around his calves. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 112,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_stair_descend_a",
+    "title": "Herman Voss Descending Stairs Frame A \u2014 Lower Step Plant",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/112_herman_stair_descend_a.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_stair_descend_a.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, descending stairs frame A: right boot reaching downward onto a lower step, left hand grazing an unseen handrail, no stairs drawn. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 113,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_stair_descend_b",
+    "title": "Herman Voss Descending Stairs Frame B \u2014 Passing Downward",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/113_herman_stair_descend_b.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_stair_descend_b.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, descending stairs frame B: left foot stepping down past bent right knee, wool coat draping along downward diagonal slope, no stairs drawn. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 114,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_stair_ascend_a",
+    "title": "Herman Voss Ascending Stairs Frame A \u2014 Knee Raised Climb",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/114_herman_stair_ascend_a.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_stair_ascend_a.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, ascending stairs frame A: leaning forward climbing a step, right knee raised onto higher tread, no stairs drawn. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 115,
+    "batch": 12,
+    "priority": 1,
+    "id": "herman_stair_ascend_b",
+    "title": "Herman Voss Ascending Stairs Frame B \u2014 Upward Push-Off",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01b_herman_locomotion/115_herman_stair_ascend_b.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_stair_ascend_b.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, ascending stairs frame B: pushing upward onto planted left boot, right hand raised slightly forward for balance, no stairs drawn. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 116,
+    "batch": 13,
+    "priority": 1,
+    "id": "herman_crouch_walk",
+    "title": "Herman Voss \u2014 Low Stealth Creeping Stride",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01c_herman_actions/116_herman_crouch_walk.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_crouch_walk.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, low stealth creeping stride with knees bent and head tucked deep into upturned coat collar. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 117,
+    "batch": 13,
+    "priority": 1,
+    "id": "herman_kneel_inspect",
+    "title": "Herman Voss \u2014 Kneeling Clue Inspection Pose",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01c_herman_actions/117_herman_kneel_inspect.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_kneel_inspect.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, kneeling on one knee examining a low floor or mailbox clue closely with bare right hand extended. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 118,
+    "batch": 13,
+    "priority": 1,
+    "id": "herman_door_knock",
+    "title": "Herman Voss \u2014 Door Knock & Latch Reach Pose",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01c_herman_actions/118_herman_door_knock.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_door_knock.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, standing tall raising his right knuckles to knock on a door or grip a latch. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 119,
+    "batch": 13,
+    "priority": 1,
+    "id": "herman_wall_lean",
+    "title": "Herman Voss \u2014 Quiet Reflective Wall-Lean Idle",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01c_herman_actions/119_herman_wall_lean.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_wall_lean.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, quiet reflective idle leaning one shoulder back as if against a tenement wall, hands deep in coat pockets, weary eyes. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 120,
+    "batch": 13,
+    "priority": 1,
+    "id": "herman_collar_snow",
+    "title": "Herman Voss \u2014 Bracing Collar Tightly Against Winter Snow",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "master_path": "assets/art_pack/01c_herman_actions/120_herman_collar_snow.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_collar_snow.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, pulling his heavy wool coat collar tightly up around his jaw while bracing against blowing winter snow. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
   }
 ]
