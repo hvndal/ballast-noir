@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 105,
-  "total_completed": 34,
-  "total_queued": 71,
+  "total_completed": 37,
+  "total_queued": 68,
   "assets": [
     {
       "num": 1,
@@ -710,6 +710,72 @@
           "w": 125,
           "h": 560,
           "bytes": 24314
+        }
+      ]
+    },
+    {
+      "num": 35,
+      "batch": 4,
+      "id": "prop_reefer_container",
+      "title": "Open Corrugated Reefer Container 40-B With Seated Frozen Silhouettes",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/035_prop_reefer_container.webp",
+      "master_bytes": 103422,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch02/container_40b.webp",
+          "w": 800,
+          "h": 560,
+          "bytes": 102010
+        },
+        {
+          "path": "assets/cooked/props/prop_reefer_container.webp",
+          "w": 800,
+          "h": 560,
+          "bytes": 102010
+        }
+      ]
+    },
+    {
+      "num": 36,
+      "batch": 4,
+      "id": "prop_harbor_ambulance",
+      "title": "Municipal Harbor Ambulance & Wheeled Morgue Gurney",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/036_prop_harbor_ambulance.webp",
+      "master_bytes": 73290,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch02/harbor_ambulance.webp",
+          "w": 1027,
+          "h": 536,
+          "bytes": 82464
+        },
+        {
+          "path": "assets/cooked/props/prop_harbor_ambulance.webp",
+          "w": 1027,
+          "h": 536,
+          "bytes": 82464
+        }
+      ]
+    },
+    {
+      "num": 37,
+      "batch": 4,
+      "id": "prop_mooring_bollard",
+      "title": "Cast-Iron Quay Mooring Bollard Wrapped With Frozen Hawser",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/037_prop_mooring_bollard.webp",
+      "master_bytes": 144098,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_mooring_bollard.webp",
+          "w": 638,
+          "h": 560,
+          "bytes": 119908
         }
       ]
     }

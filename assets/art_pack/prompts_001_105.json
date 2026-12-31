@@ -533,7 +533,7 @@
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/035_prop_reefer_container.webp",
     "cooked_paths": [
       "assets/cooked/ch02/container_40b.webp",
@@ -549,7 +549,7 @@
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/036_prop_harbor_ambulance.webp",
     "cooked_paths": [
       "assets/cooked/ch02/harbor_ambulance.webp",
@@ -565,7 +565,7 @@
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/037_prop_mooring_bollard.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_mooring_bollard.webp"
