@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 105,
-  "total_completed": 24,
-  "total_queued": 81,
+  "total_completed": 34,
+  "total_queued": 71,
   "assets": [
     {
       "num": 1,
@@ -506,6 +506,210 @@
           "w": 512,
           "h": 512,
           "bytes": 58460
+        }
+      ]
+    },
+    {
+      "num": 25,
+      "batch": 3,
+      "id": "portrait_katja_memory",
+      "title": "35mm Memory Portrait \u2014 Katja in Dark Wool Scarf by Frozen Canal",
+      "kind": "portrait",
+      "chapter": "ch03-ch04",
+      "master_path": "assets/art_pack/03_noir_portraits/025_portrait_katja_memory.webp",
+      "master_bytes": 123554,
+      "cooked": [
+        {
+          "path": "assets/cooked/portraits/portrait_katja_memory.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 24360
+        }
+      ]
+    },
+    {
+      "num": 26,
+      "batch": 3,
+      "id": "portrait_radek_novak",
+      "title": "35mm Dialogue Portrait \u2014 Foreman Radek Novak With Sub-Zero Breath",
+      "kind": "portrait",
+      "chapter": "ch04",
+      "master_path": "assets/art_pack/03_noir_portraits/026_portrait_radek_novak.webp",
+      "master_bytes": 161374,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch04/portrait_novak.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 56104
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_radek_novak.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 56104
+        }
+      ]
+    },
+    {
+      "num": 27,
+      "batch": 3,
+      "id": "portrait_claire_vance",
+      "title": "35mm Dialogue Portrait \u2014 Claire Vance in Blind-Slatted Shadow",
+      "kind": "portrait",
+      "chapter": "ch05",
+      "master_path": "assets/art_pack/03_noir_portraits/027_portrait_claire_vance.webp",
+      "master_bytes": 209722,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch05/portrait_claire.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 52332
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_claire_vance.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 52332
+        }
+      ]
+    },
+    {
+      "num": 28,
+      "batch": 3,
+      "id": "portrait_maren_lind",
+      "title": "35mm Dialogue Portrait \u2014 Maren Lind With Snow on Black Collar",
+      "kind": "portrait",
+      "chapter": "ch05-ch06",
+      "master_path": "assets/art_pack/03_noir_portraits/028_portrait_maren_lind.webp",
+      "master_bytes": 70534,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch05/portrait_maren.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 25506
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_maren_lind.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 25506
+        }
+      ]
+    },
+    {
+      "num": 29,
+      "batch": 3,
+      "id": "portrait_henrik_dalgaard",
+      "title": "35mm Dialogue Portrait \u2014 Chairman Henrik Dalgaard on Bridge Wing",
+      "kind": "portrait",
+      "chapter": "ch06",
+      "master_path": "assets/art_pack/03_noir_portraits/029_portrait_henrik_dalgaard.webp",
+      "master_bytes": 270694,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch06/portrait_dalgaard.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 70268
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_henrik_dalgaard.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 70268
+        }
+      ]
+    },
+    {
+      "num": 30,
+      "batch": 3,
+      "id": "portrait_harbor_dispatcher",
+      "title": "35mm Dialogue Portrait \u2014 Night Harbor Radio Operator Behind Mic",
+      "kind": "portrait",
+      "chapter": "ch01-ch02",
+      "master_path": "assets/art_pack/03_noir_portraits/030_portrait_harbor_dispatcher.webp",
+      "master_bytes": 290554,
+      "cooked": [
+        {
+          "path": "assets/cooked/portraits/portrait_harbor_dispatcher.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 71566
+        }
+      ]
+    },
+    {
+      "num": 31,
+      "batch": 4,
+      "id": "prop_iron_radiator",
+      "title": "Cast-Iron Tenement Steam Radiator With Bleed Valve",
+      "kind": "cutout",
+      "chapter": "ch01",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/031_prop_iron_radiator.webp",
+      "master_bytes": 104756,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_iron_radiator.webp",
+          "w": 447,
+          "h": 560,
+          "bytes": 70820
+        }
+      ]
+    },
+    {
+      "num": 32,
+      "batch": 4,
+      "id": "prop_bakelite_phone",
+      "title": "Vintage Black Bakelite Rotary Telephone & Coiled Cord",
+      "kind": "cutout",
+      "chapter": "ch01",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/032_prop_bakelite_phone.webp",
+      "master_bytes": 92726,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_bakelite_phone.webp",
+          "w": 692,
+          "h": 560,
+          "bytes": 90274
+        }
+      ]
+    },
+    {
+      "num": 33,
+      "batch": 4,
+      "id": "prop_vestibule_mailboxes",
+      "title": "Dented Brass Tenement Mailboxes With Box 4A Forced Open",
+      "kind": "cutout",
+      "chapter": "ch01",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/033_prop_vestibule_mailboxes.webp",
+      "master_bytes": 93314,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_vestibule_mailboxes.webp",
+          "w": 610,
+          "h": 560,
+          "bytes": 81316
+        }
+      ]
+    },
+    {
+      "num": 34,
+      "batch": 4,
+      "id": "prop_harbor_streetlamp",
+      "title": "Snow-Crusted Cast-Iron Calder Harbor Streetlamp",
+      "kind": "cutout",
+      "chapter": "ch01-ch02",
+      "master_path": "assets/art_pack/04_ch01_ch02_props/034_prop_harbor_streetlamp.webp",
+      "master_bytes": 40140,
+      "cooked": [
+        {
+          "path": "assets/cooked/props/prop_harbor_streetlamp.webp",
+          "w": 125,
+          "h": 560,
+          "bytes": 24314
         }
       ]
     }

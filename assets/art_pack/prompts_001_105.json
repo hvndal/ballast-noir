@@ -379,7 +379,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch03-ch04",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/025_portrait_katja_memory.webp",
     "cooked_paths": [
       "assets/cooked/portraits/portrait_katja_memory.webp"
@@ -394,7 +394,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch04",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/026_portrait_radek_novak.webp",
     "cooked_paths": [
       "assets/cooked/ch04/portrait_novak.webp",
@@ -410,7 +410,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch05",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/027_portrait_claire_vance.webp",
     "cooked_paths": [
       "assets/cooked/ch05/portrait_claire.webp",
@@ -426,7 +426,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch05-ch06",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/028_portrait_maren_lind.webp",
     "cooked_paths": [
       "assets/cooked/ch05/portrait_maren.webp",
@@ -442,7 +442,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch06",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/029_portrait_henrik_dalgaard.webp",
     "cooked_paths": [
       "assets/cooked/ch06/portrait_dalgaard.webp",
@@ -458,7 +458,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch01-ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/030_portrait_harbor_dispatcher.webp",
     "cooked_paths": [
       "assets/cooked/portraits/portrait_harbor_dispatcher.webp"
@@ -473,7 +473,7 @@
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch01",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/031_prop_iron_radiator.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_iron_radiator.webp"
@@ -488,7 +488,7 @@
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch01",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/032_prop_bakelite_phone.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_bakelite_phone.webp"
@@ -503,7 +503,7 @@
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch01",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/033_prop_vestibule_mailboxes.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_vestibule_mailboxes.webp"
@@ -518,7 +518,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch01-ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/04_ch01_ch02_props/034_prop_harbor_streetlamp.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_harbor_streetlamp.webp"

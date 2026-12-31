@@ -1,6 +1,6 @@
 # BALLAST — 105-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **24 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **73 total AI artworks** currently in repo).
+- **Completed & Cooked in Repo:** **34 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **83 total AI artworks** currently in repo).
 - **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
 - **Full Machine-Readable Prompt Queue (`001–105`):** [`prompts_001_105.json`](prompts_001_105.json)
 
@@ -39,16 +39,16 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 | `022` | Batch `03` | `portrait_emil_soren` | portrait (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/portrait_soren.webp`, `assets/cooked/portraits/portrait_emil_soren.webp` |
 | `023` | Batch `03` | `portrait_gate_watchman` | portrait (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/portrait_guard.webp`, `assets/cooked/portraits/portrait_gate_watchman.webp` |
 | `024` | Batch `03` | `portrait_nadia_kowalski` | portrait (1:1) | `ch03-ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/portrait_nadia.webp`, `assets/cooked/portraits/portrait_nadia_kowalski.webp` |
-| `025` | Batch `03` | `portrait_katja_memory` | portrait (1:1) | `ch03-ch04` | **QUEUED** | `assets/cooked/portraits/portrait_katja_memory.webp` |
-| `026` | Batch `03` | `portrait_radek_novak` | portrait (1:1) | `ch04` | **QUEUED** | `assets/cooked/ch04/portrait_novak.webp`, `assets/cooked/portraits/portrait_radek_novak.webp` |
-| `027` | Batch `03` | `portrait_claire_vance` | portrait (1:1) | `ch05` | **QUEUED** | `assets/cooked/ch05/portrait_claire.webp`, `assets/cooked/portraits/portrait_claire_vance.webp` |
-| `028` | Batch `03` | `portrait_maren_lind` | portrait (1:1) | `ch05-ch06` | **QUEUED** | `assets/cooked/ch05/portrait_maren.webp`, `assets/cooked/portraits/portrait_maren_lind.webp` |
-| `029` | Batch `03` | `portrait_henrik_dalgaard` | portrait (1:1) | `ch06` | **QUEUED** | `assets/cooked/ch06/portrait_dalgaard.webp`, `assets/cooked/portraits/portrait_henrik_dalgaard.webp` |
-| `030` | Batch `03` | `portrait_harbor_dispatcher` | portrait (1:1) | `ch01-ch02` | **QUEUED** | `assets/cooked/portraits/portrait_harbor_dispatcher.webp` |
-| `031` | Batch `04` | `prop_iron_radiator` | cutout (1:1) | `ch01` | **QUEUED** | `assets/cooked/props/prop_iron_radiator.webp` |
-| `032` | Batch `04` | `prop_bakelite_phone` | cutout (1:1) | `ch01` | **QUEUED** | `assets/cooked/props/prop_bakelite_phone.webp` |
-| `033` | Batch `04` | `prop_vestibule_mailboxes` | cutout (1:1) | `ch01` | **QUEUED** | `assets/cooked/props/prop_vestibule_mailboxes.webp` |
-| `034` | Batch `04` | `prop_harbor_streetlamp` | cutout (3:4) | `ch01-ch02` | **QUEUED** | `assets/cooked/props/prop_harbor_streetlamp.webp` |
+| `025` | Batch `03` | `portrait_katja_memory` | portrait (1:1) | `ch03-ch04` | **DONE (Nano Banana 3)** | `assets/cooked/portraits/portrait_katja_memory.webp` |
+| `026` | Batch `03` | `portrait_radek_novak` | portrait (1:1) | `ch04` | **DONE (Nano Banana 3)** | `assets/cooked/ch04/portrait_novak.webp`, `assets/cooked/portraits/portrait_radek_novak.webp` |
+| `027` | Batch `03` | `portrait_claire_vance` | portrait (1:1) | `ch05` | **DONE (Nano Banana 3)** | `assets/cooked/ch05/portrait_claire.webp`, `assets/cooked/portraits/portrait_claire_vance.webp` |
+| `028` | Batch `03` | `portrait_maren_lind` | portrait (1:1) | `ch05-ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch05/portrait_maren.webp`, `assets/cooked/portraits/portrait_maren_lind.webp` |
+| `029` | Batch `03` | `portrait_henrik_dalgaard` | portrait (1:1) | `ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch06/portrait_dalgaard.webp`, `assets/cooked/portraits/portrait_henrik_dalgaard.webp` |
+| `030` | Batch `03` | `portrait_harbor_dispatcher` | portrait (1:1) | `ch01-ch02` | **DONE (Nano Banana 3)** | `assets/cooked/portraits/portrait_harbor_dispatcher.webp` |
+| `031` | Batch `04` | `prop_iron_radiator` | cutout (1:1) | `ch01` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_iron_radiator.webp` |
+| `032` | Batch `04` | `prop_bakelite_phone` | cutout (1:1) | `ch01` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_bakelite_phone.webp` |
+| `033` | Batch `04` | `prop_vestibule_mailboxes` | cutout (1:1) | `ch01` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_vestibule_mailboxes.webp` |
+| `034` | Batch `04` | `prop_harbor_streetlamp` | cutout (3:4) | `ch01-ch02` | **DONE (Nano Banana 3)** | `assets/cooked/props/prop_harbor_streetlamp.webp` |
 | `035` | Batch `04` | `prop_reefer_container` | cutout (4:3) | `ch02` | **QUEUED** | `assets/cooked/ch02/container_40b.webp`, `assets/cooked/props/prop_reefer_container.webp` |
 | `036` | Batch `04` | `prop_harbor_ambulance` | cutout (4:3) | `ch02` | **QUEUED** | `assets/cooked/ch02/harbor_ambulance.webp`, `assets/cooked/props/prop_harbor_ambulance.webp` |
 | `037` | Batch `04` | `prop_mooring_bollard` | cutout (1:1) | `ch02` | **QUEUED** | `assets/cooked/props/prop_mooring_bollard.webp` |
