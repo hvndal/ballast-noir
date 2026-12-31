@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 105,
-  "total_completed": 12,
-  "total_queued": 93,
+  "total_completed": 22,
+  "total_queued": 83,
   "assets": [
     {
       "num": 1,
@@ -224,6 +224,240 @@
           "w": 215,
           "h": 560,
           "bytes": 39940
+        }
+      ]
+    },
+    {
+      "num": 13,
+      "batch": 2,
+      "id": "berth_turnstile_watchman",
+      "title": "Berth 14 Turnstile Watchman in Heavy Oilskin Slicker",
+      "kind": "cutout",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/02_cast_sprites/013_berth_turnstile_watchman.webp",
+      "master_bytes": 97032,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch02/guard_cutout.webp",
+          "w": 229,
+          "h": 560,
+          "bytes": 46982
+        },
+        {
+          "path": "assets/cooked/sprites/berth_turnstile_watchman.webp",
+          "w": 229,
+          "h": 560,
+          "bytes": 46982
+        }
+      ]
+    },
+    {
+      "num": 14,
+      "batch": 2,
+      "id": "nadia_parka_standing",
+      "title": "Nadia Kowalski \u2014 Heavy Knit Sweater, Winter Parka & Ear Pencil",
+      "kind": "cutout",
+      "chapter": "ch03",
+      "master_path": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+      "master_bytes": 77088,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch03/nadia_cutout.webp",
+          "w": 226,
+          "h": 560,
+          "bytes": 42010
+        },
+        {
+          "path": "assets/cooked/sprites/nadia_parka_standing.webp",
+          "w": 226,
+          "h": 560,
+          "bytes": 42010
+        }
+      ]
+    },
+    {
+      "num": 15,
+      "batch": 2,
+      "id": "nadia_soaked_packet",
+      "title": "Nadia Kowalski \u2014 Shivering From Engine Shaft With Oiled-Silk Packet",
+      "kind": "cutout",
+      "chapter": "ch06",
+      "master_path": "assets/art_pack/02_cast_sprites/015_nadia_soaked_packet.webp",
+      "master_bytes": 77806,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch06/nadia_rescued_cutout.webp",
+          "w": 181,
+          "h": 560,
+          "bytes": 41732
+        },
+        {
+          "path": "assets/cooked/sprites/nadia_soaked_packet.webp",
+          "w": 181,
+          "h": 560,
+          "bytes": 41732
+        }
+      ]
+    },
+    {
+      "num": 16,
+      "batch": 2,
+      "id": "novak_freezer_vest",
+      "title": "Foreman Radek Novak \u2014 Quilted Sub-Zero Vest & Belt Key Ring",
+      "kind": "cutout",
+      "chapter": "ch04",
+      "master_path": "assets/art_pack/02_cast_sprites/016_novak_freezer_vest.webp",
+      "master_bytes": 111060,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch04/novak_cutout.webp",
+          "w": 260,
+          "h": 560,
+          "bytes": 53306
+        },
+        {
+          "path": "assets/cooked/sprites/novak_freezer_vest.webp",
+          "w": 260,
+          "h": 560,
+          "bytes": 53306
+        }
+      ]
+    },
+    {
+      "num": 17,
+      "batch": 2,
+      "id": "claire_vance_standing",
+      "title": "Claire Vance \u2014 Tailored Turtleneck & Crystal Glass in Suite 1104",
+      "kind": "cutout",
+      "chapter": "ch05",
+      "master_path": "assets/art_pack/02_cast_sprites/017_claire_vance_standing.webp",
+      "master_bytes": 49018,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch05/claire_cutout.webp",
+          "w": 190,
+          "h": 560,
+          "bytes": 30064
+        },
+        {
+          "path": "assets/cooked/sprites/claire_vance_standing.webp",
+          "w": 190,
+          "h": 560,
+          "bytes": 30064
+        }
+      ]
+    },
+    {
+      "num": 18,
+      "batch": 2,
+      "id": "maren_lind_overcoat",
+      "title": "Maren Lind \u2014 Snow-Dusted Black Overcoat & Leather Portfolio",
+      "kind": "cutout",
+      "chapter": "ch05-ch06",
+      "master_path": "assets/art_pack/02_cast_sprites/018_maren_lind_overcoat.webp",
+      "master_bytes": 32626,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch05/maren_cutout.webp",
+          "w": 174,
+          "h": 560,
+          "bytes": 23258
+        },
+        {
+          "path": "assets/cooked/sprites/maren_lind_overcoat.webp",
+          "w": 174,
+          "h": 560,
+          "bytes": 23258
+        }
+      ]
+    },
+    {
+      "num": 19,
+      "batch": 2,
+      "id": "dalgaard_bridge_cashmere",
+      "title": "Chairman Henrik Dalgaard \u2014 Cropped Silver Hair & Heavy Cashmere Coat",
+      "kind": "cutout",
+      "chapter": "ch06",
+      "master_path": "assets/art_pack/02_cast_sprites/019_dalgaard_bridge_cashmere.webp",
+      "master_bytes": 61362,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch06/dalgaard_cutout.webp",
+          "w": 175,
+          "h": 560,
+          "bytes": 32860
+        },
+        {
+          "path": "assets/cooked/sprites/dalgaard_bridge_cashmere.webp",
+          "w": 175,
+          "h": 560,
+          "bytes": 32860
+        }
+      ]
+    },
+    {
+      "num": 20,
+      "batch": 2,
+      "id": "railyard_lantern_guard",
+      "title": "Quay 4 Night Patrolman Sweeping Storm Lantern",
+      "kind": "cutout",
+      "chapter": "ch03-ch04",
+      "master_path": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
+      "master_bytes": 87614,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch03/patrol_guard_cutout.webp",
+          "w": 393,
+          "h": 560,
+          "bytes": 54304
+        },
+        {
+          "path": "assets/cooked/sprites/railyard_lantern_guard.webp",
+          "w": 393,
+          "h": 560,
+          "bytes": 54304
+        }
+      ]
+    },
+    {
+      "num": 21,
+      "batch": 3,
+      "id": "portrait_herman_bruised",
+      "title": "35mm Dialogue Portrait \u2014 Herman Voss (Wet Hair, Bruised Jaw, Quiet Gaze)",
+      "kind": "portrait",
+      "chapter": "ch03-ch06",
+      "master_path": "assets/art_pack/03_noir_portraits/021_portrait_herman_bruised.webp",
+      "master_bytes": 223732,
+      "cooked": [
+        {
+          "path": "assets/cooked/portraits/portrait_herman_injured.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 49866
+        }
+      ]
+    },
+    {
+      "num": 22,
+      "batch": 3,
+      "id": "portrait_emil_soren",
+      "title": "35mm Dialogue Portrait \u2014 Dr. Emil Soren Under Morgue Tubes",
+      "kind": "portrait",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/03_noir_portraits/022_portrait_emil_soren.webp",
+      "master_bytes": 229024,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch02/portrait_soren.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 52124
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_emil_soren.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 52124
         }
       ]
     }

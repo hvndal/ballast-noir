@@ -1,6 +1,6 @@
 # BALLAST — 105-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **12 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **61 total AI artworks** currently in repo).
+- **Completed & Cooked in Repo:** **22 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **71 total AI artworks** currently in repo).
 - **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
 - **Full Machine-Readable Prompt Queue (`001–105`):** [`prompts_001_105.json`](prompts_001_105.json)
 
@@ -27,16 +27,16 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 | `010` | Batch `01` | `herman_bakelite_receiver` | cutout (3:4) | `ch01-ch05` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_bakelite_receiver.webp` |
 | `011` | Batch `02` | `soren_autopsy_apron` | cutout (3:4) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/soren_cutout.webp`, `assets/cooked/sprites/soren_autopsy_apron.webp` |
 | `012` | Batch `02` | `soren_ledger_clipboard` | cutout (3:4) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/soren_ledger_clipboard.webp` |
-| `013` | Batch `02` | `berth_turnstile_watchman` | cutout (3:4) | `ch02` | **QUEUED** | `assets/cooked/ch02/guard_cutout.webp`, `assets/cooked/sprites/berth_turnstile_watchman.webp` |
-| `014` | Batch `02` | `nadia_parka_standing` | cutout (3:4) | `ch03` | **QUEUED** | `assets/cooked/ch03/nadia_cutout.webp`, `assets/cooked/sprites/nadia_parka_standing.webp` |
-| `015` | Batch `02` | `nadia_soaked_packet` | cutout (3:4) | `ch06` | **QUEUED** | `assets/cooked/ch06/nadia_rescued_cutout.webp`, `assets/cooked/sprites/nadia_soaked_packet.webp` |
-| `016` | Batch `02` | `novak_freezer_vest` | cutout (3:4) | `ch04` | **QUEUED** | `assets/cooked/ch04/novak_cutout.webp`, `assets/cooked/sprites/novak_freezer_vest.webp` |
-| `017` | Batch `02` | `claire_vance_standing` | cutout (3:4) | `ch05` | **QUEUED** | `assets/cooked/ch05/claire_cutout.webp`, `assets/cooked/sprites/claire_vance_standing.webp` |
-| `018` | Batch `02` | `maren_lind_overcoat` | cutout (3:4) | `ch05-ch06` | **QUEUED** | `assets/cooked/ch05/maren_cutout.webp`, `assets/cooked/sprites/maren_lind_overcoat.webp` |
-| `019` | Batch `02` | `dalgaard_bridge_cashmere` | cutout (3:4) | `ch06` | **QUEUED** | `assets/cooked/ch06/dalgaard_cutout.webp`, `assets/cooked/sprites/dalgaard_bridge_cashmere.webp` |
-| `020` | Batch `02` | `railyard_lantern_guard` | cutout (3:4) | `ch03-ch04` | **QUEUED** | `assets/cooked/ch03/patrol_guard_cutout.webp`, `assets/cooked/sprites/railyard_lantern_guard.webp` |
-| `021` | Batch `03` | `portrait_herman_bruised` | portrait (1:1) | `ch03-ch06` | **QUEUED** | `assets/cooked/portraits/portrait_herman_injured.webp` |
-| `022` | Batch `03` | `portrait_emil_soren` | portrait (1:1) | `ch02` | **QUEUED** | `assets/cooked/ch02/portrait_soren.webp`, `assets/cooked/portraits/portrait_emil_soren.webp` |
+| `013` | Batch `02` | `berth_turnstile_watchman` | cutout (3:4) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/guard_cutout.webp`, `assets/cooked/sprites/berth_turnstile_watchman.webp` |
+| `014` | Batch `02` | `nadia_parka_standing` | cutout (3:4) | `ch03` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/nadia_cutout.webp`, `assets/cooked/sprites/nadia_parka_standing.webp` |
+| `015` | Batch `02` | `nadia_soaked_packet` | cutout (3:4) | `ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch06/nadia_rescued_cutout.webp`, `assets/cooked/sprites/nadia_soaked_packet.webp` |
+| `016` | Batch `02` | `novak_freezer_vest` | cutout (3:4) | `ch04` | **DONE (Nano Banana 3)** | `assets/cooked/ch04/novak_cutout.webp`, `assets/cooked/sprites/novak_freezer_vest.webp` |
+| `017` | Batch `02` | `claire_vance_standing` | cutout (3:4) | `ch05` | **DONE (Nano Banana 3)** | `assets/cooked/ch05/claire_cutout.webp`, `assets/cooked/sprites/claire_vance_standing.webp` |
+| `018` | Batch `02` | `maren_lind_overcoat` | cutout (3:4) | `ch05-ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch05/maren_cutout.webp`, `assets/cooked/sprites/maren_lind_overcoat.webp` |
+| `019` | Batch `02` | `dalgaard_bridge_cashmere` | cutout (3:4) | `ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch06/dalgaard_cutout.webp`, `assets/cooked/sprites/dalgaard_bridge_cashmere.webp` |
+| `020` | Batch `02` | `railyard_lantern_guard` | cutout (3:4) | `ch03-ch04` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/patrol_guard_cutout.webp`, `assets/cooked/sprites/railyard_lantern_guard.webp` |
+| `021` | Batch `03` | `portrait_herman_bruised` | portrait (1:1) | `ch03-ch06` | **DONE (Nano Banana 3)** | `assets/cooked/portraits/portrait_herman_injured.webp` |
+| `022` | Batch `03` | `portrait_emil_soren` | portrait (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/portrait_soren.webp`, `assets/cooked/portraits/portrait_emil_soren.webp` |
 | `023` | Batch `03` | `portrait_gate_watchman` | portrait (1:1) | `ch02` | **QUEUED** | `assets/cooked/ch02/portrait_guard.webp`, `assets/cooked/portraits/portrait_gate_watchman.webp` |
 | `024` | Batch `03` | `portrait_nadia_kowalski` | portrait (1:1) | `ch03-ch06` | **QUEUED** | `assets/cooked/ch03/portrait_nadia.webp`, `assets/cooked/portraits/portrait_nadia_kowalski.webp` |
 | `025` | Batch `03` | `portrait_katja_memory` | portrait (1:1) | `ch03-ch04` | **QUEUED** | `assets/cooked/portraits/portrait_katja_memory.webp` |

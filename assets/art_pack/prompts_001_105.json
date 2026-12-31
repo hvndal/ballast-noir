@@ -188,7 +188,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/013_berth_turnstile_watchman.webp",
     "cooked_paths": [
       "assets/cooked/ch02/guard_cutout.webp",
@@ -204,7 +204,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
     "cooked_paths": [
       "assets/cooked/ch03/nadia_cutout.webp",
@@ -220,7 +220,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/015_nadia_soaked_packet.webp",
     "cooked_paths": [
       "assets/cooked/ch06/nadia_rescued_cutout.webp",
@@ -236,7 +236,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch04",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/016_novak_freezer_vest.webp",
     "cooked_paths": [
       "assets/cooked/ch04/novak_cutout.webp",
@@ -252,7 +252,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch05",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/017_claire_vance_standing.webp",
     "cooked_paths": [
       "assets/cooked/ch05/claire_cutout.webp",
@@ -268,7 +268,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch05-ch06",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/018_maren_lind_overcoat.webp",
     "cooked_paths": [
       "assets/cooked/ch05/maren_cutout.webp",
@@ -284,7 +284,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/019_dalgaard_bridge_cashmere.webp",
     "cooked_paths": [
       "assets/cooked/ch06/dalgaard_cutout.webp",
@@ -300,7 +300,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03-ch04",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
     "cooked_paths": [
       "assets/cooked/ch03/patrol_guard_cutout.webp",
@@ -316,7 +316,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch03-ch06",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/021_portrait_herman_bruised.webp",
     "cooked_paths": [
       "assets/cooked/portraits/portrait_herman_injured.webp"
@@ -331,7 +331,7 @@
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch02",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/03_noir_portraits/022_portrait_emil_soren.webp",
     "cooked_paths": [
       "assets/cooked/ch02/portrait_soren.webp",
