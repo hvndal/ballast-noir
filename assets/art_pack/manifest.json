@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 120,
-  "total_completed": 37,
-  "total_queued": 83,
+  "total_completed": 48,
+  "total_queued": 72,
   "assets": [
     {
       "num": 1,
@@ -813,6 +813,215 @@
           "w": 638,
           "h": 560,
           "bytes": 119908
+        }
+      ]
+    },
+    {
+      "num": 106,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_walk_contact_a",
+      "title": "Herman Voss Walk Frame 1 \u2014 Right Boot Contact Strike",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/106_herman_walk_contact_a.webp",
+      "master_bytes": 45592,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_walk_contact_a.webp",
+          "w": 221,
+          "h": 560,
+          "bytes": 30790
+        }
+      ]
+    },
+    {
+      "num": 107,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_walk_pass_a",
+      "title": "Herman Voss Walk Frame 2 \u2014 Passing Stride Over Right Boot",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/107_herman_walk_pass_a.webp",
+      "master_bytes": 40998,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_walk_pass_a.webp",
+          "w": 216,
+          "h": 560,
+          "bytes": 27084
+        }
+      ]
+    },
+    {
+      "num": 108,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_walk_contact_b",
+      "title": "Herman Voss Walk Frame 3 \u2014 Left Boot Contact Strike",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/108_herman_walk_contact_b.webp",
+      "master_bytes": 50546,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_walk_contact_b.webp",
+          "w": 230,
+          "h": 560,
+          "bytes": 33532
+        }
+      ]
+    },
+    {
+      "num": 109,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_walk_pass_b",
+      "title": "Herman Voss Walk Frame 4 \u2014 Passing Stride Over Left Boot",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/109_herman_walk_pass_b.webp",
+      "master_bytes": 40492,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_walk_pass_b.webp",
+          "w": 171,
+          "h": 560,
+          "bytes": 25868
+        }
+      ]
+    },
+    {
+      "num": 110,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_hurry_stride",
+      "title": "Herman Voss \u2014 Urgent Brisk Forward Hurry Stride",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/110_herman_hurry_stride.webp",
+      "master_bytes": 73242,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_hurry_stride.webp",
+          "w": 409,
+          "h": 560,
+          "bytes": 49870
+        }
+      ]
+    },
+    {
+      "num": 111,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_turn_pivot",
+      "title": "Herman Voss \u2014 Mid-Turn Pivot Over Shoulder",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/111_herman_turn_pivot.webp",
+      "master_bytes": 71700,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_turn_pivot.webp",
+          "w": 312,
+          "h": 560,
+          "bytes": 43114
+        }
+      ]
+    },
+    {
+      "num": 112,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_stair_descend_a",
+      "title": "Herman Voss Descending Stairs Frame A \u2014 Lower Step Plant",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/112_herman_stair_descend_a.webp",
+      "master_bytes": 44906,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_stair_descend_a.webp",
+          "w": 216,
+          "h": 560,
+          "bytes": 27660
+        }
+      ]
+    },
+    {
+      "num": 113,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_stair_descend_b",
+      "title": "Herman Voss Descending Stairs Frame B \u2014 Passing Downward",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/113_herman_stair_descend_b.webp",
+      "master_bytes": 54924,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_stair_descend_b.webp",
+          "w": 327,
+          "h": 560,
+          "bytes": 36360
+        }
+      ]
+    },
+    {
+      "num": 114,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_stair_ascend_a",
+      "title": "Herman Voss Ascending Stairs Frame A \u2014 Knee Raised Climb",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/114_herman_stair_ascend_a.webp",
+      "master_bytes": 58026,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_stair_ascend_a.webp",
+          "w": 323,
+          "h": 560,
+          "bytes": 40652
+        }
+      ]
+    },
+    {
+      "num": 115,
+      "batch": 12,
+      "priority": 1,
+      "id": "herman_stair_ascend_b",
+      "title": "Herman Voss Ascending Stairs Frame B \u2014 Upward Push-Off",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01b_herman_locomotion/115_herman_stair_ascend_b.webp",
+      "master_bytes": 55604,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_stair_ascend_b.webp",
+          "w": 311,
+          "h": 560,
+          "bytes": 38610
+        }
+      ]
+    },
+    {
+      "num": 116,
+      "batch": 13,
+      "priority": 1,
+      "id": "herman_crouch_walk",
+      "title": "Herman Voss \u2014 Low Stealth Creeping Stride",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01c_herman_actions/116_herman_crouch_walk.webp",
+      "master_bytes": 56084,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_crouch_walk.webp",
+          "w": 339,
+          "h": 560,
+          "bytes": 39026
         }
       ]
     }

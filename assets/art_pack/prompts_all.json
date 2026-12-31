@@ -1713,7 +1713,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/106_herman_walk_contact_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_contact_a.webp"
@@ -1729,7 +1729,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/107_herman_walk_pass_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_pass_a.webp"
@@ -1745,7 +1745,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/108_herman_walk_contact_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_contact_b.webp"
@@ -1761,7 +1761,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/109_herman_walk_pass_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_pass_b.webp"
@@ -1777,7 +1777,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/110_herman_hurry_stride.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_hurry_stride.webp"
@@ -1793,7 +1793,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/111_herman_turn_pivot.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_turn_pivot.webp"
@@ -1809,7 +1809,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/112_herman_stair_descend_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_descend_a.webp"
@@ -1825,7 +1825,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/113_herman_stair_descend_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_descend_b.webp"
@@ -1841,7 +1841,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/114_herman_stair_ascend_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_ascend_a.webp"
@@ -1857,7 +1857,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01b_herman_locomotion/115_herman_stair_ascend_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_ascend_b.webp"
@@ -1873,7 +1873,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01c_herman_actions/116_herman_crouch_walk.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_crouch_walk.webp"
