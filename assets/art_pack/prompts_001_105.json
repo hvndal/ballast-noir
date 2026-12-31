@@ -1889,7 +1889,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01c_herman_actions/117_herman_kneel_inspect.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_kneel_inspect.webp"
@@ -1905,7 +1905,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "master_path": "assets/art_pack/01c_herman_actions/118_herman_door_knock.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_door_knock.webp"

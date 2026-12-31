@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 120,
-  "total_completed": 48,
-  "total_queued": 72,
+  "total_completed": 50,
+  "total_queued": 70,
   "assets": [
     {
       "num": 1,
@@ -1022,6 +1022,44 @@
           "w": 339,
           "h": 560,
           "bytes": 39026
+        }
+      ]
+    },
+    {
+      "num": 117,
+      "batch": 13,
+      "priority": 1,
+      "id": "herman_kneel_inspect",
+      "title": "Herman Voss \u2014 Kneeling Clue Inspection Pose",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01c_herman_actions/117_herman_kneel_inspect.webp",
+      "master_bytes": 69680,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_kneel_inspect.webp",
+          "w": 478,
+          "h": 560,
+          "bytes": 56058
+        }
+      ]
+    },
+    {
+      "num": 118,
+      "batch": 13,
+      "priority": 1,
+      "id": "herman_door_knock",
+      "title": "Herman Voss \u2014 Door Knock & Latch Reach Pose",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01c_herman_actions/118_herman_door_knock.webp",
+      "master_bytes": 44462,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_door_knock.webp",
+          "w": 251,
+          "h": 560,
+          "bytes": 29696
         }
       ]
     }
