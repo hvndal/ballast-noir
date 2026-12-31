@@ -27,7 +27,15 @@ from typing import Dict, Optional
 REPO = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(REPO / "pipeline"))
 
-from cook_batch import CATALOG, RAW_STAGING_DIR, cook_item, full_prompt_for, rebuild_manifest_and_catalog  # noqa: E402
+from cook_batch import (  # noqa: E402
+    CATALOG,
+    RAW_STAGING_DIR,
+    cook_item,
+    default_ref_for,
+    full_prompt_for,
+    rebuild_manifest_and_catalog,
+    tier_for,
+)
 
 DEFAULT_MODEL = os.environ.get("NANO_BANANA_MODEL", "gemini-3-pro-image-preview")
 
@@ -112,8 +120,10 @@ def git_checkpoint_push(first_num: int, last_num: int, count: int) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--model", default=DEFAULT_MODEL, help="Gemini Nano Banana model ID")
+    parser.add_argument("--tier", choices=("essential", "deferred_later", "all"), default="essential",
+                        help="Asset tier to generate (default: essential movement & core gameplay sprites only)")
     parser.add_argument("--push-every", type=int, default=10, help="Commit and push to origin/main after every N generated assets")
-    parser.add_argument("--limit", type=int, default=0, help="Optional max number of new assets to generate in this run (0 = all remaining)")
+    parser.add_argument("--limit", type=int, default=0, help="Optional max number of new assets to generate in this run (0 = all remaining in tier)")
     parser.add_argument("--delay", type=float, default=1.5, help="Polite pause in seconds between single-image calls")
     args = parser.parse_args()
 
@@ -124,14 +134,20 @@ def main() -> None:
         )
 
     RAW_STAGING_DIR.mkdir(parents=True, exist_ok=True)
-    herman_ref = REPO / "assets" / "art_pack" / "01_herman_sprites" / "001_herman_idle_coat.webp"
 
     newly_done = 0
     chunk_start: Optional[int] = None
     chunk_last: Optional[int] = None
     chunk_count = 0
 
-    for entry in CATALOG:
+    ordered_catalog = sorted(
+        CATALOG,
+        key=lambda e: (int(e.get("priority", 1 if tier_for(e) == "essential" else 3)), int(e["num"])),
+    )
+
+    for entry in ordered_catalog:
+        if args.tier != "all" and tier_for(entry) != args.tier:
+            continue
         num = int(entry["num"])
         image_name = str(entry["image_name"])
         pack_dir = str(entry["pack_dir"])
@@ -141,9 +157,10 @@ def main() -> None:
 
         prompt = full_prompt_for(entry)
         aspect = str(entry.get("aspect", "1:1"))
-        ref = herman_ref if (image_name.startswith("herman_") or image_name == "portrait_herman_bruised") and herman_ref.exists() else None
+        ref_rel = default_ref_for(entry)
+        ref = (REPO / ref_rel) if ref_rel and (REPO / ref_rel).exists() else None
 
-        print(f"[#{num:03d}/105] Generating {image_name} ({aspect}) one-at-a-time via {args.model}...")
+        print(f"[#{num:03d}/{len(CATALOG)} · {tier_for(entry)}] Generating {image_name} ({aspect}) one-at-a-time via {args.model}...")
         img_bytes = generate_single_image_gemini(
             api_key=api_key,
             model=args.model,
@@ -180,7 +197,7 @@ def main() -> None:
     else:
         rebuild_manifest_and_catalog()
 
-    print(f"Run complete: +{newly_done} new Nano Banana 3 assets generated, cooked, and pushed.")
+    print(f"Run complete (tier={args.tier}): +{newly_done} new Nano Banana 3 assets generated, cooked, and pushed.")
 
 
 if __name__ == "__main__":

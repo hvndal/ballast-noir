@@ -2,13 +2,15 @@
   {
     "num": 1,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_idle_coat",
     "title": "Herman Voss \u2014 Standing Idle in Damp Wool Overcoat",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_idle_coat.webp"
@@ -18,13 +20,15 @@
   {
     "num": 2,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_injured_walk",
     "title": "Herman Voss \u2014 Striding Forward Clutching Cut Forearm",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03-ch06",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/002_herman_injured_walk.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_injured_walk.webp"
@@ -34,13 +38,15 @@
   {
     "num": 3,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_boxcar_crouch",
     "title": "Herman Voss \u2014 Low Stealth Crouch Between Freight Couplings",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/003_herman_boxcar_crouch.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_boxcar_crouch.webp"
@@ -50,13 +56,15 @@
   {
     "num": 4,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_revolver_hip",
     "title": "Herman Voss \u2014 Reluctant Low Hip Grip on .38 Snub-Nose",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/004_herman_revolver_hip.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_revolver_hip.webp"
@@ -66,13 +74,15 @@
   {
     "num": 5,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_flashlight_stairs",
     "title": "Herman Voss \u2014 Aiming Brass Harbor Flashlight Down Stairs",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch02-ch06",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/005_herman_flashlight_stairs.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_flashlight_stairs.webp"
@@ -82,13 +92,15 @@
   {
     "num": 6,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_wheel_brace",
     "title": "Herman Voss \u2014 Wrenching Jammed Steel Bulkhead Dog-Wheel",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/006_herman_wheel_brace.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_wheel_brace.webp"
@@ -98,13 +110,15 @@
   {
     "num": 7,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_ledger_notes",
     "title": "Herman Voss \u2014 Writing Clue Entry in Open Pocket Ledger",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/007_herman_ledger_notes.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_ledger_notes.webp"
@@ -114,13 +128,15 @@
   {
     "num": 8,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_ladder_climb",
     "title": "Herman Voss \u2014 Ascending Vertical Steel Hull & Viaduct Rungs",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03-ch06",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/008_herman_ladder_climb.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_ladder_climb.webp"
@@ -130,13 +146,15 @@
   {
     "num": 9,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_gale_brace",
     "title": "Herman Voss \u2014 Leaning Into Horizontal Blizzard on Listing Deck",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/009_herman_gale_brace.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_gale_brace.webp"
@@ -146,13 +164,15 @@
   {
     "num": 10,
     "batch": 1,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "herman_bakelite_receiver",
     "title": "Herman Voss \u2014 Listening Silently on Black Bakelite Receiver",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch01-ch05",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01_herman_sprites/010_herman_bakelite_receiver.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_bakelite_receiver.webp"
@@ -162,13 +182,15 @@
   {
     "num": 11,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "soren_autopsy_apron",
     "title": "Dr. Emil Soren \u2014 Stooped Coroner in Rubberized Autopsy Apron",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/011_soren_autopsy_apron.webp",
     "cooked_paths": [
       "assets/cooked/ch02/soren_cutout.webp",
@@ -179,13 +201,15 @@
   {
     "num": 12,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "soren_ledger_clipboard",
     "title": "Dr. Emil Soren \u2014 Signing Pre-Dated Certificate on Clipboard",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/012_soren_ledger_clipboard.webp",
     "cooked_paths": [
       "assets/cooked/sprites/soren_ledger_clipboard.webp"
@@ -195,13 +219,15 @@
   {
     "num": 13,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "berth_turnstile_watchman",
     "title": "Berth 14 Turnstile Watchman in Heavy Oilskin Slicker",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/013_berth_turnstile_watchman.webp",
     "cooked_paths": [
       "assets/cooked/ch02/guard_cutout.webp",
@@ -212,13 +238,15 @@
   {
     "num": 14,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "nadia_parka_standing",
     "title": "Nadia Kowalski \u2014 Heavy Knit Sweater, Winter Parka & Ear Pencil",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
     "cooked_paths": [
       "assets/cooked/ch03/nadia_cutout.webp",
@@ -229,13 +257,15 @@
   {
     "num": 15,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "nadia_soaked_packet",
     "title": "Nadia Kowalski \u2014 Shivering From Engine Shaft With Oiled-Silk Packet",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/015_nadia_soaked_packet.webp",
     "cooked_paths": [
       "assets/cooked/ch06/nadia_rescued_cutout.webp",
@@ -246,13 +276,15 @@
   {
     "num": 16,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "novak_freezer_vest",
     "title": "Foreman Radek Novak \u2014 Quilted Sub-Zero Vest & Belt Key Ring",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch04",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/016_novak_freezer_vest.webp",
     "cooked_paths": [
       "assets/cooked/ch04/novak_cutout.webp",
@@ -263,13 +295,15 @@
   {
     "num": 17,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "claire_vance_standing",
     "title": "Claire Vance \u2014 Tailored Turtleneck & Crystal Glass in Suite 1104",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch05",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/017_claire_vance_standing.webp",
     "cooked_paths": [
       "assets/cooked/ch05/claire_cutout.webp",
@@ -280,13 +314,15 @@
   {
     "num": 18,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "maren_lind_overcoat",
     "title": "Maren Lind \u2014 Snow-Dusted Black Overcoat & Leather Portfolio",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch05-ch06",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/018_maren_lind_overcoat.webp",
     "cooked_paths": [
       "assets/cooked/ch05/maren_cutout.webp",
@@ -297,13 +333,15 @@
   {
     "num": 19,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "dalgaard_bridge_cashmere",
     "title": "Chairman Henrik Dalgaard \u2014 Cropped Silver Hair & Heavy Cashmere Coat",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/019_dalgaard_bridge_cashmere.webp",
     "cooked_paths": [
       "assets/cooked/ch06/dalgaard_cutout.webp",
@@ -314,13 +352,15 @@
   {
     "num": 20,
     "batch": 2,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "railyard_lantern_guard",
     "title": "Quay 4 Night Patrolman Sweeping Storm Lantern",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03-ch04",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
     "cooked_paths": [
       "assets/cooked/ch03/patrol_guard_cutout.webp",
@@ -331,13 +371,15 @@
   {
     "num": 21,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_herman_bruised",
     "title": "35mm Dialogue Portrait \u2014 Herman Voss (Wet Hair, Bruised Jaw, Quiet Gaze)",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch03-ch06",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/03_noir_portraits/021_portrait_herman_bruised.webp",
     "cooked_paths": [
       "assets/cooked/portraits/portrait_herman_injured.webp"
@@ -347,13 +389,15 @@
   {
     "num": 22,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_emil_soren",
     "title": "35mm Dialogue Portrait \u2014 Dr. Emil Soren Under Morgue Tubes",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/022_portrait_emil_soren.webp",
     "cooked_paths": [
       "assets/cooked/ch02/portrait_soren.webp",
@@ -364,13 +408,15 @@
   {
     "num": 23,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_gate_watchman",
     "title": "35mm Dialogue Portrait \u2014 Berth 14 Watchman Behind Sleet Glass",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/023_portrait_gate_watchman.webp",
     "cooked_paths": [
       "assets/cooked/ch02/portrait_guard.webp",
@@ -381,13 +427,15 @@
   {
     "num": 24,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_nadia_kowalski",
     "title": "35mm Dialogue Portrait \u2014 Nadia Kowalski in Rain-Beaded Diner Light",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch03-ch06",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/024_portrait_nadia_kowalski.webp",
     "cooked_paths": [
       "assets/cooked/ch03/portrait_nadia.webp",
@@ -398,13 +446,15 @@
   {
     "num": 25,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_katja_memory",
     "title": "35mm Memory Portrait \u2014 Katja in Dark Wool Scarf by Frozen Canal",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch03-ch04",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/025_portrait_katja_memory.webp",
     "cooked_paths": [
       "assets/cooked/portraits/portrait_katja_memory.webp"
@@ -414,13 +464,15 @@
   {
     "num": 26,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_radek_novak",
     "title": "35mm Dialogue Portrait \u2014 Foreman Radek Novak With Sub-Zero Breath",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch04",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/026_portrait_radek_novak.webp",
     "cooked_paths": [
       "assets/cooked/ch04/portrait_novak.webp",
@@ -431,13 +483,15 @@
   {
     "num": 27,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_claire_vance",
     "title": "35mm Dialogue Portrait \u2014 Claire Vance in Blind-Slatted Shadow",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch05",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/027_portrait_claire_vance.webp",
     "cooked_paths": [
       "assets/cooked/ch05/portrait_claire.webp",
@@ -448,13 +502,15 @@
   {
     "num": 28,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_maren_lind",
     "title": "35mm Dialogue Portrait \u2014 Maren Lind With Snow on Black Collar",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch05-ch06",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/028_portrait_maren_lind.webp",
     "cooked_paths": [
       "assets/cooked/ch05/portrait_maren.webp",
@@ -465,13 +521,15 @@
   {
     "num": 29,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_henrik_dalgaard",
     "title": "35mm Dialogue Portrait \u2014 Chairman Henrik Dalgaard on Bridge Wing",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch06",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/029_portrait_henrik_dalgaard.webp",
     "cooked_paths": [
       "assets/cooked/ch06/portrait_dalgaard.webp",
@@ -482,13 +540,15 @@
   {
     "num": 30,
     "batch": 3,
-    "priority": 2,
+    "priority": 1,
+    "tier": "essential",
     "id": "portrait_harbor_dispatcher",
     "title": "35mm Dialogue Portrait \u2014 Night Harbor Radio Operator Behind Mic",
     "kind": "portrait",
     "aspect": "1:1",
     "chapter": "ch01-ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/03_noir_portraits/030_portrait_harbor_dispatcher.webp",
     "cooked_paths": [
       "assets/cooked/portraits/portrait_harbor_dispatcher.webp"
@@ -498,13 +558,15 @@
   {
     "num": 31,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_iron_radiator",
     "title": "Cast-Iron Tenement Steam Radiator With Bleed Valve",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch01",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/031_prop_iron_radiator.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_iron_radiator.webp"
@@ -514,13 +576,15 @@
   {
     "num": 32,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_bakelite_phone",
     "title": "Vintage Black Bakelite Rotary Telephone & Coiled Cord",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch01",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/032_prop_bakelite_phone.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_bakelite_phone.webp"
@@ -530,13 +594,15 @@
   {
     "num": 33,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_vestibule_mailboxes",
     "title": "Dented Brass Tenement Mailboxes With Box 4A Forced Open",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch01",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/033_prop_vestibule_mailboxes.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_vestibule_mailboxes.webp"
@@ -546,13 +612,15 @@
   {
     "num": 34,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_harbor_streetlamp",
     "title": "Snow-Crusted Cast-Iron Calder Harbor Streetlamp",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch01-ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/034_prop_harbor_streetlamp.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_harbor_streetlamp.webp"
@@ -562,13 +630,15 @@
   {
     "num": 35,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_reefer_container",
     "title": "Open Corrugated Reefer Container 40-B With Seated Frozen Silhouettes",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/035_prop_reefer_container.webp",
     "cooked_paths": [
       "assets/cooked/ch02/container_40b.webp",
@@ -579,13 +649,15 @@
   {
     "num": 36,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_harbor_ambulance",
     "title": "Municipal Harbor Ambulance & Wheeled Morgue Gurney",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/036_prop_harbor_ambulance.webp",
     "cooked_paths": [
       "assets/cooked/ch02/harbor_ambulance.webp",
@@ -596,13 +668,15 @@
   {
     "num": 37,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_mooring_bollard",
     "title": "Cast-Iron Quay Mooring Bollard Wrapped With Frozen Hawser",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/037_prop_mooring_bollard.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_mooring_bollard.webp"
@@ -612,13 +686,15 @@
   {
     "num": 38,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_ship_gangway",
     "title": "Serrated Aluminum Ship Boarding Gangway & Rope Stanchions",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/038_prop_ship_gangway.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_ship_gangway.webp"
@@ -628,13 +704,15 @@
   {
     "num": 39,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_autopsy_table",
     "title": "Porcelain & Stainless Municipal Morgue Drain Table",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/039_prop_autopsy_table.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_autopsy_table.webp"
@@ -644,13 +722,15 @@
   {
     "num": 40,
     "batch": 4,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_mortuary_drawers",
     "title": "Numbered Steel Cold-Drawer Wall Bank in Basement Morgue",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/04_ch01_ch02_props/040_prop_mortuary_drawers.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_mortuary_drawers.webp"
@@ -660,13 +740,15 @@
   {
     "num": 41,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_freight_boxcar",
     "title": "Riveted Steel Harbor Rail Freight Boxcar With Sliding Door",
     "kind": "cutout",
     "aspect": "16:9",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/041_prop_freight_boxcar.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_freight_boxcar.webp"
@@ -676,13 +758,15 @@
   {
     "num": 42,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_diner_booth",
     "title": "Seated Booth Silhouettes Behind Rain-Streaked Diner 19 Glass",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/042_prop_diner_booth.webp",
     "cooked_paths": [
       "assets/cooked/ch03/diner_booth_silhouette.webp",
@@ -693,13 +777,15 @@
   {
     "num": 43,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_security_flatbed",
     "title": "Quay 4 Security Pickup Truck With Tire Snow Chains",
     "kind": "cutout",
     "aspect": "16:9",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/043_prop_security_flatbed.webp",
     "cooked_paths": [
       "assets/cooked/ch03/quay4_truck.webp",
@@ -710,13 +796,15 @@
   {
     "num": 44,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_diner_urn",
     "title": "Commercial Diner Chrome Coffee Urn & Chipped Ceramic Mug",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/044_prop_diner_urn.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_diner_urn.webp"
@@ -726,13 +814,15 @@
   {
     "num": 45,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_viaduct_lamp",
     "title": "Iron Viaduct Semaphore Signal & Caged Highway Lamp Mast",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch03",
     "status": "completed",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/045_prop_viaduct_lamp.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_viaduct_lamp.webp"
@@ -742,13 +832,15 @@
   {
     "num": 46,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_helga_crate",
     "title": "Salvaged Timber Crate Holding Torch-Cut Riveted Helga Hull Plate",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/046_prop_helga_crate.webp",
     "cooked_paths": [
       "assets/cooked/ch04/helga_hull_crate.webp",
@@ -759,13 +851,15 @@
   {
     "num": 47,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_freezer_hooks",
     "title": "Hanging Cold-Storage Chain Hooks & Industrial Bait Cooler",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/047_prop_freezer_hooks.webp",
     "cooked_paths": [
       "assets/cooked/ch04/freezer_hooks_cooler.webp",
@@ -776,13 +870,15 @@
   {
     "num": 48,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_ammonia_manifold",
     "title": "Rime-Frosted Anhydrous Ammonia Pipe Manifold & Purge Wheel",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/048_prop_ammonia_manifold.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_ammonia_manifold.webp"
@@ -792,13 +888,15 @@
   {
     "num": 49,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_freezer_curtains",
     "title": "Hanging Frost-Scratched PVC Freezer Strip Curtain Frame",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/049_prop_freezer_curtains.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_freezer_curtains.webp"
@@ -808,13 +906,15 @@
   {
     "num": 50,
     "batch": 5,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_brine_grate",
     "title": "Heavy Iron Cold-Storage Floor Brine Drain Grate",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/05_ch03_ch04_props/050_prop_brine_grate.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_brine_grate.webp"
@@ -824,13 +924,15 @@
   {
     "num": 51,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_reel_recorder",
     "title": "Mid-Century Portable Reel-to-Reel Magnetic Tape Recorder",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/051_prop_reel_recorder.webp",
     "cooked_paths": [
       "assets/cooked/ch05/brass_reel_deck.webp",
@@ -841,13 +943,15 @@
   {
     "num": 52,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_elevator_dial",
     "title": "Harborview Grand Half-Moon Mechanical Elevator Floor Dial",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/052_prop_elevator_dial.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_elevator_dial.webp"
@@ -857,13 +961,15 @@
   {
     "num": 53,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_hotel_trolley",
     "title": "11th-Floor Hotel Service Linen Cart With Folded Towels",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/053_prop_hotel_trolley.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_hotel_trolley.webp"
@@ -873,13 +979,15 @@
   {
     "num": 54,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_suite_decanter",
     "title": "Mid-Century Suite 1104 Bar Cart With Cut-Crystal Decanter",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/054_prop_suite_decanter.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_suite_decanter.webp"
@@ -889,13 +997,15 @@
   {
     "num": 55,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_diplomatic_pouch",
     "title": "Leather Actuarial Diplomatic Briefcase With Brass Clasps",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/055_prop_diplomatic_pouch.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_diplomatic_pouch.webp"
@@ -905,13 +1015,15 @@
   {
     "num": 56,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_pilot_skiff",
     "title": "Harbor Pilot Boarding Skiff Bow Against Steel Hull Rungs",
     "kind": "cutout",
     "aspect": "16:9",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/056_prop_pilot_skiff.webp",
     "cooked_paths": [
       "assets/cooked/ch06/pilot_skiff.webp",
@@ -922,13 +1034,15 @@
   {
     "num": 57,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_vhf_transceiver",
     "title": "Marine Bridge VHF Channel 16 Radio & Magnesium Distress Flare",
     "kind": "cutout",
     "aspect": "4:3",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/057_prop_vhf_transceiver.webp",
     "cooked_paths": [
       "assets/cooked/ch06/vhf_and_flare.webp",
@@ -939,13 +1053,15 @@
   {
     "num": 58,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_bulkhead_door",
     "title": "Heavy Naval Steel Watertight Door With Central Dog-Wheel",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/058_prop_bulkhead_door.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_bulkhead_door.webp"
@@ -955,13 +1071,15 @@
   {
     "num": 59,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_bridge_telegraph",
     "title": "Ship Bridge Engine-Order Telegraph & Binnacle Compass",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/059_prop_bridge_telegraph.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_bridge_telegraph.webp"
@@ -971,13 +1089,15 @@
   {
     "num": 60,
     "batch": 6,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "prop_orla_lifering",
     "title": "Ice-Crusted Ship Deck Lifebuoy Ring Mounted on Railing",
     "kind": "cutout",
     "aspect": "1:1",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/06_ch05_ch06_props/060_prop_orla_lifering.webp",
     "cooked_paths": [
       "assets/cooked/props/prop_orla_lifering.webp"
@@ -987,13 +1107,15 @@
   {
     "num": 61,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_zero_dial",
     "title": "Pocket Ledger Scribble \u2014 Spider-Cracked Zeroed Thermostat",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/061_scribble_zero_dial.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch2_thermostat.webp"
@@ -1003,13 +1125,15 @@
   {
     "num": 62,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_helga_seal",
     "title": "Pocket Ledger Scribble \u2014 Crushed Brass Customs Seal (Tug Helga)",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/062_scribble_helga_seal.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch2_helga_seal.webp"
@@ -1019,13 +1143,15 @@
   {
     "num": 63,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_maren_badge",
     "title": "Pocket Ledger Scribble \u2014 Stained Magnetic Port Compliance Badge",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/063_scribble_maren_badge.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch2_maren_badge.webp"
@@ -1035,13 +1161,15 @@
   {
     "num": 64,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_ammonia_slide",
     "title": "Pocket Ledger Scribble \u2014 Chemical Lung-Frost Autopsy Slide",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/064_scribble_ammonia_slide.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch2_ammonia.webp"
@@ -1051,13 +1179,15 @@
   {
     "num": 65,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_coal_steps",
     "title": "Pocket Ledger Scribble \u2014 Crane 04 Seawall Coal Steps",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/065_scribble_coal_steps.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch2_coal_steps.webp"
@@ -1067,13 +1197,15 @@
   {
     "num": 66,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_brother_photo",
     "title": "Pocket Ledger Scribble \u2014 Salt-Curled Seaman Snapshot",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/066_scribble_brother_photo.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch3_brother_photo.webp"
@@ -1083,13 +1215,15 @@
   {
     "num": 67,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_helga_sheet",
     "title": "Pocket Ledger Scribble \u2014 Signed Helga Casualty Photostat",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/067_scribble_helga_sheet.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch3_helga_ledger.webp"
@@ -1099,13 +1233,15 @@
   {
     "num": 68,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_freezer_card",
     "title": "Pocket Ledger Scribble \u2014 Punched Quay 4 Freezer Access Card",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/068_scribble_freezer_card.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch3_keycard.webp"
@@ -1115,13 +1251,15 @@
   {
     "num": 69,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_shattered_lamp",
     "title": "Pocket Ledger Scribble \u2014 Shattered Sodium Lamp & Iron Wrench",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/069_scribble_shattered_lamp.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch3_sodium_lamp.webp"
@@ -1131,13 +1269,15 @@
   {
     "num": 70,
     "batch": 7,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_canal_matchbook",
     "title": "Pocket Ledger Scribble \u2014 Damp Canal-Street Matchbook",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/07_ledger_scribbles_a/070_scribble_canal_matchbook.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch3_matchbook.webp"
@@ -1147,13 +1287,15 @@
   {
     "num": 71,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_room_tag",
     "title": "Pocket Ledger Scribble \u2014 Katja's Diamond Brass Key Tag #14",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/071_scribble_room_tag.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch4_katja_tag14.webp"
@@ -1163,13 +1305,15 @@
   {
     "num": 72,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_torch_weld",
     "title": "Pocket Ledger Scribble \u2014 Oxy-Acetylene Torch Cut Across Keel",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/072_scribble_torch_weld.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch4_hull_weld.webp"
@@ -1179,13 +1323,15 @@
   {
     "num": 73,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_carbon_manifest",
     "title": "Pocket Ledger Scribble \u2014 Wax-Interleaved Carbon Shipping Manifest",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/073_scribble_carbon_manifest.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch4_carbon_manifest.webp"
@@ -1195,13 +1341,15 @@
   {
     "num": 74,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_purge_valve",
     "title": "Pocket Ledger Scribble \u2014 Emergency Ammonia Purge Wheel",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/074_scribble_purge_valve.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch4_purge_valve.webp"
@@ -1211,13 +1359,15 @@
   {
     "num": 75,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_tape_spools",
     "title": "Pocket Ledger Scribble \u2014 Twin Magnetic Tape Spools & Waveform",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/075_scribble_tape_spools.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch5_tape_reel.webp"
@@ -1227,13 +1377,15 @@
   {
     "num": 76,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_suite_fob",
     "title": "Pocket Ledger Scribble \u2014 Harborview Grand Suite 1104 Key Fob",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/076_scribble_suite_fob.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch5_suite_key.webp"
@@ -1243,13 +1395,15 @@
   {
     "num": 77,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_auditor_wire",
     "title": "Pocket Ledger Scribble \u2014 Bought Federal Auditor Wire Slip",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/077_scribble_auditor_wire.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch5_auditor_wire.webp"
@@ -1259,13 +1413,15 @@
   {
     "num": 78,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_bullet_glass",
     "title": "Pocket Ledger Scribble \u2014 Spider-Cracked 11th-Floor Window Pane",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/078_scribble_bullet_glass.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch5_cracked_pane.webp"
@@ -1275,13 +1431,15 @@
   {
     "num": 79,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_marine_flare",
     "title": "Pocket Ledger Scribble \u2014 Burning Magnesium Hand Distress Flare",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/079_scribble_marine_flare.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch6_flare.webp"
@@ -1291,13 +1449,15 @@
   {
     "num": 80,
     "batch": 8,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scribble_vhf_microphone",
     "title": "Pocket Ledger Scribble \u2014 Coiled VHF Ch. 16 Fist Microphone",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/08_ledger_scribbles_b/080_scribble_vhf_microphone.webp",
     "cooked_paths": [
       "assets/cooked/scribbles/scribble_ch6_ch16_mic.webp"
@@ -1307,13 +1467,15 @@
   {
     "num": 81,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_wax_envelope",
     "title": "Tactile Modal Plate \u2014 Box 4A Damp Envelope With Oxblood Wax Seal",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch01",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/081_modal_wax_envelope.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch1_wax_envelope.webp"
@@ -1323,13 +1485,15 @@
   {
     "num": 82,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_revolver_cylinder",
     "title": "Tactile Modal Plate \u2014 Open .38 Cylinder Showing Two Brass Rounds",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch01",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/082_modal_revolver_cylinder.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch1_revolver_cylinder.webp"
@@ -1339,13 +1503,15 @@
   {
     "num": 83,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_zero_thermostat",
     "title": "Tactile Modal Plate \u2014 Frost-Cracked Reefer Dial With Red Needle at Zero",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/083_modal_zero_thermostat.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch2_zero_thermostat.webp"
@@ -1355,13 +1521,15 @@
   {
     "num": 84,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_clerk_effects",
     "title": "Tactile Modal Plate \u2014 Oxblood-Streaked Port Badge & Tug Helga Seal",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/084_modal_clerk_effects.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch2_clerk_effects.webp"
@@ -1371,13 +1539,15 @@
   {
     "num": 85,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_autopsy_certificate",
     "title": "Tactile Modal Plate \u2014 Pre-Signed Hypothermia Sheet & Ammonia Slide",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/085_modal_autopsy_certificate.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch2_autopsy_certificate.webp"
@@ -1387,13 +1557,15 @@
   {
     "num": 86,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_diner_formica",
     "title": "Tactile Modal Plate \u2014 Diner 19 Booth Table Under Sodium Amber Light",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/086_modal_diner_formica.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch3_diner_formica.webp"
@@ -1403,13 +1575,15 @@
   {
     "num": 87,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_sabotaged_keel",
     "title": "Tactile Modal Plate \u2014 Rime-Scraped Torch Cut on Helga Keel Plate",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/087_modal_sabotaged_keel.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch4_sabotaged_keel.webp"
@@ -1419,13 +1593,15 @@
   {
     "num": 88,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_confiscation_tin",
     "title": "Tactile Modal Plate \u2014 Seamen's Stopped Watches & Katja's Brass Tag #14",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/088_modal_confiscation_tin.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch4_confiscation_tin.webp"
@@ -1435,13 +1611,15 @@
   {
     "num": 89,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_brass_reels",
     "title": "Tactile Modal Plate \u2014 Spinning Tungsten-Brass Magnetic Tape Reels",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/089_modal_brass_reels.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch5_brass_reels.webp"
@@ -1451,13 +1629,15 @@
   {
     "num": 90,
     "batch": 9,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "modal_marine_vhf",
     "title": "Tactile Modal Plate \u2014 Ice-Crusted VHF Dial Tuned to 156.80 MHz Ch. 16",
     "kind": "plate",
     "aspect": "4:3",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/09_tactile_modals/090_modal_marine_vhf.webp",
     "cooked_paths": [
       "assets/cooked/modals/modal_ch6_marine_vhf.webp"
@@ -1467,13 +1647,15 @@
   {
     "num": 91,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_tenement_stairwell",
     "title": "35mm Chapter Plate \u2014 Four-Flight Tenement Cutaway & Curb Sedan",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch01",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/091_scene_tenement_stairwell.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch1_tenement_stairwell.webp"
@@ -1483,13 +1665,15 @@
   {
     "num": 92,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_berth_fourteen",
     "title": "35mm Chapter Plate \u2014 Moored MV Orla & Crane 04 Oxblood Beacon",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/092_scene_berth_fourteen.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch2_berth14_orla.webp"
@@ -1499,13 +1683,15 @@
   {
     "num": 93,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_basement_morgue",
     "title": "35mm Chapter Plate \u2014 Dr. Soren & Herman Across the Autopsy Table",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch02",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/093_scene_basement_morgue.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch2_basement_morgue.webp"
@@ -1515,13 +1701,15 @@
   {
     "num": 94,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_iron_viaduct",
     "title": "35mm Chapter Plate \u2014 Elevated Iron Viaduct & Boxcar Searchlights",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/094_scene_iron_viaduct.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch3_iron_viaduct.webp"
@@ -1531,13 +1719,15 @@
   {
     "num": 95,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_diner_nineteen",
     "title": "35mm Chapter Plate \u2014 All-Night Diner 19 Glowing Sodium Amber in Snow",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/095_scene_diner_nineteen.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch3_diner19_amber.webp"
@@ -1547,13 +1737,15 @@
   {
     "num": 96,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_katja_canal",
     "title": "35mm Memory Plate \u2014 Katja by the Frozen Calder Canal Rail",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch03",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/096_scene_katja_canal.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch3_katja_canal_memory.webp"
@@ -1563,13 +1755,15 @@
   {
     "num": 97,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_freezer_catwalks",
     "title": "35mm Chapter Plate \u2014 Three-Tier -18C Cold-Storage Catwalks",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch04",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/097_scene_freezer_catwalks.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch4_quay4_freezer.webp"
@@ -1579,13 +1773,15 @@
   {
     "num": 98,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_suite_lounge",
     "title": "35mm Chapter Plate \u2014 Hushed Suite 1104 Above the Harbor Blizzard",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch05",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/098_scene_suite_lounge.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch5_suite1104_brass.webp"
@@ -1595,13 +1791,15 @@
   {
     "num": 99,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_listing_orla",
     "title": "35mm Chapter Plate \u2014 15-Degree Listing MV Orla & Magnesium Flare",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/099_scene_listing_orla.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch6_listing_orla_flare.webp"
@@ -1611,13 +1809,15 @@
   {
     "num": 100,
     "batch": 10,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_breakwater_dawn",
     "title": "35mm Finale Plate \u2014 05:35 AM Grey Dawn Over Calder Breakwater",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/10_chapter_scenes/100_scene_breakwater_dawn.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_ch6_535am_grey_dawn.webp"
@@ -1627,13 +1827,15 @@
   {
     "num": 101,
     "batch": 11,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "ui_criterion_title",
     "title": "Criterion Key Art \u2014 Lone Figure on Snowy Quay Facing Listing Ship",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ui",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/11_title_and_emblems/101_ui_criterion_title.webp",
     "cooked_paths": [
       "assets/cooked/ui/ui_criterion_title_bg.webp"
@@ -1643,13 +1845,15 @@
   {
     "num": 102,
     "batch": 11,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "ui_harbor_compass",
     "title": "Hand-Inked Harbor Pilot Compass Rose & Tide Dial Emblem",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ui",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/11_title_and_emblems/102_ui_harbor_compass.webp",
     "cooked_paths": [
       "assets/cooked/ui/ui_harbor_compass_emblem.webp"
@@ -1659,13 +1863,15 @@
   {
     "num": 103,
     "batch": 11,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "ui_film_splice",
     "title": "Archival 35mm Acetate Film-Splice Leader With Sprocket Holes",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ui",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/11_title_and_emblems/103_ui_film_splice.webp",
     "cooked_paths": [
       "assets/cooked/ui/ui_35mm_splice_strip.webp"
@@ -1675,13 +1881,15 @@
   {
     "num": 104,
     "batch": 11,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "ui_deduction_stamp",
     "title": "Hand-Carved Maritime Anchor & Balance Rubber-Stamp Emblem",
     "kind": "scribble",
     "aspect": "1:1",
     "chapter": "ui",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/11_title_and_emblems/104_ui_deduction_stamp.webp",
     "cooked_paths": [
       "assets/cooked/ui/ui_deduction_anchor_stamp.webp"
@@ -1691,13 +1899,15 @@
   {
     "num": 105,
     "batch": 11,
-    "priority": 2,
+    "priority": 3,
+    "tier": "deferred_later",
     "id": "scene_seawall_epilogue",
     "title": "35mm Epilogue Still-Life \u2014 Wet Pocket Ledger, Tag #14 & .38 on Seawall",
     "kind": "plate",
     "aspect": "16:9",
     "chapter": "ch06",
     "status": "queued",
+    "ref_image": null,
     "master_path": "assets/art_pack/11_title_and_emblems/105_scene_seawall_epilogue.webp",
     "cooked_paths": [
       "assets/cooked/scenes/scene_epilogue_seawall_ledger.webp"
@@ -1708,12 +1918,14 @@
     "num": 106,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_walk_contact_a",
     "title": "Herman Voss Walk Frame 1 \u2014 Right Boot Contact Strike",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/106_herman_walk_contact_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_contact_a.webp"
@@ -1724,12 +1936,14 @@
     "num": 107,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_walk_pass_a",
     "title": "Herman Voss Walk Frame 2 \u2014 Passing Stride Over Right Boot",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/107_herman_walk_pass_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_pass_a.webp"
@@ -1740,12 +1954,14 @@
     "num": 108,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_walk_contact_b",
     "title": "Herman Voss Walk Frame 3 \u2014 Left Boot Contact Strike",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/108_herman_walk_contact_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_contact_b.webp"
@@ -1756,12 +1972,14 @@
     "num": 109,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_walk_pass_b",
     "title": "Herman Voss Walk Frame 4 \u2014 Passing Stride Over Left Boot",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/109_herman_walk_pass_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_walk_pass_b.webp"
@@ -1772,12 +1990,14 @@
     "num": 110,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_hurry_stride",
     "title": "Herman Voss \u2014 Urgent Brisk Forward Hurry Stride",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/110_herman_hurry_stride.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_hurry_stride.webp"
@@ -1788,12 +2008,14 @@
     "num": 111,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_turn_pivot",
     "title": "Herman Voss \u2014 Mid-Turn Pivot Over Shoulder",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/111_herman_turn_pivot.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_turn_pivot.webp"
@@ -1804,12 +2026,14 @@
     "num": 112,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_stair_descend_a",
     "title": "Herman Voss Descending Stairs Frame A \u2014 Lower Step Plant",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/112_herman_stair_descend_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_descend_a.webp"
@@ -1820,12 +2044,14 @@
     "num": 113,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_stair_descend_b",
     "title": "Herman Voss Descending Stairs Frame B \u2014 Passing Downward",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/113_herman_stair_descend_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_descend_b.webp"
@@ -1836,12 +2062,14 @@
     "num": 114,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_stair_ascend_a",
     "title": "Herman Voss Ascending Stairs Frame A \u2014 Knee Raised Climb",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/114_herman_stair_ascend_a.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_ascend_a.webp"
@@ -1852,12 +2080,14 @@
     "num": 115,
     "batch": 12,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_stair_ascend_b",
     "title": "Herman Voss Ascending Stairs Frame B \u2014 Upward Push-Off",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01b_herman_locomotion/115_herman_stair_ascend_b.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_stair_ascend_b.webp"
@@ -1868,12 +2098,14 @@
     "num": 116,
     "batch": 13,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_crouch_walk",
     "title": "Herman Voss \u2014 Low Stealth Creeping Stride",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01c_herman_actions/116_herman_crouch_walk.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_crouch_walk.webp"
@@ -1884,12 +2116,14 @@
     "num": 117,
     "batch": 13,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_kneel_inspect",
     "title": "Herman Voss \u2014 Kneeling Clue Inspection Pose",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01c_herman_actions/117_herman_kneel_inspect.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_kneel_inspect.webp"
@@ -1900,12 +2134,14 @@
     "num": 118,
     "batch": 13,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_door_knock",
     "title": "Herman Voss \u2014 Door Knock & Latch Reach Pose",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01c_herman_actions/118_herman_door_knock.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_door_knock.webp"
@@ -1916,12 +2152,14 @@
     "num": 119,
     "batch": 13,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_wall_lean",
     "title": "Herman Voss \u2014 Quiet Reflective Wall-Lean Idle",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01c_herman_actions/119_herman_wall_lean.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_wall_lean.webp"
@@ -1932,16 +2170,234 @@
     "num": 120,
     "batch": 13,
     "priority": 1,
+    "tier": "essential",
     "id": "herman_collar_snow",
     "title": "Herman Voss \u2014 Bracing Collar Tightly Against Winter Snow",
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
     "status": "completed",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01c_herman_actions/120_herman_collar_snow.webp",
     "cooked_paths": [
       "assets/cooked/sprites/herman_collar_snow.webp"
     ],
     "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, pulling his heavy wool coat collar tightly up around his jaw while bracing against blowing winter snow. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 121,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "herman_stairs_flashlight_down",
+    "title": "Herman Voss \u2014 Descending Stairs Aiming Brass Flashlight Downward",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/121_herman_stairs_flashlight_down.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_stairs_flashlight_down.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, stepping cautiously downward on unseen stairs while aiming a cylindrical brass harbor flashlight downward ahead of his boots, no stairs drawn, no painted light cone. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 122,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "herman_stairs_flashlight_up",
+    "title": "Herman Voss \u2014 Ascending Stairs Aiming Brass Flashlight Upward",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/122_herman_stairs_flashlight_up.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_stairs_flashlight_up.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, leaning forward climbing unseen stairs with right knee raised while aiming a cylindrical brass harbor flashlight forward-upward, no stairs drawn, no painted light cone. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 123,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "herman_hurt_idle",
+    "title": "Herman Voss \u2014 Winded Injured Standing Idle Clutching Rib/Forearm",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch06",
+    "status": "queued",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/123_herman_hurt_idle.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_hurt_idle.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, damp tousled dark hair, no glasses, heavy black wool winter overcoat slightly scuffed with snow), facing right in three-quarter side profile, standing winded and hunched slightly while pressing his right hand over his bandaged left forearm. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 124,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "herman_door_open_push",
+    "title": "Herman Voss \u2014 Leaning Shoulder-First Pushing Heavy Door Open",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "all",
+    "status": "queued",
+    "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/124_herman_door_open_push.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/herman_door_open_push.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, bracing boots and leaning forward shoulder-first with both palms pushing open an unseen heavy frosted door, no door drawn. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 125,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "nadia_walk_stride_a",
+    "title": "Nadia Kowalski Walk Frame A \u2014 Brisk Right Boot Stride",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch06",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/125_nadia_walk_stride_a.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/nadia_walk_stride_a.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, dark hair tied back with pencil behind ear, thick cable-knit sweater under unzipped dark winter utility parka, sturdy boots), facing right in three-quarter side profile, walk cycle frame A: brisk forward stride with right boot planted ahead and parka hem swinging. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 126,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "nadia_walk_stride_b",
+    "title": "Nadia Kowalski Walk Frame B \u2014 Passing Stride Glancing Back",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch06",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/126_nadia_walk_stride_b.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/nadia_walk_stride_b.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, dark hair tied back with pencil behind ear, thick cable-knit sweater under unzipped dark winter utility parka, sturdy boots), facing right in three-quarter side profile, walk cycle frame B: passing stride over left boot while glancing alertly ahead with one hand near parka pocket. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 127,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "nadia_radio_call",
+    "title": "Nadia Kowalski \u2014 Crouching Low Keying Handheld Harbor Radio",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch06",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/127_nadia_radio_call.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/nadia_radio_call.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, dark hair tied back, thick knit sweater under dark winter utility parka), facing right in three-quarter side profile, crouched low on one knee speaking quietly into a rugged vintage handheld VHF radio handset. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 128,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "patrol_guard_walk_a",
+    "title": "Night Patrolman Walk Frame A \u2014 Heavy Boot Patrol Stride",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch04",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/128_patrol_guard_walk_a.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/patrol_guard_walk_a.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of a syndicate freight-yard night patrolman in a heavy dark trenchcoat and fur-lined winter cap, facing right in side profile, walk cycle frame A: heavy boot stride forward while carrying an industrial caged storm lantern low at arm's length, no painted light cone. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 129,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "patrol_guard_walk_b",
+    "title": "Night Patrolman Walk Frame B \u2014 Passing Stride Raising Lantern",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch03-ch04",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/129_patrol_guard_walk_b.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/patrol_guard_walk_b.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of a syndicate freight-yard night patrolman in a heavy dark trenchcoat and fur-lined winter cap, facing right in side profile, walk cycle frame B: passing step raising his caged storm lantern forward to sweep unseen boxcars, no painted light cone. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 130,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "novak_walk_hook",
+    "title": "Foreman Radek Novak \u2014 Stalking Walk Stride With Cargo Hook",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch04",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/016_novak_freezer_vest.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/130_novak_walk_hook.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/novak_walk_hook.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of cold-storage foreman Radek Novak (48-year-old stocky dock foreman in thick quilted sub-zero freezer vest over heavy turtleneck, insulated gloves, iron key ring at belt), facing right in three-quarter profile, heavy stalking walk stride forward gripping a short steel cargo hook low in his right hand. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 131,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "maren_walk_coat",
+    "title": "Maren Lind \u2014 Composed Measured Walk Stride With Portfolio",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch05-ch06",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/018_maren_lind_overcoat.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/131_maren_walk_coat.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/maren_walk_coat.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Compliance Director Maren Lind (36, clinical composure, tailored knee-length black wool coat dusted with snow flecks, leather gloves), facing right in three-quarter profile, measured unhurried walking stride holding a slim leather archival portfolio against her hip. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
+  },
+  {
+    "num": 132,
+    "batch": 14,
+    "priority": 1,
+    "tier": "essential",
+    "id": "dalgaard_bridge_gesture",
+    "title": "Chairman Henrik Dalgaard \u2014 Turning Authoritative Bridge-Wing Stance",
+    "kind": "cutout",
+    "aspect": "3:4",
+    "chapter": "ch06",
+    "status": "queued",
+    "ref_image": "assets/art_pack/02_cast_sprites/019_dalgaard_bridge_cashmere.webp",
+    "master_path": "assets/art_pack/01d_essential_movement/132_dalgaard_bridge_gesture.webp",
+    "cooked_paths": [
+      "assets/cooked/sprites/dalgaard_bridge_gesture.webp"
+    ],
+    "prompt": "Single full-body 2D game character sprite of Port Authority Chairman Henrik Dalgaard (62, granite patrician features, cropped silver hair, double-breasted dark cashmere maritime overcoat billowing slightly in gale), facing right in three-quarter profile, turning sharply with one leather-gloved hand raised in a cold commanding gesture. Archival 35mm noir graphic-novel ink illustration in bold dip-pen black India ink (#070709) and razor-sharp white negative space, sparse copperplate diagonal crosshatching, Frank Miller Sin City and Eduardo Risso chiaroscuro style. Single isolated subject centered on solid flat pure white #FFFFFF background, no cast floor shadow, no color, no gray backdrop, no border frame, no text."
   }
 ]

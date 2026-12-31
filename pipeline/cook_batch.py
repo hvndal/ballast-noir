@@ -563,11 +563,97 @@ CATALOG: List[Dict[str, object]] = [
      "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_wall_lean.webp"],
      "title": "Herman Voss — Quiet Reflective Wall-Lean Idle",
      "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, quiet reflective idle leaning one shoulder back as if against a tenement wall, hands deep in coat pockets, weary eyes."},
-    {"num": 120, "batch": 13, "priority": 1, "image_name": "herman_collar_snow", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+    {"num": 120, "batch": 13, "priority": 1, "tier": "essential", "image_name": "herman_collar_snow", "kind": "cutout", "aspect": "3:4", "chapter": "all",
      "pack_dir": "01c_herman_actions", "cooked": ["sprites/herman_collar_snow.webp"],
      "title": "Herman Voss — Bracing Collar Tightly Against Winter Snow",
      "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, pulling his heavy wool coat collar tightly up around his jaw while bracing against blowing winter snow."},
+
+    # ==================== BATCH 14 (121-132): ESSENTIAL MOVEMENT & CORE GAMEPLAY PACK ====================
+    {"num": 121, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+     "image_name": "herman_stairs_flashlight_down", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/herman_stairs_flashlight_down.webp"],
+     "title": "Herman Voss — Descending Stairs Aiming Brass Flashlight Downward",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, stepping cautiously downward on unseen stairs while aiming a cylindrical brass harbor flashlight downward ahead of his boots, no stairs drawn, no painted light cone."},
+    {"num": 122, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+     "image_name": "herman_stairs_flashlight_up", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/herman_stairs_flashlight_up.webp"],
+     "title": "Herman Voss — Ascending Stairs Aiming Brass Flashlight Upward",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, open white dress shirt collar under heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, leaning forward climbing unseen stairs with right knee raised while aiming a cylindrical brass harbor flashlight forward-upward, no stairs drawn, no painted light cone."},
+    {"num": 123, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+     "image_name": "herman_hurt_idle", "kind": "cutout", "aspect": "3:4", "chapter": "ch03-ch06",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/herman_hurt_idle.webp"],
+     "title": "Herman Voss — Winded Injured Standing Idle Clutching Rib/Forearm",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, damp tousled dark hair, no glasses, heavy black wool winter overcoat slightly scuffed with snow), facing right in three-quarter side profile, standing winded and hunched slightly while pressing his right hand over his bandaged left forearm."},
+    {"num": 124, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
+     "image_name": "herman_door_open_push", "kind": "cutout", "aspect": "3:4", "chapter": "all",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/herman_door_open_push.webp"],
+     "title": "Herman Voss — Leaning Shoulder-First Pushing Heavy Door Open",
+     "subject": "Single full-body 2D game character sprite of Herman Voss (28-year-old lean maritime clerk, tousled dark damp hair, no glasses, heavy knee-length black wool winter overcoat with upturned collar), facing right in three-quarter side profile, bracing boots and leaning forward shoulder-first with both palms pushing open an unseen heavy frosted door, no door drawn."},
+    {"num": 125, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+     "image_name": "nadia_walk_stride_a", "kind": "cutout", "aspect": "3:4", "chapter": "ch03-ch06",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/nadia_walk_stride_a.webp"],
+     "title": "Nadia Kowalski Walk Frame A — Brisk Right Boot Stride",
+     "subject": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, dark hair tied back with pencil behind ear, thick cable-knit sweater under unzipped dark winter utility parka, sturdy boots), facing right in three-quarter side profile, walk cycle frame A: brisk forward stride with right boot planted ahead and parka hem swinging."},
+    {"num": 126, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+     "image_name": "nadia_walk_stride_b", "kind": "cutout", "aspect": "3:4", "chapter": "ch03-ch06",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/nadia_walk_stride_b.webp"],
+     "title": "Nadia Kowalski Walk Frame B — Passing Stride Glancing Back",
+     "subject": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, dark hair tied back with pencil behind ear, thick cable-knit sweater under unzipped dark winter utility parka, sturdy boots), facing right in three-quarter side profile, walk cycle frame B: passing stride over left boot while glancing alertly ahead with one hand near parka pocket."},
+    {"num": 127, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/014_nadia_parka_standing.webp",
+     "image_name": "nadia_radio_call", "kind": "cutout", "aspect": "3:4", "chapter": "ch03-ch06",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/nadia_radio_call.webp"],
+     "title": "Nadia Kowalski — Crouching Low Keying Handheld Harbor Radio",
+     "subject": "Single full-body 2D game character sprite of Nadia Kowalski (31-year-old harbor radio dispatcher, dark hair tied back, thick knit sweater under dark winter utility parka), facing right in three-quarter side profile, crouched low on one knee speaking quietly into a rugged vintage handheld VHF radio handset."},
+    {"num": 128, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
+     "image_name": "patrol_guard_walk_a", "kind": "cutout", "aspect": "3:4", "chapter": "ch03-ch04",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/patrol_guard_walk_a.webp"],
+     "title": "Night Patrolman Walk Frame A — Heavy Boot Patrol Stride",
+     "subject": "Single full-body 2D game character sprite of a syndicate freight-yard night patrolman in a heavy dark trenchcoat and fur-lined winter cap, facing right in side profile, walk cycle frame A: heavy boot stride forward while carrying an industrial caged storm lantern low at arm's length, no painted light cone."},
+    {"num": 129, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/020_railyard_lantern_guard.webp",
+     "image_name": "patrol_guard_walk_b", "kind": "cutout", "aspect": "3:4", "chapter": "ch03-ch04",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/patrol_guard_walk_b.webp"],
+     "title": "Night Patrolman Walk Frame B — Passing Stride Raising Lantern",
+     "subject": "Single full-body 2D game character sprite of a syndicate freight-yard night patrolman in a heavy dark trenchcoat and fur-lined winter cap, facing right in side profile, walk cycle frame B: passing step raising his caged storm lantern forward to sweep unseen boxcars, no painted light cone."},
+    {"num": 130, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/016_novak_freezer_vest.webp",
+     "image_name": "novak_walk_hook", "kind": "cutout", "aspect": "3:4", "chapter": "ch04",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/novak_walk_hook.webp"],
+     "title": "Foreman Radek Novak — Stalking Walk Stride With Cargo Hook",
+     "subject": "Single full-body 2D game character sprite of cold-storage foreman Radek Novak (48-year-old stocky dock foreman in thick quilted sub-zero freezer vest over heavy turtleneck, insulated gloves, iron key ring at belt), facing right in three-quarter profile, heavy stalking walk stride forward gripping a short steel cargo hook low in his right hand."},
+    {"num": 131, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/018_maren_lind_overcoat.webp",
+     "image_name": "maren_walk_coat", "kind": "cutout", "aspect": "3:4", "chapter": "ch05-ch06",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/maren_walk_coat.webp"],
+     "title": "Maren Lind — Composed Measured Walk Stride With Portfolio",
+     "subject": "Single full-body 2D game character sprite of Compliance Director Maren Lind (36, clinical composure, tailored knee-length black wool coat dusted with snow flecks, leather gloves), facing right in three-quarter profile, measured unhurried walking stride holding a slim leather archival portfolio against her hip."},
+    {"num": 132, "batch": 14, "priority": 1, "tier": "essential", "ref_image": "assets/art_pack/02_cast_sprites/019_dalgaard_bridge_cashmere.webp",
+     "image_name": "dalgaard_bridge_gesture", "kind": "cutout", "aspect": "3:4", "chapter": "ch06",
+     "pack_dir": "01d_essential_movement", "cooked": ["sprites/dalgaard_bridge_gesture.webp"],
+     "title": "Chairman Henrik Dalgaard — Turning Authoritative Bridge-Wing Stance",
+     "subject": "Single full-body 2D game character sprite of Port Authority Chairman Henrik Dalgaard (62, granite patrician features, cropped silver hair, double-breasted dark cashmere maritime overcoat billowing slightly in gale), facing right in three-quarter profile, turning sharply with one leather-gloved hand raised in a cold commanding gesture."},
 ]
+
+
+def tier_for(entry: Dict[str, object]) -> str:
+    """Classify each asset as 'essential' (character movement/gameplay/portraits) or 'deferred_later'."""
+    explicit = entry.get("tier")
+    if isinstance(explicit, str) and explicit in ("essential", "deferred_later"):
+        return explicit
+    num = int(entry["num"])
+    # Core characters, locomotion, actions, and dialogue portraits are essential.
+    if num <= 30 or num >= 106:
+        return "essential"
+    # Props (#031-#060), scribbles (#061-#080), modal plates (#081-#090),
+    # 16:9 scene plates (#091-#100), and UI emblems (#101-#105) are deferred_later.
+    return "deferred_later"
+
+
+def default_ref_for(entry: Dict[str, object]) -> Optional[str]:
+    explicit = entry.get("ref_image")
+    if isinstance(explicit, str) and explicit:
+        return explicit
+    image_name = str(entry["image_name"])
+    if image_name.startswith("herman_") or image_name == "portrait_herman_bruised":
+        return "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp"
+    return None
 
 
 def full_prompt_for(entry: Dict[str, object]) -> str:
@@ -650,6 +736,7 @@ def cook_item(entry: Dict[str, object]) -> Dict[str, object]:
     return {
         "num": num,
         "batch": entry["batch"],
+        "tier": tier_for(entry),
         "id": image_name,
         "title": entry["title"],
         "kind": kind,
@@ -674,17 +761,21 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
         is_done = master_dest.exists()
 
         prompt_text = full_prompt_for(entry)
-        priority = int(entry.get("priority", 2))
+        tier = tier_for(entry)
+        priority = int(entry.get("priority", 1 if tier == "essential" else 3))
+        ref_rel = default_ref_for(entry)
         full_queue.append({
             "num": num,
             "batch": entry["batch"],
             "priority": priority,
+            "tier": tier,
             "id": image_name,
             "title": entry["title"],
             "kind": entry["kind"],
             "aspect": entry["aspect"],
             "chapter": entry["chapter"],
             "status": "completed" if is_done else "queued",
+            "ref_image": ref_rel,
             "master_path": master_rel,
             "cooked_paths": [f"assets/cooked/{r}" for r in entry["cooked"]],  # type: ignore[union-attr]
             "prompt": prompt_text,
@@ -702,6 +793,7 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
                 "num": num,
                 "batch": entry["batch"],
                 "priority": priority,
+                "tier": tier,
                 "id": image_name,
                 "title": entry["title"],
                 "kind": entry["kind"],
@@ -711,12 +803,23 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
                 "cooked": cooked_info,
             })
 
+    essential_items = [q for q in full_queue if q["tier"] == "essential"]
+    essential_completed = [q for q in essential_items if q["status"] == "completed"]
+    essential_queued = [q for q in essential_items if q["status"] == "queued"]
+    deferred_items = [q for q in full_queue if q["tier"] == "deferred_later"]
+    deferred_queued = [q for q in deferred_items if q["status"] == "queued"]
+
     manifest = {
         "project": "BALLAST",
         "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
+        "quota_policy": "essential_only_movement_and_gameplay",
         "total_planned": len(CATALOG),
         "total_completed": len(completed),
         "total_queued": len(CATALOG) - len(completed),
+        "essential_planned": len(essential_items),
+        "essential_completed": len(essential_completed),
+        "essential_queued": len(essential_queued),
+        "deferred_queued": len(deferred_queued),
         "assets": completed,
     }
     (ART_PACK_DIR / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
@@ -724,12 +827,52 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
     (ART_PACK_DIR / "prompts_001_105.json").write_text(queue_json, encoding="utf-8")
     (ART_PACK_DIR / "prompts_all.json").write_text(queue_json, encoding="utf-8")
 
+    # Build permanent note for all deferred non-essential assets (saved for way later)
+    deferred_rows = []
+    for item in deferred_queued:
+        cooked_str = ", ".join(f"`{p}`" for p in item["cooked_paths"])
+        deferred_rows.append(
+            f"| `{item['num']:03d}` | Batch `{item['batch']:02d}` | `{item['id']}` | {item['kind']} ({item['aspect']}) | `{item['chapter']}` | {item['title']} | {cooked_str} |"
+        )
+    deferred_table = "\n".join(deferred_rows) if deferred_rows else "_All deferred items completed._"
+    deferred_md = f"""# BALLAST — Deferred Non-Essential Art Backlog (Saved For Way Later)
+
+> **Quota Policy (Updated Dec 31, 2026):** Nano Banana 3 generation quota is reserved **strictly for Essential Movement & Core Gameplay Sprites** (`tier: "essential"`, e.g. Herman locomotion/stairs/actions + cast/enemy walk cycles `#121`–`#132`).
+>
+> All **{len(deferred_queued)} remaining non-essential static props, extra ledger scribbles, forensic modal plates, 16:9 chapter scene plates, and UI emblems** (`#046`–`#105`) are **intentionally deferred for way later** so we never burn image quota on secondary art while building core gameplay.
+
+## How Nothing Is Lost
+- Every deferred asset keeps its **exact archival 35mm India-ink prompt, aspect ratio, and `assets/cooked/` runtime target path** inside [`prompts_all.json`](prompts_all.json) (filtered by `"tier": "deferred_later"` and `"status": "queued"`).
+- Meanwhile, Chapters 02–06 can be coded immediately in `DEFERRED_ART` mode using procedural ink placeholders — whenever you decide way later to generate these deferred items, they will hot-swap in automatically with zero code edits.
+
+## How to Resume This Deferred Backlog Way Later
+When you want to generate these {len(deferred_queued)} deferred artworks later:
+
+```bash
+# Option A — Run via Gemini API key one-at-a-time (only deferred_later items):
+GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --tier deferred_later --push-every 10
+
+# Option B — Ask Antigravity in chat:
+# "Resume generating the deferred_later items in assets/art_pack/DEFERRED_BACKLOG.md"
+```
+
+## Deferred Assets List ({len(deferred_queued)} Saved For Later)
+
+| # | Batch | Asset ID | Type | Chapter | Title | Runtime `assets/cooked/` Target(s) |
+|---:|---|---|---|---|---|---|
+{deferred_table}
+"""
+    (ART_PACK_DIR / "DEFERRED_BACKLOG.md").write_text(deferred_md, encoding="utf-8")
+
     # Build human-readable assets/art_pack/README.md
     rows = []
     for item in full_queue:
-        badge = "DONE (Nano Banana 3)" if item["status"] == "completed" else (
-            "QUEUED · P1 HERMAN" if item["priority"] == 1 else "QUEUED"
-        )
+        if item["status"] == "completed":
+            badge = "DONE (Nano Banana 3)"
+        elif item["tier"] == "essential":
+            badge = "QUEUED · ESSENTIAL"
+        else:
+            badge = "DEFERRED · WAY LATER"
         cooked_str = ", ".join(f"`{p}`" for p in item["cooked_paths"])
         rows.append(
             f"| `{item['num']:03d}` | Batch `{item['batch']:02d}` | `{item['id']}` | {item['kind']} ({item['aspect']}) | `{item['chapter']}` | **{badge}** | {cooked_str} |"
@@ -739,15 +882,20 @@ def rebuild_manifest_and_catalog() -> Dict[str, object]:
     readme_md = f"""# BALLAST — {total_n}-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
 - **Completed & Cooked in Repo:** **{len(completed)} / {total_n}** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **{49 + len(completed)} total AI artworks** currently in repo).
-- **Priority 1 Queue (`#106`–`#120`):** 15 dedicated **Herman Voss Locomotion & Action Sprites** (4-frame walk cycle, brisk hurry stride, turn pivot, 2-frame stair descend/ascend, stealth crouch walk, kneel inspect, door knock, wall lean, snow collar brace) — queued to generate **FIRST** on the autonomous 6-hour Nano Banana 3 schedule, followed by `#038`–`#105`.
-- **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
+- **Active Quota Policy — Essential Sprites Only (`{len(essential_completed)} / {len(essential_items)}` done, `{len(essential_queued)}` queued):**
+  - Already live: **25/25 Herman Voss core/locomotion/action sprites** (`#001`–`#010`, `#106`–`#120`), **10/10 cast standing sprites** (`#011`–`#020`), **10/10 35mm dialogue portraits** (`#021`–`#030`), plus **15 Ch.01–Ch.03 props** (`#031`–`#045`).
+  - Queued for Jan 1+ essential-only runs (**Batch 14 `#121`–`#132`**): 12 essential movement & gameplay cutouts (Herman flashlight stair climb/descend, hurt idle, door push + Nadia walk/radio, Night Patrolman walk, Novak walk, Maren walk, Dalgaard bridge gesture).
+- **Deferred For Way Later (`{len(deferred_queued)}` items, `#046`–`#105`):** Saved cleanly in **[`DEFERRED_BACKLOG.md`](DEFERRED_BACKLOG.md)** so scheduled runs **never** spend quota on non-essential static props, extra scribbles, modal plates, scene plates, or UI emblems until you ask later.
+- **Resumable One-at-a-Time Generator:** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
 - **Full Machine-Readable Prompt Queue (`001–{total_n}`):** [`prompts_all.json`](prompts_all.json) (mirrored in [`prompts_001_105.json`](prompts_001_105.json) for link compatibility)
 
 ## Resuming One-at-a-Time With Auto Git Push Every 10 Sprites
 ```bash
-# Resumes automatically from the highest-priority ungenerated asset, generates 1 sprite at a time,
-# cooks transparent WebP cutouts into assets/cooked/, and runs git commit + git push every 10 assets:
-GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 10
+# Default: generates ONLY essential movement/gameplay sprites (tier=essential):
+GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --tier essential --push-every 10
+
+# Way later: generate the deferred props, scribbles, modals & scene plates:
+GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --tier deferred_later --push-every 10
 ```
 
 ## Full {total_n}-Asset Inventory (`001` – `{total_n}`)

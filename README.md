@@ -19,7 +19,7 @@ To finish the entire night of **BALLAST** (`10:45 PM – 5:35 AM`, all 6 playabl
 - **Machine-Readable Dependency & Verification Graph:** [`prompt_chain/chain_manifest.json`](prompt_chain/chain_manifest.json)
 
 ### Step 0 — Build Right Now Without Waiting for Sprites (`DEFERRED_ART` | `YES` | `NAH`)
-**Yes — you can start coding the full game immediately while Nano Banana 3 sprites generate in the background!** Because the scheduled 6-hour sprite job ONLY commits under `assets/art_pack/` and `assets/cooked/` (never touching `web/src/`), you can code Chapters 02–06 right now using temporary ink silhouettes (`spriteResolver.ts` + `--no-overwrite`), and every time you run `git pull --rebase origin main`, newly generated Nano Banana 3 sprites **hot-swap into the game automatically with zero code edits**.
+**Yes — you can start coding the full game immediately while essential Nano Banana 3 sprites generate in the background!** Because the scheduled sprite job ONLY commits under `assets/art_pack/` and `assets/cooked/` (never touching `web/src/`), you can code Chapters 02–06 right now using temporary ink silhouettes (`spriteResolver.ts` + `--no-overwrite`), and every time you run `git pull --rebase origin main`, newly generated Nano Banana 3 sprites **hot-swap into the game automatically with zero code edits**.
 
 Paste this pre-flight question into your target LLM before (or alongside) **Prompt 01**:
 
@@ -29,7 +29,7 @@ Nano Banana 3 sprites are generating asynchronously in the background into `asse
 Can you natively generate more raster images right now, or should we build in DEFERRED_ART / NAH mode so sprites drop in later?
 
 Reply in one line with one of:
-- SPRITE_CAPABILITY: DEFERRED_ART -> (Recommended right now) Build all gameplay, shaders, cutaways, and UI immediately using `web/src/engine/spriteResolver.ts` + non-clobbering ink silhouettes mapped to canonical paths in `assets/art_pack/prompts_001_105.json` so real Nano Banana 3 sprites hot-swap automatically on `git pull`.
+- SPRITE_CAPABILITY: DEFERRED_ART -> (Recommended right now) Build all gameplay, shaders, cutaways, and UI immediately using `web/src/engine/spriteResolver.ts` + non-clobbering ink silhouettes mapped to canonical paths in `assets/art_pack/prompts_all.json` so real Nano Banana 3 sprites hot-swap automatically on `git pull`.
 - SPRITE_CAPABILITY: YES -> Skip already-completed sprites in `assets/art_pack/manifest.json`, run the embedded pure-white #FFFFFF India-ink contact-sheet prompts for missing items, and slice via `python3 pipeline/cook_assets.py`.
 - SPRITE_CAPABILITY: NAH -> Text/code-only LLM: run `python3 pipeline/generate_fallback_sprites.py --no-overwrite` + `spriteResolver.ts` and save raw prompts to `assets/pending_ai_prompts/`.
 ```
@@ -64,9 +64,11 @@ Reply in one line with one of:
 ## Included Architecture & Deliverables
 - `web/` — Production **React 19 + TypeScript + Vite + Three.js WebGL2** 2.5D Cutaway Diorama (`InstancedMesh` 54-step climbable stairwell, Sobel+Laplacian ink-outline + RGB tri-angle crosshatch + 6-band Mark Ferrari CLUT post-shader, procedural bowed cello & stairwell slapback DSP audio).
 - `prompt_chain/` — Complete **20-Step Closed-Ended LLM Prompt Chain** (`00_ARCHITECTURE_AND_CHAIN_GUIDE.md`, `ALL_20_PROMPTS_COMBINED.md`, `chain_manifest.json`, and `prompts/01_*.md`–`20_*.md`).
-- [`assets/art_pack/`](assets/art_pack/README.md) — **120-Sprite & Noir Art Nano Banana 3 Pack** (`37/120` cooked & live in `assets/art_pack/` + `assets/cooked/`; **Priority 1 `#106–#120`** queues 15 dedicated **Herman Voss locomotion & action sprites** to run first on the autonomous 6-hour schedule, followed by `#038–#105`; machine-readable queue in [`prompts_all.json`](assets/art_pack/prompts_all.json) / [`prompts_001_105.json`](assets/art_pack/prompts_001_105.json)).
+- [`assets/art_pack/`](assets/art_pack/README.md) — **Nano Banana 3 Sprite & Noir Art Pack (`60` cooked & live on `main`):** includes **all 25/25 Herman Voss core/locomotion/action sprites** (`#001`–`#010`, `#106`–`#120`), **10/10 cast cutouts** (`#011`–`#020`), **10/10 35mm portraits** (`#021`–`#030`), and **15 Ch.01–Ch.03 props** (`#031`–`#045`).
+  - **Essential-Only Quota Policy (Jan 1+):** Scheduled runs are locked strictly to **`tier: "essential"`** movement & core gameplay sprites (**12 queued** in Batch 14 `#121`–`#132`, auto-stopping when complete).
+  - **Deferred For Way Later (`60` non-essential assets, `#046`–`#105`):** Saved cleanly in **[`assets/art_pack/DEFERRED_BACKLOG.md`](assets/art_pack/DEFERRED_BACKLOG.md)** with full prompts preserved in [`prompts_all.json`](assets/art_pack/prompts_all.json).
 - `creative_gallery/` — Organized gallery of all **49 foundational noir artworks**, master sheets, cutouts, and Pocket Ledger script scribbles.
-- `assets/cooked/` — Lean WebP sprite cutouts (incl. Herman stair poses, curb stray dog, unmarked sedan), packed 512px RGB crosshatch map, and 12 AI-generated Pocket Ledger *'script scribbles'*.
+- `assets/cooked/` — Lean WebP sprite cutouts (incl. Herman locomotion & stair poses, curb stray dog, unmarked sedan), packed 512px RGB crosshatch map, and 12 AI-generated Pocket Ledger *'script scribbles'*.
 - [`output/BALLAST_LEVEL1_REACT_PROMPT.md`](output/BALLAST_LEVEL1_REACT_PROMPT.md) — React 19 + WebGL2 engineering build prompt.
 - [`output/BALLAST_LEVEL1_STEAM_MASTER_PROMPT.pdf`](output/BALLAST_LEVEL1_STEAM_MASTER_PROMPT.pdf) — 61-page Steam-Trending Level 1 Visual Direction, Optimization & AI Asset Prompt Bible.
 - [`output/BALLAST_NOVEL.pdf`](output/BALLAST_NOVEL.pdf) & [`output/BALLAST_MASTER_SCRIPT.pdf`](output/BALLAST_MASTER_SCRIPT.pdf) — Complete 5-chapter literary novella (`58 pages`) and 55-page comic script (`64 pages`).
