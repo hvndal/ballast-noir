@@ -1,6 +1,6 @@
 # BALLAST — 105-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **22 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **71 total AI artworks** currently in repo).
+- **Completed & Cooked in Repo:** **24 / 105** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **73 total AI artworks** currently in repo).
 - **Resumable One-at-a-Time Generator (Auto-Pushes Every 10 Assets):** [`../../pipeline/generate_nano_banana_pack.py`](../../pipeline/generate_nano_banana_pack.py)
 - **Full Machine-Readable Prompt Queue (`001–105`):** [`prompts_001_105.json`](prompts_001_105.json)
 
@@ -37,8 +37,8 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --push-every 
 | `020` | Batch `02` | `railyard_lantern_guard` | cutout (3:4) | `ch03-ch04` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/patrol_guard_cutout.webp`, `assets/cooked/sprites/railyard_lantern_guard.webp` |
 | `021` | Batch `03` | `portrait_herman_bruised` | portrait (1:1) | `ch03-ch06` | **DONE (Nano Banana 3)** | `assets/cooked/portraits/portrait_herman_injured.webp` |
 | `022` | Batch `03` | `portrait_emil_soren` | portrait (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/portrait_soren.webp`, `assets/cooked/portraits/portrait_emil_soren.webp` |
-| `023` | Batch `03` | `portrait_gate_watchman` | portrait (1:1) | `ch02` | **QUEUED** | `assets/cooked/ch02/portrait_guard.webp`, `assets/cooked/portraits/portrait_gate_watchman.webp` |
-| `024` | Batch `03` | `portrait_nadia_kowalski` | portrait (1:1) | `ch03-ch06` | **QUEUED** | `assets/cooked/ch03/portrait_nadia.webp`, `assets/cooked/portraits/portrait_nadia_kowalski.webp` |
+| `023` | Batch `03` | `portrait_gate_watchman` | portrait (1:1) | `ch02` | **DONE (Nano Banana 3)** | `assets/cooked/ch02/portrait_guard.webp`, `assets/cooked/portraits/portrait_gate_watchman.webp` |
+| `024` | Batch `03` | `portrait_nadia_kowalski` | portrait (1:1) | `ch03-ch06` | **DONE (Nano Banana 3)** | `assets/cooked/ch03/portrait_nadia.webp`, `assets/cooked/portraits/portrait_nadia_kowalski.webp` |
 | `025` | Batch `03` | `portrait_katja_memory` | portrait (1:1) | `ch03-ch04` | **QUEUED** | `assets/cooked/portraits/portrait_katja_memory.webp` |
 | `026` | Batch `03` | `portrait_radek_novak` | portrait (1:1) | `ch04` | **QUEUED** | `assets/cooked/ch04/portrait_novak.webp`, `assets/cooked/portraits/portrait_radek_novak.webp` |
 | `027` | Batch `03` | `portrait_claire_vance` | portrait (1:1) | `ch05` | **QUEUED** | `assets/cooked/ch05/portrait_claire.webp`, `assets/cooked/portraits/portrait_claire_vance.webp` |

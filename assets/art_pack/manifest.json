@@ -2,8 +2,8 @@
   "project": "BALLAST",
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "total_planned": 105,
-  "total_completed": 22,
-  "total_queued": 83,
+  "total_completed": 24,
+  "total_queued": 81,
   "assets": [
     {
       "num": 1,
@@ -458,6 +458,54 @@
           "w": 512,
           "h": 512,
           "bytes": 52124
+        }
+      ]
+    },
+    {
+      "num": 23,
+      "batch": 3,
+      "id": "portrait_gate_watchman",
+      "title": "35mm Dialogue Portrait \u2014 Berth 14 Watchman Behind Sleet Glass",
+      "kind": "portrait",
+      "chapter": "ch02",
+      "master_path": "assets/art_pack/03_noir_portraits/023_portrait_gate_watchman.webp",
+      "master_bytes": 301588,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch02/portrait_guard.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 82216
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_gate_watchman.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 82216
+        }
+      ]
+    },
+    {
+      "num": 24,
+      "batch": 3,
+      "id": "portrait_nadia_kowalski",
+      "title": "35mm Dialogue Portrait \u2014 Nadia Kowalski in Rain-Beaded Diner Light",
+      "kind": "portrait",
+      "chapter": "ch03-ch06",
+      "master_path": "assets/art_pack/03_noir_portraits/024_portrait_nadia_kowalski.webp",
+      "master_bytes": 230230,
+      "cooked": [
+        {
+          "path": "assets/cooked/ch03/portrait_nadia.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 58460
+        },
+        {
+          "path": "assets/cooked/portraits/portrait_nadia_kowalski.webp",
+          "w": 512,
+          "h": 512,
+          "bytes": 58460
         }
       ]
     }
