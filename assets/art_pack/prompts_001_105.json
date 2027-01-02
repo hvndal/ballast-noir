@@ -2212,7 +2212,7 @@
     "kind": "cutout",
     "aspect": "3:4",
     "chapter": "all",
-    "status": "queued",
+    "status": "completed",
     "ref_image": "assets/art_pack/01_herman_sprites/001_herman_idle_coat.webp",
     "master_path": "assets/art_pack/01d_essential_movement/122_herman_stairs_flashlight_up.webp",
     "cooked_paths": [

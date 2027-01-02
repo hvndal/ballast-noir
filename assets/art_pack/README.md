@@ -1,7 +1,7 @@
 # BALLAST — 132-Sprite & Noir Art Nano Banana 3 Pack (`assets/art_pack/`)
 
-- **Completed & Cooked in Repo:** **61 / 132** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **110 total AI artworks** currently in repo).
-- **Active Quota Policy — Essential Sprites Only (`46 / 57` done, `11` queued):**
+- **Completed & Cooked in Repo:** **62 / 132** bespoke Nano Banana 3 assets (plus `49` foundational creative artworks in [`../../creative_gallery/`](../../creative_gallery/) = **111 total AI artworks** currently in repo).
+- **Active Quota Policy — Essential Sprites Only (`47 / 57` done, `10` queued):**
   - Already live: **25/25 Herman Voss core/locomotion/action sprites** (`#001`–`#010`, `#106`–`#120`), **10/10 cast standing sprites** (`#011`–`#020`), **10/10 35mm dialogue portraits** (`#021`–`#030`), plus **15 Ch.01–Ch.03 props** (`#031`–`#045`).
   - Queued for Jan 1+ essential-only runs (**Batch 14 `#121`–`#132`**): 12 essential movement & gameplay cutouts (Herman flashlight stair climb/descend, hurt idle, door push + Nadia walk/radio, Night Patrolman walk, Novak walk, Maren walk, Dalgaard bridge gesture).
 - **Deferred For Way Later (`60` items, `#046`–`#105`):** Saved cleanly in **[`DEFERRED_BACKLOG.md`](DEFERRED_BACKLOG.md)** so scheduled runs **never** spend quota on non-essential static props, extra scribbles, modal plates, scene plates, or UI emblems until you ask later.
@@ -142,7 +142,7 @@ GEMINI_API_KEY="..." python3 pipeline/generate_nano_banana_pack.py --tier deferr
 | `119` | Batch `13` | `herman_wall_lean` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_wall_lean.webp` |
 | `120` | Batch `13` | `herman_collar_snow` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_collar_snow.webp` |
 | `121` | Batch `14` | `herman_stairs_flashlight_down` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_stairs_flashlight_down.webp` |
-| `122` | Batch `14` | `herman_stairs_flashlight_up` | cutout (3:4) | `all` | **QUEUED · ESSENTIAL** | `assets/cooked/sprites/herman_stairs_flashlight_up.webp` |
+| `122` | Batch `14` | `herman_stairs_flashlight_up` | cutout (3:4) | `all` | **DONE (Nano Banana 3)** | `assets/cooked/sprites/herman_stairs_flashlight_up.webp` |
 | `123` | Batch `14` | `herman_hurt_idle` | cutout (3:4) | `ch03-ch06` | **QUEUED · ESSENTIAL** | `assets/cooked/sprites/herman_hurt_idle.webp` |
 | `124` | Batch `14` | `herman_door_open_push` | cutout (3:4) | `all` | **QUEUED · ESSENTIAL** | `assets/cooked/sprites/herman_door_open_push.webp` |
 | `125` | Batch `14` | `nadia_walk_stride_a` | cutout (3:4) | `ch03-ch06` | **QUEUED · ESSENTIAL** | `assets/cooked/sprites/nadia_walk_stride_a.webp` |

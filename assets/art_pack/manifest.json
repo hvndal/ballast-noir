@@ -3,11 +3,11 @@
   "generator": "Nano Banana 3 (gemini-nano-banana-3 / 35mm India-Ink Noir Pipeline)",
   "quota_policy": "essential_only_movement_and_gameplay",
   "total_planned": 132,
-  "total_completed": 61,
-  "total_queued": 71,
+  "total_completed": 62,
+  "total_queued": 70,
   "essential_planned": 57,
-  "essential_completed": 46,
-  "essential_queued": 11,
+  "essential_completed": 47,
+  "essential_queued": 10,
   "deferred_queued": 60,
   "assets": [
     {
@@ -1347,6 +1347,26 @@
           "w": 245,
           "h": 560,
           "bytes": 31590
+        }
+      ]
+    },
+    {
+      "num": 122,
+      "batch": 14,
+      "priority": 1,
+      "tier": "essential",
+      "id": "herman_stairs_flashlight_up",
+      "title": "Herman Voss \u2014 Ascending Stairs Aiming Brass Flashlight Upward",
+      "kind": "cutout",
+      "chapter": "all",
+      "master_path": "assets/art_pack/01d_essential_movement/122_herman_stairs_flashlight_up.webp",
+      "master_bytes": 62766,
+      "cooked": [
+        {
+          "path": "assets/cooked/sprites/herman_stairs_flashlight_up.webp",
+          "w": 320,
+          "h": 560,
+          "bytes": 38994
         }
       ]
     }
