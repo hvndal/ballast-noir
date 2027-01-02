@@ -59,6 +59,22 @@ Reply in one line with one of:
 | **19** | [`19_title_screen_night_timeline_and_save_slots.md`](prompt_chain/prompts/19_title_screen_night_timeline_and_save_slots.md) | Criterion Title Screen, `10:45 PM – 5:35 AM` Chapter Timeline & Save Export | All Chapters | Frontend / Deck |
 | **20** | [`20_full_30_state_qa_audit_and_steam_ios_release_pack.md`](prompt_chain/prompts/20_full_30_state_qa_audit_and_steam_ios_release_pack.md) | 30-State WebGL2 Visual QA Gate (`<= 28` Draw Calls) & Steam / iOS Packaging | Ship Gate | Full QA & Deploy |
 
+### Automated Runner — Auto-Advance Through the Chain (`pipeline/run_prompt_chain.py`)
+
+Instead of copy-pasting manually, use the resumable runner. It loads each step's full prompt, enforces its verification gate, commits locally, and **automatically loads the next prompt** when one is done:
+
+```bash
+python3 pipeline/run_prompt_chain.py status   # Progress overview (0/20 ... 20/20)
+python3 pipeline/run_prompt_chain.py next     # Print the next step's full prompt + context files
+# ... do the step's coding work in the repo ...
+python3 pipeline/run_prompt_chain.py done     # Verify -> local commit -> auto-loads the NEXT prompt
+```
+
+- Progress is tracked in `prompt_chain/.chain_state.json` (gitignored) — stop anytime and re-run `next` / `done` to resume from the first incomplete step.
+- `done` only advances when the step's Mandatory Verification Command exits `0`; on failure nothing is committed and the state is unchanged.
+- Commits are **local only** on your current branch — nothing is pushed automatically. Use `done --no-commit` to skip committing, `done --all` to stage everything, and `reset --force` to restart the chain.
+- To prevent unrelated work from entering a step commit, `done` refuses to run when changes are already staged. Commit or unstage them first; explicit `done --all` remains available when you intentionally want everything committed.
+
 ---
 
 ## Included Architecture & Deliverables
